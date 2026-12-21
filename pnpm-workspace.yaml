@@ -5,5 +5,7 @@ packages:
   - api
   - worker
   - tools
-onlyBuiltDependencies:
-  - esbuild
+# Packages allowed to run an install script. Without this pnpm stops the
+# install, locally and on Render.
+allowBuilds:
+  esbuild: true
