@@ -13,7 +13,7 @@ export function Hud({ game }: { game: Game }) {
   const active = game.phase === "prompt" ? game.prompt : game.phase === "result" ? game.result : null;
   const points = Object.values(game.history).reduce((sum, r) => sum + r.points, 0);
   const shown = useCountUp(points, 600, 450, points);
-  if (!active) return null;
+  if (!active) return <span />; // keeps the header's three columns
 
   const { position, total } = active;
   const pips = Array.from({ length: total }, (_, i) => {

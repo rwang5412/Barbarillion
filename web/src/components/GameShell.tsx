@@ -1,18 +1,27 @@
-import type { CSSProperties, ReactNode } from "react";
-import { TIERS } from "@barbarillion/rules";
-import type { DayTheme } from "../days/types";
-import { Stars } from "../scenes/parts";
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion, MotionConfig } from "motion/react";
+import { MAX_DAILY_SCORE, TIERS } from "@barbarillion/rules";
+import { prefersReducedMotion } from "../useCountUp";
 import type { Game } from "../useGame";
 import { useGameSounds } from "../useSound";
 import { Header } from "./Header";
-import { Hud } from "./Hud";
-import { EndScreen, ErrorScreen, PromptScreen, ResultScreen, StartScreen } from "./screens";
+import { Landing } from "./Landing";
+import { Scene } from "./Scene";
+import { EndScreen, ErrorScreen, PromptScreen, ResultScreen } from "./screens";
 
-interface Props {
-  game: Game;
-  theme: DayTheme;
-  scene: ReactNode;
-}
+/**
+ * How long the camera travels before the first prompt is requested. The
+ * server starts the 25 seconds the moment it serves a prompt (rule 1), so the
+ * opening shot has to be nearly over before we ask, or it would eat the clock.
+ */
+const LAUNCH_MS = 1500;
+
+const SCREEN = {
+  initial: { opacity: 0, y: 28, scale: 0.97 },
+  animate: { opacity: 1, y: 0, scale: 1 },
+  exit: { opacity: 0, y: -18, scale: 0.98 },
+};
+const SPRING = { type: "spring", stiffness: 380, damping: 30 } as const;
 
 /** What a screen reader hears when a result arrives (G11). */
 function announcement(game: Game): string {
@@ -24,41 +33,65 @@ function announcement(game: Game): string {
   return `Correct: ${r.canonical}. ${tier?.name ?? ""}. ${r.points} points.`;
 }
 
-/** The layout every day shares. A day supplies only its theme and its scene. */
-export function GameShell({ game, theme, scene }: Props) {
+export function GameShell({ game }: { game: Game }) {
   useGameSounds(game);
-  // How far the camera has climbed: one step per prompt, one more at the end.
-  const step =
-    game.phase === "end"
-      ? (game.summary?.results.length ?? 0) + 1
-      : (game.prompt?.position ?? game.result?.position ?? 0);
-  const vars = {
-    "--step": step,
-    "--sky": theme.sky,
-    "--panel": theme.panel,
-    "--accent": theme.accent,
-  } as CSSProperties;
+  const [launching, setLaunching] = useState(false);
+  const timer = useRef(0);
+  const still = prefersReducedMotion();
+  const { phase, start } = game;
+
+  useEffect(() => {
+    if (phase !== "start") setLaunching(false);
+  }, [phase]);
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  function launch() {
+    if (launching) return;
+    setLaunching(true);
+    timer.current = window.setTimeout(start, still ? 0 : LAUNCH_MS);
+  }
+
+  const beforeRun = phase === "start" || phase === "loading" || (phase === "error" && !game.prompt && !game.summary);
+  const playing = !beforeRun || launching;
+  const points = game.summary?.total ?? Object.values(game.history).reduce((sum, r) => sum + r.points, 0);
+  const progress = Math.min(1, points / MAX_DAILY_SCORE);
+
+  let screen: { key: string; node: React.ReactNode } | null = null;
+  if (phase === "prompt" && game.prompt) screen = { key: `p${game.prompt.promptId}`, node: <PromptScreen game={game} prompt={game.prompt} /> };
+  else if (phase === "result" && game.result) screen = { key: `r${game.result.position}`, node: <ResultScreen game={game} result={game.result} /> };
+  else if (phase === "end" && game.summary) screen = { key: "end", node: <EndScreen game={game} summary={game.summary} /> };
+  else if (phase === "error") screen = { key: "error", node: <ErrorScreen game={game} /> };
 
   return (
-    <div className="shell" data-day={theme.day} style={vars}>
-      <div className="backdrop">
-        {theme.stars && <Stars />}
-        {scene}
+    <MotionConfig reducedMotion="user">
+      <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase}>
+        <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length} still={still} />
+        <Header game={game} />
+        <AnimatePresence initial={false}>
+          {phase === "start" && !launching && (
+            <motion.div
+              key="landing"
+              className="frame"
+              exit={{ opacity: 0, scale: 1.06 }}
+              transition={{ duration: 0.4, ease: "easeIn" }}
+            >
+              <Landing date={game.date} busy={game.busy} onLaunch={launch} />
+            </motion.div>
+          )}
+        </AnimatePresence>
+        <main className="playfield">
+          <AnimatePresence mode="wait" initial={false}>
+            {screen && (
+              <motion.div key={screen.key} className="playfield__screen" {...SCREEN} transition={SPRING}>
+                {screen.node}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </main>
+        <p className="sr-only" aria-live="assertive">
+          {announcement(game)}
+        </p>
       </div>
-      <Header />
-      <Hud game={game} />
-      <main className="stage">
-        {game.phase === "start" && <StartScreen game={game} theme={theme} />}
-        {game.phase === "prompt" && game.prompt && (
-          <PromptScreen key={game.prompt.promptId} game={game} prompt={game.prompt} />
-        )}
-        {game.phase === "result" && game.result && <ResultScreen game={game} result={game.result} />}
-        {game.phase === "end" && game.summary && <EndScreen game={game} summary={game.summary} />}
-        {game.phase === "error" && <ErrorScreen game={game} />}
-      </main>
-      <p className="sr-only" aria-live="assertive">
-        {announcement(game)}
-      </p>
-    </div>
+    </MotionConfig>
   );
 }

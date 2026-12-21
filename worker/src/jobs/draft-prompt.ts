@@ -1,5 +1,5 @@
 import { type DraftFile, draftFileSchema } from "@barbarillion/db";
-import { MAX_INPUT_LENGTH, MIN_ANSWERS, normalize } from "@barbarillion/rules";
+import { MAX_INPUT_LENGTH, normalize } from "@barbarillion/rules";
 import { z } from "zod";
 import { AiOutputError, PermanentJobError } from "../errors";
 import { type JobDeps, saveDraft } from "./shared";
@@ -51,7 +51,7 @@ const SYSTEM = `You help an editor draft answer lists for a daily trivia game ab
 
 For the prompt you are given, list every correct answer you are confident is real. An editor will check each one against a source, so:
 - Never invent an answer. Leave out anything you are unsure exists.
-- Include well-known answers and obscure ones. Aim for at least ${MIN_ANSWERS} if that many real answers exist; give fewer rather than pad the list.
+- Include well-known answers and obscure ones. Aim for 50 or more if that many real answers exist; give fewer rather than pad the list.
 - "text" is the proper name. "aliases" are other things a player might type for it: abbreviations, nicknames, short forms and common misspellings. Do not repeat the name itself.
 - An alias must point to exactly one answer.
 - Do not list private individuals.`;

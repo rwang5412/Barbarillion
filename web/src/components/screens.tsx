@@ -3,12 +3,10 @@ import {
   MAX_DAILY_SCORE,
   MAX_INPUT_LENGTH,
   PROMPT_SECONDS,
-  PROMPTS_PER_DAY,
   TIERS,
   type TierKey,
 } from "@barbarillion/rules";
 import type { Summary } from "../api";
-import type { DayTheme } from "../days/types";
 import { shareText } from "../share";
 import { sound, tickSound } from "../sound";
 import { useCountUp } from "../useCountUp";
@@ -29,38 +27,6 @@ function Key({ children }: { children: string }) {
     <span className="kbd" aria-hidden="true">
       {children}
     </span>
-  );
-}
-
-export function StartScreen({ game, theme }: { game: Game; theme: DayTheme }) {
-  return (
-    <section className="start">
-      <h1 className="wordmark">Barbarillion</h1>
-      <svg className="wave" viewBox="0 0 200 10" aria-hidden="true">
-        <path
-          d="M2 5q8-6 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
-        />
-      </svg>
-      <p className="dayline">
-        {theme.day} <span aria-hidden="true">•</span> {theme.place}
-      </p>
-      <p className="blurb">
-        {PROMPTS_PER_DAY} prompts. {PROMPT_SECONDS} seconds each.
-        <br />
-        Find answers deeper than the surface.
-      </p>
-      <button type="button" className="btn btn--start" onClick={game.start} disabled={game.busy} autoFocus>
-        <svg viewBox="0 0 10 12" width="10" height="12" aria-hidden="true">
-          <path d="M0 0l10 6-10 6z" fill="currentColor" />
-        </svg>
-        Start today&rsquo;s climb
-        <Key>Enter</Key>
-      </button>
-    </section>
   );
 }
 
@@ -100,7 +66,7 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
     <section className={game.busy ? "panel panel--locking" : "panel"} aria-labelledby="prompt-text">
       <div className="panel__meta">
         <span>
-          Prompt {prompt.position} / {prompt.total}
+          Prompt {prompt.position} of {prompt.total}
         </span>
         <span
           key={seconds <= 5 ? seconds : "calm"} // remounting restarts the beat each second
@@ -108,7 +74,7 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
           aria-label={`${seconds} seconds left`}
           className={seconds <= 5 ? "clock clock--low" : "clock"}
         >
-          {seconds}s
+          {seconds}
         </span>
       </div>
       <div className={seconds <= 5 ? "bar bar--low" : "bar"} aria-hidden="true">
@@ -125,6 +91,7 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
           maxLength={MAX_INPUT_LENGTH}
           aria-labelledby="prompt-text"
           placeholder="Type one answer"
+          name="answer"
           autoFocus
           autoComplete="off"
           autoCorrect="off"
@@ -133,9 +100,11 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
           enterKeyHint="send"
           disabled={game.busy || expired}
         />
-        <button className="btn" disabled={game.busy || expired || !text.trim()}>
-          Lock in
-          <Key>Enter</Key>
+        <button className="btn btn--send" aria-label="Lock in" disabled={game.busy || expired || !text.trim()}>
+          <span>Lock in</span>
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path d="M3 8h9M8.5 4.5L12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
         </button>
       </form>
     </section>
@@ -157,7 +126,7 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
     >
       <div className="panel__meta">
         <span>
-          Prompt {result.position} / {result.total}
+          Prompt {result.position} of {result.total}
         </span>
       </div>
       <div className="result">
@@ -205,7 +174,7 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
 
   return (
     <section className="panel panel--wide" aria-labelledby="end-title">
-      <h2 id="end-title" className="panel__meta">
+      <h2 id="end-title" className="panel__title">
         Today&rsquo;s climb
       </h2>
       <p className="total" aria-label={`${summary.total} out of ${MAX_DAILY_SCORE}`}>

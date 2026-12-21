@@ -96,7 +96,13 @@ describe("bank builder", () => {
   it("refuses a bank that fails the checks, with advice", () => {
     expect(() => buildBank(draft(60, () => ({ band: 5 })))).toThrow(/no answer lands in the Plankton tier/);
     expect(() => buildBank(draft(60, (i) => ({ band: i < 30 ? 2 : 5 })))).toThrow(/move answers down a band/);
-    expect(() => buildBank(draft(49, band))).toThrow(ContentError);
+    expect(() => buildBank(draft(14, band))).toThrow(ContentError);
+    expect(() => buildBank({ ...draft(49, band), minAnswers: 50 })).toThrow(/at least 50/);
+    // A short roster builds with the default minimum of 15.
+    const roster = buildBank(draft(20, (i) => ({ band: i < 1 ? 1 : i < 4 ? 2 : i < 8 ? 3 : i < 14 ? 4 : 5 })));
+    const total = roster.answers.reduce((s, a) => s + a.seed, 0);
+    expect(tierFor(roster.answers[0]!.seed, total).name).toBe("Plankton");
+    expect(tierFor(roster.answers[19]!.seed, total).name).toBe("One in a Barbarillion");
   });
 });
 

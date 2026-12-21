@@ -40,6 +40,19 @@ export interface Summary {
   results: SummaryRow[];
 }
 
+export interface Leaderboard {
+  period: "day";
+  date: string;
+  top: { rank: number; displayName: string; points: number }[];
+  totals: { points: number; players: number }[];
+  generatedAt: number;
+}
+
+export interface Me {
+  signedIn: boolean;
+  displayName: string | null;
+}
+
 export class ApiError extends Error {
   constructor(
     readonly status: number, // 0 means the request never reached the server
@@ -51,7 +64,7 @@ export class ApiError extends Error {
 
 const BASE: string = import.meta.env.VITE_API_URL ?? "";
 
-async function request<T>(method: "GET" | "POST", path: string, body?: unknown): Promise<T> {
+async function request<T>(method: "GET" | "POST" | "PUT", path: string, body?: unknown): Promise<T> {
   let res: Response;
   try {
     res = await fetch(BASE + path, {
@@ -73,5 +86,8 @@ export const api = {
   answer: (promptId: string, text: string) =>
     request<AnswerResult>("POST", "/api/run/answer", { promptId, text }),
   summary: () => request<Summary>("GET", "/api/run/summary"),
+  leaderboard: () => request<Leaderboard>("GET", "/api/leaderboard?period=day"),
+  me: () => request<Me>("GET", "/api/me"),
+  setName: (displayName: string) => request<{ displayName: string }>("PUT", "/api/me/name", { displayName }),
   devReset: () => request<{ ok: true }>("POST", "/api/dev/reset"),
 };

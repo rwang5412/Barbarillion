@@ -12,6 +12,7 @@ import {
   loadContentDir,
   migrate,
   preparePrompt,
+  promptFileSchema,
 } from "../src/index";
 import { fixtureContent, fixturePrompt, resetDb, setupTestDb } from "../src/testing";
 
@@ -71,10 +72,16 @@ describe("content files", () => {
     p.answers[1]!.aliases = ["The P1  TOP!"];
     expect(() => preparePrompt(p, "p1.json")).toThrow(/both normalize to "p1 top"/);
   });
-  it("rejects a prompt with fewer than 50 answers or an empty tier", () => {
+  it("rejects a prompt with too few answers or an empty tier", () => {
     const short = fixturePrompt("p1");
-    short.answers = short.answers.slice(0, 49);
-    expect(() => preparePrompt(short, "p1.json")).toThrow(/at least 50/);
+    short.answers = short.answers.slice(0, 14);
+    expect(() => preparePrompt(short, "p1.json")).toThrow(/at least 15/);
+    // A prompt can set its own minimum, down to 5 and no lower.
+    const roster = { ...fixturePrompt("p1"), minAnswers: 50 };
+    roster.answers = roster.answers.slice(0, 49);
+    expect(() => preparePrompt(roster, "p1.json")).toThrow(/49 accepted answers; at least 50/);
+    expect(promptFileSchema.safeParse({ ...fixturePrompt("p1"), minAnswers: 4 }).success).toBe(false);
+    expect(promptFileSchema.safeParse({ ...fixturePrompt("p1"), minAnswers: 5 }).success).toBe(true);
     const flat = fixturePrompt("p1");
     for (const a of flat.answers) a.seed = 10;
     expect(() => preparePrompt(flat, "p1.json")).toThrow(/no answer lands in the Plankton tier/);

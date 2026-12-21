@@ -2,6 +2,8 @@ import { useRef } from "react";
 import { MAX_DAILY_SCORE, PROMPT_SECONDS, PROMPTS_PER_DAY, TIERS } from "@barbarillion/rules";
 import { sound } from "../sound";
 import { useMuted } from "../useSound";
+import type { Game } from "../useGame";
+import { Hud } from "./Hud";
 
 function percent(share: number): string {
   return `${Number((share * 100).toFixed(1))}%`;
@@ -15,7 +17,7 @@ function tierRange(index: number): string {
   return `${percent(tier.minShare)} to under ${percent(above.minShare)}`;
 }
 
-export function Header() {
+export function Header({ game }: { game: Game }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [muted, setMuted] = useMuted();
 
@@ -26,53 +28,34 @@ export function Header() {
 
   return (
     <header className="topbar">
-      <button
-        type="button"
-        className="icon-btn icon-btn--solid"
-        aria-label="How to play"
-        onClick={() => dialog.current?.showModal()}
-      >
-        <svg viewBox="0 0 16 16" width="16" height="16" shapeRendering="crispEdges" aria-hidden="true">
-          <path d="M2 3h12v2H2zM2 7h12v2H2zM2 11h12v2H2z" fill="currentColor" />
+      <button type="button" className="chip chip--icon" aria-label="How to play" onClick={() => dialog.current?.showModal()}>
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+          <path d="M4 6h12M4 10h12M4 14h12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
         </svg>
       </button>
 
-      {/* Display and Feedback are shown in the mockups and not wired up yet. */}
-      <div className="topbar__group">
-        <button type="button" className="icon-btn" aria-label="Display (coming soon)" disabled>
-          <svg viewBox="0 0 16 16" width="16" height="16" shapeRendering="crispEdges" aria-hidden="true">
-            <path d="M6 6h4v4H6zM7 1h2v3H7zM7 12h2v3H7zM1 7h3v2H1zM12 7h3v2h-3zM3 3h2v2H3zM11 3h2v2h-2zM3 11h2v2H3zM11 11h2v2h-2z" fill="currentColor" />
-          </svg>
-        </button>
-        <button
-          type="button"
-          className={muted ? "icon-btn icon-btn--off" : "icon-btn"}
-          aria-label="Sound"
-          aria-pressed={!muted}
-          title={muted ? "Sound is off" : "Sound is on"}
-          onClick={toggleSound}
-        >
-          <svg viewBox="0 0 16 16" width="16" height="16" shapeRendering="crispEdges" aria-hidden="true">
-            <path d="M2 6h3v4H2zM5 5h2v6H5zM7 3h2v10H7z" fill="currentColor" />
-            {muted ? (
-              <path d="M11 6h1v1h-1zM12 7h1v2h-1zM13 6h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1z" fill="currentColor" />
-            ) : (
-              <path d="M11 6h1v4h-1zM13 4h1v8h-1z" fill="currentColor" />
-            )}
-          </svg>
-        </button>
-        <button type="button" className="icon-btn icon-btn--text" disabled>
-          Feedback
-        </button>
-      </div>
+      <Hud game={game} />
+
+      <button
+        type="button"
+        className="chip chip--icon"
+        aria-label="Sound"
+        aria-pressed={!muted}
+        title={muted ? "Sound is off" : "Sound is on"}
+        onClick={toggleSound}
+      >
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M3.5 8h2.8L10 5v10l-3.7-3H3.5z" fill="currentColor" />
+          {muted ? <path d="M13 8l4 4M17 8l-4 4" /> : <path d="M13 7.5a3.5 3.5 0 010 5M15 5.5a6.5 6.5 0 010 9" />}
+        </svg>
+      </button>
 
       <dialog ref={dialog} className="sheet" aria-labelledby="how-title">
         <h2 id="how-title">How to play</h2>
-        <p>
-          {PROMPTS_PER_DAY} prompts a day, {PROMPT_SECONDS} seconds each. Every prompt has many right
-          answers. Type one.
+        <p className="sheet__lede">
+          {PROMPTS_PER_DAY} prompts a day, {PROMPT_SECONDS} seconds each. Every prompt has many right answers. Type
+          one. The fewer players who would say it, the more it scores. A perfect day is {MAX_DAILY_SCORE}.
         </p>
-        <p>The fewer players who would say it, the more it scores. A perfect day is {MAX_DAILY_SCORE}.</p>
         <table className="tiers">
           <thead>
             <tr>
@@ -84,7 +67,8 @@ export function Header() {
           <tbody>
             {TIERS.map((tier, i) => (
               <tr key={tier.key}>
-                <th scope="row" className={`tier tier--${tier.key}`}>
+                <th scope="row">
+                  <span className={`dot tier--${tier.key}`} aria-hidden="true" />
                   {tier.name}
                 </th>
                 <td>{tierRange(i)}</td>
@@ -93,7 +77,7 @@ export function Header() {
             ))}
           </tbody>
         </table>
-        <form method="dialog">
+        <form method="dialog" className="sheet__actions">
           <button className="btn" autoFocus>
             Got it
           </button>

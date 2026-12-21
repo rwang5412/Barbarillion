@@ -41,6 +41,8 @@ pnpm is run through corepack: `corepack pnpm <command>`, or `corepack enable` on
 pnpm install
 pnpm db:up             # local Postgres in Docker, port 54329
 pnpm db:migrate
+pnpm db:migrate:prod    # the same, against Neon (reads .env.production)
+pnpm content:load:prod  # the loader, against Neon
 pnpm dev:seed          # writes sample prompts to .dev-content/ and loads them
 pnpm dev:api           # API on PORT (default 3000), restarts on change
 pnpm dev:worker
@@ -54,6 +56,7 @@ pnpm content:load      # the loader: content/ into Postgres
 pnpm content:enqueue   # add a worker job
 pnpm content:export    # write the worker's drafts into content/
 pnpm content:bank      # build a rarity bank from a reviewed draft
+pnpm roster <orgs|import|add|status|drafts|remove>   # rosters for people prompts
 ```
 
 Tests use the database `barbarillion_test` and refuse any database whose name does not end in `_test`. Test files share that database, so they run one at a time.
@@ -70,7 +73,7 @@ These are the invariants the design depends on. A change that breaks one is wron
 6. **Points are written once.** Never recompute a stored submission's points.
 7. **The loader is the only path into the game tables.** Content changes go through files in `content/` and a reviewed pull request.
 8. **The worker is off the play path.** The API never calls OpenAI and never waits on a job. The worker writes drafts and never writes to the game tables.
-9. **AI output is a draft.** Nothing from OpenAI reaches players without editor review. The model never sets rarity and never drafts people prompts.
+9. **AI output is a draft.** Nothing from OpenAI reaches players without editor review. The model never sets rarity and never supplies a person's name from memory; it may only copy names from a fetched official roster page, and each name must appear on that page.
 10. **The API keeps no game state in memory.** Only the 10-second leaderboard copy and rate-limit counters.
 11. **Days are Pacific time.** A run belongs to the date it started.
 12. **No personal data beyond what the PRD lists.** No email addresses or real names are stored. People prompts store a name and a role only.

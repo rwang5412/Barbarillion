@@ -108,6 +108,8 @@ function publicPrompt(round: Round, position: number, now: number) {
   };
 }
 
+const names = new Map<string, string>();
+
 /** Answers `/api/*`. Resolves false for any other path. */
 export async function handle(req: IncomingMessage, res: ServerResponse): Promise<boolean> {
   const url = new URL(req.url ?? "/", "http://localhost");
@@ -206,6 +208,46 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
           points: x.points,
         })),
       });
+      return true;
+    }
+
+    // DEV FIXTURE: invented names so the landing card has rows to lay out.
+    // The real board comes from the API and shows only signed-in players.
+    case "GET /api/leaderboard": {
+      const top = [
+        ["storke_at_noon", 585],
+        ["dp_sunset", 540],
+        ["lagoon_loop", 505],
+        ["sands_local", 470],
+        ["arbor_regular", 455],
+        ["pardall_tunnel", 430],
+        ["manzi_morning", 395],
+      ].map(([displayName, points], i) => ({ rank: i + 1, displayName, points }));
+      send(res, 200, {
+        period: "day",
+        date: today.date,
+        top,
+        totals: top.map((row) => ({ points: row.points, players: 1 })),
+        generatedAt: now,
+      });
+      return true;
+    }
+
+    // DEV FIXTURE: the mock treats every visitor as signed in so the name
+    // field can be tried. The real API signs players in with Google.
+    case "GET /api/me":
+      send(res, 200, { signedIn: true, displayName: names.get(playerId ?? "") ?? null });
+      return true;
+
+    case "PUT /api/me/name": {
+      const body = await readJson(req);
+      const displayName = String(body.displayName ?? "").trim().replace(/\s+/g, " ");
+      if (!/^[A-Za-z0-9 _.-]{3,20}$/.test(displayName)) {
+        send(res, 422, { error: "invalid_name" });
+        return true;
+      }
+      if (playerId) names.set(playerId, displayName);
+      send(res, 200, { displayName });
       return true;
     }
 

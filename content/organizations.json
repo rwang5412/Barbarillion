@@ -1,0 +1,283 @@
+[
+  {
+    "id": "baseball",
+    "name": "Baseball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/baseball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/baseball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-basketball",
+    "name": "Men's Basketball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-basketball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-basketball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-cross-country",
+    "name": "Men's Cross Country",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-cross-country",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-cross-country/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-golf",
+    "name": "Men's Golf",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-golf",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-golf/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-soccer",
+    "name": "Men's Soccer",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-soccer",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-soccer/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-swimming-and-diving",
+    "name": "Men's Swimming and Diving",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-swimming-and-diving",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-swimming-and-diving/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-tennis",
+    "name": "Men's Tennis",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-tennis",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-tennis/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-track-and-field",
+    "name": "Men's Track and Field",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-track-and-field",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-track-and-field/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-volleyball",
+    "name": "Men's Volleyball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-volleyball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-volleyball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "mens-water-polo",
+    "name": "Men's Water Polo",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/mens-water-polo",
+    "rosterUrl": "https://ucsbgauchos.com/sports/mens-water-polo/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-basketball",
+    "name": "Women's Basketball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-basketball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-basketball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-cross-country",
+    "name": "Women's Cross Country",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-cross-country",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-cross-country/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-soccer",
+    "name": "Women's Soccer",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-soccer",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-soccer/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "softball",
+    "name": "Softball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/softball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/softball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-swimming-and-diving",
+    "name": "Women's Swimming and Diving",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-swimming-and-diving",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-swimming-and-diving/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-tennis",
+    "name": "Women's Tennis",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-tennis",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-tennis/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-track-and-field",
+    "name": "Women's Track and Field",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-track-and-field",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-track-and-field/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-volleyball",
+    "name": "Women's Volleyball",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-volleyball",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-volleyball/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "womens-water-polo",
+    "name": "Women's Water Polo",
+    "category": "athletics",
+    "websiteUrl": "https://ucsbgauchos.com/sports/womens-water-polo",
+    "rosterUrl": "https://ucsbgauchos.com/sports/womens-water-polo/roster",
+    "notes": "Official athletics site. Its terms restrict copying and storing content; imported on the owner's decision of 2026-12-21 (docs/PRD.md, Rosters)."
+  },
+  {
+    "id": "alpha-tau-omega",
+    "name": "Alpha Tau Omega",
+    "category": "ifc",
+    "notes": "Iota Nu chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "delta-tau-delta",
+    "name": "Delta Tau Delta",
+    "category": "ifc",
+    "notes": "Delta Psi chapter. Chapter site ucsbdelts.com is stale and has no members page. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "kappa-sigma",
+    "name": "Kappa Sigma",
+    "category": "ifc",
+    "notes": "Epsilon Theta chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "pi-kappa-phi",
+    "name": "Pi Kappa Phi",
+    "category": "ifc",
+    "notes": "Expanded to UCSB in 2025. No published member list was found; a roster must be submitted by the chapter (pnpm roster add).",
+    "rosterUrl": "https://shoreline.ucsb.edu/pikapp/web_officers"
+  },
+  {
+    "id": "sigma-chi",
+    "name": "Sigma Chi",
+    "category": "ifc",
+    "notes": "Zeta Kappa chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "sigma-phi-epsilon",
+    "name": "Sigma Phi Epsilon",
+    "category": "ifc",
+    "notes": "California Gamma chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "sigma-pi",
+    "name": "Sigma Pi",
+    "category": "ifc",
+    "notes": "Alpha Omicron chapter. On interim suspension per the university's status page on 2026-12-21; decide whether to include. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "zeta-beta-tau",
+    "name": "Zeta Beta Tau",
+    "category": "ifc",
+    "notes": "Gamma Xi chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add).",
+    "rosterUrl": "https://shoreline.ucsb.edu/zbt/web_officers"
+  },
+  {
+    "id": "zeta-psi",
+    "name": "Zeta Psi",
+    "category": "ifc",
+    "notes": "Sigma Beta chapter. No published member list was found; a roster must be submitted by the chapter (pnpm roster add)."
+  },
+  {
+    "id": "alpha-kappa-psi",
+    "name": "Alpha Kappa Psi",
+    "category": "professional",
+    "websiteUrl": "https://www.ucsb-akpsi.com",
+    "rosterUrl": "https://www.ucsb-akpsi.com/meet-us-1",
+    "notes": "Business."
+  },
+  {
+    "id": "alpha-sigma-kappa",
+    "name": "Alpha Sigma Kappa",
+    "category": "professional",
+    "websiteUrl": "https://ucsb-ask.weebly.com/",
+    "rosterUrl": "https://ucsb-ask.weebly.com/members.html",
+    "notes": "Women in STEM."
+  },
+  {
+    "id": "delta-epsilon-mu",
+    "name": "Delta Epsilon Mu",
+    "category": "professional",
+    "websiteUrl": "https://www.ucsbdem.com",
+    "notes": "Pre-health. Members are spread over per-class pages, and older classes include alumni; check the result."
+  },
+  {
+    "id": "delta-sigma-pi",
+    "name": "Delta Sigma Pi",
+    "category": "professional",
+    "websiteUrl": "https://www.ucsb-dsp.com",
+    "rosterUrl": "https://www.ucsb-dsp.com/meet-the-brothers",
+    "notes": "Business."
+  },
+  {
+    "id": "mu-delta",
+    "name": "Mu Delta",
+    "category": "professional",
+    "notes": "Pre-medical. Its own domains are dead; no member list found. Needs a submitted roster.",
+    "rosterUrl": "https://shoreline.ucsb.edu/mudeltafraternity/web_officers"
+  },
+  {
+    "id": "phi-delta-epsilon",
+    "name": "Phi Delta Epsilon",
+    "category": "professional",
+    "websiteUrl": "https://www.ucsbphide.org",
+    "notes": "Pre-medical. Members are spread over per-class pages mixed with alumni pages; check the result."
+  },
+  {
+    "id": "phi-alpha-delta",
+    "name": "Phi Alpha Delta",
+    "category": "professional",
+    "websiteUrl": "https://membershipucsbpad.wixsite.com/my-site-1",
+    "notes": "Pre-law. Only an executive cabinet page was found."
+  },
+  {
+    "id": "rho-psi-eta",
+    "name": "Rho Psi Eta",
+    "category": "professional",
+    "notes": "Pre-health. Its own domain has been hijacked and must not be fetched. Needs a submitted roster.",
+    "rosterUrl": "https://shoreline.ucsb.edu/rhopsieta/web_officers"
+  },
+  {
+    "id": "sigma-eta-pi",
+    "name": "Sigma Eta Pi",
+    "category": "professional",
+    "notes": "Entrepreneurship. No chapter website found. Needs a submitted roster."
+  },
+  {
+    "id": "theta-tau",
+    "name": "Theta Tau",
+    "category": "professional",
+    "websiteUrl": "https://www.ucsbthetatau.com",
+    "rosterUrl": "https://www.ucsbthetatau.com/actives",
+    "notes": "Engineering. The site is built with JavaScript; use --reader browser."
+  }
+]

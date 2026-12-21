@@ -41,8 +41,17 @@ export const ACCEPT_MS = (PROMPT_SECONDS + NETWORK_ALLOWANCE_SECONDS) * 1000; //
 // prompts for this long after midnight. The nightly jobs wait for it.
 export const ROLLOVER_GRACE_MS = 10 * 60 * 1000;
 
-export const MIN_ANSWERS = 50; // C1
+// C1. The default smallest answer list. A prompt file may set its own
+// `minAnswers`, down to the floor: five tiers need at least five answers.
+export const MIN_ANSWERS = 15;
+export const MIN_ANSWERS_FLOOR = 5;
 export const SEED_BASE = 1000; // "1,000 imaginary players"
 
 // Visibility bands 1 to 5, one per tier (PRD, Visibility bands).
 export const BAND_WEIGHTS = [60, 28, 12, 4, 1] as const;
+// The weights keep every answer in its tier while the list's total weight is
+// above BAND_WEIGHT_MIN and at most BAND_WEIGHT_MAX. A lighter list is treated
+// as if it weighed BAND_WEIGHT_TARGET, with band 1 taking up the difference.
+export const BAND_WEIGHT_MIN = 280;
+export const BAND_WEIGHT_MAX = 560;
+export const BAND_WEIGHT_TARGET = 400;

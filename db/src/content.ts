@@ -1,5 +1,11 @@
 import { readFile, readdir } from "node:fs/promises";
-import { MAX_INPUT_LENGTH, PROMPTS_PER_DAY, normalize, validateBank } from "@barbarillion/rules";
+import {
+  MAX_INPUT_LENGTH,
+  MIN_ANSWERS_FLOOR,
+  PROMPTS_PER_DAY,
+  normalize,
+  validateBank,
+} from "@barbarillion/rules";
 import { z } from "zod";
 
 /** A problem with content files. The message names the file and the field. */
@@ -28,6 +34,9 @@ const promptFields = {
   text: z.string().trim().min(1).max(200),
   kind: z.enum(["place", "people", "other"]).default("place"),
   notes: z.string().optional(),
+  // The smallest answer list this prompt may have. Leave it out for the
+  // default; set it lower for a naturally short list, such as one club's roster.
+  minAnswers: z.number().int().min(MIN_ANSWERS_FLOOR).optional(),
 };
 
 /** A loadable prompt file in content/prompts/: every answer has a seed. */
@@ -109,7 +118,7 @@ export function preparePrompt(prompt: PromptFile, file: string): PreparedPrompt 
       aliases.set(key, answer.text);
     }
   }
-  const bankErrors = validateBank(prompt.answers);
+  const bankErrors = validateBank(prompt.answers, { minAnswers: prompt.minAnswers });
   if (bankErrors.length) throw new ContentError(`${file}: ${bankErrors.join("; ")}`);
   return {
     file,

@@ -45,6 +45,10 @@ export function openAiClient(config: OpenAiConfig): AiClient {
             { role: "system", content: request.system },
             { role: "user", content: request.user },
           ],
+          // Reasoning tokens count against this limit along with the reply, so
+          // it is set well above what a long answer list needs.
+          max_completion_tokens: 16_000,
+          reasoning_effort: config.reasoningEffort,
           response_format: {
             type: "json_schema",
             json_schema: { name: request.schemaName, strict: true, schema: request.jsonSchema },
@@ -56,7 +60,11 @@ export function openAiClient(config: OpenAiConfig): AiClient {
         }
         throw err;
       }
-      const content = completion.choices[0]?.message.content;
+      const choice = completion.choices[0];
+      if (choice?.finish_reason === "length") {
+        throw new AiOutputError("The model's reply was cut off before it finished.");
+      }
+      const content = choice?.message.content;
       let data: unknown;
       try {
         data = JSON.parse(content ?? "");

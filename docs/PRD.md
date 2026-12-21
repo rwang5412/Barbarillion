@@ -109,7 +109,7 @@ Content quality decides whether the game is fun, and running out of prompts is t
 
 | ID | Requirement |
 | --- | --- |
-| C1 | Each prompt has at least 50 accepted answers, including enough obscure ones that every tier can be reached. |
+| C1 | Each prompt has at least 15 accepted answers (a prompt file may set its own `minAnswers`, never below 5), including enough obscure ones that every tier can be reached. |
 | C2 | Each accepted answer has aliases: abbreviations, nicknames and common misspellings. |
 | C3 | Each prompt has a rarity bank built before it goes live: a starting count for every accepted answer. The method is under [Rarity bank](#rarity-bank). |
 | C4 | Every accepted answer is checked against a source. Answers that go stale, such as businesses that close, are reviewed each quarter. |
@@ -200,7 +200,7 @@ The bank builder enforces three checks on every prompt, whichever method built i
 
 - Every tier has at least one answer. This is what makes C1 testable.
 - For a banded prompt, every answer's final share, after rounding to seed counts, falls in its band's tier.
-- The prompt has at least 50 accepted answers.
+- The prompt has at least 15 accepted answers (a prompt file may set its own `minAnswers`, never below 5).
 
 When a check fails, the editor fixes the list, not the weights:
 
@@ -322,3 +322,15 @@ Open questions:
 - EverybodyWiki: Krillion
 - UCSB API Developer Portal, for the Academic Curriculums API
 - UCSBPlat, home page
+
+### Rosters (added 2026-12-21)
+
+People prompts are built from rosters held in Postgres (`organizations`, `org_members`, `roster_removals`), covering varsity teams, IFC fraternities and professional fraternities. `pnpm roster import` reads an organization's own website; `pnpm roster add` records a roster the organization submitted.
+
+- The model may copy names out of a fetched official page. It still never supplies a name from memory: any name it returns that is not written on that page is dropped.
+- The importer obeys robots.txt and each site's crawl delay. A site whose terms forbid storing its content is not imported without permission.
+  - Exception, decided by the project owner on 2026-12-21: varsity rosters are imported from ucsbgauchos.com although the site vendor's terms restrict storing content. Only names and positions are kept; no photos, bios or statistics. Asking UCSB Athletics for permission remains open.
+- LinkedIn and other personal profiles are never a source.
+- A short roster uses a lower answer minimum and the short-list band rule: bands 2 to 5 keep shares of 7%, 3%, 1% and 0.25%, and band 1 takes the remainder.
+- `pnpm roster remove "<name>"` deletes a person, blocks re-import and lists live prompts that still hold the name.
+- Roster files and people prompt files are git-ignored while the repository is public.

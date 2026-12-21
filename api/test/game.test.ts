@@ -1,3 +1,4 @@
+import { clientIpFrom } from "../src/ratelimit";
 import type { Pool } from "@barbarillion/db";
 import { resetDb, setupTestDb } from "@barbarillion/db/testing";
 import { normalize, tierFor } from "@barbarillion/rules";
@@ -28,7 +29,8 @@ describe("config", () => {
   it("refuses the development sign-in in production", () => {
     const prod = { ...TEST_ENV, NODE_ENV: "production", GOOGLE_CLIENT_ID: "x" };
     expect(() => loadConfig({ ...prod, DEV_FAKE_SIGNIN: "true" })).toThrow(/DEV_FAKE_SIGNIN/);
-    expect(() => loadConfig({ ...prod, GOOGLE_CLIENT_ID: "" })).toThrow(/GOOGLE_CLIENT_ID/);
+    // Sign-in is optional in production: without a client ID the API still starts.
+    expect(loadConfig({ ...prod, GOOGLE_CLIENT_ID: "" }).googleClientId).toBeFalsy();
     expect(loadConfig(prod).env).toBe("production");
   });
 });
@@ -323,6 +325,16 @@ describe("midnight Pacific", () => {
 });
 
 describe("rate limit and origin", () => {
+  it("reads the caller's address from the trusted end of X-Forwarded-For", () => {
+    // Render only: the last entry is the caller, whatever the caller wrote before it.
+    expect(clientIpFrom("1.1.1.1, 203.0.113.9", 1, "10.0.0.1")).toBe("203.0.113.9");
+    // Vercel then Render: the caller is second from the right.
+    expect(clientIpFrom("6.6.6.6, 203.0.113.9, 76.76.21.21", 2, "10.0.0.1")).toBe("203.0.113.9");
+    expect(clientIpFrom("203.0.113.9", 2, "10.0.0.1")).toBe("203.0.113.9");
+    expect(clientIpFrom(undefined, 2, "10.0.0.1")).toBe("10.0.0.1");
+    expect(clientIpFrom("1.1.1.1", 0, "10.0.0.1")).toBe("10.0.0.1"); // no proxy: the header is ignored
+    expect(clientIpFrom(" , ", 1, undefined)).toBe("unknown");
+  });
   it("caps new player IDs per IP and never blocks a player who has a cookie", async () => {
     const limited = harness(pool, NOON, { RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR: "3" });
     const ip = { "x-test-ip": "203.0.113.9" };

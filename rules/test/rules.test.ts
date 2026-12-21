@@ -111,21 +111,44 @@ describe("rarity bank", () => {
     const errors = validateBank(banked([1, 3, 0, 20, 40]), { checkBands: true });
     expect(errors.join(" ")).toContain("Rare");
   });
-  it("rejects a bank with 49 answers and accepts 50", () => {
-    expect(validateBank(banked([1, 3, 6, 20, 19])).join(" ")).toContain("49");
-    expect(validateBank(banked([1, 3, 6, 20, 20]), { checkBands: true })).toEqual([]);
+  it("uses a default minimum of 15 answers, or the prompt's own minimum", () => {
+    expect(validateBank(banked([1, 2, 3, 4, 4])).join(" ")).toContain("14 accepted answers; at least 15");
+    expect(validateBank(banked([1, 2, 3, 4, 5]), { checkBands: true })).toEqual([]);
+    expect(validateBank(banked([1, 1, 2, 2, 2]), { checkBands: true, minAnswers: 8 })).toEqual([]);
+    expect(validateBank(banked([1, 3, 6, 20, 19]), { minAnswers: 50 }).join(" ")).toContain("49");
   });
-  it("rejects total weights of 280 and 561, accepts 281 and 560", () => {
-    const w280 = [1, 3, 6, 5, 44];
+  it("uses the fixed weights from a total weight of 281 up to 560, and rejects 561", () => {
     const w281 = [1, 3, 6, 5, 45];
     const w560 = [2, 6, 10, 30, 32];
     const w561 = [2, 6, 10, 30, 33];
-    expect(validateBank(banked(w280), { checkBands: true }).join(" ")).toContain("weight 280");
-    expect(validateBank(banked(w281), { checkBands: true })).toEqual([]);
-    expect(validateBank(banked(w560), { checkBands: true })).toEqual([]);
+    for (const counts of [w281, w560]) {
+      const seeds = bankFromBands(bands(counts));
+      expect(seeds[0]! / seeds[seeds.length - 1]!).toBe(60); // band 1 is 60 times band 5
+      expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
+    }
     expect(validateBank(banked(w561), { checkBands: true }).join(" ")).toContain("weight 561");
   });
-  it("keeps every answer in its band's tier for any valid total weight", () => {
+  it("lets band 1 take up the difference on a short list", () => {
+    // A 20-person roster: far too light for the fixed weights (total 222).
+    const counts = [1, 3, 4, 6, 6];
+    const seeds = bankFromBands(bands(counts));
+    const total = seeds.reduce((a, b) => a + b, 0);
+    const pct = (i: number) => Math.round((seeds[i]! / total) * 10000) / 100;
+    expect([pct(0), pct(1), pct(4), pct(8), pct(14)]).toEqual([59.5, 7, 3, 1, 0.25]);
+    expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
+    // Two answers in band 1 split what is left.
+    const two = bankFromBands(bands([2, 2, 3, 5, 5])); // lower bands hold 117 of 400
+    expect(two[0]).toBe(two[1]);
+    expect((two[0]! / two.reduce((a, b) => a + b, 0)) * 100).toBeCloseTo(35.375, 6);
+    expect(validateBank(banked([2, 2, 3, 5, 5]), { checkBands: true })).toEqual([]);
+    // Just under the fixed-weight range still works.
+    expect(validateBank(banked([1, 3, 6, 5, 44]), { checkBands: true })).toEqual([]);
+  });
+  it("needs an answer in band 1 on a short list", () => {
+    const errors = validateBank(banked([0, 3, 4, 6, 6]), { checkBands: true });
+    expect(errors.join(" ")).toContain("at least one answer in band 1");
+  });
+  it("keeps every answer in its band's tier for any list up to a total weight of 560", () => {
     let seed = 42;
     const rand = (n: number) => {
       seed = (seed * 1103515245 + 12345) % 2147483648;
@@ -133,10 +156,10 @@ describe("rarity bank", () => {
     };
     let checked = 0;
     for (let i = 0; i < 3000; i++) {
-      const counts = [1 + rand(3), 1 + rand(8), 1 + rand(14), 1 + rand(50), 1 + rand(120)];
+      const counts = [1 + rand(3), 1 + rand(8), 1 + rand(14), 1 + rand(50), 1 + rand(120)].map((n, b) => (i % 2 ? n : Math.max(1, Math.round(n / (4 - Math.min(b, 2))))));
       const weight = counts.reduce((sum, n, b) => sum + n * [60, 28, 12, 4, 1][b]!, 0);
       const answers = counts.reduce((a, b) => a + b, 0);
-      if (weight <= 280 || weight > 560 || answers < 50) continue;
+      if (weight > 560 || answers < 15) continue;
       checked += 1;
       expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
     }

@@ -16,6 +16,7 @@ const schema = z.object({
   OPENAI_ORG_ID: req(z.string().optional()),
   OPENAI_PROJECT_ID: req(z.string().optional()),
   OPENAI_MODEL: req(z.string().optional()),
+  OPENAI_REASONING_EFFORT: req(z.enum(["low", "medium", "high"]).default("low")),
   OPENAI_MONTHLY_BUDGET_USD: req(z.coerce.number().positive().default(20)),
   OPENAI_BUDGET_ALERT_PERCENT: req(z.coerce.number().min(1).max(100).default(80)),
   OPENAI_PRICE_INPUT_PER_1M: price,
@@ -30,6 +31,7 @@ export interface OpenAiConfig {
   organization?: string;
   project?: string;
   model: string;
+  reasoningEffort: "low" | "medium" | "high";
   timeoutMs: number;
 }
 
@@ -87,6 +89,7 @@ export function loadWorkerConfig(env: Record<string, string | undefined>): Worke
           organization: e.OPENAI_ORG_ID,
           project: e.OPENAI_PROJECT_ID,
           model: e.OPENAI_MODEL!,
+          reasoningEffort: e.OPENAI_REASONING_EFFORT,
           timeoutMs: e.OPENAI_TIMEOUT_MS,
         }
       : undefined,

@@ -8,7 +8,8 @@ import { bankFromBands, seedsFromScores, signalScore, validateBank } from "@barb
  * - Every answer has a `band`: the visibility-band method.
  * - Every answer has `signals`: the public-signals method.
  *
- * It refuses to build a bank that fails the checks: at least 50 answers, an
+ * It refuses to build a bank that fails the checks: enough answers (15 unless
+ * the draft sets its own `minAnswers`), an
  * answer in every tier and, for bands, every answer inside its band's tier.
  */
 export function buildBank(draft: DraftFile, file = "draft"): PromptFile {
@@ -33,7 +34,7 @@ export function buildBank(draft: DraftFile, file = "draft"): PromptFile {
   }
 
   const withSeeds = answers.map((a, i) => ({ ...a, seed: seeds[i]! }));
-  const errors = validateBank(withSeeds, { checkBands: method === "bands" });
+  const errors = validateBank(withSeeds, { checkBands: method === "bands", minAnswers: draft.minAnswers });
   if (errors.length) throw new ContentError(`${file}: ${errors.join("; ")}`);
   return { ...draft, bank: { method }, answers: withSeeds };
 }

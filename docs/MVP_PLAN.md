@@ -143,7 +143,7 @@ Exit: a scripted player completes a run through the API, and the stored points m
 Build:
 
 - The game screens: start, prompt with countdown, per-answer result, end screen with breakdown.
-- Seven day designs, Monday to Sunday, as one component each in `web/src/days/` over a shared layout. The day name comes from `GET /api/today`.
+- One design: the painted campus landing page in `web/src/components/Landing.tsx` over `Scene.tsx`, with the leaderboard and the display name on it.
 - The share button and its spoiler-free text.
 - Error states for an unreachable API and for a day with no prompts.
 - Plausible page-visit counting.
@@ -158,7 +158,7 @@ Tests:
 - [ ] An automated accessibility scan of every screen finds no serious violations, and each result is announced to a screen reader.
 - [ ] With the API unreachable, the page shows an error and does not show a broken game.
 - [ ] The built JavaScript contains no accepted answers.
-- [ ] Each of the seven day names from `GET /api/today` renders its own design, and only that day's file is downloaded.
+- [ ] The landing page shows the leaderboard from `GET /api/leaderboard`, and starting a run moves the camera without spending prompt time.
 
 Exit: a full run passes in the browser test on a phone-sized viewport, in Chromium and WebKit.
 
@@ -257,3 +257,7 @@ In suggested order:
 - [ ] Is the daily leaderboard in the MVP, as proposed, or does the first beta run without sign-in?
 - [ ] Which OpenAI model, and what monthly cap? A low cap is enough to draft the first 14 days.
 - [ ] Who reviews drafted prompts, and how many per week?
+
+## Deferred until the MVP works (decided 2026-12-21)
+
+- **Google sign-in in production.** The API starts without `GOOGLE_CLIENT_ID`; play is anonymous and the sign-in endpoint answers that sign-in is unavailable. To switch it on: create an OAuth web client in Google Cloud with `https://barbarillion.com` as an authorized origin, then set the ID on Render (API) and Vercel (frontend).

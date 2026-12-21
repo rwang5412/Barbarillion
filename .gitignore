@@ -5,3 +5,9 @@ node_modules/
 dist/
 .DS_Store
 .dev-content/
+
+# Rosters and people prompts hold names. Keep them out of a public repository.
+content/drafts/people-*.json
+content/prompts/people-*.json
+rosters/
+.neon

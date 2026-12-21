@@ -4,6 +4,7 @@ import { getConnInfo } from "@hono/node-server/conninfo";
 import { createApp } from "./app";
 import { type ApiConfig, loadConfig } from "./config";
 import { fakeVerifier, googleVerifier, unavailableVerifier } from "./google";
+import { clientIpFrom } from "./ratelimit";
 
 function readConfig(): ApiConfig {
   try {
@@ -29,13 +30,10 @@ const app = createApp({
   config,
   verifyGoogle,
   log: (entry) => console.log(JSON.stringify({ level: "info", time: new Date().toISOString(), ...entry })),
-  // Behind Render's load balancer the caller is the first address in
-  // X-Forwarded-For. Confirm this against the deployed proxy chain before
-  // relying on the limit (MVP plan, Phase 7).
-  clientIp: (c) =>
-    c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ||
-    getConnInfo(c).remote.address ||
-    "unknown",
+  // The caller's address is read from X-Forwarded-For, counting back past
+  // the proxies in front of this server (TRUSTED_PROXY_HOPS). The leftmost
+  // entry is never trusted: the caller writes it.
+  clientIp: (c) => clientIpFrom(c.req.header("x-forwarded-for"), config.trustedProxyHops, getConnInfo(c).remote.address),
 });
 
 const server = serve({ fetch: app.fetch, port: config.port }, (info) => {

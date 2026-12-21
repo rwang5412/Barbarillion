@@ -15,6 +15,7 @@ const schema = z.object({
   GOOGLE_CLIENT_ID: req(z.string().optional()),
   ALLOWED_EMAIL_DOMAIN: req(z.string().default("ucsb.edu")),
   RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR: int(500),
+  TRUSTED_PROXY_HOPS: int(1),
   LEADERBOARD_CACHE_SECONDS: int(10),
   DEV_FAKE_SIGNIN: req(z.enum(["true", "false"]).default("false")),
 });
@@ -30,6 +31,7 @@ export interface ApiConfig {
   googleClientId?: string;
   allowedEmailDomain: string;
   newPlayersPerIpPerHour: number;
+  trustedProxyHops: number;
   leaderboardCacheSeconds: number;
   devFakeSignin: boolean;
 }
@@ -41,7 +43,8 @@ export function loadConfig(env: Record<string, string | undefined>): ApiConfig {
     ? []
     : parsed.error.issues.map((i) => `${i.path.join(".")} (${i.message})`);
   if (parsed.success && parsed.data.NODE_ENV === "production") {
-    if (!parsed.data.GOOGLE_CLIENT_ID) problems.push("GOOGLE_CLIENT_ID (required in production)");
+    // GOOGLE_CLIENT_ID may be left out: the game runs and sign-in answers
+    // "unavailable" until it is set (deferred until after the MVP, 2026-12-21).
     if (parsed.data.DEV_FAKE_SIGNIN === "true") {
       problems.push("DEV_FAKE_SIGNIN (must not be true in production)");
     }
@@ -61,6 +64,7 @@ export function loadConfig(env: Record<string, string | undefined>): ApiConfig {
     googleClientId: e.GOOGLE_CLIENT_ID,
     allowedEmailDomain: e.ALLOWED_EMAIL_DOMAIN.toLowerCase(),
     newPlayersPerIpPerHour: e.RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR,
+    trustedProxyHops: e.TRUSTED_PROXY_HOPS,
     leaderboardCacheSeconds: e.LEADERBOARD_CACHE_SECONDS,
     devFakeSignin: e.DEV_FAKE_SIGNIN === "true",
   };

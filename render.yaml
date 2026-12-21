@@ -1,0 +1,66 @@
+# Render blueprint: the API and the content worker. The frontend is on Vercel
+# (web/vercel.json) and the database on Neon. Values marked `sync: false` are
+# secrets entered in the Render dashboard, never in this file.
+services:
+  - type: web
+    name: barbarillion-api
+    runtime: node
+    region: oregon            # next to the Neon project (us-west-2)
+    plan: starter
+    numInstances: 1           # beta; raise to 2 for launch
+    buildCommand: pnpm install --frozen-lockfile --prod=false   # tsx runs the app and is a dev dependency
+    # Schema changes are applied before the new version takes traffic.
+    preDeployCommand: pnpm db:migrate
+    startCommand: pnpm start:api
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: WEB_ORIGIN
+        value: https://www.barbarillion.com   # the address Vercel serves; the bare domain redirects here
+      - key: DEV_FAKE_SIGNIN
+        value: "false"
+      - key: TRUSTED_PROXY_HOPS
+        value: "2"
+      - key: ALLOWED_EMAIL_DOMAIN
+        value: ucsb.edu
+      - key: DATABASE_URL          # Neon, pooled
+        sync: false
+      - key: DATABASE_URL_DIRECT   # Neon, unpooled; used by the migration step
+        sync: false
+      - key: COOKIE_SECRET
+        generateValue: true
+      # GOOGLE_CLIENT_ID is added later, when sign-in is switched on.
+
+  # The worker is left off for the beta (it only drafts content, and can run on
+  # a laptop with `pnpm dev:worker`). Uncomment to run it on Render.
+  # - type: worker
+  #   name: barbarillion-worker
+  #   runtime: node
+  #   region: oregon
+  #   plan: starter
+  #   buildCommand: pnpm install --frozen-lockfile --prod=false   # tsx runs the app and is a dev dependency
+  #   startCommand: pnpm start:worker
+  #   envVars:
+  #     - key: NODE_ENV
+  #       value: production
+  #     - key: NODE_VERSION
+  #       value: "24"
+  #     - key: DATABASE_URL_DIRECT   # Neon, unpooled: the queue needs a direct connection
+  #       sync: false
+  #     - key: OPENAI_API_KEY
+  #       sync: false
+  #     - key: OPENAI_MODEL
+  #       value: gpt-6.1-terra
+  #     - key: OPENAI_REASONING_EFFORT
+  #       value: low
+  #     - key: OPENAI_PRICE_INPUT_PER_1M
+  #       value: "1.00"
+  #     - key: OPENAI_PRICE_OUTPUT_PER_1M
+  #       value: "5.00"
+  #     - key: OPENAI_MONTHLY_BUDGET_USD
+  #       value: "20"
+  #     - key: ALERT_WEBHOOK_URL
+  #       sync: false

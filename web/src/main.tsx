@@ -1,8 +1,6 @@
-import "@fontsource/josefin-sans/300.css";
-import "@fontsource/space-mono/400.css";
-import "@fontsource/space-mono/700.css";
+import "@fontsource-variable/jetbrains-mono/wght.css";
+import "@fontsource-variable/hanken-grotesk/wght.css";
 import "./styles.css";
-import "./motion.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App";

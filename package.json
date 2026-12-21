@@ -22,7 +22,10 @@
     "test": "vitest run",
     "test:web": "pnpm --filter @barbarillion/web test",
     "typecheck": "tsc -p tsconfig.json",
-    "typecheck:web": "pnpm --filter @barbarillion/web typecheck"
+    "typecheck:web": "pnpm --filter @barbarillion/web typecheck",
+    "roster": "tsx --env-file-if-exists=.env tools/src/roster.ts",
+    "db:migrate:prod": "tsx --env-file=.env.production db/src/cli-migrate.ts",
+    "content:load:prod": "tsx --env-file=.env.production tools/src/load-content.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
@@ -30,5 +33,9 @@
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^2.1.9"
+  },
+  "dependencies": {
+    "@neon/config": "^1.18.1",
+    "@neon/env": "^2.1.30"
   }
 }
