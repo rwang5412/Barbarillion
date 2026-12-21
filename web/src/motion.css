@@ -1,0 +1,422 @@
+/* Motion: how screens arrive and how a result is revealed.
+ *
+ * The theme is the climb. The camera rises a little with every prompt, and a
+ * correct answer lights the tier ladder from the bottom rung to the one it
+ * earned. Everything here is decoration: with motion turned off in the
+ * system settings, every screen appears at once in its final state.
+ */
+
+:root {
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- The camera climbs ---------- */
+
+.scene {
+  transform: translate(var(--scene-x, -50%), calc(var(--step, 0) * 2.6%));
+  transition: transform 1100ms var(--ease-out);
+}
+
+@media (max-width: 700px) {
+  .scene {
+    --scene-x: -44%;
+  }
+}
+
+.stars {
+  transform: translateY(calc(var(--step, 0) * 0.5%)) scale(1.06);
+  transition: transform 1100ms var(--ease-out);
+}
+
+.backdrop {
+  animation: fade 600ms ease-out both;
+}
+
+/* ---------- Start screen ---------- */
+
+.start > * {
+  animation: rise 520ms var(--ease-out) both;
+}
+.start > :nth-child(2) {
+  animation-name: fade;
+  animation-delay: 120ms;
+}
+.start > :nth-child(3) {
+  animation-delay: 260ms;
+}
+.start > :nth-child(4) {
+  animation-delay: 360ms;
+}
+.start > :nth-child(5) {
+  animation-delay: 480ms;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+.wave path {
+  stroke-dasharray: 1;
+  animation: draw 900ms 150ms ease-out both;
+}
+
+/* ---------- Panels ---------- */
+
+.panel {
+  position: relative;
+  animation: rise 420ms var(--ease-out) both;
+}
+
+.prompt {
+  animation: rise 420ms 120ms var(--ease-out) both;
+}
+
+.answer {
+  animation: rise 420ms 200ms var(--ease-out) both;
+}
+
+.btn {
+  transition:
+    transform 90ms ease-out,
+    box-shadow 90ms ease-out,
+    opacity 200ms ease-out;
+}
+
+@keyframes locking {
+  50% {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+}
+
+.panel--locking .field {
+  animation: locking 500ms ease-in-out infinite;
+}
+
+@keyframes beat {
+  from {
+    transform: scale(1.45);
+  }
+}
+
+.clock {
+  display: inline-block;
+  transform-origin: right center;
+}
+
+.clock--low {
+  animation: beat 320ms var(--ease-out);
+}
+
+/* ---------- HUD ---------- */
+
+.hud {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  align-self: center;
+  width: min(100%, 26rem);
+  padding: 12px 20px 0;
+  animation: drop 600ms var(--ease-spring) both;
+}
+
+.hud__pips {
+  display: flex;
+  grid-column: 2;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pip {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgb(246 242 230 / 0.55);
+  border-radius: 3px;
+  background: rgb(10 16 50 / 0.3);
+  color: #c3c8e0;
+  transition: border-color 200ms;
+}
+
+.pip--current {
+  border-color: var(--accent);
+  animation: blink 1400ms ease-in-out infinite;
+}
+
+@keyframes blink {
+  50% {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+}
+
+.pip--done {
+  background: rgb(246 242 230 / 0.45);
+}
+
+.pip--miss,
+.pip--plankton,
+.pip--schooler,
+.pip--rare,
+.pip--deepcut,
+.pip--barbarillion {
+  border-color: currentColor;
+  background: currentColor;
+  animation: pop 420ms 380ms var(--ease-spring) backwards;
+}
+
+.pip--plankton {
+  color: #8fe09a;
+}
+.pip--schooler {
+  color: #8ccbff;
+}
+.pip--rare {
+  color: #d2b0ff;
+}
+.pip--deepcut {
+  color: #ffbb7a;
+}
+.pip--barbarillion {
+  color: #ffe27a;
+}
+.pip--miss {
+  border-color: #8087ad;
+  background: #4a5180;
+}
+
+.hud__score {
+  grid-column: 3;
+  justify-self: end;
+  min-width: 3ch;
+  padding: 2px 8px;
+  border: 2px solid rgb(246 242 230 / 0.55);
+  border-radius: 6px;
+  background: rgb(10 16 50 / 0.3);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Result: the climb ---------- */
+
+.result {
+  display: grid;
+  grid-template-columns: 30px 1fr 30px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 14px;
+}
+
+.result__text {
+  grid-column: 2;
+}
+
+.result .verdict {
+  margin-top: 0;
+}
+
+.ladder {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rung {
+  height: 9px;
+  border: 2px solid rgb(246 242 230 / 0.4);
+  border-radius: 2px;
+}
+
+@keyframes light {
+  from {
+    border-color: rgb(246 242 230 / 0.4);
+    background: transparent;
+    transform: scaleX(0.6);
+  }
+}
+
+.rung--lit {
+  border-color: currentColor;
+  background: currentColor;
+  animation: light 180ms calc(var(--i) * 75ms + 60ms) var(--ease-spring) backwards;
+}
+
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 35%, transparent);
+  }
+}
+
+.rung--top {
+  animation:
+    light 180ms calc(var(--i) * 75ms + 60ms) var(--ease-spring) backwards,
+    glow 1600ms calc(var(--i) * 75ms + 300ms) ease-in-out infinite;
+}
+
+.result .verdict {
+  position: relative;
+  animation: pop 380ms var(--reveal, 0ms) var(--ease-spring) both;
+}
+
+.result .detail {
+  animation: rise 360ms calc(var(--reveal, 0ms) + 140ms) var(--ease-out) both;
+}
+
+.panel--result .points {
+  animation: pop 360ms calc(var(--reveal, 0ms) + 240ms) var(--ease-spring) both;
+}
+
+.panel--result > .btn {
+  animation: fade 300ms calc(var(--reveal, 0ms) + 420ms) ease-out both;
+}
+
+@keyframes shake {
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+.panel--wrong {
+  animation: shake 380ms ease-in-out;
+}
+
+@keyframes sink {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+}
+
+.panel--missed {
+  animation: sink 520ms var(--ease-out) both;
+}
+
+.burst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+@keyframes spark {
+  from {
+    opacity: 1;
+    transform: rotate(var(--a)) translateY(-16px);
+  }
+  to {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-110px);
+  }
+}
+
+.burst i {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 6px;
+  height: 6px;
+  background: #ffe27a;
+  opacity: 0;
+  animation: spark 800ms calc(var(--reveal, 0ms) + 60ms) ease-out;
+}
+
+.burst i:nth-child(odd) {
+  background: #fff6d0;
+  animation-duration: 1000ms;
+}
+
+/* ---------- End screen ---------- */
+
+.total .total__n {
+  font-size: inherit;
+  font-weight: inherit;
+  opacity: 1;
+}
+
+.total {
+  animation: pop 420ms 120ms var(--ease-spring) both;
+}
+
+.rows .row {
+  animation: rise 380ms calc(var(--i, 0) * 70ms + 300ms) var(--ease-out) both;
+}
+
+.panel--wide > .btn,
+.panel--wide > .note {
+  animation: fade 400ms 900ms ease-out both;
+}
+
+/* ---------- How to play ---------- */
+
+.sheet[open] {
+  animation: rise 280ms var(--ease-out);
+}
+
+.sheet[open]::backdrop {
+  animation: fade 280ms ease-out;
+}
+
+/* ---------- Motion off ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .shell *,
+  .shell *::before,
+  .shell *::after,
+  .backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+  .scene {
+    transform: translateX(var(--scene-x, -50%));
+  }
+  .stars {
+    transform: none;
+  }
+}

@@ -1,0 +1,7 @@
+packages:
+  - web
+  - rules
+  - db
+  - api
+  - worker
+  - tools

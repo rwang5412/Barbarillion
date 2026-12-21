@@ -1,0 +1,366 @@
+# Barbarillion architecture
+
+Dec 21, 2026 · Rich Wang
+
+Companion document: [PRD.md](./PRD.md)
+
+## Summary
+
+Barbarillion is a daily browser trivia game for UCSB and Isla Vista in which rarer correct answers score higher. Every player gets the same seven prompts each day and has 25 seconds per answer.
+
+The system is a static frontend, a stateless API on two always-on instances, a background worker that runs content jobs, and one Postgres database that holds all prompts, answers and submissions. It is sized for 10,000 daily players, which peaks at about 70 requests per second.
+
+This document covers how the game is built, hosted and operated. The PRD covers what the game does and how success is measured.
+
+## System overview
+
+The browser loads a static frontend from a CDN and plays the game through a stateless API; Postgres holds all state.
+
+> The source document had an embedded diagram here that did not survive the copy. The diagram below is redrawn from the text of this document.
+
+```mermaid
+flowchart LR
+    Browser["Player's browser<br/>React + Vite SPA"]
+    CDN["CDN<br/>Render static site"]
+    API["API<br/>Hono on Node<br/>2 always-on Render instances"]
+    DB[("Neon Postgres<br/>the only store")]
+    Google["Google Identity Services"]
+    Plausible["Plausible analytics"]
+    Loader["Content loader<br/>runs on each deploy"]
+    Content["content/*.json<br/>reviewed files in the repo"]
+    Worker["Worker<br/>1 Render background worker"]
+    OpenAI["OpenAI API"]
+    Export["Export tool<br/>developer's machine"]
+
+    Browser -->|static files| CDN
+    Browser -->|HTTPS, player cookie| API
+    Browser -->|sign-in button| Google
+    Browser -->|page visits| Plausible
+    API -->|verifies ID tokens| Google
+    API -->|connection pool| DB
+    Content --> Loader
+    Loader -->|upsert| DB
+    Worker -->|job queue, drafts| DB
+    Worker -->|drafting calls| OpenAI
+    DB -->|drafts| Export
+    Export -->|pull request| Content
+```
+
+The browser never talks to the database, and the API keeps no game state in memory. Content reaches Postgres only through the loader, which runs on each deploy.
+
+The worker sits off the play path. The API never calls OpenAI and never waits on a job. The worker writes drafts and never writes to the tables the game reads.
+
+## Components and hosting
+
+The system has four running parts: the frontend, the API, the worker and the database. The job queue is a set of tables in Postgres, so there is no separate queue service. All of it is TypeScript in one repository, hosted on Render and Neon in a US West region. The reasons for each tool are in the next section.
+
+| Component | Technology | Responsibility | Runs on |
+| --- | --- | --- | --- |
+| Frontend | React with Vite, built to a static single-page app | Game screens and a display-only countdown | A Render static site, served from its CDN |
+| API | Hono on Node, in a container | Serves prompts, checks answers, looks up rarity, enforces the timer | A Render web service: 2 always-on instances behind its load balancer |
+| Database | Neon Postgres, reached through a connection pool | The only store: prompts, answers, aliases, submissions, players | One Neon project with point-in-time recovery |
+| Sign-in | Google Identity Services | Proves a player holds a ucsb.edu account | Google |
+| Content loader | TypeScript script in the repository | Loads reviewed JSON files into Postgres and fails the deploy if fewer than 7 days of prompts remain | The deploy pipeline |
+| Worker | Node process using pg-boss | Runs content jobs: drafting, nightly sorting of rejected inputs, the nightly bank update and a daily buffer check | A Render background worker: 1 instance |
+| Job queue | pg-boss, stored in its own Postgres schema | Holds jobs, retries and the nightly schedules | The Neon database |
+| AI drafting | OpenAI API, paid with prepaid credits | Drafts answer lists and aliases and labels rejected inputs | OpenAI |
+| Rate limiting | Middleware in the API | Limits new player IDs per IP address | The API instances |
+| Analytics | Plausible | Counts page visits without cookies | Plausible |
+| Monitoring | Uptime check, error tracking, structured logs | Pages the owner on failure | Managed services |
+
+The daily rollover needs no scheduled job. Each schedule row has a play date, and the API selects the prompts for today's date in Pacific time. The scheduled jobs are all content work that follows a day of play, and a late or failed one never affects players.
+
+Two additions sit outside the running parts:
+
+- **Sign-in.** Google is the identity provider. The API verifies Google ID tokens, accepts only ucsb.edu accounts and stores no passwords.
+- **Roster importer.** A script in `tools/`, with one small module per approved source, fetches a published roster and writes a file into `content/`. It runs on a developer's machine, never in production, and its output goes through the same review as hand-written content.
+
+Three more scripts in `tools/` support the rarity bank. A **place lister** pulls candidate places from the Google Places API. A **bank builder** turns a file of signals into shares and seed counts. A **bank report** compares starting shares with real shares after a day closes. All three run on a developer's machine and write to `content/`.
+
+The bank builder also validates each bank and refuses to write one that fails: every tier must have at least one answer, the prompt must have at least 50 answers, and for a banded prompt every answer's share must fall in its band's tier. The bands are set out under Visibility bands in the PRD.
+
+Two more scripts connect a developer to the worker. An **enqueue tool** adds a drafting job to the queue. An **export tool** reads finished drafts from Postgres and writes them into `content/`, where they go through the same review as everything else.
+
+## Tool choices, box by box
+
+Each box in the system overview has one chosen tool, and each choice favors fewer services to run.
+
+### Player's browser
+
+- **Job:** draw the screens and show the countdown.
+- **Options:** a React single-page app built with Vite, Next.js, or SvelteKit.
+- **Pick:** React with Vite, built to static files. No screen needs server rendering, so a framework with its own server adds a moving part and no benefit. React is chosen over Svelte because it is the most widely known, which matters for a student-run project.
+- **One app, a design per day:** the frontend is a single app whose look changes with the day of the week. Each day is one component in `web/src/days/`, loaded on demand, so a player downloads only the day being played. A day supplies a theme and its scene art and nothing else; the layout, the API calls, the countdown and the screens are shared, so game behavior cannot drift between days. Seven separate frontends would mean seven builds and every fix made seven times.
+- **Which day:** the day name comes from the server, worked out in Pacific time, never from the player's clock. Otherwise a player in another time zone would see one day's design with another day's prompts.
+- **Motion:** the theme is a climb. The scene sinks a step with each prompt, a correct answer lights a five-rung tier ladder up to the tier it earned, and scores count up. All of it is CSS in `web/src/motion.css` and is decoration only: results are announced in words, and with reduced motion set on the device every screen appears in its final state.
+- **Progress strip:** during a run the browser shows a pip per prompt and the score so far, built from the results seen in this page load. After a reload it shows earlier prompts as plain "done" and hides the score, because only the server knows them until the summary.
+- **Art and fonts:** scenes are drawn as inline SVG, and fonts are bundled with the app, so the page loads nothing from a third party.
+- **State:** the server is the only authority on what a player has played and scored. The browser holds the player cookie and nothing else, so history and streaks are the same on every device and cannot be edited locally.
+- **Given up:** per-page server rendering, which a one-screen game does not need.
+
+### CDN
+
+- **Job:** serve the static frontend files.
+- **Options:** Render static sites, Vercel, Cloudflare Pages, Netlify, or S3 with CloudFront. All of them do this job equally well.
+- **Pick:** Render's static site hosting, because Render also runs the API. That gives one deploy, one dashboard and a preview address for every pull request.
+- **Settings:** JavaScript and CSS files have hashed names and are cached forever. `index.html` has a short cache so a new deploy shows up right away.
+- **Given up:** independence from a single vendor for the frontend and the API.
+
+### API
+
+- **Job:** serve prompts, match answers, look up rarity, enforce the timer and rank players.
+- **Options:** serverless functions (Vercel Functions, Cloudflare Workers) or always-on containers (Render, Fly.io, Railway, Cloud Run).
+- **Serverless:** scales to zero, absorbs spikes without tuning and leaves no servers to run. An idle function is slower on its first request, nothing can be kept in memory, and it cannot hold a live connection.
+- **Containers:** answer at a steady speed, keep a database connection pool, and can hold memory and live connections. They must be sized, monitored and paid for whether or not anyone is playing.
+- **Pick:** Hono on Node, as two always-on instances on Render. A game with a 25-second clock is sensitive to slow responses, and always-on instances have no cold starts.
+- **Two instances, not one:** one can crash or restart during a deploy while the other keeps serving.
+- **Render over Fly.io, Railway and Cloud Run:** it hosts the static frontend, the API and pull request previews in one place, and it handles load balancing, health checks and zero-downtime deploys, which removes most of the operating work.
+- **Hono over Express:** it is small and runs unchanged on Node, Vercel and Cloudflare Workers, so moving later is cheap.
+- **Endpoint shape:** prompts are served one at a time. A single endpoint returning all seven would be simpler, but the browser could read ahead, and the server could not stamp when each prompt was shown.
+- **Given up:** scaling to zero. The instances cost the same at 3am as at peak, and their number is set by hand or by autoscaling rules.
+
+### Postgres
+
+- **Job:** hold every prompt, answer, alias, submission and player.
+- **Options:** Neon, Supabase, AWS RDS, or Render's Postgres.
+- **Neon:** has branching, which gives every preview its own copy of the database, and point-in-time recovery. It can scale compute to zero when idle.
+- **Supabase:** bundles authentication and realtime features. That is more product than this game needs, and its authentication would be a second identity system beside Google sign-in.
+- **RDS:** the most control and the most to operate.
+- **Pick:** Neon, with scale to zero turned off in production. A database that has scaled to zero is slower on its first query, and that delay would eat into a player's 25 seconds. Turning it off needs a paid plan.
+- **Given up:** Supabase's built-in realtime, which a party mode could have used.
+
+### Content loader
+
+- **Job:** get reviewed prompts, answers, aliases and seed counts into Postgres.
+- **Options for the tool:** a script that loads files from the repository, or an admin page that writes to the database.
+- **Pick:** a TypeScript script that reads reviewed JSON files and upserts them on every deploy. Files in the repository get review and history for free, and the script is the only path into the database.
+- **Options for starting rarity:** word-frequency or familiarity datasets, AI estimates reviewed by a person, public signals, polls, or real player counts.
+- **Pick for rarity:** public signals and visibility rankings, tuned with real counts, as set out under Rarity bank in the PRD. Word-frequency data and AI estimates are not used for rarity because neither knows UCSB. An AI model may draft answer lists and aliases for an editor to correct.
+- **Given up:** editors must work through pull requests, so a non-technical editor needs help to publish.
+
+### Sign-in
+
+- **Job:** prove that a ranked player holds a ucsb.edu Google account.
+- **Options:** Google Identity Services used directly, Firebase Auth, Auth.js, or Supabase Auth.
+- **Pick:** Google Identity Services. The browser shows Google's sign-in button, and the API verifies the returned ID token and checks its domain.
+- **Why:** there is one provider and one rule. Firebase Auth adds a second vendor and SDK for the same Google button. Auth.js is built around server frameworks such as Next.js and brings session tables this design does not need.
+- **Given up:** easy addition of other sign-in methods. Alumni without a ucsb.edu account can play but cannot be ranked.
+
+### Analytics
+
+- **Job:** count page visits, including visitors who never start a run.
+- **Options:** Vercel Web Analytics, Plausible, or Google Analytics.
+- **Pick:** Plausible. It sets no cookies, so no consent banner is needed. Vercel Web Analytics is tied to hosting on Vercel, and Google Analytics is far more than a visit counter needs.
+- **Given up:** detailed funnels and cohorts. Game metrics come from Postgres instead.
+
+### Job queue and worker
+
+- **Job:** run content work in the background: drafting jobs that an editor requests, and three scheduled jobs.
+- **Options:** pg-boss on the existing Postgres, BullMQ on a new Redis, or a hosted queue such as AWS SQS or Inngest.
+- **Pick:** pg-boss, with one Render background worker. It stores jobs in Postgres, so the queue adds no new service, and it has retries and cron-style schedules built in.
+- **Connection:** the worker uses Neon's direct connection string, not the pooled one. The API keeps using the pool.
+- **Jobs:**
+
+  | Job | Trigger | Calls OpenAI | Output |
+  | --- | --- | --- | --- |
+  | `draft-prompt` | The enqueue tool | Yes | A draft answer list with aliases |
+  | `triage-rejected` | Nightly, 00:15 Pacific, for the date that just closed | Yes | A label for each distinct rejected input |
+  | `bank-update` | Nightly, 00:15 Pacific, for the date that just closed | No | Updated seed counts as a draft |
+  | `buffer-check` | Daily | No | An alert if fewer than 14 days of prompts are loaded |
+
+- **Idempotent jobs:** every job is keyed by what it works on, such as a prompt and a date, and replaces its own earlier draft. A retry or a second run changes nothing.
+- **Why 00:15:** a run that starts just before midnight finishes within about three and a half minutes, so by 00:15 the date's last run has ended.
+- **Given up:** the claim of no queue and no scheduler. There is one more process to deploy, monitor and pay for.
+
+### AI drafting
+
+- **Job:** turn a prompt into a first draft of answers and aliases, and sort each night's rejected inputs.
+- **Options:** OpenAI, Anthropic or Google models through their APIs.
+- **Pick:** the OpenAI API, by the owner's choice, paid with prepaid credits. The model name is configuration, not code, so it can change without a deploy of new logic.
+- **Output shape:** every call asks for JSON that matches a schema, and the worker validates the reply against that schema before saving it. A reply that fails validation fails the job.
+- **Budget:** the worker records the tokens and cost of every call. Before each call it adds up the month's cost, and at the cap it stops calling and alerts the owner. An alert also fires at 80%.
+- **Out of credits:** OpenAI's quota error is treated as a stop, not as something to retry.
+- **Limits:** the model is never called from the API, never sets rarity and never drafts people prompts. The reasons are under AI-assisted drafting in the PRD.
+- **Given up:** a second paid vendor, and review time spent removing answers the model made up.
+
+### Boxes left out of version 1
+
+- **Payments and ads:** none. A fan game should not charge or show ads.
+- **Friends lists:** these need invite links and more account features than one campus board does.
+- **Realtime service:** a party mode needs a service that holds live connections, such as Cloudflare Durable Objects or a hosted service such as Ably. It would be the first new box in the diagram.
+
+## Data model
+
+Six tables hold the game and the leaderboard, and two more support the worker. Postgres is the single source of truth for all of them. pg-boss keeps its own tables in a separate schema.
+
+| Table | Columns | Keys and constraints |
+| --- | --- | --- |
+| `prompts` | id, text | Primary key on id |
+| `schedule` | id, play_date, position (1 to 7), prompt_id | Unique on (play_date, position) |
+| `answers` | id, prompt_id, canonical_text, seed_count | Foreign key to prompts |
+| `aliases` | prompt_id, normalized_text, answer_id | Primary key on (prompt_id, normalized_text) |
+| `submissions` | player_id, schedule_id, sent_at, received_at, raw_input, answer_id, points | Primary key on (player_id, schedule_id); index on (schedule_id, answer_id) |
+| `players` | id, google_account_id, display_name, created_at | Unique on google_account_id; unique on display_name |
+| `content_drafts` | id, kind, prompt_id, play_date, payload (JSON), status, created_at | Unique on (kind, prompt_id, play_date) |
+| `ai_usage` | id, job_id, model, input_tokens, output_tokens, cost_usd, created_at | Index on created_at |
+
+The game never reads `content_drafts` or `ai_usage`, and the worker never writes to the six game tables.
+
+A prompt is a question with its answers, aliases and seed counts. `schedule` places a prompt on a date, so the same prompt can run again later with its improved bank and aliases, and a player's answers from each run stay separate.
+
+Two rules keep a day consistent:
+
+- **Today's content is locked.** The loader throws if a deploy would change the answers, aliases or seed counts of a prompt scheduled for today. Rarity and correctness cannot shift during play.
+- **A run belongs to the date it started.** A run whose first prompt was served before midnight Pacific can finish after midnight on that date's prompts. The bank update for a date runs only after its last run has ended.
+
+A `submissions` row is created when a prompt is served, with `sent_at` set. The answer fills in `received_at`, `raw_input` and `answer_id`. An `answer_id` of null means wrong or expired.
+
+Three properties follow from this shape:
+
+- The primary key on `submissions` allows one answer per player per prompt, so a retry or double-click can never count twice.
+- Rarity during play is read from seed counts alone. The nightly bank update is a count over `submissions`, so no separate counter can drift out of step.
+- `raw_input` on wrong answers is the data for the daily rejected-input review.
+
+`points` is written once, when the answer is scored, and never recomputed. The leaderboard sums it.
+
+Anonymous players have no row in `players`; they are a random ID in a signed cookie. The first sign-in creates a `players` row with that same ID, so the day's run carries over. Signing in on another device switches the cookie to the account's ID.
+
+## API
+
+The API has four game endpoints, four for accounts and the leaderboard, and one health check. Accepted answers are never sent to the browser before the player has answered.
+
+| Endpoint | What it does | Fails when |
+| --- | --- | --- |
+| `GET /api/today` | Returns today's Pacific date, the day name the frontend uses to pick its design, and whether this player's run is not started, in progress or complete. It serves no prompts and starts no clock, so the start screen can load without beginning a run. | Never, short of the database being unreachable |
+| `POST /api/run/next` | Issues the player cookie on first call. Returns the player's next prompt for today with its deadline and stamps `sent_at`. A prompt already in progress is returned with its original deadline. | Today does not have exactly seven prompts (500); the run is complete (409) |
+| `POST /api/run/answer` | Takes a prompt ID and text. Checks the timer, matches the answer, stores it with its points, and returns correct or not, the canonical answer, the share and the points. | The prompt was not served to this player (404); it is already answered (409); the deadline has passed (410) |
+| `GET /api/run/summary` | Returns today's per-prompt results and total score. | The run is not complete (409) |
+| `POST /api/auth/google` | Verifies a Google ID token, creates or finds the player, and sets the cookie to that player's ID. | The token is invalid (401); the account is not ucsb.edu (403) |
+| `PUT /api/me/name` | Sets the signed-in player's display name. | Not signed in (401); the name is taken (409); the name fails the length or profanity check (422) |
+| `GET /api/me/history` | Returns the signed-in player's past daily scores, streak and best day. | Not signed in (401) |
+| `GET /api/leaderboard` | Takes a period of day or week. Returns the top 100 and the number of players at each total, from which the browser works out the viewer's rank. The response is the same for everyone, and each instance keeps it in memory for 10 seconds. | The period is not day or week (400) |
+| `GET /healthz` | Confirms the instance can reach Postgres. Used by the load balancer and the uptime monitor. | The database is unreachable (503) |
+
+## Matching, rarity and timer logic
+
+Each game rule is a pure function with no database access. The request handler fetches the data and calls them in order.
+
+1. **Check the timer.** The answer is accepted if it arrives within 27 seconds of `sent_at`: the 25-second limit plus a 2-second network allowance.
+2. **Normalize the input.** Lowercase, trim, remove punctuation and accents, collapse spaces, and drop a leading "the".
+3. **Match.** Look up (prompt, normalized text) in `aliases`. A hit gives the answer; a miss is wrong. There is no fuzzy matching.
+4. **Store.** Update the player's `submissions` row.
+5. **Look up the share.** The share is the answer's seed count divided by the prompt's seed total. It is fixed for the day.
+6. **Assign points.** Map the share to a tier and save the points on the submission row.
+
+```
+share = seed_a / Σ seed_i
+```
+
+Here *a* is the matched answer and the sum runs over every accepted answer for the prompt. After midnight Pacific the day's real counts are added to the bank, which affects only later runs of the prompt. Seeds come from the prompt's rarity bank and sum to about 1,000.
+
+Tiers, from the PRD:
+
+| Share of the prompt's correct answers | Tier | Points |
+| --- | --- | --- |
+| 10% or more | Plankton | 10 |
+| 5% to under 10% | Schooler | 30 |
+| 2% to under 5% | Rare | 60 |
+| 0.5% to under 2% | Deepcut | 85 |
+| Under 0.5% | One in a Barbarillion | 100 |
+
+## Capacity and scalability
+
+At 10,000 daily players the system runs at a small fraction of what two small instances and one Neon database can serve.
+
+| Measure | Value |
+| --- | --- |
+| Submissions per day | 70,000 (10,000 players x 7 prompts) |
+| Average request rate | Under 1 per second |
+| Peak request rate | About 70 per second, with 1,000 people playing at once |
+| Rows added per year | About 25 million |
+| Database connections | About 25 (a pool of 10 per API instance, and up to 5 direct connections for the worker) |
+
+Three properties keep it scalable:
+
+- **The API is stateless.** No game state is held in memory, only a 10-second copy of the leaderboard and rate-limit counters, so capacity is added by running more instances.
+- **Scoring is a lookup.** Rarity is frozen for the day, so scoring an answer reads stored seed counts and runs no live count.
+- **The frontend is static.** The CDN serves it regardless of player count.
+
+With no live count on the answer path, the first limit is write volume on a single Postgres primary, which is well past 100,000 daily players.
+
+The leaderboard adds read load, not write load. Each open board polls every 30 seconds, which is about 33 requests per second with 1,000 viewers. The response is identical for every viewer, and each API instance keeps it in memory for 10 seconds, so Postgres runs each board's ranking query at most 12 times a minute across both instances however many people are watching. The cached response is derived from `submissions`, so the instances stay interchangeable. Totals are multiples of 5, up to 700 for a day and 4,900 for a week, so the count of players at each total is a short list.
+
+## Reliability and security
+
+The target is 99.5% monthly availability, which allows about 3.6 hours of downtime a month.
+
+| Failure | What players see | Recovery |
+| --- | --- | --- |
+| One API instance crashes or is mid-deploy | Nothing | The load balancer routes to the other instance, and Render restarts the failed one |
+| A request is retried or double-submitted | Nothing | The primary key on submissions rejects the duplicate |
+| The database fails | The page loads but the game shows an error | Restore from point-in-time recovery, up to about an hour |
+| Today has no prompts | The game shows an error | The API returns 500 and pages the owner; the deploy check should have caught it a week earlier |
+| The API is down entirely | The page loads but the game shows an error | Uptime monitor pages the owner |
+| The worker is down | Nothing | Jobs wait in the queue and run when Render restarts the worker |
+| OpenAI is down or the credits run out | Nothing | Drafting and sorting pause, the owner is alerted, and the bank update still runs |
+
+There is no standby database replica. It would roughly double the database cost to avoid a rare outage of up to an hour, which fits inside the availability target.
+
+Always-on instances have no cold starts, so answer times are steady. Neon's scale to zero is turned off in production so the database is always warm as well.
+
+Security measures:
+
+- The player ID is a random value in a signed, HttpOnly, Secure cookie. Sign-in stores a Google account ID and a chosen display name; no email address or real name is kept.
+- Accepted answers and aliases stay on the server until the player has answered.
+- The server's clock decides every deadline; the browser's countdown is display only.
+- All database queries are parameterized, and all traffic uses HTTPS.
+- Rate limiting in the API caps new player IDs per IP address. The cap is generous, because thousands of students on campus Wi-Fi share a few addresses.
+- Free-text input is length-limited to 100 characters before it is stored.
+- The OpenAI key exists only in the worker's environment. The API and the frontend never hold it.
+- The only player data sent to OpenAI is the text of rejected inputs, with no player ID.
+
+The frontend and the API share one custom domain, with the API on an `api.` subdomain, so the player cookie is a first-party cookie. On a host's default addresses the two can count as different sites, and some browsers block cookies between sites. The cookie is set with `SameSite=Lax`, and the API accepts credentialed requests only from the frontend's origin.
+
+## Maintainability and operations
+
+One repository, one language and one automated pipeline keep the system small enough for one or two people to run.
+
+- **Repository layout.** `web/` for the frontend, `api/` for the server, `worker/` for the background jobs, `rules/` for the pure game functions, `migrations/` for schema changes, and `content/` for prompt and answer files. (`tools/` holds the developer-machine scripts: roster importer, place lister, bank builder, bank report, enqueue tool and export tool.)
+- **Tests.** The functions in `rules/` have unit tests for normalization, matching, share, tiers and the timer. These are the tests that protect the game. Worker jobs are tested with OpenAI replaced by a fake, so no test spends credits. The tests for each build phase are listed in [MVP_PLAN.md](./MVP_PLAN.md).
+- **Schema changes.** Every change is a migration file, reviewed and applied automatically on deploy.
+- **Pipeline.** Each push runs type checks and tests and gets a preview environment with its own Neon database branch. A merge to the main branch runs migrations, loads content, checks the prompt buffer and deploys with no downtime.
+- **Content workflow.** Prompts and answer sets are files in `content/`, changed through reviewed pull requests. The loader is the only path into the database.
+- **Monitoring.** Alerts fire on a failed uptime check, on any 500 response, and when the answer endpoint's 95th percentile exceeds 300 ms. Lower-priority alerts fire when a job fails its last retry and when AI spending passes 80% of the monthly cap.
+
+Recurring work:
+
+| Task | How often |
+| --- | --- |
+| Review rejected inputs and add aliases | Daily |
+| Write and review new prompts | Weekly, keeping 14 days loaded |
+| Review stale answers | Quarterly |
+| Test a database restore | Quarterly |
+
+## Decisions and tradeoffs
+
+Each decision picks the simpler option and accepts a known cost.
+
+| Decision | Chosen | What is given up |
+| --- | --- | --- |
+| Server model | Two always-on instances on Render | A fixed monthly cost even when idle, and instances to size and monitor |
+| Rarity during play | Frozen for the day from the rarity bank | A poor estimate mis-scores answers for that whole day; it is corrected only that night |
+| Scoring time | At the moment of answering, from frozen rarity | Players do not see how that day's crowd actually answered |
+| Answer matching | Exact match on aliases | Some honest typos are rejected until the daily review adds them |
+| Answer judging | Lists prepared before launch | Review time per prompt; live AI judging would add cost, delay and inconsistent rulings |
+| Identity | Anonymous cookie to play; UCSB Google sign-in to be ranked | A player can scout the day's prompts anonymously before a ranked run |
+| Timer | Server-side with a 2-second allowance | A determined player gains up to 2 seconds |
+| Database availability | Single primary with point-in-time recovery | Up to about an hour of downtime during a rare restore |
+| Extra infrastructure | A queue in Postgres and one worker; no Redis or cache server | One more process to deploy and monitor |
+| AI in content | OpenAI drafts lists and sorts rejected inputs; an editor reviews everything | A second paid vendor, and review time spent removing invented answers |
+
+## Sources
+
+- Neon: Postgres setup for serverless APIs, for branching and scale to zero
+- Render: Scaling services and Static sites, for load balancing across instances, CDN hosting and pull request previews
+- UCSB API Developer Portal, for the Academic Curriculums API
+- UCSBPlat, home page

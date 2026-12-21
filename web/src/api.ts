@@ -1,0 +1,77 @@
+// Shared by every day: the only place the frontend talks to the server.
+// Endpoint shapes follow docs/ARCHITECTURE.md.
+
+import type { DayName, TierKey } from "@barbarillion/rules";
+
+export type RunStatus = "not_started" | "in_progress" | "complete";
+
+export interface Today {
+  date: string; // Pacific calendar date, YYYY-MM-DD
+  day: DayName; // worked out by the server, never by the player's clock
+  run: RunStatus;
+}
+
+export interface ServedPrompt {
+  promptId: string;
+  position: number;
+  total: number;
+  text: string;
+  deadline: number; // server clock, epoch ms
+  now: number; // server clock when the response was written
+}
+
+export interface AnswerResult {
+  correct: boolean;
+  canonical: string | null;
+  share: number | null;
+  tier: TierKey | null;
+  points: number;
+}
+
+export interface SummaryRow extends AnswerResult {
+  position: number;
+  prompt: string;
+}
+
+export interface Summary {
+  date: string;
+  day: DayName;
+  total: number;
+  results: SummaryRow[];
+}
+
+export class ApiError extends Error {
+  constructor(
+    readonly status: number, // 0 means the request never reached the server
+    message: string,
+  ) {
+    super(message);
+  }
+}
+
+const BASE: string = import.meta.env.VITE_API_URL ?? "";
+
+async function request<T>(method: "GET" | "POST", path: string, body?: unknown): Promise<T> {
+  let res: Response;
+  try {
+    res = await fetch(BASE + path, {
+      method,
+      credentials: "include",
+      headers: body === undefined ? undefined : { "Content-Type": "application/json" },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new ApiError(0, "Network error");
+  }
+  if (!res.ok) throw new ApiError(res.status, `${method} ${path} failed with ${res.status}`);
+  return (await res.json()) as T;
+}
+
+export const api = {
+  today: () => request<Today>("GET", "/api/today"),
+  next: () => request<ServedPrompt>("POST", "/api/run/next"),
+  answer: (promptId: string, text: string) =>
+    request<AnswerResult>("POST", "/api/run/answer", { promptId, text }),
+  summary: () => request<Summary>("GET", "/api/run/summary"),
+  devReset: () => request<{ ok: true }>("POST", "/api/dev/reset"),
+};

@@ -1,0 +1,48 @@
+// The one constants file for game rules (see CLAUDE.md, Conventions).
+// Tier names and points are fixed by the PRD (G7). The share thresholds are
+// starting values to tune during the beta.
+
+export const PROMPTS_PER_DAY = 7; // G1
+export const PROMPT_SECONDS = 25; // G3
+export const NETWORK_ALLOWANCE_SECONDS = 2; // G3
+export const MAX_INPUT_LENGTH = 100;
+export const MAX_DAILY_SCORE = 700; // G7
+
+export const TIERS = [
+  { key: "plankton", name: "Plankton", minShare: 0.1, points: 10 },
+  { key: "schooler", name: "Schooler", minShare: 0.05, points: 30 },
+  { key: "rare", name: "Rare", minShare: 0.02, points: 60 },
+  { key: "deepcut", name: "Deepcut", minShare: 0.005, points: 85 },
+  { key: "barbarillion", name: "One in a Barbarillion", minShare: 0, points: 100 },
+] as const;
+
+export type Tier = (typeof TIERS)[number];
+export type TierKey = Tier["key"];
+
+export const DAY_NAMES = [
+  "monday",
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday",
+  "saturday",
+  "sunday",
+] as const;
+
+export type DayName = (typeof DAY_NAMES)[number];
+
+// --- Backend additions (timer, calendar, rarity bank) ---
+
+export const TIME_ZONE = "America/Los_Angeles"; // G1
+export const PROMPT_MS = PROMPT_SECONDS * 1000;
+export const ACCEPT_MS = (PROMPT_SECONDS + NETWORK_ALLOWANCE_SECONDS) * 1000; // G3
+
+// A run that started before midnight Pacific may finish on that date's
+// prompts for this long after midnight. The nightly jobs wait for it.
+export const ROLLOVER_GRACE_MS = 10 * 60 * 1000;
+
+export const MIN_ANSWERS = 50; // C1
+export const SEED_BASE = 1000; // "1,000 imaginary players"
+
+// Visibility bands 1 to 5, one per tier (PRD, Visibility bands).
+export const BAND_WEIGHTS = [60, 28, 12, 4, 1] as const;

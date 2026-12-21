@@ -1,0 +1,156 @@
+import { randomUUID } from "node:crypto";
+import type { Pool } from "@barbarillion/db";
+import { type Context, Hono } from "hono";
+import { getSignedCookie, setSignedCookie } from "hono/cookie";
+import { cors } from "hono/cors";
+import type { ContentfulStatusCode } from "hono/utils/http-status";
+import { type VerifyGoogle, getMe, setDisplayName, signIn } from "./accounts";
+import type { ApiConfig } from "./config";
+import { HttpError } from "./errors";
+import { getSummary, getToday, nextPrompt, resetRun, submitAnswer } from "./game";
+import { leaderboardCache } from "./leaderboard";
+import { newPlayerLimiter } from "./ratelimit";
+
+export const PLAYER_COOKIE = "bb_player";
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+
+export interface AppDeps {
+  pool: Pool;
+  config: ApiConfig;
+  verifyGoogle: VerifyGoogle;
+  /** The server's clock. Tests replace it. */
+  now?: () => Date;
+  /** The caller's IP address, for rate limiting. */
+  clientIp?: (c: Context) => string;
+  log?: (entry: Record<string, unknown>) => void;
+}
+
+export function createApp(deps: AppDeps): Hono {
+  const { pool, config } = deps;
+  const now = deps.now ?? (() => new Date());
+  const clientIp = deps.clientIp ?? (() => "unknown");
+  const allowNewPlayer = newPlayerLimiter(config.newPlayersPerIpPerHour);
+  const leaderboard = leaderboardCache(pool, config.leaderboardCacheSeconds);
+  const app = new Hono();
+
+  if (deps.log) {
+    const log = deps.log;
+    app.use(async (c, next) => {
+      const started = performance.now();
+      await next();
+      log({
+        method: c.req.method,
+        path: c.req.path,
+        status: c.res.status,
+        ms: Math.round((performance.now() - started) * 10) / 10,
+      });
+    });
+  }
+
+  // Only the frontend's origin may make credentialed requests.
+  app.use("/api/*", cors({ origin: config.webOrigin, credentials: true, allowMethods: ["GET", "POST", "PUT"] }));
+  app.use("/api/*", async (c, next) => {
+    const origin = c.req.header("Origin");
+    if (c.req.method !== "GET" && origin && origin !== config.webOrigin) {
+      throw new HttpError(403, "bad_origin");
+    }
+    c.header("Cache-Control", "no-store");
+    await next();
+  });
+
+  /** The player ID from the signed cookie, or null. A tampered cookie is no cookie. */
+  const readPlayer = async (c: Context): Promise<string | null> => {
+    const value = await getSignedCookie(c, config.cookieSecret, PLAYER_COOKIE);
+    return typeof value === "string" && UUID.test(value) ? value : null;
+  };
+  const writePlayer = (c: Context, playerId: string) =>
+    setSignedCookie(c, PLAYER_COOKIE, playerId, config.cookieSecret, {
+      path: "/",
+      httpOnly: true,
+      secure: config.env === "production",
+      sameSite: "Lax",
+      domain: config.cookieDomain,
+      maxAge: 400 * 24 * 60 * 60,
+    });
+  const body = async (c: Context): Promise<Record<string, unknown>> => {
+    const parsed: unknown = await c.req.json().catch(() => null);
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, unknown>) : {};
+  };
+
+  app.get("/healthz", async (c) => {
+    try {
+      await pool.query("SELECT 1");
+      return c.json({ ok: true });
+    } catch {
+      return c.json({ ok: false }, 503);
+    }
+  });
+
+  app.get("/api/today", async (c) => c.json(await getToday(pool, await readPlayer(c), now())));
+
+  app.post("/api/run/next", async (c) => {
+    let playerId = await readPlayer(c);
+    if (!playerId) {
+      if (!allowNewPlayer(clientIp(c), now())) throw new HttpError(429, "rate_limited");
+      playerId = randomUUID();
+    }
+    const prompt = await nextPrompt(pool, playerId, now());
+    await writePlayer(c, playerId);
+    return c.json(prompt);
+  });
+
+  app.post("/api/run/answer", async (c) => {
+    const { promptId, text } = await body(c);
+    if (typeof promptId !== "string" || !promptId) throw new HttpError(400, "bad_request");
+    const result = await submitAnswer(
+      pool,
+      await readPlayer(c),
+      promptId,
+      typeof text === "string" ? text : "",
+      now(),
+    );
+    return c.json(result);
+  });
+
+  app.get("/api/run/summary", async (c) => c.json(await getSummary(pool, await readPlayer(c), now())));
+
+  app.post("/api/auth/google", async (c) => {
+    const { credential } = await body(c);
+    if (typeof credential !== "string" || !credential) throw new HttpError(401, "invalid_token");
+    const claims = await deps.verifyGoogle(credential);
+    const player = await signIn(pool, await readPlayer(c), claims, config.allowedEmailDomain);
+    await writePlayer(c, player.playerId);
+    return c.json({ signedIn: true, displayName: player.displayName });
+  });
+
+  app.get("/api/me", async (c) => c.json(await getMe(pool, await readPlayer(c))));
+
+  app.put("/api/me/name", async (c) => {
+    const { displayName } = await body(c);
+    return c.json(await setDisplayName(pool, await readPlayer(c), displayName));
+  });
+
+  app.get("/api/leaderboard", async (c) => {
+    // The weekly board is after the MVP; "day" is the only period for now.
+    if ((c.req.query("period") ?? "day") !== "day") throw new HttpError(400, "bad_period");
+    return c.json(await leaderboard(now()));
+  });
+
+  if (config.env !== "production") {
+    app.post("/api/dev/reset", async (c) => {
+      await resetRun(pool, await readPlayer(c), now());
+      return c.json({ ok: true });
+    });
+  }
+
+  app.notFound((c) => c.json({ error: "not_found" }, 404));
+  app.onError((err, c) => {
+    if (err instanceof HttpError) {
+      return c.json({ error: err.code }, err.status as ContentfulStatusCode);
+    }
+    console.error(JSON.stringify({ level: "error", path: c.req.path, message: String(err), stack: (err as Error).stack }));
+    return c.json({ error: "internal" }, 500);
+  });
+
+  return app;
+}

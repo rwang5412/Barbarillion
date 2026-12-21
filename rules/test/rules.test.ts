@@ -1,0 +1,185 @@
+import { describe, expect, it } from "vitest";
+import {
+  MAX_DAILY_SCORE,
+  PROMPTS_PER_DAY,
+  TIERS,
+  addDays,
+  bankFromBands,
+  checkTimer,
+  dayName,
+  inRolloverGrace,
+  isDateClosed,
+  normalize,
+  playDate,
+  seedsFromScores,
+  signalScore,
+  startOfPlayDate,
+  tierFor,
+  tierForShare,
+  validateBank,
+} from "../src/index";
+
+const bands = (counts: number[]) => counts.flatMap((n, i) => Array<number>(n).fill(i + 1));
+const banked = (counts: number[]) => {
+  const b = bands(counts);
+  return bankFromBands(b).map((seed, i) => ({ seed, band: b[i]! }));
+};
+
+describe("normalize", () => {
+  it("lowercases, trims, strips punctuation and drops a leading 'the'", () => {
+    expect(normalize("The  Arbor!")).toBe("arbor");
+    expect(normalize("the arbor")).toBe("arbor");
+    expect(normalize("ARBOR")).toBe("arbor");
+  });
+  it("removes accents", () => {
+    expect(normalize("Café")).toBe("cafe");
+    expect(normalize("Cote d'Ivoire")).toBe("cote divoire");
+    expect(normalize("Côte d’Ivoire")).toBe("cote divoire");
+  });
+  it("treats hyphens and other punctuation as spaces", () => {
+    expect(normalize("Guinea-Bissau")).toBe("guinea bissau");
+    expect(normalize("St. Mark's")).toBe("st marks");
+    expect(normalize("Rock & Roll")).toBe("rock and roll");
+  });
+  it("does not turn a bare 'the' into an empty answer", () => {
+    expect(normalize("the")).toBe("the");
+    expect(normalize(" The ")).toBe("the");
+    expect(normalize("theater")).toBe("theater");
+  });
+  it("gives an empty string for input with no letters or digits", () => {
+    expect(normalize("  ?!  ")).toBe("");
+  });
+  it("is idempotent", () => {
+    for (const s of ["The  Arbor!", "Café", "St. Mark's", "the the", "DP", " 7 "]) {
+      expect(normalize(normalize(s))).toBe(normalize(s));
+    }
+  });
+});
+
+describe("checkTimer", () => {
+  const sent = new Date("2026-12-21T20:00:00.000Z");
+  const at = (ms: number) => new Date(sent.getTime() + ms);
+  it("accepts up to 27 seconds and rejects after", () => {
+    expect(checkTimer(sent, at(26_999))).toBe(true);
+    expect(checkTimer(sent, at(27_000))).toBe(true);
+    expect(checkTimer(sent, at(27_001))).toBe(false);
+  });
+});
+
+describe("tiers", () => {
+  const name = (pct: number) => tierForShare(pct / 100).name;
+  it("maps every boundary to the right tier", () => {
+    expect(name(10)).toBe("Plankton");
+    expect(name(9.99)).toBe("Schooler");
+    expect(name(5)).toBe("Schooler");
+    expect(name(4.99)).toBe("Rare");
+    expect(name(2)).toBe("Rare");
+    expect(name(1.99)).toBe("Deepcut");
+    expect(name(0.5)).toBe("Deepcut");
+    expect(name(0.49)).toBe("One in a Barbarillion");
+  });
+  it("agrees when given seed counts on a boundary", () => {
+    expect(tierFor(100, 1000).name).toBe("Plankton");
+    expect(tierFor(3, 30).name).toBe("Plankton");
+    expect(tierFor(99, 1000).name).toBe("Schooler");
+    expect(tierFor(50, 1000).name).toBe("Schooler");
+    expect(tierFor(49, 1000).name).toBe("Rare");
+    expect(tierFor(20, 1000).name).toBe("Rare");
+    expect(tierFor(19, 1000).name).toBe("Deepcut");
+    expect(tierFor(5, 1000).name).toBe("Deepcut");
+    expect(tierFor(4, 1000).name).toBe("One in a Barbarillion");
+    expect(tierFor(1, 200).name).toBe("Deepcut");
+  });
+  it("has the fixed points and a 700 maximum", () => {
+    expect(TIERS.map((t) => t.points)).toEqual([10, 30, 60, 85, 100]);
+    expect(PROMPTS_PER_DAY * 100).toBe(MAX_DAILY_SCORE);
+  });
+});
+
+describe("rarity bank", () => {
+  it("reproduces the PRD's worked example", () => {
+    const counts = [1, 3, 6, 20, 30];
+    const seeds = bankFromBands(bands(counts));
+    const total = seeds.reduce((a, b) => a + b, 0);
+    const pct = (i: number) => Math.round((seeds[i]! / total) * 1000) / 10;
+    expect([pct(0), pct(1), pct(4), pct(10), pct(30)]).toEqual([18.4, 8.6, 3.7, 1.2, 0.3]);
+    expect(total).toBeGreaterThan(750);
+    expect(total).toBeLessThan(1250);
+    expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
+  });
+  it("rejects a bank with an empty tier", () => {
+    const errors = validateBank(banked([1, 3, 0, 20, 40]), { checkBands: true });
+    expect(errors.join(" ")).toContain("Rare");
+  });
+  it("rejects a bank with 49 answers and accepts 50", () => {
+    expect(validateBank(banked([1, 3, 6, 20, 19])).join(" ")).toContain("49");
+    expect(validateBank(banked([1, 3, 6, 20, 20]), { checkBands: true })).toEqual([]);
+  });
+  it("rejects total weights of 280 and 561, accepts 281 and 560", () => {
+    const w280 = [1, 3, 6, 5, 44];
+    const w281 = [1, 3, 6, 5, 45];
+    const w560 = [2, 6, 10, 30, 32];
+    const w561 = [2, 6, 10, 30, 33];
+    expect(validateBank(banked(w280), { checkBands: true }).join(" ")).toContain("weight 280");
+    expect(validateBank(banked(w281), { checkBands: true })).toEqual([]);
+    expect(validateBank(banked(w560), { checkBands: true })).toEqual([]);
+    expect(validateBank(banked(w561), { checkBands: true }).join(" ")).toContain("weight 561");
+  });
+  it("keeps every answer in its band's tier for any valid total weight", () => {
+    let seed = 42;
+    const rand = (n: number) => {
+      seed = (seed * 1103515245 + 12345) % 2147483648;
+      return seed % n;
+    };
+    let checked = 0;
+    for (let i = 0; i < 3000; i++) {
+      const counts = [1 + rand(3), 1 + rand(8), 1 + rand(14), 1 + rand(50), 1 + rand(120)];
+      const weight = counts.reduce((sum, n, b) => sum + n * [60, 28, 12, 4, 1][b]!, 0);
+      const answers = counts.reduce((a, b) => a + b, 0);
+      if (weight <= 280 || weight > 560 || answers < 50) continue;
+      checked += 1;
+      expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
+    }
+    expect(checked).toBeGreaterThan(100);
+  });
+  it("scores public signals and gives a seed of at least 1", () => {
+    const near = signalScore({ reviews: 800, distanceMiles: 0.3, mentions: 2, chain: true });
+    const far = signalScore({ reviews: 800, distanceMiles: 5, mentions: 0, chain: false });
+    expect(near).toBeCloseTo(Math.log(801) + 3, 6);
+    expect(far).toBeCloseTo(Math.log(801) * 0.2, 6);
+    const seeds = seedsFromScores([near, far, 0]);
+    expect(seeds[2]).toBe(1);
+    expect(seeds[0]!).toBeGreaterThan(seeds[1]!);
+  });
+});
+
+describe("Pacific calendar", () => {
+  it("uses the Pacific date, not UTC", () => {
+    expect(playDate(new Date("2026-12-22T07:59:59Z"))).toBe("2026-12-21");
+    expect(playDate(new Date("2026-12-22T08:00:00Z"))).toBe("2026-12-22");
+    expect(dayName(new Date("2026-12-22T07:59:59Z"))).toBe("monday");
+  });
+  it("finds midnight Pacific in winter and summer", () => {
+    expect(startOfPlayDate("2026-12-22").toISOString()).toBe("2026-12-22T08:00:00.000Z");
+    expect(startOfPlayDate("2026-07-04").toISOString()).toBe("2026-07-04T07:00:00.000Z");
+  });
+  it("is right on both daylight-saving change dates", () => {
+    // 2026: clocks go forward on March 8 and back on November 1.
+    expect(startOfPlayDate("2026-03-08").toISOString()).toBe("2026-03-08T08:00:00.000Z");
+    expect(startOfPlayDate("2026-03-09").toISOString()).toBe("2026-03-09T07:00:00.000Z");
+    expect(startOfPlayDate("2026-11-01").toISOString()).toBe("2026-11-01T07:00:00.000Z");
+    expect(startOfPlayDate("2026-11-02").toISOString()).toBe("2026-11-02T08:00:00.000Z");
+    expect(playDate(new Date("2026-03-09T06:59:59Z"))).toBe("2026-03-08");
+    expect(playDate(new Date("2026-11-02T07:59:59Z"))).toBe("2026-11-01");
+  });
+  it("does date arithmetic across months and years", () => {
+    expect(addDays("2026-12-31", 1)).toBe("2027-01-01");
+    expect(addDays("2026-03-01", -1)).toBe("2026-02-28");
+  });
+  it("knows the rollover grace window and when a date is closed", () => {
+    expect(inRolloverGrace(new Date("2026-12-22T08:09:59Z"))).toBe(true);
+    expect(inRolloverGrace(new Date("2026-12-22T08:10:00Z"))).toBe(false);
+    expect(isDateClosed("2026-12-21", new Date("2026-12-22T08:09:59Z"))).toBe(false);
+    expect(isDateClosed("2026-12-21", new Date("2026-12-22T08:10:00Z"))).toBe(true);
+  });
+});

@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node"]
+  },
+  "include": ["rules", "db", "api", "worker", "tools", "vitest.config.ts"],
+  "exclude": ["node_modules", "**/node_modules", "web"]
+}
