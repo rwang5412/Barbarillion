@@ -103,6 +103,9 @@ importers:
       '@fontsource-variable/pixelify-sans':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource/jersey-25':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource/vt323':
         specifier: ^5.3.1
         version: 5.3.1
@@ -549,6 +552,9 @@ packages:
 
   '@fontsource-variable/pixelify-sans@5.3.1':
     resolution: {integrity: sha512-sg5jnOgspD2IsMOf0U/NTCEcBPK9SYywJNqmiZj03mn1UNdsm5m4vZZ8Mhd4RbpQYXFIB4Z/ELSs4Rdk1aju6A==}
+
+  '@fontsource/jersey-25@5.3.1':
+    resolution: {integrity: sha512-vDhsIXOKhRc9DhIhu3m6brIwa3F+gvIy4YHkoz7sV/VzYexS444NKqXdAJKs79c2GIWV5BRP71sBh6vg9F947g==}
 
   '@fontsource/vt323@5.3.1':
     resolution: {integrity: sha512-UM/neITYKqD6cuuc12as+f0EMMWmBSGkMJJKkqvdknrV/GMccu7fgb/2oxKJbK5N/HV9Euln7FM1X65dPeAH0Q==}
@@ -1666,6 +1672,8 @@ snapshots:
   '@fontsource-variable/jetbrains-mono@5.3.1': {}
 
   '@fontsource-variable/pixelify-sans@5.3.1': {}
+
+  '@fontsource/jersey-25@5.3.1': {}
 
   '@fontsource/vt323@5.3.1': {}
 

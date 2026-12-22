@@ -1,6 +1,15 @@
 import { useEffect, useLayoutEffect, useRef, type CSSProperties } from "react";
 import gsap from "gsap";
-import { PROMPT_SECONDS, PROMPTS_PER_DAY } from "@barbarillion/rules";
+import sea from "../assets/dive-sea.webp";
+import seaFront from "../assets/dive-sea-front.webp";
+import surferCrouch from "../assets/surfer-crouch.webp";
+import surferKneel from "../assets/surfer-kneel.webp";
+import surferPaddle from "../assets/surfer-paddle.webp";
+import surferSit from "../assets/surfer-sit.webp";
+import surferStand from "../assets/surfer-stand.webp";
+import birdA from "../assets/dive-bird-a.webp";
+import birdB from "../assets/dive-bird-b.webp";
+import birdC from "../assets/dive-bird-c.webp";
 import fishA from "../assets/dive-fish-a.webp";
 import fishB from "../assets/dive-fish-b.webp";
 import kelpLeft from "../assets/dive-kelp-left.webp";
@@ -64,6 +73,35 @@ const WATER = `linear-gradient(#13054c ${TALL}px${SITES.map((s) => `, ${s.water}
 const LANDMARKS = [
   { feet: 250, name: "Sunken cruiser", x: 1296, y: 688 },
   ...SITES.map((site) => ({ feet: site.feet, name: site.name, x: site.x, y: site.top + site.y })),
+];
+
+// The painting's three pelicans, cut out of it: where each sat (painting
+// column and row, relative to the flock) and how wide it is.
+const BIRDS = [
+  { art: birdA, x: 0, y: 0, w: 48 },
+  { art: birdB, x: 48, y: 18, w: 47 },
+  { art: birdC, x: 90, y: 35, w: 46 },
+];
+
+// The lineup: other surfers waiting out the back, who only bob. Where each
+// floats (painting column and row of the board's bottom centre), how wide he
+// is drawn (smaller toward the horizon), and the pace of his bob.
+const LINEUP = [
+  { x: 742, y: 222, w: 62, flip: true, lying: false, seconds: 2.7, start: 0.2 },
+  { x: 905, y: 229, w: 74, flip: false, lying: true, seconds: 3.1, start: 0.7 },
+  { x: 1268, y: 226, w: 68, flip: true, lying: false, seconds: 2.5, start: 0.45 },
+  { x: 1452, y: 240, w: 88, flip: false, lying: false, seconds: 2.9, start: 0.9 },
+  { x: 596, y: 246, w: 92, flip: false, lying: false, seconds: 2.4, start: 0.05 },
+];
+
+// Pixel clouds over the landing page, kept above the coast's palms and
+// roofs so none passes in front of them: the row each drifts along, its width,
+// how long one crossing takes and how far along it starts.
+const CLOUDS = [
+  { y: -175, w: 250, seconds: 210, start: 0.15, opacity: 0.5 },
+  { y: -100, w: 170, seconds: 150, start: 0.62, opacity: 0.55 },
+  { y: -42, w: 210, seconds: 180, start: 0.38, opacity: 0.6 },
+  { y: -135, w: 120, seconds: 130, start: 0.85, opacity: 0.5 },
 ];
 
 /** A repeatable scatter: the same "random" numbers on every load. */
@@ -165,7 +203,8 @@ export function DiveScene({ playing, progress, asking, rounds, still }: Props) {
       el.style.setProperty("--title-y", String(landing()));
       el.style.setProperty("--title-x", String(left() + wide() / 2));
       // A short, wide screen has less sky: the title shrinks to stay clear of the coast.
-      el.style.setProperty("--title-scale", String(Math.min(1, Math.max(0.6, wide() / 1100), tall() / TALL)));
+      // A narrow one shrinks it further, so the whole name (1,210 wide with its block) fits.
+      el.style.setProperty("--title-scale", String(Math.min(1, wide() / 1210, Math.max(0.6, wide() / 1100), tall() / TALL)));
     }
 
     /** Puts every layer where it belongs with no animation. */
@@ -293,13 +332,13 @@ export function DiveScene({ playing, progress, asking, rounds, still }: Props) {
     gsap.fromTo(
       letters,
       { y: 80 * u, rotation: (i) => (i % 2 ? 9 : -9), opacity: 0 },
-      { y: 0, rotation: 0, opacity: 1, duration: 1, ease: "elastic.out(1, 0.45)", stagger: 0.045, delay: 0.15, clearProps: "transform" },
+      { y: 0, rotation: 0, opacity: 1, duration: 0.7, ease: "elastic.out(1, 0.55)", stagger: 0.022, delay: 0.05, clearProps: "transform" },
     );
     // fromTo, not from: an effect that runs twice must still end fully visible.
     gsap.fromTo(
-      title.current!.querySelectorAll(".divetitle__over, .divetitle__name, .divetitle__facts"),
+      title.current!.querySelectorAll(".divetitle__over, .divetitle__name"),
       { opacity: 0 },
-      { opacity: 1, duration: 0.5, ease: "power2.out", delay: 0.9, stagger: 0.12 },
+      { opacity: 1, duration: 0.35, ease: "power2.out", delay: 0.3, stagger: 0.08 },
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -311,6 +350,51 @@ export function DiveScene({ playing, progress, asking, rounds, still }: Props) {
       <div className="dive__water" ref={water} style={{ "--tall": BOTTOM, "--per-foot": PER_FOOT, "--max-feet": MAX_FEET, "--water": WATER } as CSSProperties}>
         <div className="dive__sky" />
         <img className="dive__art dive__art--surface" src={surface} alt="" draggable={false} />
+        {/* The sky is alive on the landing page: clouds drift one way, and the
+            pelicans from the painting cross the other way and come round again. */}
+        {CLOUDS.map((c, i) => (
+          <svg
+            key={i}
+            className="cloud"
+            viewBox="0 0 26 7"
+            shapeRendering="crispEdges"
+            style={{ "--y": c.y, "--w": c.w, "--seconds": `${c.seconds}s`, "--delay": `${-c.seconds * c.start}s`, opacity: c.opacity } as CSSProperties}
+          >
+            <path d="M8 0h7v1h4v1h3v1h4v2h-2v1H3V5H0V3h3V2h2V1h3z" fill="#ffc9e4" />
+            <path d="M3 5h21v1H3zM0 4h26v1H0z" fill="#e58fd0" />
+            <path d="M8 0h7v1H8zM5 1h3v1H5z" fill="#fff0f6" />
+          </svg>
+        ))}
+        {/* The sea is its own strip over the painting, in two layers that roll
+            against each other, and the surfer is a set of poses: he waits,
+            paddles for a wave, rides it in and paddles back out. */}
+        <img className="sea" src={sea} alt="" draggable={false} />
+        {LINEUP.map((b, i) => (
+          <img
+            key={i}
+            className="bobber"
+            src={b.lying ? surferPaddle : surferSit}
+            alt=""
+            draggable={false}
+            style={{ "--x": b.x, "--y": b.y, "--w": b.w, "--flip": b.flip ? -1 : 1, "--seconds": `${b.seconds}s`, "--delay": `${-b.seconds * b.start}s` } as CSSProperties}
+          />
+        ))}
+        <div className="surfer">
+          <div className="surfer__bob">
+            <img className="surfer__pose surfer__pose--sit" src={surferSit} alt="" draggable={false} />
+            <img className="surfer__pose surfer__pose--out" src={surferPaddle} alt="" draggable={false} />
+            <img className="surfer__pose surfer__pose--kneel" src={surferKneel} alt="" draggable={false} />
+            <img className="surfer__pose surfer__pose--crouch" src={surferCrouch} alt="" draggable={false} />
+            <img className="surfer__pose surfer__pose--stand" src={surferStand} alt="" draggable={false} />
+            <img className="surfer__pose surfer__pose--back" src={surferPaddle} alt="" draggable={false} />
+          </div>
+        </div>
+        <img className="sea sea--front" src={seaFront} alt="" draggable={false} />
+        <div className="flock">
+          {BIRDS.map((b, i) => (
+            <img key={i} className="bird" src={b.art} alt="" draggable={false} style={{ "--x": b.x, "--y": b.y, "--w": b.w, "--delay": `${-i * 0.23}s` } as CSSProperties} />
+          ))}
+        </div>
         {SITES.map((site) => (
           <img
             key={site.key}
@@ -349,9 +433,6 @@ export function DiveScene({ playing, progress, asking, rounds, still }: Props) {
             ))}
           </div>
           <p className="divetitle__name">{WORLDS.dive.words.daily}</p>
-          <p className="divetitle__facts">
-            {PROMPTS_PER_DAY} prompts <i>·</i> {PROMPT_SECONDS} seconds each <i>·</i> {WORLDS.dive.words.rarer}
-          </p>
         </div>
 
         {LANDMARKS.map((l) => (

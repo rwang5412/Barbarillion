@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { PixelIcon } from "./PixelIcon";
 import { MAX_DAILY_SCORE } from "@barbarillion/rules";
 import { api, type Calendar as CalendarData, type CalendarDay } from "../api";
 import type { Game } from "../useGame";
@@ -121,11 +122,7 @@ export function Calendar({ game }: { game: Game }) {
         disabled={midRun}
         onClick={open}
       >
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-          <rect x="3" y="4.500" width="14" height="12.500" rx="2" />
-          <path d="M3 8.500h14M7 2.500v4M13 2.500v4" />
-          <path d="M6.500 11.500h2M11.500 11.500h2M6.500 14.200h2" />
-        </svg>
+        <PixelIcon name="calendar" />
       </button>
       <dialog ref={dialog} className="sheet" aria-labelledby="cal-title">
         <h2 id="cal-title">Calendar</h2>

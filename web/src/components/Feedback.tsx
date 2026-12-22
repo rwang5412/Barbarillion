@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { PixelIcon } from "./PixelIcon";
 import { createPortal } from "react-dom";
 import { api, ApiError } from "../api";
 
@@ -50,9 +51,7 @@ export function Feedback() {
   return (
     <>
       <button type="button" className="feedback" onClick={open}>
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="miter">
-          <path d="M3 4h14v9H9l-4 3.5V13H3z" />
-        </svg>
+        <PixelIcon name="note" />
         <span>Feedback &amp; question ideas</span>
       </button>
 
@@ -120,7 +119,8 @@ export function Feedback() {
           </>
         )}
       </dialog>,
-        document.body,
+        // Inside the shell, so the dialog takes the scene's theme like the others.
+        document.querySelector(".shell") ?? document.body,
       )}
     </>
   );

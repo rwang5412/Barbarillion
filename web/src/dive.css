@@ -38,7 +38,8 @@
   bottom: calc(100% - 1px);
   left: 0;
   height: calc(700 * var(--d));
-  background: linear-gradient(#8a78ee, #977df0 45%, #c783e2);
+  /* The painting's own sky carries on for 225 rows, then its top colour. */
+  background: url("./assets/dive-sky.webp") bottom / 100% auto no-repeat #a07edd;
 }
 
 .dive__art {
@@ -55,6 +56,247 @@
 .dive__art--surface {
   top: 0;
   mask-image: linear-gradient(#000 93%, transparent);
+}
+
+/* ---------- The landing page's sky ---------- */
+
+@keyframes cloud-drift {
+  from {
+    transform: translateX(calc(-300 * var(--d)));
+  }
+  to {
+    transform: translateX(calc(1700 * var(--d)));
+  }
+}
+
+.cloud {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: 0;
+  width: calc(var(--w) * var(--d));
+  animation: cloud-drift var(--seconds) linear var(--delay) infinite;
+}
+
+/* The sea: a strip 162 rows tall whose flat top is the horizon. The back
+   layer rolls one way and the front (its lower half) the other, so the swell
+   seems to travel. Both are a little wider than the painting, so a sideways
+   roll never shows an edge. */
+/* The back layer only ever lifts, so the horizon never opens a gap under it. */
+@keyframes swell {
+  from {
+    transform: translate(calc(-9 * var(--d)), calc(-3 * var(--d)));
+  }
+  to {
+    transform: translate(calc(9 * var(--d)), 0);
+  }
+}
+
+@keyframes swell-front {
+  from {
+    transform: translate(calc(12 * var(--d)), calc(5 * var(--d)));
+  }
+  to {
+    transform: translate(calc(-12 * var(--d)), calc(-1 * var(--d)));
+  }
+}
+
+.sea {
+  position: absolute;
+  top: calc(170.4 * var(--d));
+  left: calc(-20 * var(--d));
+  width: calc(1712 * var(--d));
+  height: calc(161.7 * var(--d));
+  user-select: none;
+  animation: swell 4.6s ease-in-out infinite alternate;
+}
+
+.sea--front {
+  animation: swell-front 3.4s ease-in-out infinite alternate;
+}
+
+/* The lineup: surfers who only bob, each on his own beat. */
+@keyframes lineup-bob {
+  from {
+    transform: translate(-50%, calc(-100% - 2 * var(--d))) rotate(-2deg) scaleX(var(--flip));
+  }
+  to {
+    transform: translate(-50%, calc(-100% + 4 * var(--d))) rotate(2deg) scaleX(var(--flip));
+  }
+}
+
+.bobber {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+  width: calc(var(--w) * var(--d));
+  image-rendering: pixelated;
+  transform: translate(-50%, -100%) scaleX(var(--flip));
+  animation: lineup-bob var(--seconds) ease-in-out var(--delay) infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bobber {
+    animation: none;
+  }
+}
+
+/* The surfer's loop, 44 seconds: waiting out the back, paddling for a wave,
+   up to his feet, the ride in, and the paddle back out. Columns are painting
+   pixels from where the painting had him sitting. */
+@keyframes surf {
+  0%,
+  30% {
+    transform: translate(0, 0);
+  }
+  37% {
+    transform: translate(calc(-150 * var(--d)), calc(6 * var(--d)));
+  }
+  41% {
+    transform: translate(calc(-225 * var(--d)), calc(12 * var(--d)));
+  }
+  48% {
+    transform: translate(calc(-440 * var(--d)), calc(26 * var(--d)));
+  }
+  55% {
+    transform: translate(calc(-640 * var(--d)), calc(14 * var(--d)));
+  }
+  57% {
+    transform: translate(calc(-670 * var(--d)), calc(10 * var(--d)));
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes surfer-bob {
+  to {
+    transform: translateY(calc(4 * var(--d))) rotate(1.5deg);
+  }
+}
+
+.surfer {
+  position: absolute;
+  top: calc(236 * var(--d));
+  left: calc(1096 * var(--d));
+  animation: surf 44s linear infinite;
+}
+
+.surfer__bob {
+  animation: surfer-bob 2.3s ease-in-out infinite alternate;
+}
+
+/* Each pose stands on the same spot: bottom centre. */
+.surfer__pose {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: calc(var(--w) * 0.42 * var(--d));
+  margin-left: calc(var(--w) * -0.21 * var(--d));
+  opacity: 0;
+  image-rendering: pixelated;
+  animation: 44s step-end infinite;
+}
+
+@keyframes pose-sit {
+  0% { opacity: 1; }
+  30%, 100% { opacity: 0; }
+}
+
+@keyframes pose-out {
+  0%, 37%, 100% { opacity: 0; }
+  30% { opacity: 1; }
+}
+
+@keyframes pose-kneel {
+  0%, 39%, 100% { opacity: 0; }
+  37% { opacity: 1; }
+}
+
+@keyframes pose-crouch {
+  0%, 41%, 57%, 100% { opacity: 0; }
+  39%, 55% { opacity: 1; }
+}
+
+@keyframes pose-stand {
+  0%, 55%, 100% { opacity: 0; }
+  41% { opacity: 1; }
+}
+
+@keyframes pose-back {
+  0% { opacity: 0; }
+  57%, 100% { opacity: 1; }
+}
+
+/* The sheet's poses face right; he rides in to the left. */
+.surfer__pose--sit { --w: 241; margin-bottom: calc(-10 * var(--d)); animation-name: pose-sit; }
+.surfer__pose--out { --w: 298; scale: -1 1; animation-name: pose-out; }
+.surfer__pose--kneel { --w: 265; scale: -1 1; animation-name: pose-kneel; }
+.surfer__pose--crouch { --w: 231; scale: -1 1; animation-name: pose-crouch; }
+.surfer__pose--stand { --w: 231; scale: -1 1; animation-name: pose-stand; }
+.surfer__pose--back { --w: 298; animation-name: pose-back; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sea,
+  .surfer,
+  .surfer__bob,
+  .surfer__pose {
+    animation: none;
+  }
+
+  .surfer__pose--sit {
+    opacity: 1;
+  }
+}
+
+/* The flock starts where the painting had it, flies off the left edge and
+   comes back in from the right. */
+@keyframes flock-cross {
+  from {
+    transform: translateX(calc(400 * var(--d)));
+  }
+  to {
+    transform: translateX(calc(-1500 * var(--d)));
+  }
+}
+
+@keyframes wing-flap {
+  from {
+    transform: translateY(0) scaleY(1);
+  }
+  to {
+    transform: translateY(calc(-5 * var(--d))) scaleY(0.72);
+  }
+}
+
+.flock {
+  position: absolute;
+  /* Low over the water, under the title's last line. */
+  top: calc(128 * var(--d));
+  left: calc(1336 * var(--d));
+  /* The head start puts it where the painting had it when the page opens. */
+  animation: flock-cross 70s linear -14.7s infinite;
+}
+
+.bird {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+  width: calc(var(--w) * var(--d));
+  image-rendering: pixelated;
+  transform-origin: 50% 100%;
+  animation: wing-flap 0.42s ease-in-out var(--delay) infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud,
+  .flock,
+  .bird {
+    animation: none;
+  }
+
+  .cloud {
+    transform: translateX(calc(var(--w) * 3.4 * var(--d)));
+  }
 }
 
 .dive__art--site {
@@ -187,26 +429,12 @@
 }
 
 .divetitle__over {
-  top: calc(40 * var(--d));
-  font-family: "JetBrains Mono Variable", var(--mono);
-  font-size: calc(36 * var(--d));
-  font-weight: 800;
-  letter-spacing: 0.2em;
-}
-
-.divetitle__over::before,
-.divetitle__over::after {
-  display: inline-block;
-  width: calc(66 * var(--d));
-  height: calc(4 * var(--d));
-  margin: 0 calc(26 * var(--d)) 0 0;
-  background: currentColor;
-  vertical-align: middle;
-  content: "";
-}
-
-.divetitle__over::after {
-  margin: 0 0 0 calc(12 * var(--d));
+  top: calc(34 * var(--d));
+  padding-left: 0.22em;
+  font-family: "Pixelify Sans Variable", var(--mono);
+  font-size: calc(40 * var(--d));
+  font-weight: 700;
+  letter-spacing: 0.22em;
 }
 
 /* Cream slab letters with a coral edge, standing on a wine-red block that
@@ -219,9 +447,9 @@
   width: 100%;
   padding-left: 0.04em;
   color: #fff1c4;
-  font-family: "Pixelify Sans Variable", "JetBrains Mono Variable", var(--mono);
-  font-size: calc(156 * var(--d));
-  font-weight: 700;
+  font-family: "Jersey 25", "Pixelify Sans Variable", var(--mono);
+  font-size: calc(184 * var(--d));
+  font-weight: 400;
   font-synthesis: none;
   letter-spacing: 0.04em;
   white-space: nowrap;
@@ -240,32 +468,19 @@
 
 .divemark span {
   display: inline-block;
-  /* Taller, blockier capitals than the font draws on its own. */
-  scale: 1 1.14;
+  /* Wider than the font draws them, so the name stands as a slab. */
+  scale: 1.08 1;
   transform-origin: 50% 0;
 }
 
 .divetitle__name {
-  top: calc(280 * var(--d));
-  padding-left: 0.36em;
-  font-family: "JetBrains Mono Variable", var(--mono);
-  font-size: calc(42 * var(--d));
-  font-weight: 800;
-  letter-spacing: 0.36em;
-}
-
-.divetitle__facts {
-  top: calc(336 * var(--d));
-  font-family: "JetBrains Mono Variable", var(--mono);
-  font-size: calc(22 * var(--d));
+  /* Tight enough to stand clear of the tower to its left. */
+  top: calc(284 * var(--d));
+  padding-left: 0.16em;
+  font-family: "Pixelify Sans Variable", var(--mono);
+  font-size: calc(46 * var(--d));
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: none;
-}
-
-.divetitle__facts i {
-  margin: 0 0.4em;
-  font-style: normal;
+  letter-spacing: 0.16em;
 }
 
 /* ---------- The depth ruler ---------- */
@@ -504,123 +719,25 @@
   opacity: 0;
 }
 
-/* ---------- Landing: the controls sit in the water ---------- */
-
-.shell[data-world="dive"] .landing {
-  --panel: #120a3c;
-  --panel-deep: #080420;
-  --rim: #6a4fd6;
-  --text: #f1eaff;
-  --dim: #b3a4e6;
-}
-
-@media (min-aspect-ratio: 1/1) {
-  .shell[data-world="dive"] .reset {
-    top: calc(548 * var(--u));
-  }
-
-  .shell[data-world="dive"] .board {
-    top: calc(604 * var(--u));
-    min-height: calc(240 * var(--u));
-  }
-
-  .shell[data-world="dive"] .feedback {
-    top: calc(872 * var(--u));
-  }
-
-  .shell[data-world="dive"] .party {
-    top: calc(614 * var(--u));
-    left: calc(621.5 * var(--u));
-    width: calc(440 * var(--u));
-    height: calc(58 * var(--u));
-    color: var(--text);
-    box-shadow:
-      0 0 0 var(--ring) var(--panel-deep),
-      0 0 0 calc(2 * var(--ring)) #ff5d6c;
-  }
-
-  .shell[data-world="dive"] .cta {
-    top: calc(708 * var(--u));
-    left: calc(521.5 * var(--u));
-    width: calc(640 * var(--u));
-    height: calc(86 * var(--u));
-    font-size: calc(50 * var(--u));
-    letter-spacing: 0.18em;
-  }
-
-  .shell[data-world="dive"] .namebox {
-    top: calc(838 * var(--u));
-    left: calc(668.5 * var(--u));
-  }
-}
-
-/* The way down: a gold slab with an ember rim that brightens under the
-   pointer. */
-@keyframes cta-glow {
-  50% {
-    box-shadow:
-      0 0 0 var(--ring) #1b1245,
-      0 0 0 calc(2 * var(--ring)) #ff6a2b,
-      0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
-      0 0 calc(46 * var(--u)) calc(8 * var(--u)) rgb(255 190 60 / 0.6);
-  }
-}
-
-.shell[data-world="dive"] .cta {
-  background: #ffd23f;
-  color: #1b1245;
-  box-shadow:
-    0 0 0 var(--ring) #1b1245,
-    0 0 0 calc(2 * var(--ring)) #ff6a2b,
-    0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
-    0 0 calc(22 * var(--u)) calc(2 * var(--u)) rgb(255 190 60 / 0.35);
-  animation-name: cta-glow;
-}
-
-.shell[data-world="dive"] .cta svg {
-  display: none;
-}
-
-.shell[data-world="dive"] .cta::before,
-.shell[data-world="dive"] .cta::after {
-  font-size: 0.8em;
-  content: "\25BC";
-}
-
-.shell[data-world="dive"] .cta:hover:not(:disabled) {
-  background: #ffe37a;
-  color: #1b1245;
-  box-shadow:
-    0 0 0 var(--ring) #1b1245,
-    0 0 0 calc(2 * var(--ring)) #ff3f58,
-    0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
-    0 0 calc(50 * var(--u)) calc(10 * var(--u)) rgb(255 120 70 / 0.75);
-}
-
-.shell[data-world="dive"] .cta:active:not(:disabled) {
-  box-shadow:
-    0 0 0 var(--ring) #1b1245,
-    0 0 0 calc(2 * var(--ring)) #ff3f58,
-    0 0 calc(30 * var(--u)) calc(4 * var(--u)) rgb(255 120 70 / 0.7);
-}
-
 /* ---------- Header and play: dark panels, cream and gold type ---------- */
 
+/* Square, with a pixel frame (four slabs, so the corner pixel is missing). */
 .shell[data-world="dive"] .chip {
-  border-color: #2c2380;
-  border-radius: 4px;
-  background: #0f0a3a;
-  box-shadow: 0 3px 0 var(--panel-deep, #080420);
-  color: #8fdcff;
+  border: 0;
+  border-radius: 0;
+  background: var(--p-panel);
+  box-shadow: var(--p-frame);
+  color: var(--p-cream);
 }
 
 .shell[data-world="dive"] .chip:hover {
-  background: #1a1258;
+  --p-rim: var(--p-rim-hi);
+  background: #1d1257;
 }
 
 .shell[data-world="dive"] .chip[aria-pressed="false"] {
-  background: #0a0628;
-  color: #6f68a8;
+  background: var(--p-deep);
+  color: #8f80c4;
 }
 
 .shell[data-world="dive"] .chip[data-archive] {
@@ -993,5 +1110,630 @@
   .kelp,
   .reeffish {
     animation: none;
+  }
+}
+
+/* =====================================================================
+   One panel, one button, one dialog, one set of states, for the dive scene.
+   The colours come from the painting: the water's indigo, the sky's dusk
+   pink for rims, the wordmark's cream for text, gold for the one action.
+   ===================================================================== */
+
+.shell[data-world="dive"] {
+  --p-panel: #120a3c;
+  --p-deep: #080420;
+  --p-rim: #d98aa8;
+  --p-rim-hi: #ffc2c9;
+  --p-line: rgb(179 164 230 / 0.2);
+  --p-text: #f1eaff;
+  --p-cream: #fff1c4;
+  --p-dim: #c3b3ee;
+  --p-gold: #ffd23f;
+  --p-gold-deep: #a8641a;
+  --p-navy: #1b1245;
+}
+
+/* A pixel frame: four slabs, so the corner pixel is missing. Set on each
+   framed thing, where its own ring width and rim colour are known. */
+.shell[data-world="dive"] :is(.namebox, .board, .chip) {
+  --r: var(--ring, 3px);
+  --p-frame:
+    0 calc(-1 * var(--r)) 0 0 var(--p-rim), 0 var(--r) 0 0 var(--p-rim),
+    calc(-1 * var(--r)) 0 0 0 var(--p-rim), var(--r) 0 0 0 var(--p-rim);
+}
+
+/* ----- Dialogs: the same dark panel as everything else ----- */
+
+.shell[data-world="dive"] .sheet {
+  --paper: var(--p-panel);
+  --paper-deep: var(--p-deep);
+  --ink: var(--p-text);
+  --ink-soft: var(--p-dim);
+  --line: var(--p-line);
+  width: min(calc(100% - 32px), 30rem);
+  max-height: calc(100% - 32px);
+  padding: 26px 26px 24px;
+  border: 2px solid var(--p-rim);
+  border-radius: 0;
+  background: var(--p-panel);
+  box-shadow:
+    0 0 0 2px var(--p-deep),
+    0 10px 0 2px var(--p-deep);
+  color: var(--p-text);
+}
+
+.shell[data-world="dive"] .sheet::backdrop {
+  background: rgb(8 4 32 / 0.74);
+}
+
+.shell[data-world="dive"] .sheet h2 {
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--p-line);
+  color: var(--p-gold);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.shell[data-world="dive"] .sheet h2 + .setting {
+  margin-top: 4px;
+  border-top: 0;
+}
+
+.shell[data-world="dive"] .setting {
+  gap: 20px;
+  padding: 14px 0;
+}
+
+.shell[data-world="dive"] .setting__name {
+  font-size: 1.36rem;
+  letter-spacing: 0.04em;
+}
+
+.shell[data-world="dive"] .setting__note,
+.shell[data-world="dive"] .sheet__lede,
+.shell[data-world="dive"] .cal__key,
+.shell[data-world="dive"] .feedback__note {
+  color: var(--p-dim);
+  font-size: 1.16rem;
+  line-height: 1.3;
+}
+
+.shell[data-world="dive"] .setting__note {
+  margin-top: 3px;
+}
+
+/* On is gold, off is dark: the state reads from across the room. */
+.shell[data-world="dive"] .switch {
+  width: 4.4rem;
+  padding: 7px 0;
+  border: 2px solid var(--p-rim);
+  border-radius: 0;
+  background: var(--p-deep);
+  box-shadow: 0 3px 0 var(--p-deep);
+  color: var(--p-dim);
+  font-size: 1.16rem;
+}
+
+.shell[data-world="dive"] .switch[aria-checked="true"] {
+  border-color: var(--p-navy);
+  background: var(--p-gold);
+  box-shadow: 0 3px 0 var(--p-gold-deep);
+  color: var(--p-navy);
+}
+
+.shell[data-world="dive"] .pick__item span,
+.shell[data-world="dive"] .kind {
+  padding: 8px 14px;
+  border: 2px solid var(--p-rim);
+  border-radius: 0;
+  background: var(--p-deep);
+  color: var(--p-dim);
+  font-size: 1.16rem;
+}
+
+.shell[data-world="dive"] .pick__item:hover span,
+.shell[data-world="dive"] .kind:hover {
+  border-color: #8a74f0;
+  color: var(--p-text);
+}
+
+.shell[data-world="dive"] .pick__item input:checked + span,
+.shell[data-world="dive"] .kind[aria-checked="true"] {
+  border-color: var(--p-navy);
+  background: var(--p-gold);
+  color: var(--p-navy);
+}
+
+.shell[data-world="dive"] .feedback__text {
+  border: 2px solid var(--p-rim);
+  border-radius: 0;
+  background: var(--p-deep);
+  color: var(--p-text);
+  font-size: 1.24rem;
+  caret-color: var(--p-gold);
+}
+
+.shell[data-world="dive"] .feedback__text:focus-visible {
+  border-color: var(--p-gold);
+  outline: 0;
+}
+
+.shell[data-world="dive"] .feedback__note[role="alert"] {
+  color: #ff8d8d;
+}
+
+/* The calendar: playable days are boxes, the rest is plain figures. */
+.shell[data-world="dive"] .cal__step,
+.shell[data-world="dive"] .cal__day {
+  border: 2px solid var(--p-rim);
+  border-radius: 0;
+  background: var(--p-deep);
+  color: var(--p-text);
+}
+
+.shell[data-world="dive"] .cal__step:disabled {
+  border-color: var(--p-line);
+  color: rgb(179 164 230 / 0.35);
+}
+
+.shell[data-world="dive"] .cal__day--off {
+  border-color: transparent;
+  background: none;
+  color: rgb(179 164 230 / 0.38);
+}
+
+.shell[data-world="dive"] .cal__day small {
+  color: var(--p-dim);
+}
+
+.shell[data-world="dive"] .cal__day[data-run="complete"] {
+  background: #173a35;
+}
+
+.shell[data-world="dive"] .cal__day[data-run="complete"] small {
+  color: #7fe3b4;
+}
+
+.shell[data-world="dive"] .cal__day[data-run="in_progress"] {
+  background: #3d2f12;
+}
+
+.shell[data-world="dive"] .cal__day[data-today] {
+  box-shadow: inset 0 0 0 2px var(--p-gold);
+}
+
+.shell[data-world="dive"] .cal__day[aria-current="date"] {
+  border-color: var(--p-navy);
+  background: var(--p-gold);
+  color: var(--p-navy);
+}
+
+.shell[data-world="dive"] .cal__day[aria-current="date"] small {
+  color: var(--p-navy);
+}
+
+.shell[data-world="dive"] .cal__weekday,
+.shell[data-world="dive"] .cal__month {
+  color: var(--p-dim);
+  letter-spacing: 0.12em;
+}
+
+/* ----- One button everywhere: square, gold or dark, it steps and presses ----- */
+
+.shell[data-world="dive"] .btn {
+  min-height: 46px;
+  padding: 0 24px;
+  border: 2px solid var(--p-navy);
+  border-radius: 0;
+  box-shadow: 0 4px 0 var(--p-gold-deep);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  transition:
+    transform 90ms steps(2),
+    box-shadow 90ms steps(2),
+    background-color 120ms;
+}
+
+.shell[data-world="dive"] .btn:hover:not(:disabled) {
+  background: #ffe37a;
+  filter: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--p-gold-deep);
+}
+
+.shell[data-world="dive"] .btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--p-gold-deep);
+}
+
+.shell[data-world="dive"] .btn--quiet,
+.shell[data-world="dive"] .btn--quiet:hover:not(:disabled) {
+  border-color: var(--p-rim);
+  background: var(--p-deep);
+  box-shadow: 0 4px 0 #04021a;
+  color: var(--p-text);
+}
+
+.shell[data-world="dive"] .btn--quiet:hover:not(:disabled) {
+  border-color: #8a74f0;
+  box-shadow: 0 6px 0 #04021a;
+}
+
+.shell[data-world="dive"] .btn:disabled {
+  border-color: var(--p-line);
+  background: #2a2060;
+  box-shadow: none;
+  color: rgb(179 164 230 / 0.5);
+  opacity: 1;
+}
+
+.shell[data-world="dive"] .sheet__actions {
+  gap: 12px;
+  margin-top: 22px;
+}
+
+/* One focus ring for every control: gold, clear of the edge. */
+.shell[data-world="dive"] :is(.btn, .chip, .switch, .kind, .cal__day, .cal__step, .cta, .feedback, .board__foot):focus-visible {
+  outline: 3px solid var(--p-gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell[data-world="dive"] :is(.btn, .cta, .feedback) {
+    transition: none;
+  }
+}
+
+/* =====================================================================
+   The landing page, dive scene. Every landing rule for this scene is here,
+   once. Reading order in the water: the rules, the name, the start button,
+   then a footnote. Only controls are boxed.
+   ===================================================================== */
+
+.shell[data-world="dive"] .landing {
+  --panel: #120a3c;
+  --panel-deep: #080420;
+  --rim: #6a4fd6;
+  --text: #f1eaff;
+  --dim: #b3a4e6;
+}
+
+/* ----- How it works, read next to the button it explains ----- */
+
+.landing__facts {
+  display: none;
+}
+
+.shell[data-world="dive"] .landing__facts {
+  display: block;
+  margin: 0;
+  color: var(--p-cream);
+  font-family: var(--mono);
+  font-size: max(calc(25 * var(--u)), 16px);
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+}
+
+.shell[data-world="dive"] .landing__facts i {
+  margin: 0 0.5em;
+  color: var(--p-rim);
+  font-style: normal;
+}
+
+/* ----- The name box ----- */
+
+.shell[data-world="dive"] .namebox,
+.shell[data-world="dive"] .board {
+  border-radius: 0;
+  box-shadow: var(--p-frame);
+}
+
+.shell[data-world="dive"] .namebox:hover,
+.shell[data-world="dive"] .namebox:focus-within,
+.shell[data-world="dive"] .board:hover {
+  transform: none;
+  box-shadow: var(--p-frame);
+}
+
+.shell[data-world="dive"] .namebox:focus-within {
+  --p-rim: var(--p-gold);
+}
+
+.shell[data-world="dive"] .namebox label {
+  color: var(--p-cream);
+  font-weight: 400;
+}
+
+.shell[data-world="dive"] .namebox input {
+  border-color: rgb(217 138 168 / 0.45);
+  border-radius: 0;
+  caret-color: var(--p-gold);
+}
+
+.shell[data-world="dive"] .namebox__note {
+  background: none;
+  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+}
+
+.shell[data-world="dive"] .namebox__note[role="alert"] {
+  color: #ffa0a0;
+}
+
+/* ----- The start button: a gold slab that lifts under the pointer and
+   presses on the click. Its weight is its size and colour, not a halo. ----- */
+
+.shell[data-world="dive"] .cta {
+  background: #ffd23f;
+  color: #1b1245;
+  animation: none;
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 calc(3 * var(--ring)) 0 var(--ring) var(--p-gold-deep),
+    0 calc(3 * var(--ring)) 0 calc(2 * var(--ring)) var(--p-deep);
+  transition:
+    transform 90ms steps(2),
+    background-color 120ms;
+}
+
+.shell[data-world="dive"] .cta svg {
+  display: none;
+}
+
+/* Its arrows are stepped, like everything else drawn here. */
+.shell[data-world="dive"] .cta::before,
+.shell[data-world="dive"] .cta::after {
+  width: 0.62em;
+  height: 0.4em;
+  background: currentColor;
+  font-size: 0.8em;
+  clip-path: polygon(0 0, 100% 0, 100% 25%, 87.5% 25%, 87.5% 50%, 75% 50%, 75% 75%, 62.5% 75%, 62.5% 100%, 37.5% 100%, 37.5% 75%, 25% 75%, 25% 50%, 12.5% 50%, 12.5% 25%, 0 25%);
+  content: "";
+}
+
+.shell[data-world="dive"] .cta:hover:not(:disabled) {
+  background: #ffe37a;
+  color: #1b1245;
+  animation: none;
+  transform: translateY(calc(-2 * var(--u)));
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 calc(3 * var(--ring)) 0 var(--ring) var(--p-gold-deep),
+    0 calc(3 * var(--ring)) 0 calc(2 * var(--ring)) var(--p-deep);
+}
+
+.shell[data-world="dive"] .cta:active:not(:disabled) {
+  transform: translateY(calc(2 * var(--ring)));
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 var(--ring) 0 var(--ring) var(--p-gold-deep),
+    0 var(--ring) 0 calc(2 * var(--ring)) var(--p-deep);
+}
+
+/* Gold on gold would not show: the ring here is cream, clear of the slab. */
+.shell[data-world="dive"] .cta:focus-visible {
+  outline: max(calc(3 * var(--u)), 3px) solid var(--p-cream);
+  outline-offset: calc(4 * var(--ring, 2px));
+}
+
+/* ----- A mode that does not exist yet is a footnote, not a second button ----- */
+
+.shell[data-world="dive"] .party {
+  height: auto;
+  gap: 0.6em;
+  background: none;
+  box-shadow: none;
+  color: var(--p-dim);
+  font-size: max(calc(21 * var(--u)), 14px);
+  letter-spacing: 0.14em;
+  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+}
+
+.shell[data-world="dive"] .party em {
+  padding: 0;
+  background: none;
+  color: var(--p-rim);
+  font-size: 1em;
+}
+
+.shell[data-world="dive"] .party em::before {
+  margin-right: 0.6em;
+  content: "\00B7";
+}
+
+/* ----- The right column: countdown, board, feedback ----- */
+
+/* Not a control, so not a box: the countdown is a line above the board. */
+.shell[data-world="dive"] .reset {
+  padding: 0 calc(4 * var(--u));
+  background: none;
+  box-shadow: none;
+  color: var(--p-dim);
+  font-size: max(calc(21 * var(--u)), 14px);
+  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+}
+
+.shell[data-world="dive"] .reset .countdown {
+  color: var(--p-cream);
+  font-size: max(calc(26 * var(--u)), 16px);
+}
+
+.shell[data-world="dive"] .board__title {
+  background: #2a1a5e;
+  color: var(--p-cream);
+}
+
+.shell[data-world="dive"] .board__empty,
+.shell[data-world="dive"] .board__foot span {
+  font-size: max(calc(20 * var(--u)), 14px);
+}
+
+/* Before anyone has a ranked run the board is its title and one line. */
+.shell[data-world="dive"] .board[data-empty] {
+  min-height: 0;
+}
+
+.shell[data-world="dive"] .board[data-empty] .board__foot {
+  display: none;
+}
+
+.shell[data-world="dive"] .board[data-empty] .board__body {
+  padding-bottom: calc(12 * var(--u));
+}
+
+/* Feedback is a link under the board, with a line that draws on hover. */
+.shell[data-world="dive"] .feedback,
+.shell[data-world="dive"] .feedback:hover,
+.shell[data-world="dive"] .feedback:focus-visible {
+  background: none;
+  box-shadow: none;
+  transform: none;
+  color: var(--p-dim);
+  font-size: max(calc(20 * var(--u)), 14px);
+  letter-spacing: 0.06em;
+  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+}
+
+.shell[data-world="dive"] .feedback:hover,
+.shell[data-world="dive"] .feedback:focus-visible {
+  color: var(--p-cream);
+}
+
+.shell[data-world="dive"] .feedback span {
+  padding-bottom: calc(4 * var(--u));
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 calc(2 * var(--u)) no-repeat;
+  transition: background-size 160ms steps(4);
+}
+
+.shell[data-world="dive"] .feedback:hover span,
+.shell[data-world="dive"] .feedback:focus-visible span {
+  background-size: 100% calc(2 * var(--u));
+}
+
+.shell[data-world="dive"] :is(.chip, .feedback, .board__foot) svg {
+  flex: none;
+}
+
+/* The parts of the page the browser draws. */
+.shell[data-world="dive"] ::selection {
+  background: var(--p-gold);
+  color: var(--p-navy);
+}
+
+/* ----- Wide screens: everything is placed on the painting's grid ----- */
+
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-world="dive"] .landing__facts {
+    position: absolute;
+    top: calc(590 * var(--u));
+    left: calc(341.5 * var(--u));
+    width: calc(1000 * var(--u));
+  }
+
+  .shell[data-world="dive"] .namebox {
+    top: calc(646 * var(--u));
+    left: calc(521.5 * var(--u));
+    width: calc(640 * var(--u));
+  }
+
+  .shell[data-world="dive"] .namebox label {
+    font-size: max(calc(22 * var(--u)), 15px);
+  }
+
+  /* The hint is a caption under its box. */
+  .shell[data-world="dive"] .namebox__note {
+    top: calc(100% + 9 * var(--u));
+    right: 0;
+    left: 0;
+    max-width: none;
+    overflow: visible;
+    color: var(--p-dim);
+    font-size: max(calc(19 * var(--u)), 14px);
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
+  .shell[data-world="dive"] .cta {
+    top: calc(754 * var(--u));
+    left: calc(521.5 * var(--u));
+    width: calc(640 * var(--u));
+    height: calc(86 * var(--u));
+    font-size: calc(50 * var(--u));
+    letter-spacing: 0.18em;
+  }
+
+  .shell[data-world="dive"] .party {
+    top: calc(868 * var(--u));
+    left: calc(521.5 * var(--u));
+    width: calc(640 * var(--u));
+  }
+
+  .shell[data-world="dive"] .reset {
+    top: calc(548 * var(--u));
+  }
+
+  .shell[data-world="dive"] .board {
+    top: calc(604 * var(--u));
+    min-height: calc(240 * var(--u));
+  }
+
+  .shell[data-world="dive"] .board[data-empty] {
+    min-height: 0;
+  }
+
+  .shell[data-world="dive"] .feedback {
+    top: calc(872 * var(--u));
+  }
+
+  .shell[data-world="dive"] .board[data-empty] ~ .feedback {
+    top: calc(724 * var(--u));
+  }
+}
+
+/* ----- Phones and tall screens: one column under the painting ----- */
+
+@media (max-aspect-ratio: 1/1) {
+  /* The title sits under the header chips, not behind them. */
+  .divetitle {
+    margin-top: 62px;
+  }
+
+  /* The controls stand on the water's own colour. */
+  .shell[data-world="dive"] .frame {
+    background: linear-gradient(transparent calc(720 * var(--u) + 58px), #13054c calc(830 * var(--u) + 58px));
+  }
+
+  .shell[data-world="dive"] .landing {
+    gap: 18px;
+  }
+
+  .shell[data-world="dive"] .namebox {
+    padding: 12px 14px 14px;
+    border-radius: 0;
+  }
+
+  .shell[data-world="dive"] .namebox label {
+    margin-bottom: 8px;
+    font-size: 15px;
+    letter-spacing: 0.1em;
+  }
+
+  .shell[data-world="dive"] .namebox input {
+    height: 44px;
+  }
+
+  .shell[data-world="dive"] .namebox__note {
+    font-size: 14px;
+  }
+
+  .shell[data-world="dive"] .cta {
+    border: 0;
+    border-radius: 0;
+    outline-offset: 4px;
+  }
+
+  .shell[data-world="dive"] .board__foot {
+    border-radius: 0;
   }
 }

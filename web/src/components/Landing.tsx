@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { MAX_INPUT_LENGTH } from "@barbarillion/rules";
+import { MAX_INPUT_LENGTH, PROMPT_SECONDS, PROMPTS_PER_DAY } from "@barbarillion/rules";
 import { api, ApiError, type Me, type RunStatus } from "../api";
 import { dayLabel } from "./Calendar";
 import { Feedback } from "./Feedback";
@@ -50,6 +50,18 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
     };
   }, []);
 
+  // Enter starts the game from anywhere on the page, so nothing has to be
+  // focused for it and Tab still reaches the name field first.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Enter" || event.defaultPrevented || document.activeElement !== document.body) return;
+      if (document.querySelector("dialog[open]")) return;
+      document.querySelector<HTMLFormElement>("form.landing")?.requestSubmit();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   async function submit(event: FormEvent) {
     event.preventDefault();
     const wanted = name.trim();
@@ -80,6 +92,11 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
 
       <Leaderboard />
 
+      {/* How it works, read at the moment of deciding. The dive shows it here; the tower has its own. */}
+      <p className="landing__facts">
+        {PROMPTS_PER_DAY} prompts <i>·</i> {PROMPT_SECONDS} seconds each <i>·</i> {words.rarer}
+      </p>
+
       <div className="namebox">
         <label htmlFor="player-name">Your name:</label>
         <input
@@ -101,7 +118,7 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
         </p>
       </div>
 
-      <button className="cta" disabled={busy || saving} autoFocus>
+      <button className="cta" disabled={busy || saving}>
         <span>{archive ? `${ARCHIVE_CTA[run]} ${dayLabel(archive)}` : cta[run]}</span>
         <svg viewBox="0 0 34 24" width="34" height="24" aria-hidden="true">
           <path d="M2 12h28M21 3l9 9-9 9" fill="none" stroke="currentColor" strokeWidth="3.600" strokeLinecap="round" strokeLinejoin="round" />

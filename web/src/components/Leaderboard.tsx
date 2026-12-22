@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { PixelIcon } from "./PixelIcon";
 import { api, type Leaderboard as Board } from "../api";
 
 const REFRESH_MS = 30_000; // L6
@@ -45,7 +46,7 @@ export function Leaderboard() {
   const rows = board === "loading" ? [] : board.top;
   const climbers = board === "loading" ? 0 : board.totals.reduce((sum, t) => sum + t.players, 0);
   return (
-    <aside className="board" aria-labelledby="board-title">
+    <aside className="board" aria-labelledby="board-title" data-empty={board !== "loading" && rows.length === 0 ? "" : undefined}>
       <h2 id="board-title" className="board__title">
         Ranked <span aria-hidden="true">·</span> <em>Today</em>
       </h2>
@@ -59,13 +60,7 @@ export function Leaderboard() {
         )}
       </div>
       <button type="button" className="board__foot" disabled={rows.length === 0} onClick={() => dialog.current?.showModal()}>
-        <svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" fill="currentColor">
-          <circle cx="12" cy="4.5" r="3.5" />
-          <path d="M5 16c0-4 3-6.5 7-6.5s7 2.500 7 6.500z" />
-          <circle cx="4.500" cy="6" r="2.600" />
-          <circle cx="19.500" cy="6" r="2.600" />
-          <path d="M0 16c0-3 1.800-5 4.500-5 .6 0 1.100.1 1.600.3C4.400 12.500 3.500 14 3.300 16zM24 16c0-3-1.800-5-4.500-5-.6 0-1.100.1-1.600.3 1.700 1.200 2.600 2.700 2.800 4.700z" />
-        </svg>
+        <PixelIcon name="players" />
         <span>
           {climbers} {climbers === 1 ? "player" : "players"} today
         </span>

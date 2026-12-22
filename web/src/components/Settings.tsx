@@ -1,4 +1,5 @@
 import { useRef, useSyncExternalStore } from "react";
+import { PixelIcon } from "./PixelIcon";
 import { type SettingKey, settings } from "../settings";
 import { sound } from "../sound";
 import { useMuted } from "../useSound";
@@ -38,11 +39,7 @@ export function Settings() {
   return (
     <>
       <button type="button" className="chip chip--icon" aria-label="Settings" title="Settings" onClick={() => dialog.current?.showModal()}>
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square">
-          <path d="M3 6h7M14 6h3M3 14h3M10 14h7" />
-          <rect x="10.500" y="4" width="3" height="4" fill="currentColor" stroke="none" />
-          <rect x="6.500" y="12" width="3" height="4" fill="currentColor" stroke="none" />
-        </svg>
+        <PixelIcon name="settings" />
       </button>
       <dialog ref={dialog} className="sheet" aria-labelledby="settings-title">
         <h2 id="settings-title">Settings</h2>
