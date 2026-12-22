@@ -2,7 +2,6 @@ import type { Pool } from "@barbarillion/db";
 import { resetDb, setupTestDb } from "@barbarillion/db/testing";
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { isProfane } from "../src/accounts";
-import { fakeVerifier } from "../src/google";
 import { type Client, type Harness, harness, playRun, seed } from "./helpers";
 
 const NOON = "2026-12-21T20:00:00.000Z";
@@ -19,105 +18,86 @@ beforeEach(async () => {
 });
 afterAll(() => pool.end());
 
-async function signedIn(sub: string, name?: string): Promise<Client> {
+/** A new browser that has chosen a display name. */
+async function named(name: string): Promise<Client> {
   const c = h.client();
-  const res = await c.post("/api/auth/google", { credential: `${sub}|ucsb.edu` });
-  if (res.status !== 200) throw new Error(`sign-in failed: ${res.status}`);
-  if (name) {
-    const named = await c.put("/api/me/name", { displayName: name });
-    if (named.status !== 200) throw new Error(`name failed: ${named.status}`);
-  }
+  const res = await c.put("/api/me/name", { displayName: name });
+  if (res.status !== 200) throw new Error(`name failed: ${res.status}`);
   return c;
 }
 
-describe("POST /api/auth/google", () => {
-  it("creates a player for a ucsb.edu account and sets the cookie", async () => {
+describe("players without sign-in", () => {
+  it("has no sign-in endpoint", async () => {
+    expect((await h.client().post("/api/auth/google", { credential: "anything" })).status).toBe(404);
+  });
+
+  it("stores nothing about a player but the cookie ID and the chosen name", async () => {
     const c = h.client();
-    expect((await c.get("/api/me")).body).toEqual({ signedIn: false, displayName: null });
-    const res = await c.post("/api/auth/google", { credential: "g-1|ucsb.edu" });
-    expect(res.status).toBe(200);
-    expect(res.body).toEqual({ signedIn: true, displayName: null });
-    expect(res.headers.get("set-cookie")).toMatch(/^bb_player=/);
-    expect((await c.get("/api/me")).body).toEqual({ signedIn: true, displayName: null });
+    expect((await c.get("/api/me")).body).toEqual({ displayName: null });
+    await playRun(h, c, [1, 1, 1, 1, 1, 1, 1]);
+    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(0); // playing alone creates no row
+    await c.put("/api/me/name", { displayName: "Gaucho" });
+    expect((await c.get("/api/me")).body).toEqual({ displayName: "Gaucho" });
     const { rows } = await pool.query("SELECT * FROM players");
     expect(rows).toHaveLength(1);
-    expect(Object.keys(rows[0]).sort()).toEqual(["created_at", "display_name", "google_account_id", "id"]);
-  });
-
-  it("returns 401 for an invalid token and 403 for another domain", async () => {
-    const c = h.client();
-    expect((await c.post("/api/auth/google", { credential: "bad" })).status).toBe(401);
-    expect((await c.post("/api/auth/google", {})).status).toBe(401);
-    expect((await c.post("/api/auth/google", { credential: "g-2|gmail.com" })).status).toBe(403);
-    expect((await c.post("/api/auth/google", { credential: "g-2|" })).status).toBe(403);
-    expect((await c.post("/api/auth/google", { credential: "g-2|ucsb.edu|unverified" })).status).toBe(403);
-    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(0);
-  });
-
-  it("checks the domain from the verified token, not from what the browser sends", async () => {
-    const c = h.client();
-    const res = await c.post("/api/auth/google", {
-      credential: "g-3|gmail.com",
-      hd: "ucsb.edu",
-      domain: "ucsb.edu",
-      email: "someone@ucsb.edu",
-    });
-    expect(res.status).toBe(403);
-  });
-
-  it("keeps the run a player finished before signing in", async () => {
-    const c = h.client();
-    await playRun(h, c, [31, 31, 31, 31, 31, 31, 31]);
-    const anonymousCookie = c.cookie;
-    await c.post("/api/auth/google", { credential: "g-4|ucsb.edu" });
-    expect(c.cookie).toBe(anonymousCookie);
-    await c.put("/api/me/name", { displayName: "Gaucho" });
-    h.clock.advance(11_000);
-    const board = (await c.get("/api/leaderboard")).body;
-    expect(board.top).toEqual([{ rank: 1, displayName: "Gaucho", points: 700 }]);
-  });
-
-  it("switches a second device to the account's player, with one ranked run a day", async () => {
-    const phone = await signedIn("g-5", "Phone First");
-    await playRun(h, phone, [1, 1, 1, 1, 1, 1, 1]);
-
-    const laptop = h.client();
-    await playRun(h, laptop, [31, 31, 31]); // an anonymous run on the laptop
-    const anonymous = laptop.cookie;
-    await laptop.post("/api/auth/google", { credential: "g-5|ucsb.edu" });
-    expect(laptop.cookie).not.toBe(anonymous);
-    expect(laptop.cookie).toBe(phone.cookie);
-    expect((await laptop.post("/api/run/next")).status).toBe(409); // already played today
-    expect((await laptop.get("/api/run/summary")).body.total).toBe(70);
-    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(1);
-  });
-
-  it("does not give one account's player to a second account on the same browser", async () => {
-    const c = await signedIn("g-6", "First One");
-    const first = c.cookie;
-    await c.post("/api/auth/google", { credential: "g-7|ucsb.edu" });
-    expect(c.cookie).not.toBe(first);
-    expect((await c.get("/api/me")).body).toEqual({ signedIn: true, displayName: null });
-    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(2);
-  });
-
-  it("has a development sign-in that only takes dev: credentials", async () => {
-    const verify = fakeVerifier("ucsb.edu");
-    expect(await verify("dev:rich")).toEqual({ sub: "dev:rich", hostedDomain: "ucsb.edu", emailVerified: true });
-    await expect(verify("eyJhbGciOi.real.token")).rejects.toThrow("invalid_token");
+    expect(Object.keys(rows[0]).sort()).toEqual(["created_at", "display_name", "id"]);
   });
 });
 
 describe("PUT /api/me/name", () => {
-  it("needs a signed-in player", async () => {
+  it("gives a new browser its cookie, and the run that follows is ranked under the name", async () => {
     const c = h.client();
-    expect((await c.put("/api/me/name", { displayName: "Gaucho" })).status).toBe(401);
-    await c.post("/api/run/next"); // an anonymous cookie is not a sign-in
-    expect((await c.put("/api/me/name", { displayName: "Gaucho" })).status).toBe(401);
+    const res = await c.put("/api/me/name", { displayName: "Gaucho" });
+    expect(res.status).toBe(200);
+    expect(res.headers.get("set-cookie")).toMatch(/^bb_player=/);
+    const cookie = c.cookie;
+    await playRun(h, c, [31, 31, 31, 31, 31, 31, 31]);
+    expect(c.cookie).toBe(cookie);
+    h.clock.advance(11_000);
+    expect((await c.get("/api/leaderboard")).body.top).toEqual([{ rank: 1, displayName: "Gaucho", points: 700 }]);
+  });
+
+  it("ranks a run that was finished before the name was chosen", async () => {
+    const c = h.client();
+    await playRun(h, c, [31, 31, 31, 31, 31, 31, 31]);
+    const cookie = c.cookie;
+    await c.put("/api/me/name", { displayName: "Late Namer" });
+    expect(c.cookie).toBe(cookie);
+    h.clock.advance(11_000);
+    expect((await c.get("/api/leaderboard")).body.top).toEqual([{ rank: 1, displayName: "Late Namer", points: 700 }]);
+  });
+
+  it("lets a player change their name, keeping one row", async () => {
+    const c = await named("First Try");
+    expect((await c.put("/api/me/name", { displayName: "Second Try" })).body).toEqual({ displayName: "Second Try" });
+    expect((await c.put("/api/me/name", { displayName: "Second Try" })).status).toBe(200); // their own name is not "taken"
+    const { rows } = await pool.query("SELECT display_name FROM players");
+    expect(rows).toEqual([{ display_name: "Second Try" }]);
+  });
+
+  it("does not hand out a cookie or a row for a refused name", async () => {
+    const c = h.client();
+    expect((await c.put("/api/me/name", { displayName: "ab" })).status).toBe(422);
+    expect(c.cookie).toBe("");
+    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(0);
+  });
+
+  it("counts a first-time namer against the new-player limit", async () => {
+    const limited = harness(pool, NOON, { RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR: "2" });
+    const ip = { "x-test-ip": "203.0.113.40" };
+    const put = (name: string) =>
+      limited.app.request("/api/me/name", {
+        method: "PUT",
+        headers: { "content-type": "application/json", ...ip },
+        body: JSON.stringify({ displayName: name }),
+      });
+    expect((await put("Name One")).status).toBe(200);
+    expect((await put("Name Two")).status).toBe(200);
+    expect((await put("Name Three")).status).toBe(429);
   });
 
   it("enforces 3 to 20 characters", async () => {
-    const c = await signedIn("g-8");
+    const c = await named("starter");
     expect((await c.put("/api/me/name", { displayName: "ab" })).status).toBe(422);
     expect((await c.put("/api/me/name", { displayName: "abc" })).status).toBe(200);
     expect((await c.put("/api/me/name", { displayName: "a".repeat(20) })).status).toBe(200);
@@ -131,16 +111,14 @@ describe("PUT /api/me/name", () => {
   });
 
   it("refuses a taken name, ignoring letter case", async () => {
-    await signedIn("g-9", "Gaucho");
-    const other = await signedIn("g-10");
-    const res = await other.put("/api/me/name", { displayName: "GAUCHO" });
+    await named("Gaucho");
+    const res = await h.client().put("/api/me/name", { displayName: "GAUCHO" });
     expect(res.status).toBe(409);
     expect(res.body).toEqual({ error: "name_taken" });
   });
 
   it("refuses a profane name, including simple disguises", async () => {
-    const c = await signedIn("g-11");
-    expect((await c.put("/api/me/name", { displayName: "sh1t head" })).status).toBe(422);
+    expect((await h.client().put("/api/me/name", { displayName: "sh1t head" })).status).toBe(422);
     expect(isProfane("F.U.C.K")).toBe(true);
     expect(isProfane("Sandy Shores")).toBe(false);
   });
@@ -148,7 +126,7 @@ describe("PUT /api/me/name", () => {
 
 describe("POST /api/feedback", () => {
   it("stores the kind and the text and nothing about the sender", async () => {
-    const c = await signedIn("sub-fb", "feedback_fan");
+    const c = await named("feedback_fan");
     expect((await c.post("/api/feedback", { kind: "idea", text: "  Name a bike path on campus  " })).body).toEqual({ ok: true });
     const { rows } = await pool.query("SELECT * FROM feedback");
     expect(rows).toHaveLength(1);
@@ -177,9 +155,9 @@ describe("POST /api/feedback", () => {
 
 describe("GET /api/leaderboard", () => {
   it("orders by points, then by who finished first", async () => {
-    const slow = await signedIn("g-20", "Slow");
-    const fast = await signedIn("g-21", "Fast");
-    const best = await signedIn("g-22", "Best");
+    const slow = await named("Slow");
+    const fast = await named("Fast");
+    const best = await named("Best");
     await playRun(h, fast, [2, 2, 2, 2, 2, 2, 2]); // 210, finishes first
     await playRun(h, slow, [2, 2, 2, 2, 2, 2, 2]); // 210, finishes second
     await playRun(h, best, [31, 31, 31, 31, 31, 31, 31]); // 700, finishes last
@@ -198,11 +176,10 @@ describe("GET /api/leaderboard", () => {
     ]);
   });
 
-  it("leaves out anonymous players, unnamed players and unfinished runs", async () => {
-    await playRun(h, h.client(), [31, 31, 31, 31, 31, 31, 31]); // anonymous
-    await playRun(h, await signedIn("g-30"), [31, 31, 31, 31, 31, 31, 31]); // no name yet
-    await playRun(h, await signedIn("g-31", "Halfway"), [31, 31, 31]); // unfinished
-    await playRun(h, await signedIn("g-32", "Done"), [1, 1, 1, 1, 1, 1, 1]);
+  it("leaves out unnamed players and unfinished runs", async () => {
+    await playRun(h, h.client(), [31, 31, 31, 31, 31, 31, 31]); // no name
+    await playRun(h, await named("Halfway"), [31, 31, 31]); // unfinished
+    await playRun(h, await named("Done"), [1, 1, 1, 1, 1, 1, 1]);
     h.clock.advance(11_000);
     const board = (await h.client().get("/api/leaderboard")).body;
     expect(board.top).toEqual([{ rank: 1, displayName: "Done", points: 70 }]);
@@ -216,9 +193,7 @@ describe("GET /api/leaderboard", () => {
     const add = async (n: number, pointsEach: number, label: string) => {
       for (let i = 0; i < n; i++) {
         const id = crypto.randomUUID();
-        await pool.query("INSERT INTO players (id, google_account_id, display_name) VALUES ($1, $2, $3)", [
-          id, `${label}-${i}`, `${label} ${i}`,
-        ]);
+        await pool.query("INSERT INTO players (id, display_name) VALUES ($1, $2)", [id, `${label} ${i}`]);
         for (const s of schedule.rows) {
           await pool.query(
             "INSERT INTO submissions (player_id, schedule_id, sent_at, received_at, points) VALUES ($1, $2, $3, $3, $4)",
@@ -245,11 +220,13 @@ describe("GET /api/leaderboard", () => {
     expect(rankOf(0)).toBe(106);
   });
 
-  it("never exposes an email address, a real name or a Google account ID", async () => {
-    await playRun(h, await signedIn("google-sub-1234567890", "Gaucho"), [1, 1, 1, 1, 1, 1, 1]);
+  it("exposes only a rank, a display name and points, never the player ID", async () => {
+    const c = await named("Gaucho");
+    await playRun(h, c, [1, 1, 1, 1, 1, 1, 1]);
     h.clock.advance(11_000);
     const res = await h.client().get("/api/leaderboard");
-    expect(JSON.stringify(res.body)).not.toMatch(/google-sub|@|ucsb\.edu/);
+    const { rows } = await pool.query<{ id: string }>("SELECT id FROM players");
+    expect(JSON.stringify(res.body)).not.toContain(rows[0]!.id);
     expect(Object.keys(res.body.top[0]).sort()).toEqual(["displayName", "points", "rank"]);
   });
 

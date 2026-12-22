@@ -20,19 +20,14 @@ services:
         value: "24"
       - key: WEB_ORIGIN
         value: https://www.barbarillion.com   # the address Vercel serves; the bare domain redirects here
-      - key: DEV_FAKE_SIGNIN
-        value: "false"
       - key: TRUSTED_PROXY_HOPS
         value: "2"
-      - key: ALLOWED_EMAIL_DOMAIN
-        value: ucsb.edu
       - key: DATABASE_URL          # Neon, pooled
         sync: false
       - key: DATABASE_URL_DIRECT   # Neon, unpooled; used by the migration step
         sync: false
       - key: COOKIE_SECRET
         generateValue: true
-      # GOOGLE_CLIENT_ID is added later, when sign-in is switched on.
 
   # The worker is left off for the beta (it only drafts content, and can run on
   # a laptop with `pnpm dev:worker`). Uncomment to run it on Render.

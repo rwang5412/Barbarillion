@@ -15,6 +15,8 @@ import { sound, tickSound } from "../sound";
 import { useCountUp } from "../useCountUp";
 import type { ActivePrompt, Game, RoundResult } from "../useGame";
 import { Burst, climbMs, Ladder } from "./Ladder";
+import { Creature } from "./Creature";
+import { useWorld } from "../world";
 
 function tierName(key: TierKey | null): string {
   return TIERS.find((t) => t.key === key)?.name ?? "";
@@ -50,6 +52,7 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
   const seconds = Math.ceil(remaining / 1000);
   const { expire, rejected, outOfTries } = game;
   const field = useRef<HTMLInputElement>(null);
+  const { words } = useWorld();
 
   useEffect(() => {
     if (expired) expire();
@@ -85,7 +88,7 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
         <h2 id="prompt-text" className="prompt">
           {prompt.text}
         </h2>
-        <p className="panel__hint">Rarer answers climb higher</p>
+        <p className="panel__hint">{words.rarer}</p>
       </section>
 
       <p className="notice" role="status" key={outOfTries ? "out" : rejected}>
@@ -129,12 +132,21 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
           </div>
         </div>
         <button className="btn btn--go" disabled={game.busy || expired || outOfTries || !text.trim()}>
-          Climb
+          {words.go}
         </button>
       </form>
     </>
   );
 }
+
+// The dive's one-line read on how common an answer was.
+const FLAVOR: Record<TierKey, string> = {
+  plankton: "everybody's first thought.",
+  schooler: "a crowd favourite.",
+  rare: "not many went there.",
+  deepcut: "only the locals know it.",
+  barbarillion: "almost nobody said it.",
+};
 
 // Wind streaks for a rare find: height on screen (%), delay and length.
 const STREAKS = [
@@ -145,11 +157,47 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
   const last = result.position >= result.total;
   const headline = result.missed ? "Out of time" : result.correct ? tierName(result.tier) : "Not on the list";
   // The verdict waits for the ladder to finish lighting.
-  const reveal = climbMs(result.tier);
+  const w = useWorld();
+  const { words } = w;
+  const dive = w.key === "dive";
+  const reveal = dive ? 120 : climbMs(result.tier);
   const points = useCountUp(result.points, 500, reveal + 240);
   const kind = result.missed ? "missed" : result.correct ? "correct" : "wrong";
   return (
     <>
+    {dive ? (
+      <section className={`verdictcard verdictcard--${kind} tier tier--${result.tier ?? "miss"}`} aria-labelledby="result-title">
+        {result.tier && <Creature tier={result.tier} />}
+        <h2 id="result-title" className="verdictcard__tier">
+          {headline}
+        </h2>
+        {result.correct && result.share !== null ? (
+          <>
+            <p className="verdictcard__answer">
+              &ldquo;{result.canonical}&rdquo;
+              {result.corrected && <span> · spelling fixed</span>}
+            </p>
+            <p className="verdictcard__score" aria-label={`${result.points} points`}>
+              <strong aria-hidden="true">+{points} pts</strong>
+              <i aria-hidden="true">·</i>
+              <span aria-hidden="true">{Math.round(result.points * w.feetPerPoint)} ft deeper</span>
+            </p>
+            <p className="verdictcard__note">
+              {percent(result.share)} of answers · {result.tier && FLAVOR[result.tier]}
+            </p>
+          </>
+        ) : (
+          <>
+            <p className="verdictcard__score" aria-label="0 points">
+              <strong aria-hidden="true">+0 pts</strong>
+              <i aria-hidden="true">·</i>
+              <span aria-hidden="true">holding depth</span>
+            </p>
+            <p className="verdictcard__note">{result.missed ? "The clock ran out on this one." : "No accepted answer this time."}</p>
+          </>
+        )}
+      </section>
+    ) : (
     <section
       className={`panel panel--result panel--${kind}`}
       style={{ "--reveal": `${reveal}ms` } as CSSProperties}
@@ -178,16 +226,17 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
         <span aria-hidden="true">+{points}</span>
       </p>
     </section>
+    )}
     {(result.tier === "deepcut" || result.tier === "barbarillion") && (
       <div className={`flash flash--${result.tier}`} style={{ "--reveal": `${reveal}ms` } as CSSProperties} aria-hidden="true">
         {STREAKS.map(([top, delay, length]) => (
-          <i key={top} style={{ top: `${top}%`, "--delay": `${delay}ms`, "--length": `${length}vw` } as CSSProperties} />
+          <i key={top} style={{ "--at": `${top}%`, "--delay": `${delay}ms`, "--length": `${length}vw` } as CSSProperties} />
         ))}
       </div>
     )}
     <div className="dock dock--next" style={{ "--reveal": `${reveal}ms` } as CSSProperties}>
       <button type="button" className="btn btn--go" onClick={game.next} disabled={game.busy} autoFocus>
-        {last ? "See results" : "Keep climbing"}
+        {last ? "See results" : words.keepGoing}
         <Key>Enter</Key>
       </button>
     </div>
@@ -199,6 +248,7 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
   const [copied, setCopied] = useState<"idle" | "done" | "failed">("idle");
   const total = useCountUp(summary.total, 900, 250);
   const [open, setOpen] = useState<number | null>(null);
+  const { words } = useWorld();
 
   async function share() {
     try {
@@ -213,7 +263,7 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
   return (
     <section className="panel panel--wide" aria-labelledby="end-title">
       <h2 id="end-title" className="panel__title">
-        Today&rsquo;s climb
+        {words.endTitle}
       </h2>
       <p className="total" aria-label={`${summary.total} out of ${MAX_DAILY_SCORE}`}>
         <span className="total__n" aria-hidden="true">

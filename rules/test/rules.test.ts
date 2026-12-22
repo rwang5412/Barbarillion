@@ -77,6 +77,53 @@ describe("the typo allowance", () => {
   });
 });
 
+describe("the short-form allowance", () => {
+  const bank = (...texts: string[]) => texts.map((text) => ({ text, answer: text }));
+  const food = bank("pizza", "mac and cheese", "mac and cheese pizza", "pizza bread", "burger");
+  const places = bank("girvetz hall", "girvetz hall 1004", "campbell hall", "minuteman beach", "camino pescadero", "camino del sur", "santa rosa hall", "santa cruz hall", "isla vista theater");
+  const people = bank("angela garcia zurita", "aiden kim", "jordan park", "maria de la cruz");
+
+  it("lets optional words be left off a place or thing", () => {
+    expect(closestAnswer("minuteman", places)).toBe("minuteman beach");
+    expect(closestAnswer("girvetz", places)).toBe("girvetz hall");
+    expect(closestAnswer("girzetz", places)).toBe("girvetz hall");
+    expect(closestAnswer("cambell", places)).toBe("campbell hall");
+    expect(closestAnswer("mac cheese", food)).toBe("mac and cheese");
+  });
+
+  it("lets the middle be left out when the first and last words are typed", () => {
+    expect(closestAnswer("mac pizza", food)).toBe("mac and cheese pizza");
+    expect(closestAnswer("mac cheeze pizze", food)).toBe("mac and cheese pizza");
+    expect(closestAnswer("angela zurita", people, { names: true })).toBe("angela garcia zurita");
+    expect(closestAnswer("angela zurrita", people, { names: true })).toBe("angela garcia zurita");
+    expect(closestAnswer("maria cruz", people, { names: true })).toBe("maria de la cruz");
+  });
+
+  it("never stretches one part of an answer into the whole", () => {
+    expect(closestAnswer("angela", people, { names: true })).toBeNull();
+    expect(closestAnswer("zurita", people, { names: true })).toBeNull();
+    expect(closestAnswer("angela garcia", people, { names: true })).toBeNull();
+    expect(closestAnswer("cheese pizza", food)).toBeNull();
+    expect(closestAnswer("bread", food)).toBeNull();
+    expect(closestAnswer("santa", places)).toBeNull();
+    expect(closestAnswer("isla vista", places)).toBeNull();
+    expect(closestAnswer("hall", places)).toBeNull();
+    expect(closestAnswer("camino", places)).toBeNull();
+  });
+
+  it("treats no word of a person's name as optional", () => {
+    expect(closestAnswer("jordan", people, { names: true })).toBeNull();
+    expect(closestAnswer("jordan", people)).toBe("jordan park");
+  });
+
+  it("keeps numbers exact and refuses ties", () => {
+    expect(closestAnswer("girvetz 1004", places)).toBe("girvetz hall 1004");
+    expect(closestAnswer("girvetz 1005", places)).toBeNull();
+    expect(closestAnswer("santa hall", places)).toBeNull(); // Santa Rosa Hall or Santa Cruz Hall
+    expect(closestAnswer("mac pizza", [{ text: "mac and cheese pizza", answer: 1 }, { text: "mac n cheese pizza", answer: 1 }])).toBe(1);
+  });
+});
+
 describe("normalize", () => {
   it("lowercases, trims, strips punctuation and drops a leading 'the'", () => {
     expect(normalize("The  Arbor!")).toBe("arbor");

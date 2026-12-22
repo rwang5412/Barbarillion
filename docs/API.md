@@ -8,7 +8,7 @@ The contract between the frontend and the API. It matches the shapes in `web/src
 - Every request must send cookies: `fetch(url, { credentials: "include" })`.
 - Request and response bodies are JSON.
 - Every error is `{ "error": "<code>" }` with the status shown below. An unexpected failure is `500 { "error": "internal" }`.
-- The player is a signed, HttpOnly cookie named `bb_player`. The browser cannot read it and does not need to. `POST /api/run/next` creates it.
+- The player is a signed, HttpOnly cookie named `bb_player`. The browser cannot read it and does not need to. `POST /api/run/next` creates it, and so does `PUT /api/me/name` if the player chooses a name first.
 - Times are the server's clock in epoch milliseconds. Use `deadline - now` from the response for the countdown, not the device's clock.
 - Responses are sent with `Cache-Control: no-store`.
 - A write from an origin other than `WEB_ORIGIN` is refused with `403 bad_origin`.
@@ -41,13 +41,13 @@ No body. Serves the next prompt and starts its clock. A prompt already in progre
 
 ### `POST /api/run/answer`
 
-Body: `{ "promptId": "iv-streets", "text": "dp" }`. Text past 100 characters is cut. The server accepts an answer up to 2 seconds after `deadline`. An optional `"exact": true` is the player's own setting: the server then skips the misspelling allowance for this answer, so only an exact match after normalization is accepted. It can only make matching stricter.
+Body: `{ "promptId": "iv-streets", "text": "dp" }`. Text past 100 characters is cut. The server accepts an answer up to 2 seconds after `deadline`. An optional `"exact": true` is the player's own setting: the server then skips the misspelling and short-form allowance for this answer, so only an exact match after normalization is accepted. It can only make matching stricter.
 
 ```json
 { "correct": true, "canonical": "Del Playa Drive", "share": 0.184, "tier": "plankton", "points": 10, "retry": false, "corrected": false }
 ```
 
-`share` is a fraction: 0.184 is 18.4%. `corrected` is true when the text was accepted as a misspelling of `canonical` ("del plya").
+`share` is a fraction: 0.184 is 18.4%. `corrected` is true when the text was accepted as a misspelling or a short form of `canonical` ("del plya", "girvetz" for Girvetz Hall).
 
 An answer that is not in the prompt's bank is `200` with `{ "correct": false, "canonical": null, "share": null, "tier": null, "points": 0, "retry": true, "corrected": false }`. The prompt is still open on the same deadline: keep it on screen and let the player try again. Up to 8 answers are turned away this way.
 
@@ -124,39 +124,23 @@ Development only; `404` in production. Forgets the player's current run so it ca
 
 ## Accounts and leaderboard
 
-Not used by the frontend yet.
-
-### `POST /api/auth/google`
-
-Body: `{ "credential": "<Google ID token>" }`, the `credential` string that Google Identity Services gives the sign-in callback. With `DEV_FAKE_SIGNIN=true` (development only) any credential of the form `dev:<name>` signs in instead.
-
-```json
-{ "signedIn": true, "displayName": null }
-```
-
-A null `displayName` means the player still has to choose one before they appear on the board. A first sign-in keeps the run already played in this browser. Signing in to an account that already exists switches this browser to that account's player.
-
-| Status | Code | Meaning |
-| --- | --- | --- |
-| 401 | `invalid_token` | The token is missing, expired or not from Google. |
-| 403 | `wrong_domain` | The account is not a verified ucsb.edu account. |
-| 503 | `signin_unavailable` | No Google client ID is configured on this server. |
+There is no sign-in. The player is the `bb_player` cookie, and a display name is the only thing a player can attach to it.
 
 ### `GET /api/me`
 
 ```json
-{ "signedIn": true, "displayName": "Storke Tower" }
+{ "displayName": "Storke Tower" }
 ```
 
-Always `200`. An anonymous player is `{ "signedIn": false, "displayName": null }`.
+Always `200`. `displayName` is null until the player has chosen one.
 
 ### `PUT /api/me/name`
 
-Body: `{ "displayName": "Storke Tower" }`. Returns the name as stored, trimmed with single spaces: `{ "displayName": "Storke Tower" }`.
+Body: `{ "displayName": "Storke Tower" }`. Returns the name as stored, trimmed with single spaces: `{ "displayName": "Storke Tower" }`. Any player may call it, before or after playing; it sets the cookie for a browser that has none. Calling it again changes the name.
 
 | Status | Code | Meaning |
 | --- | --- | --- |
-| 401 | `not_signed_in` | |
+| 429 | `rate_limited` | Too many new players from this address in the last hour. Only a browser with no cookie can get this. |
 | 409 | `name_taken` | Another player has it. Letter case is ignored. |
 | 422 | `invalid_name` | Not 3 to 20 characters, has characters other than letters, digits, spaces, `_`, `.` and `-`, or is profane. |
 
@@ -176,7 +160,7 @@ The same response for every viewer, refreshed on the server every 10 seconds. Po
 
 - `top` is the first 100 players, ordered by points and then by who finished first.
 - `totals` is how many ranked players hold each total, highest first.
-- A player appears once they are signed in, have a display name and have finished today's run.
+- A player appears once they have a display name and have finished today's run.
 - The viewer's own rank: find `displayName` from `/api/me` in `top`. If it is not there, the rank is 1 plus the sum of `players` over every entry in `totals` with more points than the viewer's total from `/api/run/summary`.
 
 | Status | Code | Meaning |

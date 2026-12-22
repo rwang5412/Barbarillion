@@ -2,8 +2,9 @@
   "id": "iv-streets",
   "text": "Name a street in Isla Vista",
   "kind": "place",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
   "minAnswers": 15,
+  "fixedTiers": true,
   "answers": [
     {
       "text": "Del Playa Drive",
@@ -13,7 +14,8 @@
       ],
       "band": 1,
       "note": "Coastal street in Isla Vista.",
-      "seed": 367
+      "seed": 600,
+      "tier": 1
     },
     {
       "text": "Sabado Tarde Road",
@@ -21,7 +23,8 @@
         "sabado tarde"
       ],
       "band": 1,
-      "seed": 367
+      "seed": 600,
+      "tier": 1
     },
     {
       "text": "Trigo Road",
@@ -29,7 +32,8 @@
         "trigo"
       ],
       "band": 2,
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Pasado Road",
@@ -37,15 +41,17 @@
         "pasado"
       ],
       "band": 3,
-      "seed": 20
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Sueno Road",
       "aliases": [
         "sueno"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Abrego Road",
@@ -53,7 +59,8 @@
         "abrego"
       ],
       "band": 3,
-      "seed": 20
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Picasso Road",
@@ -61,7 +68,8 @@
         "picasso"
       ],
       "band": 3,
-      "seed": 20
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Pardall Road",
@@ -69,47 +77,53 @@
         "pardall"
       ],
       "band": 2,
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "El Colegio Road",
       "aliases": [
         "el colegio"
       ],
-      "band": 3,
-      "seed": 20
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Madrid Road",
       "aliases": [
         "madrid"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Segovia Road",
       "aliases": [
         "segovia"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Cordoba Road",
       "aliases": [
         "cordoba"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Seville Road",
       "aliases": [
         "seville"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Fortuna Road",
@@ -117,15 +131,17 @@
         "fortuna"
       ],
       "band": 4,
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "El Greco Road",
       "aliases": [
         "el greco"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Cervantes Road",
@@ -133,7 +149,8 @@
         "cervantes"
       ],
       "band": 4,
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "Estero Road",
@@ -141,7 +158,8 @@
         "estero"
       ],
       "band": 4,
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "El Nido Lane",
@@ -149,31 +167,35 @@
         "el nido"
       ],
       "band": 5,
-      "seed": 1
+      "seed": 10,
+      "tier": 5
     },
     {
       "text": "Camino Pescadero",
       "aliases": [
         "pescadero"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Camino Corto",
       "aliases": [
         "corto"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Camino del Sur",
       "aliases": [
         "camino del sur road"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 3,
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Camino Lindo",
@@ -181,7 +203,8 @@
         "lindo"
       ],
       "band": 4,
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "Camino Majorca",
@@ -189,35 +212,39 @@
         "majorca"
       ],
       "band": 4,
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "Embarcadero del Mar",
       "aliases": [
         "embarcadero del mar road"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Embarcadero del Norte",
       "aliases": [
         "embarcadero del norte road"
       ],
-      "band": 4,
-      "seed": 5
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Storke Road",
       "aliases": [
         "storke"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Runs along the western edge of Isla Vista.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     }
   ],
   "bank": {
-    "method": "bands"
+    "method": "tiers"
   }
 }

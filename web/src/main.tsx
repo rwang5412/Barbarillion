@@ -1,6 +1,8 @@
 import "@fontsource/vt323/400.css";
-import "@fontsource-variable/jetbrains-mono/wght.css"; // the wordmark only
+import "@fontsource-variable/jetbrains-mono/wght.css"; // the lines around the dive title
+import "@fontsource-variable/pixelify-sans/wght.css"; // the two wordmarks
 import "./styles.css";
+import "./dive.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App";

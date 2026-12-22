@@ -26,12 +26,8 @@ describe("config", () => {
     expect(() => loadConfig({ ...TEST_ENV, DATABASE_URL: undefined })).toThrow(/DATABASE_URL/);
     expect(() => loadConfig({ ...TEST_ENV, COOKIE_SECRET: "short" })).toThrow(/at least 32/);
   });
-  it("refuses the development sign-in in production", () => {
-    const prod = { ...TEST_ENV, NODE_ENV: "production", GOOGLE_CLIENT_ID: "x" };
-    expect(() => loadConfig({ ...prod, DEV_FAKE_SIGNIN: "true" })).toThrow(/DEV_FAKE_SIGNIN/);
-    // Sign-in is optional in production: without a client ID the API still starts.
-    expect(loadConfig({ ...prod, GOOGLE_CLIENT_ID: "" }).googleClientId).toBeFalsy();
-    expect(loadConfig(prod).env).toBe("production");
+  it("starts in production with no sign-in settings at all", () => {
+    expect(loadConfig({ ...TEST_ENV, NODE_ENV: "production" }).env).toBe("production");
   });
 });
 
@@ -371,7 +367,7 @@ describe("a full run", () => {
     await playRun(h, c, [1, 1, 1, 1, 1, 1, 1]);
     expect((await c.post("/api/dev/reset")).body).toEqual({ ok: true });
     expect((await c.post("/api/run/next")).body.position).toBe(1);
-    const prod = harness(pool, NOON, { NODE_ENV: "production", GOOGLE_CLIENT_ID: "x" });
+    const prod = harness(pool, NOON, { NODE_ENV: "production" });
     expect((await prod.client().post("/api/dev/reset")).status).toBe(404);
   });
 });
@@ -483,7 +479,6 @@ describe("calendar and earlier days", () => {
   it("keeps an earlier day's run off today's leaderboard", async () => {
     h.clock.set(WED);
     const c = h.client();
-    await c.post("/api/auth/google", { credential: "g-1|ucsb.edu" });
     await c.put("/api/me/name", { displayName: "archivist" });
     await playDay(c, "2026-12-21", [31, 31, 31, 31, 31, 31, 31]);
     expect((await c.get("/api/leaderboard?period=day")).body.top).toEqual([]);

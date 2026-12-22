@@ -23,7 +23,7 @@ Goals:
 - The player sees how rare each answer was the moment it is submitted.
 - The player can share a spoiler-free result at the end.
 - No sign-up is needed to play.
-- Signed-in students can track themselves on a live leaderboard.
+- Players who choose a display name can track themselves on a live leaderboard.
 - The service supports 10,000 daily players at 99.5% monthly availability.
 
 Non-goals for version 1:
@@ -41,8 +41,8 @@ Barbarillion keeps Krillion's daily run and leaves out everything that needs pay
 | Feature | Krillion | Barbarillion version 1 | Reason |
 | --- | --- | --- | --- |
 | Daily run of seven timed prompts | Yes | Yes | The core game |
-| Leaderboard | Friends-only, built from an invite link | One campus-wide board for signed-in UCSB students | A campus is already one group; friends lists need invites and more account features |
-| Sign-in | Not confirmed | Optional, UCSB Google accounts only | Needed to rank one student once |
+| Leaderboard | Friends-only, built from an invite link | One campus-wide board for players who choose a display name | A campus is already one group; friends lists need invites and more account features |
+| Sign-in | Not confirmed | None. A player is a cookie ID plus an optional display name (decided 2026-12-22) | Nothing stands between a student and the first prompt; the cost is that one person can be ranked from two browsers |
 | Paid extras | Unlimited mode, archive and themed packs | None | A fan game should not charge |
 | Ads | Shown to players who have not paid | None | Same reason, and no ad scripts on the page |
 | Multiplayer party mode | Puffer Party, with private and public rooms | None | Needs a realtime service; planned after version 1 |
@@ -70,12 +70,12 @@ The server owns every rule; the browser only displays.
 | G2 | Each prompt has many correct answers. The player types free-text answers until one is accepted: an answer that is not in the prompt's answer bank is turned away and the player may try again while the clock runs, up to 8 tries. The first accepted answer is final. |
 | G3 | Each prompt has a 25-second limit, enforced by the server with a 2-second network allowance. |
 | G4 | The next prompt is revealed only after the current one is answered or has expired. |
-| G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. Nothing looser is corrected, so a guess cannot be turned into an answer. A player may turn the misspelling allowance off for themselves in settings ("Spelling fixes"); nothing makes matching looser. The game never suggests an answer ("did you mean"), because that would show an accepted answer before the player has given one. |
+| G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. If no answer is that close, a short form is accepted: every typed word is a word of one answer, in order, each spelled within the same limits (at most two wrong letters in all), and the words left out are either optional words on a fixed list ("and", "of", "hall", "beach", "street" and the like, so "girvetz" is Girvetz Hall and "minuteman" is Minuteman Beach) or lie between the answer's first and last words when both were typed ("angela zurita" is Angela Garcia-Zurita, "mac pizza" is Mac and Cheese Pizza). The typed words must carry at least half of the answer's other words, numbers must match, and two answers fitting equally well means neither is chosen. On a people prompt no word is optional, so a first name or a surname alone is never stretched into a full name. Nothing looser is corrected, so a guess cannot be turned into an answer. A player may turn the misspelling allowance off for themselves in settings ("Spelling fixes"); nothing makes matching looser. The game never suggests an answer ("did you mean"), because that would show an accepted answer before the player has given one. |
 | G6 | After an accepted answer the player sees the canonical answer matched, whether a misspelling was corrected, the answer's rarity share, and the points earned. After a rejected one the player sees only that it was not accepted. |
 | G7 | Points come from the rarity tiers below. A prompt that ends with no accepted answer scores 0. The maximum daily score is 700. |
 | G8 | One run per player per day. The page always opens on the landing screen; a run in progress is resumed from its button ("Resume ascent"), never automatically, and the clock has kept running. A finished run's results open from the same button. |
 | G9 | The end screen shows the total score, a per-prompt breakdown and a share button that copies a spoiler-free text summary. Once all seven prompts are closed, the player can open any prompt to see every accepted answer with its share, tier and points. Nothing from a bank is shown before the run is complete. |
-| G10 | Play needs no sign-up. A player is an anonymous ID stored in a cookie. Sign-in is needed only for the leaderboard. |
+| G10 | Play needs no sign-up and there is no sign-in. A player is an anonymous ID stored in a cookie. A display name is needed only for the leaderboard. |
 | G11 | The game is designed for phone browsers first and works with keyboard and screen reader. |
 | G12 | The landing page has a feedback button. A player picks "Question idea" or "Feedback" and sends up to 1,000 characters. Only the kind, the text and the time are stored: no player ID, name or address goes with a note, and the box asks players to leave out personal details. Notes are read by the team with `pnpm feedback`, are never shown to other players, and never become content without going through the normal content review. |
 | G13 | A settings button holds three switches, kept in the browser only: sound, spelling fixes (G5) and whether the share text ends with the game's link. All three start on. |
@@ -92,12 +92,12 @@ Tier names and points are fixed. The share thresholds are starting values to tun
 
 ## Leaderboard
 
-Signed-in students are ranked on a live leaderboard; anonymous play stays available and is not ranked.
+Players who choose a display name are ranked on a live leaderboard; play without a name stays available and is not ranked. There is no sign-in (decided 2026-12-22): the player is the browser's cookie ID.
 
 | ID | Requirement |
 | --- | --- |
-| L1 | A player joins the leaderboard by signing in with a UCSB Google account (ucsb.edu). One account has one ranked run per day. |
-| L2 | A signed-in player picks a display name: unique, 3 to 20 characters, filtered for profanity. Real names and email addresses are never shown. |
+| L1 | A player joins the leaderboard by choosing a display name. The name belongs to the browser's cookie ID, which has one run per day. Nothing checks that a player is a UCSB student, and the same person can be ranked again from another browser. |
+| L2 | Any player may pick a display name: unique, 3 to 20 characters, filtered for profanity. No real name, email address or account of any kind is collected. |
 | L3 | The daily board ranks players by today's total points. Within the top 100, ties go to the player who finished first. |
 | L4 | The weekly board ranks players by total points over the last seven days. |
 | L5 | Each board shows the top 100 and always shows the viewer's own rank. Outside the top 100, players with the same total share a rank. |
@@ -290,7 +290,7 @@ Game metrics are computed from the submissions table and the API logs. Page visi
 The release runs in five phases, each with an exit condition. No dates are set yet. [MVP_PLAN.md](./MVP_PLAN.md) proposes a narrower first cut of this plan, broken into build phases with tests.
 
 1. **Content foundation.** Write and review 30 days of prompts with full answer sets and rarity banks. Exit: all 210 prompts pass review.
-2. **Core game.** Build the schema, API, frontend, sign-in, leaderboard and rule tests. Exit: a full run works end to end in a test environment.
+2. **Core game.** Build the schema, API, frontend, leaderboard and rule tests. Exit: a full run works end to end in a test environment.
 3. **Closed beta.** About 50 players for two weeks. Tune the rarity tiers, seeded counts and aliases. Exit: wrongly rejected answers fall under 2%.
 4. **Public launch.** Exit: monitoring and alerts are live and 14 days of prompts are loaded.
 5. **After launch.** A multiplayer party mode.
@@ -304,7 +304,7 @@ The largest risks are about content and audience size, not infrastructure.
 | Prompts run out | The game is down for everyone | 14-day buffer, a deploy check, and an API that fails loudly |
 | Small audience makes rarity noisy | Early players get meaningless scores | A rarity bank for every prompt, built before play |
 | Honest typos are rejected | Players feel cheated and leave | The typo allowance (G5), generous aliases and the daily rejected-input review |
-| Players clear cookies and replay | Scores can be gamed | Ranked play requires UCSB sign-in, one account per student. Scouting the day's prompts anonymously before a ranked run remains possible |
+| Players clear cookies and replay | Scores can be gamed | Accepted for now: without sign-in, a cleared cookie is a new player, who can scout the day's prompts and then play a ranked run. New players are rate-limited per address, and display names are unique. Revisit if the board is visibly gamed |
 | Similarity to Krillion | A complaint from the original game's creator | Original name, wording and visuals; get legal advice before charging money |
 | Use of UCSB names and marks | A complaint from the university | No official logos or seals; check the university's trademark policy before launch |
 | The model invents answers | A wrong answer is accepted as correct | Every drafted answer is checked against a source before it is merged |
@@ -364,4 +364,5 @@ Courses and professors come from the official UCSB General Catalog (catalog.ucsb
 - An earlier day is one run per player, under the same timer and scoring. It is not ranked: the leaderboard only ever shows the current day.
 - The calendar cannot be opened in the middle of a prompt.
 - Exception (owner, 2026-12-21): a prompt whose draft sets `"manyTop": true` may have many answers in the last tier. It exists for lists that must accept everyone and are too long for one top answer; the first is "Name a person in a professional fraternity" (295 names). It is granted one prompt at a time, by the owner.
+- Long lists (owner, 2026-12-22): a prompt whose draft sets `"fixedTiers": true` stores each answer's tier outright instead of deriving it from share, so a list of any length has exactly one One in a Barbarillion answer. The best-known answers are Plankton and Schooler, the long tail is Deepcut, and the editor picks the one top answer: obscure, but one a few players will actually get. The share shown after an answer still comes from the seeds and no longer explains the tier on these prompts. First use: "Name a food from any dining hall" (1,587 answers).
 

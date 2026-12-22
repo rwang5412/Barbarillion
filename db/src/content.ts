@@ -41,13 +41,16 @@ const promptFields = {
   // to have a single One in a Barbarillion answer, so many answers share
   // the last tier. Leave it out everywhere else.
   manyTop: z.boolean().optional(),
+  // A long list (more answers than share thresholds allow with one top
+  // answer): each answer's tier is its band, and exactly one answer is band 5.
+  fixedTiers: z.boolean().optional(),
 };
 
 /** A loadable prompt file in content/prompts/: every answer has a seed. */
 export const promptFileSchema = z.strictObject({
   ...promptFields,
-  bank: z.strictObject({ method: z.enum(["signals", "bands", "manual"]) }),
-  answers: z.array(z.strictObject({ ...answerFields, seed: z.number().int().min(1) })).min(1),
+  bank: z.strictObject({ method: z.enum(["signals", "bands", "manual", "tiers"]) }),
+  answers: z.array(z.strictObject({ ...answerFields, seed: z.number().int().min(1), tier: z.number().int().min(1).max(5).optional() })).min(1),
 });
 export type PromptFile = z.infer<typeof promptFileSchema>;
 
@@ -93,7 +96,7 @@ export interface PreparedPrompt {
   id: string;
   text: string;
   kind: PromptFile["kind"];
-  answers: { text: string; seed: number }[];
+  answers: { text: string; seed: number; tier: number | null }[];
   /** normalized alias -> canonical answer text */
   aliases: Map<string, string>;
 }
@@ -122,14 +125,14 @@ export function preparePrompt(prompt: PromptFile, file: string): PreparedPrompt 
       aliases.set(key, answer.text);
     }
   }
-  const bankErrors = validateBank(prompt.answers, { minAnswers: prompt.minAnswers });
+  const bankErrors = validateBank(prompt.answers, { minAnswers: prompt.minAnswers, singleTop: prompt.fixedTiers === true });
   if (bankErrors.length) throw new ContentError(`${file}: ${bankErrors.join("; ")}`);
   return {
     file,
     id: prompt.id,
     text: prompt.text,
     kind: prompt.kind,
-    answers: prompt.answers.map((a) => ({ text: a.text, seed: a.seed })),
+    answers: prompt.answers.map((a) => ({ text: a.text, seed: a.seed, tier: a.tier ?? null })),
     aliases,
   };
 }

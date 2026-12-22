@@ -2,13 +2,13 @@
   "id": "sb-beaches",
   "text": "Name a beach in Santa Barbara County",
   "kind": "place",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
   "minAnswers": 15,
   "answers": [
     {
       "text": "East Beach",
       "aliases": [],
-      "band": 3,
+      "band": 2,
       "note": "Santa Barbara waterfront."
     },
     {
@@ -29,7 +29,7 @@
         "hendrys beach",
         "arroyo burro"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Santa Barbara county beach park."
     },
     {
@@ -37,7 +37,7 @@
       "aliases": [
         "mesa lane"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Reached by stairs from Santa Barbara's Mesa neighborhood."
     },
     {
@@ -58,13 +58,13 @@
     {
       "text": "Hammonds Beach",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Montecito beach near Butterfly Beach."
     },
     {
       "text": "Miramar Beach",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Montecito beach near the Rosewood Miramar Beach resort."
     },
     {
@@ -78,7 +78,7 @@
     {
       "text": "Summerland Beach",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Accessible from Lookout Park in Summerland."
     },
     {
@@ -94,7 +94,7 @@
       "aliases": [
         "padaro lane beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach along Padaro Lane near Carpinteria."
     },
     {
@@ -102,7 +102,7 @@
       "aliases": [
         "santa claus lane beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach along Santa Claus Lane near Carpinteria."
     },
     {
@@ -110,7 +110,7 @@
       "aliases": [
         "carpinteria beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "State beach in Carpinteria."
     },
     {
@@ -118,8 +118,8 @@
       "aliases": [
         "rincon point"
       ],
-      "band": 4,
-      "note": "Beach and surf spot at the Santa Barbara–Ventura county line."
+      "band": 3,
+      "note": "Beach and surf spot at the Santa Barbara\u2013Ventura county line."
     },
     {
       "text": "Goleta Beach",
@@ -146,7 +146,7 @@
     {
       "text": "Devereux Beach",
       "aliases": [],
-      "band": 3,
+      "band": 2,
       "note": "Beach near Devereux Slough and Coal Oil Point."
     },
     {
@@ -154,19 +154,19 @@
       "aliases": [
         "haskell beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Goleta beach near the Ritz-Carlton Bacara."
     },
     {
       "text": "More Mesa Beach",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Beach below the More Mesa bluffs."
     },
     {
       "text": "Hope Ranch Beach",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Private beach in Hope Ranch."
     },
     {
@@ -175,7 +175,7 @@
         "el capitan beach",
         "el cap"
       ],
-      "band": 4,
+      "band": 2,
       "note": "State beach west of Goleta."
     },
     {
@@ -183,7 +183,7 @@
       "aliases": [
         "refugio beach"
       ],
-      "band": 4,
+      "band": 2,
       "note": "State beach west of El Capitan."
     },
     {
@@ -191,7 +191,7 @@
       "aliases": [
         "gaviota beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "State beach at Gaviota State Park."
     },
     {
@@ -199,7 +199,7 @@
       "aliases": [
         "jalama beach county park"
       ],
-      "band": 4,
+      "band": 3,
       "note": "County beach park southwest of Lompoc."
     },
     {
@@ -266,5 +266,6 @@
       "band": 4,
       "note": "Beach at Smugglers Cove on Santa Cruz Island."
     }
-  ]
+  ],
+  "fixedTiers": true
 }

@@ -1,23 +1,14 @@
 import { type Pool, loadContent } from "@barbarillion/db";
 import { fixtureContent } from "@barbarillion/db/testing";
 import type { Hono } from "hono";
-import type { VerifyGoogle } from "../src/accounts";
 import { createApp } from "../src/app";
 import { type ApiConfig, loadConfig } from "../src/config";
-import { HttpError } from "../src/errors";
 
 export const TEST_ENV = {
   NODE_ENV: "test",
   WEB_ORIGIN: "http://localhost:5173",
   COOKIE_SECRET: "test-secret-test-secret-test-secret-1234",
   DATABASE_URL: "unused-in-tests",
-};
-
-/** Test credentials look like "sub|domain" or "sub|domain|unverified". */
-export const fakeGoogle: VerifyGoogle = async (credential) => {
-  const [sub, hostedDomain, flag] = credential.split("|");
-  if (!sub || credential.startsWith("bad")) throw new HttpError(401, "invalid_token");
-  return { sub, hostedDomain: hostedDomain || undefined, emailVerified: flag !== "unverified" };
 };
 
 export interface Harness {
@@ -49,7 +40,6 @@ export function harness(pool: Pool, startIso: string, env: Record<string, string
   const app = createApp({
     pool,
     config,
-    verifyGoogle: fakeGoogle,
     now: () => new Date(clock.now),
     clientIp: (c) => c.req.header("x-test-ip") ?? `10.0.0.${++ip}`,
   });

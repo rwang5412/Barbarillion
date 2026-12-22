@@ -24,7 +24,6 @@ flowchart LR
     CDN["CDN<br/>Render static site"]
     API["API<br/>Hono on Node<br/>2 always-on Render instances"]
     DB[("Neon Postgres<br/>the only store")]
-    Google["Google Identity Services"]
     Plausible["Plausible analytics"]
     Loader["Content loader<br/>runs on each deploy"]
     Content["content/*.json<br/>reviewed files in the repo"]
@@ -34,9 +33,7 @@ flowchart LR
 
     Browser -->|static files| CDN
     Browser -->|HTTPS, player cookie| API
-    Browser -->|sign-in button| Google
     Browser -->|page visits| Plausible
-    API -->|verifies ID tokens| Google
     API -->|connection pool| DB
     Content --> Loader
     Loader -->|upsert| DB
@@ -59,7 +56,6 @@ The system has four running parts: the frontend, the API, the worker and the dat
 | Frontend | React with Vite, built to a static single-page app | Game screens and a display-only countdown | A Render static site, served from its CDN |
 | API | Hono on Node, in a container | Serves prompts, checks answers, looks up rarity, enforces the timer | A Render web service: 2 always-on instances behind its load balancer |
 | Database | Neon Postgres, reached through a connection pool | The only store: prompts, answers, aliases, submissions, players | One Neon project with point-in-time recovery |
-| Sign-in | Google Identity Services | Proves a player holds a ucsb.edu account | Google |
 | Content loader | TypeScript script in the repository | Loads reviewed JSON files into Postgres and fails the deploy if fewer than 7 days of prompts remain | The deploy pipeline |
 | Worker | Node process using pg-boss | Runs content jobs: drafting, nightly sorting of rejected inputs, the nightly bank update and a daily buffer check | A Render background worker: 1 instance |
 | Job queue | pg-boss, stored in its own Postgres schema | Holds jobs, retries and the nightly schedules | The Neon database |
@@ -72,7 +68,7 @@ The daily rollover needs no scheduled job. Each schedule row has a play date, an
 
 Two additions sit outside the running parts:
 
-- **Sign-in.** Google is the identity provider. The API verifies Google ID tokens, accepts only ucsb.edu accounts and stores no passwords.
+- **Identity.** There is no sign-in and no identity provider. A player is a random ID in a signed cookie, and may attach a display name to it.
 - **Roster importer.** A script in `tools/`, with one small module per approved source, fetches a published roster and writes a file into `content/`. It runs on a developer's machine, never in production, and its output goes through the same review as hand-written content.
 
 Three more scripts in `tools/` support the rarity bank. A **place lister** pulls candidate places from the Google Places API. A **bank builder** turns a file of signals into shares and seed counts. A **bank report** compares starting shares with real shares after a day closes. All three run on a developer's machine and write to `content/`.
@@ -90,13 +86,13 @@ Each box in the system overview has one chosen tool, and each choice favors fewe
 - **Job:** draw the screens and show the countdown.
 - **Options:** a React single-page app built with Vite, Next.js, or SvelteKit.
 - **Pick:** React with Vite, built to static files. No screen needs server rendering, so a framework with its own server adds a moving part and no benefit. React is chosen over Svelte because it is the most widely known, which matters for a student-run project.
-- **One look:** the frontend is a single app with one design, a painted sunset campus with Storke Tower at its centre (`web/src/assets/scene.webp`). Earlier designs, seven day-of-week looks and a Beach/Campus pair, are kept unused in `web/src/stash/`.
-- **Landing page:** the controls sit over the painting at positions measured from the design mockup: today's leaderboard (`GET /api/leaderboard`), the display name (`GET /api/me`, `PUT /api/me/name`; editable only when signed in) and the start button. On tall screens and phones they stack under the scene instead.
+- **Two scenes, one app:** the frontend is a single app with two finished scenes, listed in `web/src/world.ts`: the dive (the default: the Isla Vista coast at sunset and the water under it, `web/src/components/DiveScene.tsx` and `web/src/dive.css`) and the Storke Tower climb (`Scene.tsx`, `web/src/assets/scene.webp`). A scene is its art, its motion and a handful of words (the tagline, the button labels, "Depth" or "Height"); every rule and every screen is shared. The player picks one under Settings, kept in this browser only; `DEFAULT_WORLD` sets what new players see. In the dive every point is ten feet of depth, to 7,000 ft, drawn at two painting pixels per foot (the scale measured from Krillion's ruler, in feet where it uses metres), so a screen is about 470 ft and a perfect day is about fifteen screens down: the surface painting sits on top of one tall column of open water with eight landmarks set into it at their depths, each cut out of its painting so it drifts in open water and only the last one stands on a seabed, ordered so the water only darkens on the way down (De La Guerra 700 ft, Anacapa Hall 1,400, the research boat 2,100, the Arbor 2,900, Campbell Hall 3,800, The Reef 4,700, the Library 5,700, San Nicolas Hall 7,000; the list is `SITES` in `DiveScene.tsx`), and the column is one gradient from the landing page's water to black, with each cutout graded to the colour at its depth, the diver drops by what each answer scored past the captioned landmarks, a ruler fixed to the water reads his depth, and a miss knocks a breath out of him. The points below marked for the tower describe that scene. Earlier designs, seven day-of-week looks and a Beach/Campus pair, are kept unused in `web/src/stash/`.
+- **Landing page:** the controls sit over the painting at positions measured from the design mockup: today's leaderboard (`GET /api/leaderboard`), the display name (`GET /api/me`, `PUT /api/me/name`) and the start button. On tall screens and phones they stack under the scene instead.
 - **Motion:** the scene is three layers in `web/src/components/Scene.tsx`: the painted campus, a tall tower and the gaucho. Starting a run makes him throw a rope up the tower and take hold; the first prompt is requested only when that shot is nearly over, so it costs none of the 25 seconds. Each answer then hauls him up by what it scored, a miss makes him slip, and the camera follows him up without zooming, so the whole landscape stays in view at its true size. The scene is animated with GSAP and the cards with Motion. Decoration only: no rule depends on it, and it is off when the player asks for reduced motion.
 - **Answer bank on the end screen:** each row of the end screen opens that prompt's whole bank (`AnswerBank.tsx`): a band showing how the day's answers split across the tiers, tier filters, a search box and the list with share and points. It is fetched from `GET /api/run/answers` only when a row is opened, and the server refuses until the run is complete (rule 2).
 - **Feedback:** the landing page's feedback button opens a box (`Feedback.tsx`) that posts to `/api/feedback`. Notes land in the `feedback` table (migration 007: kind, body, created_at, nothing about the sender), which is off the play path and is read with `pnpm feedback`.
 - **Settings:** `settings.ts` keeps the player's switches in `localStorage` (sound lives in `sound.ts`). "Spelling fixes" off sends `exact: true` with each answer, which makes the server skip the typo allowance; "Share link" adds the page's origin to the share text.
-- **Height:** how far he climbs is display fiction in `web/src/height.ts`: height is 0.45 ft per point, capped at the 175 ft top of the tower, which a run of about 390 points reaches. Past that the score keeps counting and the height stays at 175 ft. The HUD, the ruler and the scene all read it; no rule or stored value depends on it. During play the camera sits at 1.25x (1.5x on phones) and stops rising once the mountains would leave the bottom of the screen; above that he holds his place and the tower, rope and clouds scroll down past him, so the landscape stays in view for the whole climb. Clouds lag behind the tower as a far layer, and birds cross the sky.
+- **Height:** how far he climbs is display fiction in `web/src/world.ts`: in the tower scene height is 0.45 ft per point, capped at the 175 ft top of the tower, which a run of about 390 points reaches. Past that the score keeps counting and the height stays at 175 ft. The HUD, the ruler and the scene all read it; no rule or stored value depends on it. During play the camera sits at 1.25x (1.5x on phones) and stops rising once the mountains would leave the bottom of the screen; above that he holds his place and the tower, rope and clouds scroll down past him, so the landscape stays in view for the whole climb. Clouds lag behind the tower as a far layer, and birds cross the sky.
 - **Scene art:** `scene.webp` is the painted view with no lettering or buttons in it. The wordmark is live text (JetBrains Mono, flat fill, hard outline, stepped solid shadow) laid over the sky on the landing page and lifted away when a run starts; the tower above the painting (`tower.webp`) is the painted shaft repeated, with a crown on top. Four turtles (`turtle.webp`) wander the plaza on a CSS loop; they are decoration and stop for reduced motion.
 - **Answering:** an answer the server turns away keeps the prompt on screen: the field clears and shakes, a line says it is not one of today's answers, and the clock keeps running. A corrected misspelling is marked on the result card.
 - **Progress strip:** during a run the browser shows a pip per prompt and the score so far, built from the results seen in this page load. After a reload it shows earlier prompts as plain "done" and hides the score, because only the server knows them until the summary.
@@ -130,7 +126,7 @@ Each box in the system overview has one chosen tool, and each choice favors fewe
 - **Job:** hold every prompt, answer, alias, submission and player.
 - **Options:** Neon, Supabase, AWS RDS, or Render's Postgres.
 - **Neon:** has branching, which gives every preview its own copy of the database, and point-in-time recovery. It can scale compute to zero when idle.
-- **Supabase:** bundles authentication and realtime features. That is more product than this game needs, and its authentication would be a second identity system beside Google sign-in.
+- **Supabase:** bundles authentication and realtime features. That is more product than this game needs, and the game has no sign-in for its authentication to serve.
 - **RDS:** the most control and the most to operate.
 - **Pick:** Neon, with scale to zero turned off in production. A database that has scaled to zero is slower on its first query, and that delay would eat into a player's 25 seconds. Turning it off needs a paid plan.
 - **Given up:** Supabase's built-in realtime, which a party mode could have used.
@@ -146,11 +142,11 @@ Each box in the system overview has one chosen tool, and each choice favors fewe
 
 ### Sign-in
 
-- **Job:** prove that a ranked player holds a ucsb.edu Google account.
-- **Options:** Google Identity Services used directly, Firebase Auth, Auth.js, or Supabase Auth.
-- **Pick:** Google Identity Services. The browser shows Google's sign-in button, and the API verifies the returned ID token and checks its domain.
-- **Why:** there is one provider and one rule. Firebase Auth adds a second vendor and SDK for the same Google button. Auth.js is built around server frameworks such as Next.js and brings session tables this design does not need.
-- **Given up:** easy addition of other sign-in methods. Alumni without a ucsb.edu account can play but cannot be ranked.
+- **Job:** decide who counts as one player on the leaderboard.
+- **Options:** Google Identity Services limited to ucsb.edu accounts, another auth library, or no sign-in at all.
+- **Pick:** no sign-in (decided 2026-12-22; Google sign-in was built first and then removed). The signed cookie ID is the player, and a display name chosen on the landing page puts that player on the board.
+- **Why:** nothing stands between a student and the first prompt, there is no identity provider to configure or depend on, and no account identifier is stored.
+- **Given up:** proof that a ranked player is a UCSB student, and one-player-per-person. Clearing cookies or opening a second browser makes a new player, who can be ranked again.
 
 ### Analytics
 
@@ -206,7 +202,7 @@ Six tables hold the game and the leaderboard, and two more support the worker. P
 | `answers` | id, prompt_id, canonical_text, seed_count | Foreign key to prompts |
 | `aliases` | prompt_id, normalized_text, answer_id | Primary key on (prompt_id, normalized_text) |
 | `submissions` | player_id, schedule_id, sent_at, received_at, raw_input, answer_id, points, attempts | Primary key on (player_id, schedule_id); index on (schedule_id, answer_id) |
-| `players` | id, google_account_id, display_name, created_at | Unique on google_account_id; unique on display_name |
+| `players` | id, display_name, created_at | Unique on display_name, ignoring case |
 | `content_drafts` | id, kind, prompt_id, play_date, payload (JSON), status, created_at | Unique on (kind, prompt_id, play_date) |
 | `ai_usage` | id, job_id, model, input_tokens, output_tokens, cost_usd, created_at | Index on created_at |
 
@@ -229,7 +225,7 @@ Three properties follow from this shape:
 
 `points` is written once, when the answer is scored, and never recomputed. The leaderboard sums it.
 
-Anonymous players have no row in `players`; they are a random ID in a signed cookie. The first sign-in creates a `players` row with that same ID, so the day's run carries over. Signing in on another device switches the cookie to the account's ID.
+Most players have no row in `players`; they are a random ID in a signed cookie, and `submissions.player_id` holds that ID with no foreign key. A `players` row is created, with the same ID, when the player chooses a display name. Unique players and daily players are therefore counted from `submissions`, not from `players`.
 
 ## API
 
@@ -243,9 +239,8 @@ The API has four game endpoints, four for accounts and the leaderboard, and one 
 | `GET /api/run/summary` | Returns today's per-prompt results and total score. | The run is not complete (409) |
 | `POST /api/feedback` | Stores a note from the landing page: kind, text and time only. | Bad kind or length (400), more than 5 an hour from one address (429) |
 | `GET /api/run/answers` | Returns every accepted answer to one prompt of a finished run, with share, tier and points. | The run is not complete (409), unknown position (400) |
-| `POST /api/auth/google` | Verifies a Google ID token, creates or finds the player, and sets the cookie to that player's ID. | The token is invalid (401); the account is not ucsb.edu (403) |
-| `PUT /api/me/name` | Sets the signed-in player's display name. | Not signed in (401); the name is taken (409); the name fails the length or profanity check (422) |
-| `GET /api/me/history` | Returns the signed-in player's past daily scores, streak and best day. | Not signed in (401) |
+| `PUT /api/me/name` | Sets this browser's display name, creating the cookie if there is none yet. | Too many new players from one address (429); the name is taken (409); the name fails the length or profanity check (422) |
+| `GET /api/me/history` | Returns the player's past daily scores, streak and best day. Not built. | |
 | `GET /api/leaderboard` | Takes a period of day or week. Returns the top 100 and the number of players at each total, from which the browser works out the viewer's rank. The response is the same for everyone, and each instance keeps it in memory for 10 seconds. | The period is not day or week (400) |
 | `GET /healthz` | Confirms the instance can reach Postgres. Used by the load balancer and the uptime monitor. | The database is unreachable (503) |
 
@@ -255,7 +250,7 @@ Each game rule is a pure function with no database access. The request handler f
 
 1. **Check the timer.** The answer is accepted if it arrives within 27 seconds of `sent_at`: the 25-second limit plus a 2-second network allowance.
 2. **Normalize the input.** Lowercase, trim, remove punctuation and accents, collapse spaces, and drop a leading "the".
-3. **Match.** Look up (prompt, normalized text) in `aliases`. On a miss, `closestAnswer` compares the text with the prompt's aliases and returns an answer only for a plain misspelling (PRD G5). Its limits live in the constants file.
+3. **Match.** Look up (prompt, normalized text) in `aliases`. On a miss, `closestAnswer` compares the text with the prompt's aliases and returns an answer only for a plain misspelling or a short form (PRD G5); on a people prompt it is told so, and treats no word of a name as optional. Its limits live in the constants file.
 4. **Reject or store.** With no answer, count the try on the `submissions` row and leave it open; the ninth try is refused. With an answer, close the row.
 5. **Look up the share.** The share is the answer's seed count divided by the prompt's seed total. It is fixed for the day.
 6. **Assign points.** Map the share to a tier and save the points on the submission row.
@@ -318,7 +313,7 @@ Always-on instances have no cold starts, so answer times are steady. Neon's scal
 
 Security measures:
 
-- The player ID is a random value in a signed, HttpOnly, Secure cookie. Sign-in stores a Google account ID and a chosen display name; no email address or real name is kept.
+- The player ID is a random value in a signed, HttpOnly, Secure cookie. The only other thing stored about a player is the display name they chose; there are no accounts, email addresses or real names.
 - Accepted answers and aliases stay on the server until the player has answered.
 - The server's clock decides every deadline; the browser's countdown is display only.
 - All database queries are parameterized, and all traffic uses HTTPS.
@@ -360,7 +355,7 @@ Each decision picks the simpler option and accepts a known cost.
 | Scoring time | At the moment of answering, from frozen rarity | Players do not see how that day's crowd actually answered |
 | Answer matching | Exact match on aliases | Some honest typos are rejected until the daily review adds them |
 | Answer judging | Lists prepared before launch | Review time per prompt; live AI judging would add cost, delay and inconsistent rulings |
-| Identity | Anonymous cookie to play; UCSB Google sign-in to be ranked | A player can scout the day's prompts anonymously before a ranked run |
+| Identity | A cookie ID, with a display name to be ranked; no sign-in | One person can be ranked from two browsers, and can scout the day's prompts from one before a ranked run in another |
 | Timer | Server-side with a 2-second allowance | A determined player gains up to 2 seconds |
 | Database availability | Single primary with point-in-time recovery | Up to about an hour of downtime during a rare restore |
 | Extra infrastructure | A queue in Postgres and one worker; no Redis or cache server | One more process to deploy and monitor |

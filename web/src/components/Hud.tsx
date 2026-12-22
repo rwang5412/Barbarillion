@@ -1,19 +1,24 @@
 import type { Game } from "../useGame";
 import { useCountUp } from "../useCountUp";
-import { totalFeet } from "../height";
+import { totalFeet, useWorld } from "../world";
 
 /**
  * The strip under the header during a run: one pip per prompt, colored by the
  * tier it earned, and the score so far.
  *
- * After a reload the browser no longer knows how earlier prompts went (only
- * the server does, and it reports them in the summary). Those pips show as
- * plain "done" and the score is hidden rather than shown wrong.
+ * After a reload the browser no longer knows how earlier prompts went, only
+ * what they earned in total (`game.carried`). Those pips show as plain "done";
+ * the score and depth carry on from that total, and are hidden rather than
+ * shown wrong if the server could not report it.
  */
 export function Hud({ game }: { game: Game }) {
   const active = game.phase === "prompt" ? game.prompt : game.phase === "result" ? game.result : null;
-  const points = Object.values(game.history).reduce((sum, r) => sum + r.points, 0);
+  const rounds = [...Object.values(game.history), { points: game.carried ?? 0 }];
+  const points = rounds.reduce((sum, r) => sum + r.points, 0);
   const shown = useCountUp(points, 600, 450, points);
+  const w = useWorld();
+  const feet = Math.round(totalFeet(rounds, w));
+  const shownFeet = useCountUp(feet, 900, 500, feet);
   if (!active) return <span />; // keeps the header's three columns
 
   const { position, total } = active;
@@ -24,14 +29,13 @@ export function Hud({ game }: { game: Game }) {
     if (n < position) return "done";
     return n === position ? "current" : "todo";
   });
-  const scoreKnown = pips.every((p) => p !== "done");
+  const scoreKnown = game.carried !== null || pips.every((p) => p !== "done");
 
-  const feet = Math.round(totalFeet(Object.values(game.history)));
   return (
     <div className="hud">
       <p className="stat" aria-hidden="true">
-        <span>Height</span>
-        <strong>{scoreKnown ? `${feet} ft` : "–"}</strong>
+        <span>{w.words.stat}</span>
+        <strong>{scoreKnown ? `${shownFeet} ft` : "–"}</strong>
       </p>
       <div className="hud__mid">
         <ol className="hud__pips" aria-hidden="true">

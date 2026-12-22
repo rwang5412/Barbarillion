@@ -14,7 +14,7 @@ import {
   promptFileSchema,
 } from "@barbarillion/db";
 import { TEST_DATABASE_URL, fixtureContent, fixturePrompt, resetDb, setupTestDb } from "@barbarillion/db/testing";
-import { tierFor, validateBank, bankFromBands } from "@barbarillion/rules";
+import { tierForAnswer, tierFor, validateBank, bankFromBands } from "@barbarillion/rules";
 import { type AiClient, bankUpdate, draftPrompt } from "@barbarillion/worker";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { buildBank, exportDrafts } from "../src/index";
@@ -250,6 +250,19 @@ describe("suggested bands", () => {
     const total = built.answers.reduce((sum, a) => sum + a.seed, 0);
     expect(built.answers.filter((a) => tierFor(a.seed, total).name === "One in a Barbarillion")).toHaveLength(235);
     expect(tierFor(built.answers[0]!.seed, total).name).toBe("Plankton");
+  });
+  it("builds a long list with fixed tiers: one top answer and a Deepcut tail", () => {
+    const answers = Array.from({ length: 1500 }, (_, i) => ({ text: `answer ${i}`, aliases: [], band: i < 2 ? 1 : i < 6 ? 2 : i < 60 ? 3 : i < 1499 ? 4 : 5 }));
+    const draft = { id: "long-menu", text: "Name a dish", kind: "other" as const, fixedTiers: true, answers };
+    const built = buildBank(draft);
+    expect(built.bank.method).toBe("tiers");
+    const total = built.answers.reduce((sum, a) => sum + a.seed, 0);
+    const names = built.answers.map((a) => tierForAnswer(a.seed, total, a.tier).name);
+    expect(names.filter((n) => n === "One in a Barbarillion")).toHaveLength(1);
+    expect(names.filter((n) => n === "Deepcut")).toHaveLength(1439);
+    expect(names[0]).toBe("Plankton");
+    answers[10]!.band = 5;
+    expect(() => buildBank(draft)).toThrow(/exactly one/);
   });
   it("flags a bank with more than one answer in the last tier", () => {
     const bands = [1, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5];

@@ -13,6 +13,15 @@ export function tierForShare(fraction: number): Tier {
 }
 
 /**
+ * Tier for a stored answer. A long list sets each answer's tier outright
+ * (1 = Plankton ... 5 = One in a Barbarillion); every other answer's tier
+ * comes from its share.
+ */
+export function tierForAnswer(seed: number, seedTotal: number, fixedTier?: number | null): Tier {
+  return (fixedTier ? TIERS[fixedTier - 1] : undefined) ?? tierFor(seed, seedTotal);
+}
+
+/**
  * Tier from seed counts, compared in whole numbers so a share that sits
  * exactly on a threshold never falls to the wrong side through rounding.
  */

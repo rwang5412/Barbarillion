@@ -22,7 +22,7 @@ import {
   normalize,
   playDate,
   share as shareOf,
-  tierFor,
+  tierForAnswer,
   type DayName,
   type TierKey,
 } from "@barbarillion/rules";
@@ -55,11 +55,11 @@ function score(prompt: MockPrompt, input: string, exactOnly = false) {
     [a.canonical, ...(a.aliases ?? [])].map((text) => ({ text: normalize(text), answer: a })),
   );
   const exact = wanted ? texts.find((t) => t.text === wanted)?.answer : undefined;
-  // The same typo allowance the real API uses.
-  const hit = exact ?? (wanted && !exactOnly ? closestAnswer(wanted, texts) ?? undefined : undefined);
+  // The same typo and short-form allowance the real API uses.
+  const hit = exact ?? (wanted && !exactOnly ? closestAnswer(wanted, texts, { names: prompt.kind === "people" }) ?? undefined : undefined);
   const corrected = Boolean(hit) && !exact;
   if (!hit) return { canonical: null, share: null, tier: null, points: 0, corrected: false };
-  const tier = tierFor(hit.seed, total);
+  const tier = tierForAnswer(hit.seed, total, hit.tier);
   return {
     canonical: hit.canonical,
     share: shareOf(hit.seed, total),
@@ -298,26 +298,25 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         position: r.indexOf(round) + 1,
         prompt: round.prompt.text,
         answers: [...round.prompt.answers]
-          .sort((a, b) => a.seed - b.seed || a.canonical.localeCompare(b.canonical))
+          .sort((a, b) => (b.tier ?? 0) - (a.tier ?? 0) || a.seed - b.seed || a.canonical.localeCompare(b.canonical))
           .map((a) => {
-            const tier = tierFor(a.seed, total);
+            const tier = tierForAnswer(a.seed, total, a.tier);
             return { canonical: a.canonical, share: a.seed / total, tier: tier.key, points: tier.points };
           }),
       });
       return true;
     }
 
-    // No invented players: the board is empty until sign-in exists and real
-    // ranked runs come from the API.
+    // No invented players: the mock's board stays empty; real ranked runs
+    // come from the API.
     case "GET /api/leaderboard": {
       send(res, 200, { period: "day", date: today.date, top: [], totals: [], generatedAt: now });
       return true;
     }
 
-    // DEV FIXTURE: the mock treats every visitor as signed in so the name
-    // field can be tried. The real API signs players in with Google.
+    // There is no sign-in: a name belongs to the browser's cookie.
     case "GET /api/me":
-      send(res, 200, { signedIn: true, displayName: names.get(playerId ?? "") ?? null });
+      send(res, 200, { displayName: names.get(playerId ?? "") ?? null });
       return true;
 
     case "PUT /api/me/name": {
@@ -326,7 +325,11 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         send(res, 422, { error: "invalid_name" });
         return true;
       }
-      if (playerId) names.set(playerId, displayName);
+      if (!playerId) {
+        playerId = randomUUID();
+        res.setHeader("Set-Cookie", `${COOKIE}=${playerId}; Path=/; HttpOnly; SameSite=Lax`);
+      }
+      names.set(playerId, displayName);
       send(res, 200, { displayName });
       return true;
     }

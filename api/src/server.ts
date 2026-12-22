@@ -3,7 +3,6 @@ import { serve } from "@hono/node-server";
 import { getConnInfo } from "@hono/node-server/conninfo";
 import { createApp } from "./app";
 import { type ApiConfig, loadConfig } from "./config";
-import { fakeVerifier, googleVerifier, unavailableVerifier } from "./google";
 import { clientIpFrom } from "./ratelimit";
 
 function readConfig(): ApiConfig {
@@ -19,16 +18,9 @@ const config = readConfig();
 const pool = createPool(config.databaseUrl, config.databasePoolMax);
 pool.on("error", (err) => console.error(JSON.stringify({ level: "error", message: `pg: ${err.message}` })));
 
-const verifyGoogle = config.devFakeSignin
-  ? fakeVerifier(config.allowedEmailDomain)
-  : config.googleClientId
-    ? googleVerifier(config.googleClientId)
-    : unavailableVerifier;
-
 const app = createApp({
   pool,
   config,
-  verifyGoogle,
   log: (entry) => console.log(JSON.stringify({ level: "info", time: new Date().toISOString(), ...entry })),
   // The caller's address is read from X-Forwarded-For, counting back past
   // the proxies in front of this server (TRUSTED_PROXY_HOPS). The leftmost

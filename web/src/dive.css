@@ -1,0 +1,997 @@
+/* The dive: the Isla Vista coast at sunset and the water under it.
+ * Sizes are measured from the paintings, each 1672 by 941; --d is one
+ * painting pixel at the current screen size. The paintings always cover the
+ * screen, so a tall screen sees a slice of their width. */
+
+.dive {
+  --d: max(calc(100vw / 1672), calc(100dvh / 941));
+  --lilac: #c9a8ff;
+  --deep: #0a0620;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: #030912;
+}
+
+/* One column of water, three paintings tall. The camera moves it. */
+.dive__water {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(1672 * var(--d));
+  height: calc(var(--tall) * var(--d));
+  /* Open water: it darkens with depth, and a drift of specks gives the eye
+     something to measure a descent against. */
+  background:
+    radial-gradient(circle, rgb(201 168 255 / 0.5) 0 calc(1.6 * var(--d)), transparent calc(2 * var(--d))) calc(90 * var(--d)) calc(140 * var(--d)) / calc(470 * var(--d)) calc(390 * var(--d)),
+    radial-gradient(circle, rgb(201 168 255 / 0.3) 0 calc(1.2 * var(--d)), transparent calc(1.6 * var(--d))) calc(300 * var(--d)) calc(40 * var(--d)) / calc(330 * var(--d)) calc(270 * var(--d)),
+    radial-gradient(circle, rgb(255 255 255 / 0.22) 0 calc(1 * var(--d)), transparent calc(1.4 * var(--d))) calc(20 * var(--d)) calc(210 * var(--d)) / calc(610 * var(--d)) calc(530 * var(--d)),
+    var(--water);
+  will-change: transform;
+}
+
+/* The sunset carries on above the painting for the landing page. */
+.dive__sky {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% - 1px);
+  left: 0;
+  height: calc(700 * var(--d));
+  background: linear-gradient(#8a78ee, #977df0 45%, #c783e2);
+}
+
+.dive__art {
+  position: absolute;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: calc(941 * var(--d));
+  user-select: none;
+}
+
+/* Each seabed drops away into the dark, and the next painting comes up out
+   of it. */
+.dive__art--surface {
+  top: 0;
+  mask-image: linear-gradient(#000 93%, transparent);
+}
+
+.dive__art--site {
+  top: calc(var(--top) * var(--d));
+}
+
+/* Evens out the top of the screen so the stats read against the water. */
+.dive__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgb(10 4 40 / 0.4), transparent 16%);
+  opacity: 0;
+  transition: opacity 600ms;
+}
+
+.shell[data-view="play"] .dive__shade {
+  opacity: 1;
+}
+
+/* ---------- Life in the water ---------- */
+
+@keyframes swim {
+  from {
+    transform: translateX(calc(-80 * var(--d)));
+  }
+  to {
+    transform: translateX(calc(1740 * var(--d)));
+  }
+}
+
+@keyframes swim-back {
+  from {
+    transform: translateX(calc(1740 * var(--d))) scaleX(-1);
+  }
+  to {
+    transform: translateX(calc(-80 * var(--d))) scaleX(-1);
+  }
+}
+
+.fish {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: 0;
+  width: calc(40 * var(--size) * var(--d));
+  fill: #07031f;
+  opacity: 0.75;
+  shape-rendering: crispEdges;
+  animation: swim var(--t) linear var(--wait) infinite;
+}
+
+.fish--back {
+  animation-name: swim-back;
+}
+
+@keyframes bubble-rise {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  12% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate(calc(7 * var(--d)), calc(-120 * var(--d)));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-5 * var(--d)), calc(-250 * var(--d)));
+  }
+}
+
+.vent {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+}
+
+.vent i,
+.diver__air i,
+.diver__burst i {
+  position: absolute;
+  width: calc(9 * var(--d));
+  height: calc(9 * var(--d));
+  border: calc(2.5 * var(--d)) solid var(--lilac);
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.vent i {
+  animation: bubble-rise var(--t) linear infinite;
+}
+
+.vent i:nth-child(2) {
+  left: calc(12 * var(--d));
+  width: calc(13 * var(--d));
+  height: calc(13 * var(--d));
+  animation-delay: calc(var(--t) * -0.37);
+}
+
+.vent i:nth-child(3) {
+  left: calc(-8 * var(--d));
+  width: calc(6 * var(--d));
+  height: calc(6 * var(--d));
+  animation-delay: calc(var(--t) * -0.71);
+}
+
+/* ---------- The title, standing in the sky ---------- */
+
+.divetitle {
+  position: absolute;
+  top: calc(var(--title-y, -225) * var(--d));
+  left: calc(var(--title-x, 836) * var(--d));
+  width: calc(1672 * var(--d));
+  margin-left: calc(-836 * var(--d));
+  color: #1b1556;
+  font-family: var(--mono);
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  scale: var(--title-scale, 1);
+  transform-origin: 50% 0;
+  user-select: none;
+}
+
+.divetitle p {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.divetitle__over {
+  top: calc(40 * var(--d));
+  font-family: "JetBrains Mono Variable", var(--mono);
+  font-size: calc(36 * var(--d));
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.divetitle__over::before,
+.divetitle__over::after {
+  display: inline-block;
+  width: calc(66 * var(--d));
+  height: calc(4 * var(--d));
+  margin: 0 calc(26 * var(--d)) 0 0;
+  background: currentColor;
+  vertical-align: middle;
+  content: "";
+}
+
+.divetitle__over::after {
+  margin: 0 0 0 calc(12 * var(--d));
+}
+
+/* Cream slab letters with a coral edge, standing on a wine-red block that
+   steps down and to the left. */
+.divemark {
+  --s: calc(2.4 * var(--d));
+  position: absolute;
+  top: calc(80 * var(--d));
+  left: 0;
+  width: 100%;
+  padding-left: 0.04em;
+  color: #fff1c4;
+  font-family: "Pixelify Sans Variable", "JetBrains Mono Variable", var(--mono);
+  font-size: calc(156 * var(--d));
+  font-weight: 700;
+  font-synthesis: none;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  -webkit-text-stroke: calc(9 * var(--d)) #ee5a45;
+  paint-order: stroke fill;
+  text-shadow:
+    calc(-1 * var(--s)) calc(1 * var(--s)) 0 #ee5a45,
+    calc(-2 * var(--s)) calc(2 * var(--s)) 0 #c93a47,
+    calc(-3 * var(--s)) calc(3 * var(--s)) 0 #a5224a,
+    calc(-4 * var(--s)) calc(4 * var(--s)) 0 #8e1a48,
+    calc(-5 * var(--s)) calc(5 * var(--s)) 0 #8e1a48,
+    calc(-6 * var(--s)) calc(6 * var(--s)) 0 #8e1a48,
+    calc(-7 * var(--s)) calc(7 * var(--s)) 0 #8e1a48,
+    calc(-8 * var(--s)) calc(8 * var(--s)) 0 #8e1a48;
+}
+
+.divemark span {
+  display: inline-block;
+  /* Taller, blockier capitals than the font draws on its own. */
+  scale: 1 1.14;
+  transform-origin: 50% 0;
+}
+
+.divetitle__name {
+  top: calc(280 * var(--d));
+  padding-left: 0.36em;
+  font-family: "JetBrains Mono Variable", var(--mono);
+  font-size: calc(42 * var(--d));
+  font-weight: 800;
+  letter-spacing: 0.36em;
+}
+
+.divetitle__facts {
+  top: calc(336 * var(--d));
+  font-family: "JetBrains Mono Variable", var(--mono);
+  font-size: calc(22 * var(--d));
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.divetitle__facts i {
+  margin: 0 0.4em;
+  font-style: normal;
+}
+
+/* ---------- The depth ruler ---------- */
+
+/* It hangs from the water line and is part of the water, so a foot is the
+   same distance everywhere and he can be read off against it. */
+.ruler {
+  position: absolute;
+  top: calc(292 * var(--d));
+  left: calc(var(--ruler-x, 1522) * var(--d));
+  width: calc(3 * var(--d));
+  height: calc(var(--max-feet) * var(--per-foot) * var(--d));
+  background: rgb(201 168 255 / 0.6);
+  font-family: var(--mono);
+  line-height: 1;
+}
+
+.ruler {
+  transition: opacity 500ms 500ms;
+}
+
+.shell[data-view="landing"] .ruler {
+  opacity: 0;
+  transition: none;
+}
+
+/* A tick every twenty feet. */
+.ruler::before {
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: calc(9 * var(--d));
+  height: 100%;
+  background: repeating-linear-gradient(rgb(201 168 255 / 0.6) 0 calc(2.5 * var(--d)), transparent 0 calc(40 * var(--d)));
+  content: "";
+}
+
+.ruler__mark {
+  position: absolute;
+  top: calc(var(--ft) * var(--per-foot) * var(--d));
+  right: 100%;
+  translate: 0 -50%;
+  white-space: nowrap;
+  text-shadow:
+    0 0 calc(6 * var(--d)) var(--deep),
+    0 calc(2 * var(--d)) 0 var(--deep);
+}
+
+.ruler__mark {
+  padding-right: calc(26 * var(--d));
+  color: rgb(201 168 255 / 0.85);
+  font-size: calc(22 * var(--d));
+}
+
+.ruler__mark::after {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: calc(18 * var(--d));
+  height: calc(3 * var(--d));
+  margin-top: calc(-1.5 * var(--d));
+  background: currentColor;
+  content: "";
+}
+
+.ruler__mark--major {
+  color: #ffc93a;
+  font-size: calc(27 * var(--d));
+}
+
+/* A landmark's name and depth, captioned just above it. */
+.site {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+  translate: -50% -50%;
+  margin: 0;
+  padding: calc(4 * var(--d)) calc(10 * var(--d)) calc(5 * var(--d));
+  border-left: calc(3 * var(--d)) solid #5ee6f5;
+  background: rgb(10 6 32 / 0.72);
+  color: #c9f8ff;
+  font-family: var(--mono);
+  font-size: calc(21 * var(--d));
+  letter-spacing: 0.1em;
+  line-height: 1;
+  white-space: nowrap;
+  text-transform: uppercase;
+  transition: opacity 500ms 500ms;
+}
+
+.site span {
+  margin-left: 0.5em;
+  color: #ffc93a;
+}
+
+.shell[data-view="landing"] .site {
+  opacity: 0;
+  transition: none;
+}
+
+/* Where he is: a gold diamond riding the line. */
+.ruler__you {
+  position: absolute;
+  top: calc(-9 * var(--d));
+  left: calc(-7.5 * var(--d));
+  width: calc(18 * var(--d));
+  height: calc(18 * var(--d));
+  border: calc(3 * var(--d)) solid var(--deep);
+  background: #ffd23f;
+  box-shadow: 0 0 calc(14 * var(--d)) rgb(255 210 63 / 0.8);
+  rotate: 45deg;
+}
+
+/* ---------- The diver ---------- */
+
+.diver {
+  position: absolute;
+  top: calc(292 * var(--d));
+  left: calc(var(--diver-x, 340) * var(--d));
+  width: calc(102 * var(--d));
+  margin: calc(-22 * var(--d)) 0 0 calc(-51 * var(--d));
+}
+
+@keyframes bob {
+  to {
+    transform: translateY(calc(7 * var(--d)));
+  }
+}
+
+.diver__bob {
+  position: relative;
+  animation: bob 2.6s ease-in-out infinite alternate;
+}
+
+.diver__rig {
+  transform-origin: 62% 50%;
+}
+
+.diver__rig svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  filter: drop-shadow(calc(2 * var(--d)) 0 0 var(--deep)) drop-shadow(calc(-2 * var(--d)) 0 0 var(--deep))
+    drop-shadow(0 calc(2 * var(--d)) 0 var(--deep)) drop-shadow(0 calc(-2 * var(--d)) 0 var(--deep));
+}
+
+@keyframes fin {
+  from {
+    transform: rotate(-7deg);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes fin-kick {
+  from {
+    transform: rotate(-24deg);
+  }
+  to {
+    transform: rotate(24deg);
+  }
+}
+
+.diver__fin {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+  animation: fin 0.9s ease-in-out infinite alternate;
+}
+
+.diver__fin--down {
+  animation-direction: alternate-reverse;
+}
+
+.diver__rig--kick .diver__fin {
+  animation-name: fin-kick;
+  animation-duration: 0.16s;
+}
+
+/* His breathing: a slow string of bubbles off the regulator. */
+.diver__air {
+  position: absolute;
+  top: 0;
+  left: 86%;
+}
+
+.diver__air i {
+  animation: bubble-rise 3.6s linear infinite;
+}
+
+.diver__air i:nth-child(2) {
+  left: calc(8 * var(--d));
+  animation-delay: -1.3s;
+}
+
+.diver__air i:nth-child(3) {
+  width: calc(6 * var(--d));
+  height: calc(6 * var(--d));
+  animation-delay: -2.5s;
+}
+
+.diver__burst {
+  position: absolute;
+  top: 10%;
+  left: 60%;
+}
+
+/* The depth by his shoulder, counting while he goes down. */
+.diver__depth {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 22 * var(--d));
+  translate: 0 -50%;
+  padding: calc(3 * var(--d)) calc(10 * var(--d)) calc(4 * var(--d));
+  background: rgb(10 6 32 / 0.78);
+  color: #ffd23f;
+  font-family: var(--mono);
+  font-size: calc(30 * var(--d));
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+/* The ring he leaves on the surface when he drops in. */
+.splash {
+  position: absolute;
+  top: calc(266 * var(--d));
+  left: calc(var(--diver-x, 340) * var(--d));
+  width: calc(170 * var(--d));
+  height: calc(30 * var(--d));
+  margin-left: calc(-85 * var(--d));
+  border: calc(5 * var(--d)) solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 calc(20 * var(--d)) rgb(255 255 255 / 0.7);
+  opacity: 0;
+}
+
+/* ---------- Landing: the controls sit in the water ---------- */
+
+.shell[data-world="dive"] .landing {
+  --panel: #120a3c;
+  --panel-deep: #080420;
+  --rim: #6a4fd6;
+  --text: #f1eaff;
+  --dim: #b3a4e6;
+}
+
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-world="dive"] .reset {
+    top: calc(548 * var(--u));
+  }
+
+  .shell[data-world="dive"] .board {
+    top: calc(604 * var(--u));
+    min-height: calc(240 * var(--u));
+  }
+
+  .shell[data-world="dive"] .feedback {
+    top: calc(872 * var(--u));
+  }
+
+  .shell[data-world="dive"] .party {
+    top: calc(614 * var(--u));
+    left: calc(621.5 * var(--u));
+    width: calc(440 * var(--u));
+    height: calc(58 * var(--u));
+    color: var(--text);
+    box-shadow:
+      0 0 0 var(--ring) var(--panel-deep),
+      0 0 0 calc(2 * var(--ring)) #ff5d6c;
+  }
+
+  .shell[data-world="dive"] .cta {
+    top: calc(708 * var(--u));
+    left: calc(521.5 * var(--u));
+    width: calc(640 * var(--u));
+    height: calc(86 * var(--u));
+    font-size: calc(50 * var(--u));
+    letter-spacing: 0.18em;
+  }
+
+  .shell[data-world="dive"] .namebox {
+    top: calc(838 * var(--u));
+    left: calc(668.5 * var(--u));
+  }
+}
+
+/* The way down: a gold slab with an ember rim that brightens under the
+   pointer. */
+@keyframes cta-glow {
+  50% {
+    box-shadow:
+      0 0 0 var(--ring) #1b1245,
+      0 0 0 calc(2 * var(--ring)) #ff6a2b,
+      0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
+      0 0 calc(46 * var(--u)) calc(8 * var(--u)) rgb(255 190 60 / 0.6);
+  }
+}
+
+.shell[data-world="dive"] .cta {
+  background: #ffd23f;
+  color: #1b1245;
+  box-shadow:
+    0 0 0 var(--ring) #1b1245,
+    0 0 0 calc(2 * var(--ring)) #ff6a2b,
+    0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
+    0 0 calc(22 * var(--u)) calc(2 * var(--u)) rgb(255 190 60 / 0.35);
+  animation-name: cta-glow;
+}
+
+.shell[data-world="dive"] .cta svg {
+  display: none;
+}
+
+.shell[data-world="dive"] .cta::before,
+.shell[data-world="dive"] .cta::after {
+  font-size: 0.8em;
+  content: "\25BC";
+}
+
+.shell[data-world="dive"] .cta:hover:not(:disabled) {
+  background: #ffe37a;
+  color: #1b1245;
+  box-shadow:
+    0 0 0 var(--ring) #1b1245,
+    0 0 0 calc(2 * var(--ring)) #ff3f58,
+    0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) var(--panel-deep),
+    0 0 calc(50 * var(--u)) calc(10 * var(--u)) rgb(255 120 70 / 0.75);
+}
+
+.shell[data-world="dive"] .cta:active:not(:disabled) {
+  box-shadow:
+    0 0 0 var(--ring) #1b1245,
+    0 0 0 calc(2 * var(--ring)) #ff3f58,
+    0 0 calc(30 * var(--u)) calc(4 * var(--u)) rgb(255 120 70 / 0.7);
+}
+
+/* ---------- Header and play: dark panels, cream and gold type ---------- */
+
+.shell[data-world="dive"] .chip {
+  border-color: #2c2380;
+  border-radius: 4px;
+  background: #0f0a3a;
+  box-shadow: 0 3px 0 var(--panel-deep, #080420);
+  color: #8fdcff;
+}
+
+.shell[data-world="dive"] .chip:hover {
+  background: #1a1258;
+}
+
+.shell[data-world="dive"] .chip[aria-pressed="false"] {
+  background: #0a0628;
+  color: #6f68a8;
+}
+
+.shell[data-world="dive"] .chip[data-archive] {
+  background: #ffd23f;
+  color: #1b1245;
+}
+
+.shell[data-world="dive"] .stat {
+  border-color: #2c2380;
+  border-radius: 4px;
+  background: #0d0832;
+  box-shadow: 0 3px 0 #080420;
+}
+
+.shell[data-world="dive"] .stat--score strong {
+  color: #ff6f8f;
+}
+
+.shell[data-world="dive"] .playfield {
+  --paper: #120a3c;
+  --paper-deep: #1c1352;
+  --ink: #f4ecd6;
+  --ink-soft: #b9addf;
+  --line: rgb(244 236 214 / 0.2);
+  --teal: #ffd23f;
+  --teal-deep: #ff6f8f;
+  --t-plankton: #6fe39a;
+  --t-schooler: #74b8ff;
+  --t-rare: #cf9dff;
+  --t-deepcut: #ffa24d;
+  --t-barbarillion: #ffd23f;
+  color: var(--ink);
+}
+
+.shell[data-world="dive"] .panel {
+  border-color: #2c2380;
+  border-radius: 4px;
+  background: rgb(15 8 52 / 0.94);
+  box-shadow:
+    0 0 0 3px #080420,
+    0 18px 40px rgb(4 2 20 / 0.6);
+}
+
+.shell[data-world="dive"] .notice {
+  color: #f4ecd6;
+  text-shadow: 0 2px 0 #080420;
+}
+
+.shell[data-world="dive"] .dock .field {
+  border-color: #ffd23f;
+  border-radius: 2px;
+  background: #0b0628;
+  box-shadow: 0 3px 0 #080420;
+  color: #f4ecd6;
+}
+
+.shell[data-world="dive"] .dock .field::placeholder {
+  color: #8d82bd;
+}
+
+.shell[data-world="dive"] .btn {
+  border-color: #080420;
+  border-radius: 2px;
+  background: #ffd23f;
+  box-shadow: 0 3px 0 #a8641a;
+  color: #1b1245;
+}
+
+.shell[data-world="dive"] .btn--quiet {
+  background: #1c1352;
+  box-shadow: 0 3px 0 #080420;
+  color: #f4ecd6;
+}
+
+/* A rare find: air tears upward past the screen instead of wind across it. */
+@keyframes updraft {
+  0% {
+    opacity: 0;
+    transform: translateY(110vh);
+  }
+  15%,
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40vh);
+  }
+}
+
+.shell[data-world="dive"] .flash i {
+  top: 0;
+  left: var(--at);
+  width: 3px;
+  height: var(--length);
+  background: linear-gradient(to bottom, #fff, color-mix(in srgb, var(--tint) 60%, #fff), transparent);
+  animation-name: updraft;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fish,
+  .vent i,
+  .diver__bob,
+  .diver__fin,
+  .diver__air i {
+    animation: none;
+  }
+}
+
+.shell[data-world="dive"] .dial {
+  background: #0b0628;
+  box-shadow: 0 3px 0 #080420;
+  color: #ffd23f;
+}
+
+.shell[data-world="dive"] .notice {
+  border-color: #ff6f8f;
+  background: #1c1352;
+}
+
+.shell[data-world="dive"] .dock .btn--go:disabled {
+  filter: none;
+  opacity: 0.55;
+}
+
+/* ---------- The verdict: no card, just the find glowing in the water ---------- */
+
+@keyframes surface {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes drift {
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+.verdictcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 44rem);
+  margin-block: auto;
+  padding: 8px 16px 20px;
+  font-family: var(--mono);
+  line-height: 1.15;
+  text-align: center;
+}
+
+/* A pool of darker water behind the words, so they read over any painting. */
+.verdictcard::before {
+  position: absolute;
+  inset: -12% -18%;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgb(8 4 32 / 0.9), rgb(8 4 32 / 0.66) 55%, transparent);
+  content: "";
+}
+
+.verdictcard > * {
+  animation: surface 420ms var(--ease-out) backwards;
+}
+
+.verdictcard > :nth-child(2) {
+  animation-delay: 90ms;
+}
+
+.verdictcard > :nth-child(3) {
+  animation-delay: 200ms;
+}
+
+.verdictcard > :nth-child(4) {
+  animation-delay: 300ms;
+}
+
+.verdictcard > :nth-child(5) {
+  animation-delay: 400ms;
+}
+
+.creature {
+  width: clamp(72px, 9vw, 116px);
+  margin-bottom: 22px;
+  overflow: visible;
+  filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 26px currentColor);
+}
+
+.verdictcard > .creature {
+  animation:
+    surface 420ms var(--ease-out) backwards,
+    drift 2.4s 420ms ease-in-out infinite alternate;
+}
+
+.verdictcard__tier {
+  padding-left: 0.3em;
+  font-size: clamp(2.6rem, 6.4vw, 4.6rem);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 18px color-mix(in srgb, currentColor 70%, transparent),
+    0 4px 0 #080420;
+}
+
+.verdictcard--wrong .verdictcard__tier,
+.verdictcard--missed .verdictcard__tier {
+  color: #b9addf;
+  letter-spacing: 0.18em;
+}
+
+.verdictcard__answer {
+  margin-top: 22px;
+  color: #fdf6e3;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: 0.1em;
+  text-shadow: 0 3px 0 #080420;
+}
+
+.verdictcard__answer span {
+  color: #b9addf;
+  font-size: 0.6em;
+  letter-spacing: 0.06em;
+}
+
+.verdictcard__score {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.6em;
+  margin-top: 20px;
+  color: #fdf6e3;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  letter-spacing: 0.08em;
+  text-shadow: 0 3px 0 #080420;
+}
+
+.verdictcard__score strong {
+  color: var(--t-barbarillion);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+}
+
+.verdictcard .verdictcard__tier,
+.verdictcard .creature {
+  color: inherit;
+}
+
+.verdictcard__score i {
+  color: #8d82bd;
+  font-style: normal;
+}
+
+.verdictcard__note {
+  margin-top: 16px;
+  color: #a79bd6;
+  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+  letter-spacing: 0.14em;
+  text-shadow: 0 2px 0 #080420;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .verdictcard > *,
+  .verdictcard > .creature {
+    animation: none;
+  }
+}
+
+/* The top tier's name is a whole phrase: smaller and tighter so it holds one line. */
+.verdictcard.tier--barbarillion .verdictcard__tier {
+  font-size: clamp(1.7rem, 4.2vw, 3.1rem);
+  letter-spacing: 0.16em;
+}
+
+/* ---------- The title rocks ---------- */
+
+/* The wordmark never quite sits still, like the tower's. */
+.divemark {
+  animation: wiggle 2.6s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .divemark {
+    animation: none;
+  }
+}
+
+/* ---------- The landing page's foreground ---------- */
+
+.dive__fore {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition:
+    opacity 700ms ease-in,
+    transform 1100ms cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* The camera tips under the surface: the foreground slides up out of shot. */
+.shell[data-view="play"] .dive__fore {
+  opacity: 0;
+  transform: translateY(-34vh);
+}
+
+@keyframes sway {
+  from {
+    transform: skewX(-1.6deg);
+  }
+  to {
+    transform: skewX(2deg);
+  }
+}
+
+.kelp {
+  position: absolute;
+  bottom: 0;
+  display: block;
+  height: calc(363 * var(--d));
+  user-select: none;
+  transform-origin: 50% 100%;
+  animation: sway 5.2s ease-in-out infinite alternate;
+}
+
+.kelp--left {
+  left: 0;
+  width: calc(392 * var(--d));
+}
+
+.kelp--right {
+  right: 0;
+  width: calc(420 * var(--d));
+  animation-duration: 6.1s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes hover {
+  from {
+    transform: translate(calc(-10 * var(--d)), calc(3 * var(--d)));
+  }
+  to {
+    transform: translate(calc(12 * var(--d)), calc(-5 * var(--d)));
+  }
+}
+
+.reeffish {
+  position: absolute;
+  display: block;
+  user-select: none;
+  animation: hover 4.4s ease-in-out infinite alternate;
+}
+
+.reeffish--a {
+  bottom: calc(145 * var(--d));
+  left: calc(172 * var(--d));
+  width: calc(103 * var(--d));
+}
+
+.reeffish--b {
+  right: calc(207 * var(--d));
+  bottom: calc(189 * var(--d));
+  width: calc(82 * var(--d));
+  animation-duration: 5.3s;
+  animation-direction: alternate-reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kelp,
+  .reeffish {
+    animation: none;
+  }
+}

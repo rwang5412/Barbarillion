@@ -36,6 +36,12 @@ interface State {
   busy: boolean;
   /** Results seen in this page load, by prompt position. Display only. */
   history: Record<number, RoundResult>;
+  /**
+   * Points a resumed run had already earned before this page load, so the
+   * score and the scene pick up where the player left off. Null when the
+   * server could not say. Display only.
+   */
+  carried: number | null;
   /** Answers the server turned away on the current prompt. Display only. */
   rejected: number;
   /** The server is taking no more tries on the current prompt. */
@@ -56,6 +62,7 @@ const initial: State = {
   error: null,
   busy: false,
   history: {},
+  carried: 0,
   rejected: 0,
   outOfTries: false,
   run: "not_started",
@@ -148,7 +155,21 @@ export function useGame(): Game {
         setState((s) => ({ ...s, day, date: today.date, error: null }));
         // The page always opens on the landing screen. A run in progress or a
         // finished one is picked up from its button, never on its own (G8).
-        setState((s) => ({ ...s, phase: "start", run: today.run }));
+        // A run in progress: ask what it has earned so far, which the calendar
+        // reports per day, so resuming starts from that score and depth.
+        let earned: number | null = 0;
+        if (today.run === "in_progress") {
+          try {
+            const { days } = await api.calendar();
+            earned = days.find((d) => d.date === today.date)?.points ?? null;
+          } catch {
+            earned = null;
+          }
+        }
+        setState((s) => {
+          const seen = Object.values(s.history).reduce((sum, r) => sum + r.points, 0);
+          return { ...s, phase: "start", run: today.run, carried: earned === null ? null : Math.max(0, earned - seen) };
+        });
       }),
     [guarded],
   );

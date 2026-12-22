@@ -2,7 +2,7 @@
   "id": "iv-restaurants",
   "text": "Name a restaurant in Isla Vista",
   "kind": "place",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Bands for this prompt were set by the owner by hand on 2026-12-21; do not re-rank automatically.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Bands for this prompt were set by the owner by hand on 2026-12-21; do not re-rank automatically. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
   "minAnswers": 15,
   "answers": [
     {
@@ -28,7 +28,7 @@
       "aliases": [
         "iv bagel cafe"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Bagel shop on Pardall Road."
     },
     {
@@ -36,7 +36,7 @@
       "aliases": [
         "blenders"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Smoothie shop with an Isla Vista location."
     },
     {
@@ -45,7 +45,7 @@
         "caje",
         "caje coffee"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Coffee shop on Pardall Road."
     },
     {
@@ -103,7 +103,7 @@
       "aliases": [
         "sams"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Sandwich shop in Isla Vista."
     },
     {
@@ -111,7 +111,7 @@
       "aliases": [
         "silver greens"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Former Isla Vista restaurant serving salads and sandwiches."
     },
     {
@@ -119,7 +119,7 @@
       "aliases": [
         "rockfire"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Grill restaurant on Pardall Road."
     },
     {
@@ -128,13 +128,13 @@
         "habit",
         "habit burger"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Burger chain with an Isla Vista location."
     },
     {
       "text": "Pizza My Heart",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Pizza chain with an Isla Vista location."
     },
     {
@@ -174,7 +174,7 @@
       "aliases": [
         "sushi ya"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Sushi restaurant in Isla Vista."
     },
     {
@@ -182,7 +182,7 @@
       "aliases": [
         "dominos"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Pizza chain with an Isla Vista location."
     },
     {
@@ -219,5 +219,6 @@
       "band": 4,
       "note": "Added by the owner on 2026-12-21."
     }
-  ]
+  ],
+  "fixedTiers": true
 }

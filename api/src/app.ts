@@ -4,7 +4,7 @@ import { type Context, Hono } from "hono";
 import { getSignedCookie, setSignedCookie } from "hono/cookie";
 import { cors } from "hono/cors";
 import type { ContentfulStatusCode } from "hono/utils/http-status";
-import { type VerifyGoogle, getMe, setDisplayName, signIn } from "./accounts";
+import { cleanDisplayName, getMe, setDisplayName } from "./accounts";
 import type { ApiConfig } from "./config";
 import { HttpError } from "./errors";
 import { saveFeedback } from "./feedback";
@@ -19,7 +19,6 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export interface AppDeps {
   pool: Pool;
   config: ApiConfig;
-  verifyGoogle: VerifyGoogle;
   /** The server's clock. Tests replace it. */
   now?: () => Date;
   /** The caller's IP address, for rate limiting. */
@@ -135,20 +134,21 @@ export function createApp(deps: AppDeps): Hono {
     return c.json({ ok: true });
   });
 
-  app.post("/api/auth/google", async (c) => {
-    const { credential } = await body(c);
-    if (typeof credential !== "string" || !credential) throw new HttpError(401, "invalid_token");
-    const claims = await deps.verifyGoogle(credential);
-    const player = await signIn(pool, await readPlayer(c), claims, config.allowedEmailDomain);
-    await writePlayer(c, player.playerId);
-    return c.json({ signedIn: true, displayName: player.displayName });
-  });
-
   app.get("/api/me", async (c) => c.json(await getMe(pool, await readPlayer(c))));
 
   app.put("/api/me/name", async (c) => {
     const { displayName } = await body(c);
-    return c.json(await setDisplayName(pool, await readPlayer(c), displayName));
+    const name = cleanDisplayName(displayName);
+    // A name may be chosen before the first prompt, so this can be the request
+    // that gives a new browser its player ID.
+    let playerId = await readPlayer(c);
+    if (!playerId) {
+      if (!allowNewPlayer(clientIp(c), now())) throw new HttpError(429, "rate_limited");
+      playerId = randomUUID();
+    }
+    const saved = await setDisplayName(pool, playerId, name);
+    await writePlayer(c, playerId);
+    return c.json(saved);
   });
 
   app.get("/api/leaderboard", async (c) => {

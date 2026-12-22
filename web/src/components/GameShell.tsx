@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, MotionConfig } from "motion/react";
 import { TIERS } from "@barbarillion/rules";
-import { TOWER_FEET, totalFeet } from "../height";
+import { totalFeet, useWorld } from "../world";
+import { DiveScene } from "./DiveScene";
 import { prefersReducedMotion } from "../useCountUp";
 import type { Game } from "../useGame";
 import { useGameSounds } from "../useSound";
@@ -40,6 +41,7 @@ export function GameShell({ game }: { game: Game }) {
   const [launching, setLaunching] = useState(false);
   const timer = useRef(0);
   const still = prefersReducedMotion();
+  const w = useWorld();
   const { phase, start } = game;
 
   useEffect(() => {
@@ -55,7 +57,7 @@ export function GameShell({ game }: { game: Game }) {
 
   const beforeRun = phase === "start" || phase === "loading" || (phase === "error" && !game.prompt && !game.summary);
   const playing = !beforeRun || launching;
-  const progress = totalFeet(game.summary?.results ?? Object.values(game.history)) / TOWER_FEET;
+  const progress = totalFeet(game.summary?.results ?? [...Object.values(game.history), { points: game.carried ?? 0 }], w) / w.maxFeet;
 
   let screen: { key: string; node: React.ReactNode } | null = null;
   if (phase === "prompt" && game.prompt) screen = { key: `p${game.prompt.promptId}`, node: <PromptScreen game={game} prompt={game.prompt} /> };
@@ -65,8 +67,12 @@ export function GameShell({ game }: { game: Game }) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase}>
-        <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length + game.rejected} still={still} />
+      <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase} data-world={w.key}>
+        {w.key === "dive" ? (
+          <DiveScene playing={playing} progress={progress} asking={phase === "prompt" || launching} rounds={Object.keys(game.history).length + game.rejected} still={still} />
+        ) : (
+          <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length + game.rejected} still={still} />
+        )}
         <Header game={game} />
         <AnimatePresence initial={false}>
           {phase === "start" && !launching && (
@@ -76,7 +82,7 @@ export function GameShell({ game }: { game: Game }) {
               exit={{ opacity: 0, scale: 1.06 }}
               transition={{ duration: 0.4, ease: "easeIn" }}
             >
-              <Landing busy={game.busy} run={game.run} archive={game.archive} onLaunch={launch} />
+              <Landing busy={game.busy} run={game.run} archive={game.archive} onLaunch={launch} words={w.words} />
             </motion.div>
           )}
         </AnimatePresence>
@@ -89,7 +95,7 @@ export function GameShell({ game }: { game: Game }) {
             )}
           </AnimatePresence>
         </main>
-        {(phase === "prompt" || phase === "result" || phase === "end") && <Gauge progress={progress} />}
+        {w.key === "tower" && (phase === "prompt" || phase === "result" || phase === "end") && <Gauge progress={progress} />}
         <p className="sr-only" aria-live="assertive">
           {announcement(game)}
         </p>

@@ -45,7 +45,7 @@ interface StoredState {
   aliases: string;
 }
 
-function canonical(entries: [string, string | number][]): string {
+function canonical(entries: [string, ...(string | number | null)[]][]): string {
   return JSON.stringify([...entries].sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)));
 }
 
@@ -53,7 +53,7 @@ function desiredState(p: PreparedPrompt): StoredState {
   return {
     text: p.text,
     kind: p.kind,
-    answers: canonical(p.answers.map((a) => [a.text, a.seed])),
+    answers: canonical(p.answers.map((a) => [a.text, a.seed, a.tier])),
     aliases: canonical([...p.aliases.entries()]),
   };
 }
@@ -65,8 +65,8 @@ async function storedState(db: Db, promptId: string): Promise<StoredState | null
   );
   const row = prompt.rows[0];
   if (!row) return null;
-  const answers = await db.query<{ canonical_text: string; seed_count: number }>(
-    "SELECT canonical_text, seed_count FROM answers WHERE prompt_id = $1 AND NOT retired",
+  const answers = await db.query<{ canonical_text: string; seed_count: number; tier: number | null }>(
+    "SELECT canonical_text, seed_count, tier FROM answers WHERE prompt_id = $1 AND NOT retired",
     [promptId],
   );
   const aliases = await db.query<{ normalized_text: string; canonical_text: string }>(
@@ -77,7 +77,7 @@ async function storedState(db: Db, promptId: string): Promise<StoredState | null
   return {
     text: row.text,
     kind: row.kind,
-    answers: canonical(answers.rows.map((a) => [a.canonical_text, a.seed_count])),
+    answers: canonical(answers.rows.map((a) => [a.canonical_text, a.seed_count, a.tier])),
     aliases: canonical(aliases.rows.map((a) => [a.normalized_text, a.canonical_text])),
   };
 }
@@ -90,12 +90,12 @@ async function writePrompt(db: Db, p: PreparedPrompt): Promise<void> {
   );
   const texts = p.answers.map((a) => a.text);
   const upserted = await db.query<{ id: number; canonical_text: string }>(
-    `INSERT INTO answers (prompt_id, canonical_text, seed_count)
-     SELECT $1, t.text, t.seed FROM unnest($2::text[], $3::int[]) AS t (text, seed)
+    `INSERT INTO answers (prompt_id, canonical_text, seed_count, tier)
+     SELECT $1, t.text, t.seed, t.tier FROM unnest($2::text[], $3::int[], $4::smallint[]) AS t (text, seed, tier)
      ON CONFLICT (prompt_id, canonical_text)
-       DO UPDATE SET seed_count = EXCLUDED.seed_count, retired = false
+       DO UPDATE SET seed_count = EXCLUDED.seed_count, tier = EXCLUDED.tier, retired = false
      RETURNING id, canonical_text`,
-    [p.id, texts, p.answers.map((a) => a.seed)],
+    [p.id, texts, p.answers.map((a) => a.seed), p.answers.map((a) => a.tier)],
   );
   await db.query(
     "UPDATE answers SET retired = true WHERE prompt_id = $1 AND NOT (canonical_text = ANY ($2::text[]))",

@@ -7,7 +7,7 @@ import {
   SEED_BASE,
   TIERS,
 } from "./constants";
-import { tierFor } from "./tiers";
+import { tierForAnswer } from "./tiers";
 
 export interface Signals {
   reviews: number; // review count on Google or Yelp
@@ -114,6 +114,20 @@ function singleTopBank(bands: readonly number[]): number[] | null {
 export interface BankAnswer {
   seed: number;
   band?: number;
+  /** Set on a long list: the answer's tier, 1 to 5, whatever its share. */
+  tier?: number;
+}
+
+/** Seeds per band for a long list with fixed tiers. They order the answers and feed the share shown; the tier is stored. */
+const FIXED_TIER_SEEDS = [600, 280, 120, 40, 10] as const;
+
+/**
+ * The bank for a long list (decided 2026-12-22): too many answers for the
+ * share thresholds to leave exactly one top answer, so each answer's tier is
+ * its band. One answer is the One in a Barbarillion and the long tail is Deepcut.
+ */
+export function fixedTierBank(bands: readonly number[]): number[] {
+  return bands.map((b) => FIXED_TIER_SEEDS[b - 1]!);
 }
 
 /**
@@ -134,7 +148,9 @@ export function validateBank(
     return errors;
   }
   const total = answers.reduce((sum, a) => sum + a.seed, 0);
-  const tiers = answers.map((a) => tierFor(a.seed, total));
+  const tiers = answers.map((a) => tierForAnswer(a.seed, total, a.tier));
+  const fixed = answers.filter((a) => a.tier !== undefined).length;
+  if (fixed > 0 && fixed < answers.length) errors.push("give every answer a tier, or none");
   for (const tier of TIERS) {
     if (!tiers.includes(tier)) errors.push(`no answer lands in the ${tier.name} tier`);
   }

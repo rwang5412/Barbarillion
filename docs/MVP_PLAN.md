@@ -13,7 +13,7 @@ The MVP is the daily run, instant rarity feedback, a shareable result, a daily l
 | Area | In the MVP | Deferred to after the MVP |
 | --- | --- | --- |
 | Gameplay | G1 to G11: seven prompts, 25-second server timer, alias matching with a narrow typo allowance, frozen rarity, five tiers, resume on reload, share text | Nothing |
-| Leaderboard | L1 to L3, L5, L6, L8: UCSB sign-in, display name, daily board, own rank, 30-second refresh | L4 weekly board; L7 history, streak and best day |
+| Leaderboard | L1 to L3, L5, L6, L8: display name, daily board, own rank, 30-second refresh | L4 weekly board; L7 history, streak and best day |
 | Prompt types | Place and campus prompts built from public signals | People prompts, class and professor prompts, the roster importer |
 | Content volume | 14 days loaded at launch of the beta, which is 98 prompts | The PRD's 30 days before any code |
 | Content tooling | Loader, bank builder with tier checks, export tool, enqueue tool | Place lister through the Google Places API; lists are gathered by hand first |
@@ -24,7 +24,7 @@ Three reasons for these cuts:
 
 - **People prompts wait.** They carry the privacy rules and the visibility bands. Place prompts need neither, so the game can launch while those are tested on paper.
 - **Content runs alongside code.** Writing 210 prompts before building anything delays the first playable run by weeks. Phase 1 here needs only one day of prompts, and the worker from Phase 5 then speeds up the rest.
-- **The daily board stays in.** Comparing scores with friends is the reason a student comes back, and the daily board is most of the sign-in work anyway.
+- **The daily board stays in.** Comparing scores with friends is the reason a student comes back, and with no sign-in it costs little.
 
 ## Phases at a glance
 
@@ -36,10 +36,10 @@ Three reasons for these cuts:
 | 3 | Game API | A full run passes through the API in a test |
 | 4 | Frontend | A full run passes in a phone-sized browser |
 | 5 | Worker and OpenAI drafting | A drafted prompt goes from queue to merged content file |
-| 6 | Sign-in and daily leaderboard | Two signed-in test players appear ranked correctly |
+| 6 | Display names and daily leaderboard | Two named test players appear ranked correctly |
 | 7 | Hardening and closed beta | Wrongly rejected answers fall under 2% |
 
-Test tools: Vitest for unit and integration tests, Playwright for browser tests, k6 for load tests. Integration tests run against a real Postgres in Docker, not a mock. OpenAI and Google are always replaced by fakes in tests.
+Test tools: Vitest for unit and integration tests, Playwright for browser tests, k6 for load tests. Integration tests run against a real Postgres in Docker, not a mock. OpenAI and Google Places are always replaced by fakes in tests.
 
 ## Phase 0: Foundation
 
@@ -196,24 +196,26 @@ One manual test with a real key and a small cap:
 
 Exit: one prompt goes from the enqueue tool to a merged content file, and the remaining days of the 14-day buffer are drafted through the worker.
 
-## Phase 6: Sign-in and daily leaderboard
+## Phase 6: Display names and daily leaderboard
 
 Build:
 
-- `POST /api/auth/google`, `PUT /api/me/name`, `GET /api/leaderboard` for the daily period.
-- The sign-in button, the display name screen and the leaderboard screen.
+There is no sign-in (decided 2026-12-22; the Google sign-in first built in this phase was removed).
 
-Tests, with Google's token check replaced by a fake:
+- `GET /api/me`, `PUT /api/me/name`, `GET /api/leaderboard` for the daily period.
+- The display name field and the leaderboard on the landing page.
 
-- [ ] A valid ucsb.edu token creates a player and sets the cookie; an invalid token returns 401; a valid token from another domain returns 403.
-- [ ] The domain is checked from the verified token's claims, never from text the browser sends.
-- [ ] A player who signs in after an anonymous run keeps that run and appears on the board.
-- [ ] Signing in on a second device switches the cookie to the account's player ID, and that account cannot play a second ranked run that day.
+Tests:
+
+- [ ] There is no sign-in endpoint, and a `players` row holds only an ID, a display name and a creation time.
+- [ ] Choosing a name in a new browser sets the cookie, and the run that follows is ranked under that name.
+- [ ] A player who chooses a name after finishing a run keeps that run and appears on the board.
+- [ ] A refused name sets no cookie and creates no row; first-time namers count against the new-player rate limit.
 - [ ] Display names: 2 characters fails, 3 passes, 20 passes, 21 fails; a taken name returns 409; a profane name returns 422; uniqueness ignores letter case.
 - [ ] The daily board orders by total points, and two players with the same total inside the top 100 are ordered by who finished first.
 - [ ] The viewer's rank is right for a player outside the top 100, and players with equal totals there share a rank.
-- [ ] Anonymous players never appear on the board.
-- [ ] No leaderboard response contains an email address, a real name or a Google account ID.
+- [ ] Players without a name never appear on the board.
+- [ ] A leaderboard response holds only rank, display name and points, never a player ID.
 - [ ] Two requests within 10 seconds run the ranking query once.
 - [ ] A period other than day returns 400.
 
@@ -255,10 +257,5 @@ In suggested order:
 
 ## Open decisions
 
-- [ ] Is the daily leaderboard in the MVP, as proposed, or does the first beta run without sign-in?
 - [ ] Which OpenAI model, and what monthly cap? A low cap is enough to draft the first 14 days.
 - [ ] Who reviews drafted prompts, and how many per week?
-
-## Deferred until the MVP works (decided 2026-12-21)
-
-- **Google sign-in in production.** The API starts without `GOOGLE_CLIENT_ID`; play is anonymous and the sign-in endpoint answers that sign-in is unavailable. To switch it on: create an OAuth web client in Google Cloud with `https://barbarillion.com` as an authorized origin, then set the ID on Render (API) and Vercel (frontend).

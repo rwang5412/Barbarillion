@@ -17,7 +17,7 @@ import {
   playDate,
   share,
   startOfPlayDate,
-  tierFor,
+  tierForAnswer,
 } from "@barbarillion/rules";
 import { HttpError } from "./errors";
 
@@ -256,6 +256,7 @@ interface Candidate {
   id: number;
   canonical_text: string;
   seed_count: number;
+  tier: number | null;
   seed_total: number;
 }
 
@@ -323,7 +324,7 @@ export async function submitAnswer(
   }
   if (row.attempts >= MAX_ATTEMPTS) throw new HttpError(429, "too_many_attempts");
 
-  const fields = `a.id, a.canonical_text, a.seed_count,
+  const fields = `a.id, a.canonical_text, a.seed_count, a.tier,
                   (SELECT sum(seed_count) FROM answers WHERE prompt_id = $1 AND NOT retired) AS seed_total`;
   const exact = await pool.query<Candidate>(
     `SELECT ${fields} FROM aliases al JOIN answers a ON a.id = al.answer_id
@@ -333,14 +334,20 @@ export async function submitAnswer(
   let hit = exact.rows[0];
   let corrected = false;
   if (!hit && !exactOnly) {
-    // No exact match: see whether it is a plain misspelling of one answer.
+    // No exact match: see whether it is a plain misspelling or a short form of one answer.
     const all = await pool.query<Candidate & { normalized_text: string }>(
       `SELECT al.normalized_text, ${fields} FROM aliases al JOIN answers a ON a.id = al.answer_id
        WHERE al.prompt_id = $1`,
       [promptId],
     );
     const byId = new Map(all.rows.map((r) => [r.id, r]));
-    const id = closestAnswer(normalized, all.rows.map((r) => ({ text: r.normalized_text, answer: r.id })));
+    // On a people prompt no word of a name may be left out as optional.
+    const kind = await pool.query<{ kind: string }>("SELECT kind FROM prompts WHERE id = $1", [promptId]);
+    const id = closestAnswer(
+      normalized,
+      all.rows.map((r) => ({ text: r.normalized_text, answer: r.id })),
+      { names: kind.rows[0]?.kind === "people" },
+    );
     hit = id === null ? undefined : byId.get(id);
     corrected = Boolean(hit);
   }
@@ -356,7 +363,7 @@ export async function submitAnswer(
     return { ...none, retry: true };
   }
 
-  const tier = tierFor(hit.seed_count, hit.seed_total);
+  const tier = tierForAnswer(hit.seed_count, hit.seed_total, hit.tier);
   // `points IS NULL` makes this the only write that can score the prompt:
   // a retry or double-click updates no row (rule 6).
   const stored = await pool.query(
@@ -440,9 +447,9 @@ export async function getAnswers(
   const row = rows.find((r) => r.position === position);
   if (!row) throw new HttpError(400, "bad_position");
 
-  const found = await pool.query<{ canonical_text: string; seed_count: number }>(
-    `SELECT canonical_text, seed_count FROM answers
-     WHERE prompt_id = $1 AND NOT retired ORDER BY seed_count, canonical_text`,
+  const found = await pool.query<{ canonical_text: string; seed_count: number; tier: number | null }>(
+    `SELECT canonical_text, seed_count, tier FROM answers
+     WHERE prompt_id = $1 AND NOT retired ORDER BY coalesce(tier, 0) DESC, seed_count, canonical_text`,
     [row.prompt_id],
   );
   const total = found.rows.reduce((sum, a) => sum + a.seed_count, 0);
@@ -450,7 +457,7 @@ export async function getAnswers(
     position,
     prompt: row.text,
     answers: found.rows.map((a) => {
-      const tier = tierFor(a.seed_count, total);
+      const tier = tierForAnswer(a.seed_count, total, a.tier);
       return { canonical: a.canonical_text, share: share(a.seed_count, total), tier: tier.key, points: tier.points };
     }),
   };

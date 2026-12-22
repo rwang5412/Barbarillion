@@ -81,7 +81,6 @@ export interface Calendar {
 }
 
 export interface Me {
-  signedIn: boolean;
   displayName: string | null;
 }
 

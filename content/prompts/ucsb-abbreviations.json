@@ -2,8 +2,9 @@
   "id": "ucsb-abbreviations",
   "text": "Name a UCSB abbreviation, acronym or nickname",
   "kind": "other",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
   "minAnswers": 15,
+  "fixedTiers": true,
   "answers": [
     {
       "text": "UCSB",
@@ -13,7 +14,8 @@
       ],
       "band": 1,
       "note": "University of California, Santa Barbara.",
-      "seed": 227
+      "seed": 600,
+      "tier": 1
     },
     {
       "text": "IV",
@@ -23,7 +25,8 @@
       ],
       "band": 1,
       "note": "Isla Vista, the community next to UCSB.",
-      "seed": 227
+      "seed": 600,
+      "tier": 1
     },
     {
       "text": "DP",
@@ -33,7 +36,8 @@
       ],
       "band": 2,
       "note": "Del Playa Drive in Isla Vista.",
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "The UCen",
@@ -42,7 +46,8 @@
       ],
       "band": 2,
       "note": "UCSB's University Center.",
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "DLG",
@@ -52,106 +57,118 @@
       ],
       "band": 2,
       "note": "A UCSB dining commons.",
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "FT",
       "aliases": [
         "francisco torres"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Former name of Santa Catalina Residence Hall; students still use FT.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "San Raf",
       "aliases": [
         "san rafael"
       ],
-      "band": 4,
+      "band": 3,
       "note": "San Rafael Residence Hall.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "San Nic",
       "aliases": [
         "san nicolas"
       ],
-      "band": 3,
+      "band": 2,
       "note": "San Nicolas Residence Hall.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "San Mig",
       "aliases": [
         "san miguel"
       ],
-      "band": 4,
+      "band": 3,
       "note": "San Miguel Residence Hall.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Manzi",
       "aliases": [
         "manzanita village"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Manzanita Village residence halls.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Trop",
       "aliases": [
         "tropicana"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Shorthand for the Tropicana student housing properties.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "The Rec Cen",
       "aliases": [
         "recreation center"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB Recreation Center.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "The Thunderdome",
       "aliases": [
         "events center"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Nickname for the UCSB Events Center.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Storke",
       "aliases": [
         "storke tower"
       ],
-      "band": 3,
+      "band": 2,
       "note": "The landmark tower on the UCSB campus.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "Campus Point",
       "aliases": [
         "campus point beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach and surf spot on the UCSB campus.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Sands",
       "aliases": [
         "sands beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach west of the UCSB campus.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "Devereux",
@@ -159,9 +176,10 @@
         "devereux beach",
         "devs"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach and surf break near Coal Oil Point.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "A.S.",
@@ -169,45 +187,50 @@
         "as",
         "associated students"
       ],
-      "band": 4,
+      "band": 2,
       "note": "UCSB Associated Students.",
-      "seed": 5
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "EOP",
       "aliases": [
         "educational opportunity program"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's Educational Opportunity Program.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "CLAS",
       "aliases": [
         "campus learning assistance services"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB tutoring and academic support program.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "CAPS",
       "aliases": [
         "counseling and psychological services"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB's student counseling service.",
-      "seed": 20
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "DSP",
       "aliases": [
         "disabled students program"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's disability accommodations program.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "BARC",
@@ -216,7 +239,8 @@
       ],
       "band": 3,
       "note": "UCSB student billing system.",
-      "seed": 20
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "GOLD",
@@ -226,52 +250,58 @@
       ],
       "band": 2,
       "note": "UCSB's student registration and records system.",
-      "seed": 50
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "SRB",
       "aliases": [
         "student resource building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Student Resource Building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "MCC",
       "aliases": [
         "multicultural center"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's MultiCultural Center.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "CSO",
       "aliases": [
         "community service officer"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Community Service Officers provide services including safety escorts.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "UCPD",
       "aliases": [
         "university of california police department"
       ],
-      "band": 4,
+      "band": 3,
       "note": "The UC police department, including its UCSB campus division.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "RHA",
       "aliases": [
         "residence halls association"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Residence Halls Association.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "OSL",
@@ -280,7 +310,8 @@
       ],
       "band": 4,
       "note": "UCSB Office of Student Life.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "IVCSD",
@@ -289,7 +320,8 @@
       ],
       "band": 4,
       "note": "Local government district serving Isla Vista.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "IVRPD",
@@ -298,7 +330,8 @@
       ],
       "band": 5,
       "note": "The parks and recreation district serving Isla Vista.",
-      "seed": 1
+      "seed": 10,
+      "tier": 5
     },
     {
       "text": "IVFP",
@@ -307,7 +340,8 @@
       ],
       "band": 4,
       "note": "Law enforcement station serving Isla Vista.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "SST",
@@ -317,52 +351,58 @@
       ],
       "band": 4,
       "note": "South Hall Trailer, used in UCSB room listings.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "SSMS",
       "aliases": [
         "social sciences and media studies"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Social Sciences and Media Studies building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "HSSB",
       "aliases": [
         "humanities and social sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Humanities and Social Sciences Building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "LSB",
       "aliases": [
         "life sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Life Sciences Building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "PSB",
       "aliases": [
         "physical sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Physical Sciences Building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "ESB",
       "aliases": [
         "engineering science building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Engineering Science Building.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "MSI",
@@ -371,7 +411,8 @@
       ],
       "band": 4,
       "note": "UCSB Marine Science Institute.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "NCEAS",
@@ -380,25 +421,28 @@
       ],
       "band": 4,
       "note": "A UCSB research center based in Santa Barbara.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "CCS",
       "aliases": [
         "college of creative studies"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Creative Studies.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "COE",
       "aliases": [
         "college of engineering"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Engineering.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "L&S",
@@ -406,27 +450,30 @@
         "letters and science",
         "college of letters and science"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Letters and Science.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "PSTAT",
       "aliases": [
         "statistics and applied probability"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB course prefix for statistics and applied probability.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "ECE",
       "aliases": [
         "electrical and computer engineering"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB department and course abbreviation.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "MCDB",
@@ -435,7 +482,8 @@
       ],
       "band": 4,
       "note": "UCSB department and course abbreviation.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "EEMB",
@@ -444,7 +492,8 @@
       ],
       "band": 4,
       "note": "UCSB department and course abbreviation.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "TMP",
@@ -453,16 +502,18 @@
       ],
       "band": 4,
       "note": "UCSB's technology management program and course prefix.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "KCSB",
       "aliases": [
         "kcsb fm"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's student-run radio station.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     },
     {
       "text": "IVTU",
@@ -471,7 +522,8 @@
       ],
       "band": 4,
       "note": "A UCSB Associated Students tenant advocacy organization.",
-      "seed": 5
+      "seed": 40,
+      "tier": 4
     },
     {
       "text": "The Deli",
@@ -479,12 +531,13 @@
         "iv deli mart",
         "isla vista deli mart"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Nickname for Isla Vista Deli Mart.",
-      "seed": 5
+      "seed": 120,
+      "tier": 3
     }
   ],
   "bank": {
-    "method": "bands"
+    "method": "tiers"
   }
 }

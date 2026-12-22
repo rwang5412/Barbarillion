@@ -71,8 +71,8 @@ These are the invariants the design depends on. A change that breaks one is wron
 1. **The server owns every rule.** The browser's countdown is display only. Deadlines use the server's clock.
 2. **Accepted answers never reach the browser before the player has answered.** Not in a response, not in the bundle.
 3. **Today's content is locked.** Nothing changes the answers, aliases or seed counts of a prompt scheduled for today.
-4. **Rarity is frozen for the day.** Share is seed count over seed total. No live counting on the answer path.
-5. **Matching is exact after normalization, plus one narrow typo allowance.** `closestAnswer` in `rules/` is the only looser match: one slip (two in long answers), never in short answers, never a first letter or a digit, never when two answers are equally close. Do not widen it without changing PRD G5. No AI judging at play time. The loader and the matcher use the same `normalize` function.
+4. **Rarity is frozen for the day.** Share is seed count over seed total. No live counting on the answer path. A long list (`fixedTiers` in its draft) stores each answer's tier in `answers.tier`; every other answer's tier comes from its share.
+5. **Matching is exact after normalization, plus one narrow typo and short-form allowance.** `closestAnswer` in `rules/` is the only looser match. A misspelling: one slip (two in long answers), never in short answers, never a first letter or a digit, never when two answers are equally close. A short form: the typed words are words of one answer in order, and the words left out are on the optional-word list (not on people prompts) or sit between the answer's typed first and last words. Do not widen it without changing PRD G5. No AI judging at play time. The loader and the matcher use the same `normalize` function.
 6. **Points are written once.** Never recompute a stored submission's points.
 7. **The loader is the only path into the game tables.** Content changes go through files in `content/` and a reviewed pull request.
 8. **The worker is off the play path.** The API never calls OpenAI and never waits on a job. The worker writes drafts and never writes to the game tables.
@@ -84,7 +84,7 @@ These are the invariants the design depends on. A change that breaks one is wron
 ## Conventions
 
 - Game logic goes in `rules/` as pure functions with unit tests. Request handlers fetch data and call them.
-- Integration tests use a real Postgres, not a mock. OpenAI and Google are always faked in tests; no test spends credits.
+- Integration tests use a real Postgres, not a mock. OpenAI and Google Places are always faked in tests; no test spends credits.
 - Every worker job is idempotent and keyed by what it works on.
 - All SQL is parameterized.
 - New environment variables are added to `.env.example` in the same change, and validated at startup.
@@ -94,7 +94,7 @@ These are the invariants the design depends on. A change that breaks one is wron
 ## Do not
 
 - Do not add Redis, a cache server or a second queue.
-- Do not add other sign-in methods, payments or ads.
+- Do not add sign-in of any kind, payments or ads. A player is the cookie ID and, if they choose one, a display name.
 - Do not scrape UCSBPlat, personal profiles or any site whose terms forbid it.
 - Do not use official UCSB logos or seals.
 - Do not copy Krillion's name, wording or visuals.

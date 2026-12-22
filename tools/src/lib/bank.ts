@@ -1,5 +1,5 @@
 import { ContentError, type DraftFile, type PromptFile } from "@barbarillion/db";
-import { bankFromBands, seedsFromScores, signalScore, validateBank } from "@barbarillion/rules";
+import { bankFromBands, fixedTierBank, seedsFromScores, signalScore, validateBank } from "@barbarillion/rules";
 
 /**
  * Turns a reviewed draft into a loadable prompt file by working out a seed
@@ -16,6 +16,16 @@ export function buildBank(draft: DraftFile, file = "draft"): PromptFile {
   const { answers } = draft;
   const banded = answers.filter((a) => a.band !== undefined).length;
   const signalled = answers.filter((a) => a.signals !== undefined).length;
+
+  if (draft.fixedTiers) {
+    if (banded !== answers.length) throw new ContentError(`${file}: a fixedTiers draft needs a "band" on every answer`);
+    const seeds = fixedTierBank(answers.map((a) => a.band!));
+    const tiered = answers.map((a, i) => ({ ...a, seed: seeds[i]!, tier: a.band! }));
+    const problems = validateBank(tiered, { singleTop: true, minAnswers: draft.minAnswers });
+    if (tiered.filter((a) => a.tier === 5).length !== 1) problems.push("a fixedTiers draft has exactly one band 5 answer");
+    if (problems.length) throw new ContentError(`${file}: ${problems.join("; ")}`);
+    return { ...draft, bank: { method: "tiers" }, answers: tiered };
+  }
 
   let method: "bands" | "signals";
   let seeds: number[];

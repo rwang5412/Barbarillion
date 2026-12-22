@@ -6,7 +6,7 @@
 // "band" (1 to 5) or "signals" (see docs/PRD.md, Rarity bank).
 import { mkdir, writeFile } from "node:fs/promises";
 import { draftFileSchema, parseWith, readJsonFile } from "@barbarillion/db";
-import { tierFor } from "@barbarillion/rules";
+import { tierForAnswer } from "@barbarillion/rules";
 import { parseArgs } from "./lib/args";
 import { buildBank } from "./lib/bank";
 
@@ -27,7 +27,7 @@ try {
   const total = prompt.answers.reduce((sum, a) => sum + a.seed, 0);
   const perTier = new Map<string, number>();
   for (const a of prompt.answers) {
-    const name = tierFor(a.seed, total).name;
+    const name = tierForAnswer(a.seed, total, a.tier).name;
     perTier.set(name, (perTier.get(name) ?? 0) + 1);
   }
   console.log(`Wrote ${outPath}: ${prompt.answers.length} answers, seed total ${total}, method ${prompt.bank.method}.`);

@@ -15,6 +15,16 @@ export const MAX_ATTEMPTS = 8;
 // forgiven up to the second, two from there on.
 export const TYPO_MIN_LENGTH = 5;
 export const TYPO_LONG_LENGTH = 9;
+// G5: the short-form allowance. Words a player may leave off a place or thing
+// ("girvetz" for Girvetz Hall, "mac cheese" for Mac and Cheese). Never applied
+// to a person's name, where "Hall" or "Park" may be the surname.
+export const OPTIONAL_WORDS = [
+  "and", "of", "at", "the",
+  "hall", "building", "bldg", "center", "centre", "library", "tower", "house", "court", "plaza", "park", "beach",
+  "street", "st", "road", "rd", "drive", "dr", "lane", "ln", "avenue", "ave", "way",
+] as const;
+// At most this many misspelled letters across the whole short form.
+export const SHORT_FORM_MAX_SLIPS = 2;
 
 export const TIERS = [
   { key: "plankton", name: "Plankton", minShare: 0.1, points: 10 },

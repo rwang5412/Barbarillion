@@ -53,7 +53,7 @@ export function Leaderboard() {
         {board === "loading" ? (
           <p className="board__empty">Loading scores.</p>
         ) : rows.length === 0 ? (
-          <p className="board__empty">No ranked climbs yet today.</p>
+          <p className="board__empty">No ranked runs yet today.</p>
         ) : (
           <Rows rows={rows.slice(0, 5)} />
         )}
@@ -67,13 +67,13 @@ export function Leaderboard() {
           <path d="M0 16c0-3 1.800-5 4.500-5 .6 0 1.100.1 1.600.3C4.400 12.500 3.500 14 3.300 16zM24 16c0-3-1.800-5-4.500-5-.6 0-1.100.1-1.600.3 1.700 1.200 2.600 2.700 2.800 4.700z" />
         </svg>
         <span>
-          {climbers} {climbers === 1 ? "climber" : "climbers"} today
+          {climbers} {climbers === 1 ? "player" : "players"} today
         </span>
       </button>
 
       <dialog ref={dialog} className="sheet" aria-labelledby="board-full-title">
         <h2 id="board-full-title">Today&rsquo;s top 100</h2>
-        <p className="sheet__lede">Signed-in UCSB players, ranked by today&rsquo;s points.</p>
+        <p className="sheet__lede">Named players who finished today, ranked by points.</p>
         <Rows rows={rows} />
         <form method="dialog" className="sheet__actions">
           <button className="btn" autoFocus>

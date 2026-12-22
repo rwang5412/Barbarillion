@@ -2,6 +2,7 @@ import { useRef, useSyncExternalStore } from "react";
 import { type SettingKey, settings } from "../settings";
 import { sound } from "../sound";
 import { useMuted } from "../useSound";
+import { useWorld, world, WORLDS, type WorldKey } from "../world";
 
 function useSetting(name: SettingKey): [boolean, (next: boolean) => void] {
   const value = useSyncExternalStore(settings.subscribe, () => settings.get(name), () => true);
@@ -32,6 +33,7 @@ export function Settings() {
   const [muted, setMuted] = useMuted();
   const [spelling, setSpelling] = useSetting("spelling");
   const [shareLink, setShareLink] = useSetting("shareLink");
+  const w = useWorld();
 
   return (
     <>
@@ -53,7 +55,7 @@ export function Settings() {
             if (on) sound.play("copy"); // turning sound on confirms itself
           }}
         >
-          The rope, the climb and the chime when an answer lands.
+          {w.words.sound}
         </Switch>
         <Switch id="set-spelling" title="Spelling fixes" on={spelling} onChange={setSpelling}>
           A near miss in spelling still counts as the answer you meant. Turn off to be held to the exact spelling.
@@ -61,6 +63,20 @@ export function Settings() {
         <Switch id="set-link" title="Share link" on={shareLink} onChange={setShareLink}>
           Put the game&rsquo;s link under your result when you share it.
         </Switch>
+        <div className="setting" role="radiogroup" aria-labelledby="set-scene-name">
+          <div>
+            <p id="set-scene-name" className="setting__name">Scene</p>
+            <p className="setting__note">Same game, same score. Only the journey changes.</p>
+          </div>
+          <div className="pick">
+            {(Object.keys(WORLDS) as WorldKey[]).map((key) => (
+              <label key={key} className="pick__item">
+                <input type="radio" name="world" checked={w.key === key} onChange={() => world.set(key)} />
+                <span>{WORLDS[key].label}</span>
+              </label>
+            ))}
+          </div>
+        </div>
         <form method="dialog" className="sheet__actions">
           <button className="btn" autoFocus>
             Done

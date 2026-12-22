@@ -14,7 +14,7 @@ export interface Leaderboard {
   generatedAt: number;
 }
 
-// Ranked: signed in, has chosen a display name, and has finished today's run.
+// Ranked: has chosen a display name and has finished today's run.
 const RANKED = `
   WITH ranked AS (
     SELECT pl.display_name,

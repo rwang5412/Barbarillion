@@ -17,12 +17,15 @@ import { fileURLToPath } from "node:url";
 export interface MockAnswer {
   canonical: string;
   seed: number;
+  tier?: number;
   aliases?: string[];
 }
 
 export interface MockPrompt {
   id: string;
   text: string;
+  /** "people" when the answers are names: the matcher then treats no word as optional. */
+  kind?: string;
   answers: MockAnswer[];
 }
 
@@ -148,7 +151,8 @@ const FIXTURE_PROMPTS: MockPrompt[] = [
 interface ContentFile {
   id: string;
   text: string;
-  answers: { text: string; aliases?: string[]; seed: number }[];
+  kind?: string;
+  answers: { text: string; aliases?: string[]; seed: number; tier?: number }[];
 }
 
 function contentDir(): string | null {
@@ -171,7 +175,8 @@ function dayOne(): MockPrompt[] | null {
       return {
         id: file.id,
         text: file.text,
-        answers: file.answers.map((a) => ({ canonical: a.text, seed: a.seed, aliases: a.aliases })),
+        kind: file.kind,
+        answers: file.answers.map((a) => ({ canonical: a.text, seed: a.seed, tier: a.tier, aliases: a.aliases })),
       };
     });
   } catch (err) {

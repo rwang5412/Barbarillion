@@ -5,6 +5,7 @@ import { dayLabel } from "./Calendar";
 import { Feedback } from "./Feedback";
 import { Leaderboard } from "./Leaderboard";
 import { ResetCountdown } from "./ResetCountdown";
+import type { World } from "../world";
 
 const NAME_ERRORS: Record<number, string> = {
   409: "Someone already has that name.",
@@ -17,13 +18,9 @@ interface Props {
   /** The earlier day being played, or null for today. */
   archive: string | null;
   onLaunch: () => void;
+  words: World["words"];
 }
 
-const CTA: Record<RunStatus, string> = {
-  not_started: "Begin ascent",
-  in_progress: "Resume ascent",
-  complete: "See today's climb",
-};
 
 const ARCHIVE_CTA: Record<RunStatus, string> = {
   not_started: "Play",
@@ -31,7 +28,8 @@ const ARCHIVE_CTA: Record<RunStatus, string> = {
   complete: "See",
 };
 
-export function Landing({ busy, run, archive, onLaunch }: Props) {
+export function Landing({ busy, run, archive, onLaunch, words }: Props) {
+  const cta: Record<RunStatus, string> = { not_started: words.begin, in_progress: words.resume, complete: words.see };
   const [me, setMe] = useState<Me | null>(null);
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
@@ -45,7 +43,7 @@ export function Landing({ busy, run, archive, onLaunch }: Props) {
         setMe(next);
         setName(next.displayName ?? "");
       },
-      () => alive && setMe({ signedIn: false, displayName: null }),
+      () => alive && setMe({ displayName: null }),
     );
     return () => {
       alive = false;
@@ -55,10 +53,10 @@ export function Landing({ busy, run, archive, onLaunch }: Props) {
   async function submit(event: FormEvent) {
     event.preventDefault();
     const wanted = name.trim();
-    if (me?.signedIn && wanted && wanted !== me.displayName) {
+    if (wanted && wanted !== (me?.displayName ?? "")) {
       setSaving(true);
       try {
-        setMe({ signedIn: true, ...(await api.setName(wanted)) });
+        setMe(await api.setName(wanted));
       } catch (error) {
         setNote((error instanceof ApiError && NAME_ERRORS[error.status]) || "Could not save that name. Try again.");
         setSaving(false);
@@ -69,7 +67,6 @@ export function Landing({ busy, run, archive, onLaunch }: Props) {
     onLaunch();
   }
 
-  const canName = me?.signedIn === true;
   return (
     <form className="landing" onSubmit={submit} aria-labelledby="wordmark">
       <h1 id="wordmark" className="sr-only">
@@ -90,9 +87,9 @@ export function Landing({ busy, run, archive, onLaunch }: Props) {
           name="displayName"
           autoComplete="nickname"
           maxLength={Math.min(20, MAX_INPUT_LENGTH)}
-          placeholder={canName ? "You" : "Anonymous"}
+          placeholder="Anonymous"
           value={name}
-          disabled={!canName}
+          disabled={saving}
           aria-describedby="name-note"
           onChange={(e) => {
             setName(e.target.value);
@@ -100,12 +97,12 @@ export function Landing({ busy, run, archive, onLaunch }: Props) {
           }}
         />
         <p id="name-note" className="namebox__note" role={note ? "alert" : undefined}>
-          {note || (me && !canName ? "Ranked names need sign-in, which is not built yet." : "")}
+          {note || "Add a name to appear on today\u2019s ranking."}
         </p>
       </div>
 
       <button className="cta" disabled={busy || saving} autoFocus>
-        <span>{archive ? `${ARCHIVE_CTA[run]} ${dayLabel(archive)}` : CTA[run]}</span>
+        <span>{archive ? `${ARCHIVE_CTA[run]} ${dayLabel(archive)}` : cta[run]}</span>
         <svg viewBox="0 0 34 24" width="34" height="24" aria-hidden="true">
           <path d="M2 12h28M21 3l9 9-9 9" fill="none" stroke="currentColor" strokeWidth="3.600" strokeLinecap="round" strokeLinejoin="round" />
         </svg>

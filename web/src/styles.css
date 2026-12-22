@@ -278,9 +278,9 @@ input {
   left: calc(-3 * var(--u));
   width: 100%;
   color: #14224f;
-  font-family: "JetBrains Mono Variable", var(--mono);
+  font-family: "Pixelify Sans Variable", "JetBrains Mono Variable", var(--mono);
   font-size: calc(104 * var(--u));
-  font-weight: 800;
+  font-weight: 700;
   font-synthesis: none;
   letter-spacing: 0.02em;
   line-height: 1;
@@ -1165,6 +1165,7 @@ button.cal__day:hover {
 
 .flash i {
   position: absolute;
+  top: var(--at);
   left: 0;
   width: var(--length);
   height: 3px;
@@ -1574,6 +1575,10 @@ button.cal__day:hover {
   font-size: 0.95rem;
   font-weight: 800;
   letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.panel__hint::first-letter {
   text-transform: uppercase;
 }
 
@@ -2725,4 +2730,47 @@ button.cal__day:hover {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------- Settings: choosing the scene ---------- */
+
+.pick {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.pick__item {
+  position: relative;
+  cursor: pointer;
+}
+
+.pick__item input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.pick__item span {
+  display: block;
+  padding: 7px 12px;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  font-size: 1.12rem;
+  white-space: nowrap;
+  transition:
+    border-color 140ms ease-out,
+    background-color 140ms ease-out;
+}
+
+.pick__item input:checked + span {
+  border-color: var(--ink);
+  background: var(--gold);
+}
+
+.pick__item input:focus-visible + span {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
 }

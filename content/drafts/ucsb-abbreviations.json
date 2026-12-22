@@ -2,7 +2,7 @@
   "id": "ucsb-abbreviations",
   "text": "Name a UCSB abbreviation, acronym or nickname",
   "kind": "other",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
   "minAnswers": 15,
   "answers": [
     {
@@ -54,7 +54,7 @@
       "aliases": [
         "francisco torres"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Former name of Santa Catalina Residence Hall; students still use FT."
     },
     {
@@ -62,7 +62,7 @@
       "aliases": [
         "san rafael"
       ],
-      "band": 4,
+      "band": 3,
       "note": "San Rafael Residence Hall."
     },
     {
@@ -70,7 +70,7 @@
       "aliases": [
         "san nicolas"
       ],
-      "band": 3,
+      "band": 2,
       "note": "San Nicolas Residence Hall."
     },
     {
@@ -78,7 +78,7 @@
       "aliases": [
         "san miguel"
       ],
-      "band": 4,
+      "band": 3,
       "note": "San Miguel Residence Hall."
     },
     {
@@ -86,7 +86,7 @@
       "aliases": [
         "manzanita village"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Manzanita Village residence halls."
     },
     {
@@ -94,7 +94,7 @@
       "aliases": [
         "tropicana"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Shorthand for the Tropicana student housing properties."
     },
     {
@@ -102,7 +102,7 @@
       "aliases": [
         "recreation center"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB Recreation Center."
     },
     {
@@ -110,7 +110,7 @@
       "aliases": [
         "events center"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Nickname for the UCSB Events Center."
     },
     {
@@ -118,7 +118,7 @@
       "aliases": [
         "storke tower"
       ],
-      "band": 3,
+      "band": 2,
       "note": "The landmark tower on the UCSB campus."
     },
     {
@@ -126,7 +126,7 @@
       "aliases": [
         "campus point beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach and surf spot on the UCSB campus."
     },
     {
@@ -134,7 +134,7 @@
       "aliases": [
         "sands beach"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach west of the UCSB campus."
     },
     {
@@ -143,7 +143,7 @@
         "devereux beach",
         "devs"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Beach and surf break near Coal Oil Point."
     },
     {
@@ -152,7 +152,7 @@
         "as",
         "associated students"
       ],
-      "band": 4,
+      "band": 2,
       "note": "UCSB Associated Students."
     },
     {
@@ -160,7 +160,7 @@
       "aliases": [
         "educational opportunity program"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's Educational Opportunity Program."
     },
     {
@@ -168,7 +168,7 @@
       "aliases": [
         "campus learning assistance services"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB tutoring and academic support program."
     },
     {
@@ -176,7 +176,7 @@
       "aliases": [
         "counseling and psychological services"
       ],
-      "band": 3,
+      "band": 2,
       "note": "UCSB's student counseling service."
     },
     {
@@ -184,7 +184,7 @@
       "aliases": [
         "disabled students program"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's disability accommodations program."
     },
     {
@@ -209,7 +209,7 @@
       "aliases": [
         "student resource building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Student Resource Building."
     },
     {
@@ -217,7 +217,7 @@
       "aliases": [
         "multicultural center"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's MultiCultural Center."
     },
     {
@@ -225,7 +225,7 @@
       "aliases": [
         "community service officer"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Community Service Officers provide services including safety escorts."
     },
     {
@@ -233,7 +233,7 @@
       "aliases": [
         "university of california police department"
       ],
-      "band": 4,
+      "band": 3,
       "note": "The UC police department, including its UCSB campus division."
     },
     {
@@ -241,7 +241,7 @@
       "aliases": [
         "residence halls association"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Residence Halls Association."
     },
     {
@@ -290,7 +290,7 @@
       "aliases": [
         "social sciences and media studies"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Social Sciences and Media Studies building."
     },
     {
@@ -298,7 +298,7 @@
       "aliases": [
         "humanities and social sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Humanities and Social Sciences Building."
     },
     {
@@ -306,7 +306,7 @@
       "aliases": [
         "life sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Life Sciences Building."
     },
     {
@@ -314,7 +314,7 @@
       "aliases": [
         "physical sciences building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Physical Sciences Building."
     },
     {
@@ -322,7 +322,7 @@
       "aliases": [
         "engineering science building"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB Engineering Science Building."
     },
     {
@@ -346,7 +346,7 @@
       "aliases": [
         "college of creative studies"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Creative Studies."
     },
     {
@@ -354,7 +354,7 @@
       "aliases": [
         "college of engineering"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Engineering."
     },
     {
@@ -363,7 +363,7 @@
         "letters and science",
         "college of letters and science"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB College of Letters and Science."
     },
     {
@@ -371,7 +371,7 @@
       "aliases": [
         "statistics and applied probability"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB course prefix for statistics and applied probability."
     },
     {
@@ -379,7 +379,7 @@
       "aliases": [
         "electrical and computer engineering"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB department and course abbreviation."
     },
     {
@@ -411,7 +411,7 @@
       "aliases": [
         "kcsb fm"
       ],
-      "band": 4,
+      "band": 3,
       "note": "UCSB's student-run radio station."
     },
     {
@@ -428,8 +428,9 @@
         "iv deli mart",
         "isla vista deli mart"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Nickname for Isla Vista Deli Mart."
     }
-  ]
+  ],
+  "fixedTiers": true
 }
