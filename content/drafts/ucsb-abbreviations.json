@@ -11,8 +11,8 @@
         "uc santa barbara",
         "santa barbara gauchos"
       ],
-      "note": "University of California, Santa Barbara.",
-      "band": 1
+      "band": 1,
+      "note": "University of California, Santa Barbara."
     },
     {
       "text": "IV",
@@ -20,8 +20,8 @@
         "i v",
         "isla vista"
       ],
-      "note": "Isla Vista, the community next to UCSB.",
-      "band": 1
+      "band": 1,
+      "note": "Isla Vista, the community next to UCSB."
     },
     {
       "text": "DP",
@@ -29,16 +29,16 @@
         "d p",
         "del playa"
       ],
-      "note": "Del Playa Drive in Isla Vista.",
-      "band": 2
+      "band": 2,
+      "note": "Del Playa Drive in Isla Vista."
     },
     {
       "text": "The UCen",
       "aliases": [
         "university center"
       ],
-      "note": "UCSB's University Center.",
-      "band": 3
+      "band": 2,
+      "note": "UCSB's University Center."
     },
     {
       "text": "DLG",
@@ -46,96 +46,96 @@
         "de la guerra dining commons",
         "de la guerra"
       ],
-      "note": "A UCSB dining commons.",
-      "band": 2
+      "band": 2,
+      "note": "A UCSB dining commons."
     },
     {
       "text": "FT",
       "aliases": [
         "francisco torres"
       ],
-      "note": "Former name of Santa Catalina Residence Hall; students still use FT.",
-      "band": 2
+      "band": 3,
+      "note": "Former name of Santa Catalina Residence Hall; students still use FT."
     },
     {
       "text": "San Raf",
       "aliases": [
         "san rafael"
       ],
-      "note": "San Rafael Residence Hall.",
-      "band": 3
+      "band": 4,
+      "note": "San Rafael Residence Hall."
     },
     {
       "text": "San Nic",
       "aliases": [
         "san nicolas"
       ],
-      "note": "San Nicolas Residence Hall.",
-      "band": 4
+      "band": 3,
+      "note": "San Nicolas Residence Hall."
     },
     {
       "text": "San Mig",
       "aliases": [
         "san miguel"
       ],
-      "note": "San Miguel Residence Hall.",
-      "band": 4
+      "band": 4,
+      "note": "San Miguel Residence Hall."
     },
     {
       "text": "Manzi",
       "aliases": [
         "manzanita village"
       ],
-      "note": "Manzanita Village residence halls.",
-      "band": 3
+      "band": 3,
+      "note": "Manzanita Village residence halls."
     },
     {
       "text": "Trop",
       "aliases": [
         "tropicana"
       ],
-      "note": "Shorthand for the Tropicana student housing properties.",
-      "band": 3
+      "band": 4,
+      "note": "Shorthand for the Tropicana student housing properties."
     },
     {
       "text": "The Rec Cen",
       "aliases": [
         "recreation center"
       ],
-      "note": "UCSB Recreation Center.",
-      "band": 3
+      "band": 3,
+      "note": "UCSB Recreation Center."
     },
     {
       "text": "The Thunderdome",
       "aliases": [
         "events center"
       ],
-      "note": "Nickname for the UCSB Events Center.",
-      "band": 4
+      "band": 4,
+      "note": "Nickname for the UCSB Events Center."
     },
     {
       "text": "Storke",
       "aliases": [
         "storke tower"
       ],
-      "note": "The landmark tower on the UCSB campus.",
-      "band": 3
+      "band": 3,
+      "note": "The landmark tower on the UCSB campus."
     },
     {
       "text": "Campus Point",
       "aliases": [
         "campus point beach"
       ],
-      "note": "Beach and surf spot on the UCSB campus.",
-      "band": 4
+      "band": 4,
+      "note": "Beach and surf spot on the UCSB campus."
     },
     {
       "text": "Sands",
       "aliases": [
         "sands beach"
       ],
-      "note": "Beach west of the UCSB campus.",
-      "band": 5
+      "band": 4,
+      "note": "Beach west of the UCSB campus."
     },
     {
       "text": "Devereux",
@@ -143,8 +143,8 @@
         "devereux beach",
         "devs"
       ],
-      "note": "Beach and surf break near Coal Oil Point.",
-      "band": 5
+      "band": 4,
+      "note": "Beach and surf break near Coal Oil Point."
     },
     {
       "text": "A.S.",
@@ -152,48 +152,48 @@
         "as",
         "associated students"
       ],
-      "note": "UCSB Associated Students.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB Associated Students."
     },
     {
       "text": "EOP",
       "aliases": [
         "educational opportunity program"
       ],
-      "note": "UCSB's Educational Opportunity Program.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB's Educational Opportunity Program."
     },
     {
       "text": "CLAS",
       "aliases": [
         "campus learning assistance services"
       ],
-      "note": "UCSB tutoring and academic support program.",
-      "band": 3
+      "band": 3,
+      "note": "UCSB tutoring and academic support program."
     },
     {
       "text": "CAPS",
       "aliases": [
         "counseling and psychological services"
       ],
-      "note": "UCSB's student counseling service.",
-      "band": 3
+      "band": 3,
+      "note": "UCSB's student counseling service."
     },
     {
       "text": "DSP",
       "aliases": [
         "disabled students program"
       ],
-      "note": "UCSB's disability accommodations program.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB's disability accommodations program."
     },
     {
       "text": "BARC",
       "aliases": [
         "billing accounts receivable collections"
       ],
-      "note": "UCSB student billing system.",
-      "band": 4
+      "band": 3,
+      "note": "UCSB student billing system."
     },
     {
       "text": "GOLD",
@@ -201,80 +201,80 @@
         "gaucho on line data",
         "gaucho online data"
       ],
-      "note": "UCSB's student registration and records system.",
-      "band": 2
+      "band": 2,
+      "note": "UCSB's student registration and records system."
     },
     {
       "text": "SRB",
       "aliases": [
         "student resource building"
       ],
-      "note": "UCSB Student Resource Building.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB Student Resource Building."
     },
     {
       "text": "MCC",
       "aliases": [
         "multicultural center"
       ],
-      "note": "UCSB's MultiCultural Center.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB's MultiCultural Center."
     },
     {
       "text": "CSO",
       "aliases": [
         "community service officer"
       ],
-      "note": "UCSB Community Service Officers provide services including safety escorts.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Community Service Officers provide services including safety escorts."
     },
     {
       "text": "UCPD",
       "aliases": [
         "university of california police department"
       ],
-      "note": "The UC police department, including its UCSB campus division.",
-      "band": 4
+      "band": 4,
+      "note": "The UC police department, including its UCSB campus division."
     },
     {
       "text": "RHA",
       "aliases": [
         "residence halls association"
       ],
-      "note": "UCSB Residence Halls Association.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Residence Halls Association."
     },
     {
       "text": "OSL",
       "aliases": [
         "office of student life"
       ],
-      "note": "UCSB Office of Student Life.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Office of Student Life."
     },
     {
       "text": "IVCSD",
       "aliases": [
         "isla vista community services district"
       ],
-      "note": "Local government district serving Isla Vista.",
-      "band": 5
+      "band": 4,
+      "note": "Local government district serving Isla Vista."
     },
     {
       "text": "IVRPD",
       "aliases": [
         "isla vista recreation and park district"
       ],
-      "note": "The parks and recreation district serving Isla Vista.",
-      "band": 5
+      "band": 5,
+      "note": "The parks and recreation district serving Isla Vista."
     },
     {
       "text": "IVFP",
       "aliases": [
         "isla vista foot patrol"
       ],
-      "note": "Law enforcement station serving Isla Vista.",
-      "band": 5
+      "band": 4,
+      "note": "Law enforcement station serving Isla Vista."
     },
     {
       "text": "SST",
@@ -282,80 +282,80 @@
         "south hall",
         "south hall trailer"
       ],
-      "note": "South Hall Trailer, used in UCSB room listings.",
-      "band": 5
+      "band": 4,
+      "note": "South Hall Trailer, used in UCSB room listings."
     },
     {
       "text": "SSMS",
       "aliases": [
         "social sciences and media studies"
       ],
-      "note": "UCSB Social Sciences and Media Studies building.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Social Sciences and Media Studies building."
     },
     {
       "text": "HSSB",
       "aliases": [
         "humanities and social sciences building"
       ],
-      "note": "UCSB Humanities and Social Sciences Building.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB Humanities and Social Sciences Building."
     },
     {
       "text": "LSB",
       "aliases": [
         "life sciences building"
       ],
-      "note": "UCSB Life Sciences Building.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Life Sciences Building."
     },
     {
       "text": "PSB",
       "aliases": [
         "physical sciences building"
       ],
-      "note": "UCSB Physical Sciences Building.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Physical Sciences Building."
     },
     {
       "text": "ESB",
       "aliases": [
         "engineering science building"
       ],
-      "note": "UCSB Engineering Science Building.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Engineering Science Building."
     },
     {
       "text": "MSI",
       "aliases": [
         "marine science institute"
       ],
-      "note": "UCSB Marine Science Institute.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB Marine Science Institute."
     },
     {
       "text": "NCEAS",
       "aliases": [
         "national center for ecological analysis and synthesis"
       ],
-      "note": "A UCSB research center based in Santa Barbara.",
-      "band": 5
+      "band": 4,
+      "note": "A UCSB research center based in Santa Barbara."
     },
     {
       "text": "CCS",
       "aliases": [
         "college of creative studies"
       ],
-      "note": "UCSB College of Creative Studies.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB College of Creative Studies."
     },
     {
       "text": "COE",
       "aliases": [
         "college of engineering"
       ],
-      "note": "UCSB College of Engineering.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB College of Engineering."
     },
     {
       "text": "L&S",
@@ -363,64 +363,64 @@
         "letters and science",
         "college of letters and science"
       ],
-      "note": "UCSB College of Letters and Science.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB College of Letters and Science."
     },
     {
       "text": "PSTAT",
       "aliases": [
         "statistics and applied probability"
       ],
-      "note": "UCSB course prefix for statistics and applied probability.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB course prefix for statistics and applied probability."
     },
     {
       "text": "ECE",
       "aliases": [
         "electrical and computer engineering"
       ],
-      "note": "UCSB department and course abbreviation.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB department and course abbreviation."
     },
     {
       "text": "MCDB",
       "aliases": [
         "molecular cellular and developmental biology"
       ],
-      "note": "UCSB department and course abbreviation.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB department and course abbreviation."
     },
     {
       "text": "EEMB",
       "aliases": [
         "ecology evolution and marine biology"
       ],
-      "note": "UCSB department and course abbreviation.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB department and course abbreviation."
     },
     {
       "text": "TMP",
       "aliases": [
         "technology management program"
       ],
-      "note": "UCSB's technology management program and course prefix.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB's technology management program and course prefix."
     },
     {
       "text": "KCSB",
       "aliases": [
         "kcsb fm"
       ],
-      "note": "UCSB's student-run radio station.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB's student-run radio station."
     },
     {
       "text": "IVTU",
       "aliases": [
         "isla vista tenants union"
       ],
-      "note": "A UCSB Associated Students tenant advocacy organization.",
-      "band": 5
+      "band": 4,
+      "note": "A UCSB Associated Students tenant advocacy organization."
     },
     {
       "text": "The Deli",
@@ -428,8 +428,8 @@
         "iv deli mart",
         "isla vista deli mart"
       ],
-      "note": "Nickname for Isla Vista Deli Mart.",
-      "band": 5
+      "band": 4,
+      "note": "Nickname for Isla Vista Deli Mart."
     }
   ]
 }

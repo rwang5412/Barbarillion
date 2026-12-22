@@ -8,86 +8,86 @@
     {
       "text": "Actuarial Science",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Anthropology",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Applied Mathematics",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Aquatic Biology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Art",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Artificial Intelligence",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Asian American Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Biochemistry",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Biological Sciences",
       "aliases": [],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Biology",
       "aliases": [],
-      "band": 1,
+      "band": 2,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 120
+      "seed": 50
     },
     {
       "text": "Biopsychology",
       "aliases": [],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Black Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Chemical Engineering",
@@ -96,21 +96,21 @@
       ],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Chemistry",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Chemistry and Biochemistry",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Chicana and Chicano Studies",
@@ -118,16 +118,16 @@
         "chicano studies",
         "chicana studies"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Classics",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Communication",
@@ -137,16 +137,16 @@
       ],
       "band": 2,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Comparative Literature",
       "aliases": [
         "comp lit"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Computer Engineering",
@@ -155,7 +155,7 @@
       ],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Computer Science",
@@ -164,55 +164,55 @@
       ],
       "band": 1,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 120
+      "seed": 147
     },
     {
       "text": "Dance",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Earth Science",
       "aliases": [
         "earth sciences"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "East Asian Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Ecology and Evolution",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Economics",
       "aliases": [
         "econ"
       ],
-      "band": 2,
+      "band": 1,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 56
+      "seed": 147
     },
     {
       "text": "Economics and Accounting",
       "aliases": [
         "econ and accounting"
       ],
-      "band": 3,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Electrical Engineering",
@@ -221,14 +221,14 @@
       ],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "English",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Environmental Studies",
@@ -237,14 +237,14 @@
       ],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Feminist Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Film and Media Studies",
@@ -254,120 +254,120 @@
       ],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Financial Mathematics and Statistics",
       "aliases": [
         "financial math and statistics"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "French",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Geography",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "German",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Global Studies",
       "aliases": [],
-      "band": 3,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "History",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "History of Art and Architecture",
       "aliases": [
         "art history"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "History of Policy, Law, and Governance",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Interdisciplinary Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Italian Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Language, Culture, and Society",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Latin American and Iberian Studies",
       "aliases": [
         "lais"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Linguistics",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Marine Science",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Mathematics",
       "aliases": [
         "math"
       ],
-      "band": 4,
+      "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Mechanical Engineering",
@@ -376,72 +376,72 @@
       ],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Medieval Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Middle East Studies",
       "aliases": [
         "middle eastern studies"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Music",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Music Composition",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Music Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Philosophy",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Physical Geography",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Physics",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Physiology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Political Science",
@@ -450,147 +450,147 @@
       ],
       "band": 2,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Portuguese",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Actuarial Science",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Applied Mathematics",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Biology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Biopsychology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Chemistry",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Communication",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Economics",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Economics and Accounting",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Film and Media Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Financial Mathematics and Statistics",
       "aliases": [],
       "band": 5,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "Pre-Global Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Mathematics",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Political Science",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Psychological & Brain Sciences",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Sociology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pre-Statistics and Data Science",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Psychological & Brain Sciences",
       "aliases": [],
       "band": 2,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Religious Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Russian and East European Studies",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Sociology",
@@ -599,14 +599,14 @@
       ],
       "band": 3,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Spanish",
       "aliases": [],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Statistics and Data Science",
@@ -615,30 +615,30 @@
       ],
       "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Theater",
       "aliases": [
         "theatre"
       ],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Writing and Literature",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Zoology",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "source": "https://catalog.ucsb.edu/programs",
-      "seed": 2
+      "seed": 5
     }
   ],
   "bank": {

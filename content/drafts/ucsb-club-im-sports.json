@@ -8,7 +8,7 @@
     {
       "text": "Baseball",
       "aliases": [],
-      "band": 3
+      "band": 4
     },
     {
       "text": "Basketball",
@@ -18,31 +18,31 @@
     {
       "text": "Boxing",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Cycling",
       "aliases": [
         "biking"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Equestrian",
       "aliases": [
         "horseback riding"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Fencing",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Field hockey",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Ice hockey",
@@ -56,7 +56,7 @@
       "aliases": [
         "lax"
       ],
-      "band": 3
+      "band": 4
     },
     {
       "text": "Rowing",
@@ -104,7 +104,7 @@
     {
       "text": "Triathlon",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Ultimate Frisbee",
@@ -112,7 +112,7 @@
         "ultimate",
         "ultimate disc"
       ],
-      "band": 2
+      "band": 3
     },
     {
       "text": "Volleyball",
@@ -130,22 +130,22 @@
         "ski team",
         "snowboard team"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Badminton",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Judo",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Gymnastics",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Softball",
@@ -157,26 +157,26 @@
       "aliases": [
         "running club"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Flag football",
       "aliases": [
         "flag"
       ],
-      "band": 3
+      "band": 2
     },
     {
       "text": "Beach volleyball",
       "aliases": [
         "sand volleyball"
       ],
-      "band": 4
+      "band": 3
     },
     {
       "text": "Pickleball",
       "aliases": [],
-      "band": 4
+      "band": 3
     },
     {
       "text": "Dodgeball",
@@ -188,26 +188,26 @@
       "aliases": [
         "ping pong"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Kickball",
       "aliases": [],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Inner tube water polo",
       "aliases": [
         "innertube water polo"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Spikeball",
       "aliases": [
         "roundnet"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Racquetball",

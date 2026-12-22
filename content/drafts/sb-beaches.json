@@ -8,20 +8,20 @@
     {
       "text": "East Beach",
       "aliases": [],
-      "note": "Santa Barbara waterfront.",
-      "band": 3
+      "band": 3,
+      "note": "Santa Barbara waterfront."
     },
     {
       "text": "West Beach",
       "aliases": [],
-      "note": "West of Stearns Wharf in Santa Barbara.",
-      "band": 4
+      "band": 3,
+      "note": "West of Stearns Wharf in Santa Barbara."
     },
     {
       "text": "Leadbetter Beach",
       "aliases": [],
-      "note": "Near Santa Barbara City College.",
-      "band": 3
+      "band": 2,
+      "note": "Near Santa Barbara City College."
     },
     {
       "text": "Arroyo Burro Beach",
@@ -29,16 +29,16 @@
         "hendrys beach",
         "arroyo burro"
       ],
-      "note": "Santa Barbara county beach park.",
-      "band": 3
+      "band": 3,
+      "note": "Santa Barbara county beach park."
     },
     {
       "text": "Mesa Lane Beach",
       "aliases": [
         "mesa lane"
       ],
-      "note": "Reached by stairs from Santa Barbara's Mesa neighborhood.",
-      "band": 4
+      "band": 4,
+      "note": "Reached by stairs from Santa Barbara's Mesa neighborhood."
     },
     {
       "text": "Thousand Steps Beach",
@@ -46,128 +46,128 @@
         "1000 steps beach",
         "thousand steps"
       ],
-      "note": "Beach below Santa Barbara's Mesa neighborhood.",
-      "band": 4
+      "band": 3,
+      "note": "Beach below Santa Barbara's Mesa neighborhood."
     },
     {
       "text": "Butterfly Beach",
       "aliases": [],
-      "note": "Montecito beach across from the Four Seasons Biltmore.",
-      "band": 2
+      "band": 2,
+      "note": "Montecito beach across from the Four Seasons Biltmore."
     },
     {
       "text": "Hammonds Beach",
       "aliases": [],
-      "note": "Montecito beach near Butterfly Beach.",
-      "band": 5
+      "band": 4,
+      "note": "Montecito beach near Butterfly Beach."
     },
     {
       "text": "Miramar Beach",
       "aliases": [],
-      "note": "Montecito beach near the Rosewood Miramar Beach resort.",
-      "band": 4
+      "band": 4,
+      "note": "Montecito beach near the Rosewood Miramar Beach resort."
     },
     {
       "text": "Fernald Point Beach",
       "aliases": [
         "fernald beach"
       ],
-      "note": "Montecito beach west of Summerland.",
-      "band": 5
+      "band": 4,
+      "note": "Montecito beach west of Summerland."
     },
     {
       "text": "Summerland Beach",
       "aliases": [],
-      "note": "Accessible from Lookout Park in Summerland.",
-      "band": 5
+      "band": 4,
+      "note": "Accessible from Lookout Park in Summerland."
     },
     {
       "text": "Loon Point Beach",
       "aliases": [
         "loon point"
       ],
-      "note": "Beach between Summerland and Padaro Lane.",
-      "band": 5
+      "band": 4,
+      "note": "Beach between Summerland and Padaro Lane."
     },
     {
       "text": "Padaro Beach",
       "aliases": [
         "padaro lane beach"
       ],
-      "note": "Beach along Padaro Lane near Carpinteria.",
-      "band": 5
+      "band": 4,
+      "note": "Beach along Padaro Lane near Carpinteria."
     },
     {
       "text": "Santa Claus Beach",
       "aliases": [
         "santa claus lane beach"
       ],
-      "note": "Beach along Santa Claus Lane near Carpinteria.",
-      "band": 4
+      "band": 4,
+      "note": "Beach along Santa Claus Lane near Carpinteria."
     },
     {
       "text": "Carpinteria State Beach",
       "aliases": [
         "carpinteria beach"
       ],
-      "note": "State beach in Carpinteria.",
-      "band": 3
+      "band": 4,
+      "note": "State beach in Carpinteria."
     },
     {
       "text": "Rincon Beach",
       "aliases": [
         "rincon point"
       ],
-      "note": "Beach and surf spot at the Santa Barbara–Ventura county line.",
-      "band": 4
+      "band": 4,
+      "note": "Beach and surf spot at the Santa Barbara–Ventura county line."
     },
     {
       "text": "Goleta Beach",
       "aliases": [
         "goleta beach park"
       ],
-      "note": "County beach park near UCSB.",
-      "band": 1
+      "band": 1,
+      "note": "County beach park near UCSB."
     },
     {
       "text": "Campus Point Beach",
       "aliases": [
         "campus point"
       ],
-      "note": "Beach at UCSB's Campus Point.",
-      "band": 1
+      "band": 1,
+      "note": "Beach at UCSB's Campus Point."
     },
     {
       "text": "Sands Beach",
       "aliases": [],
-      "note": "Beach by Coal Oil Point Reserve in Isla Vista.",
-      "band": 2
+      "band": 2,
+      "note": "Beach by Coal Oil Point Reserve in Isla Vista."
     },
     {
       "text": "Devereux Beach",
       "aliases": [],
-      "note": "Beach near Devereux Slough and Coal Oil Point.",
-      "band": 2
+      "band": 3,
+      "note": "Beach near Devereux Slough and Coal Oil Point."
     },
     {
       "text": "Haskell's Beach",
       "aliases": [
         "haskell beach"
       ],
-      "note": "Goleta beach near the Ritz-Carlton Bacara.",
-      "band": 5
+      "band": 4,
+      "note": "Goleta beach near the Ritz-Carlton Bacara."
     },
     {
       "text": "More Mesa Beach",
       "aliases": [],
-      "note": "Beach below the More Mesa bluffs.",
-      "band": 5
+      "band": 4,
+      "note": "Beach below the More Mesa bluffs."
     },
     {
       "text": "Hope Ranch Beach",
       "aliases": [],
-      "note": "Private beach in Hope Ranch.",
-      "band": 5
+      "band": 4,
+      "note": "Private beach in Hope Ranch."
     },
     {
       "text": "El Capitan State Beach",
@@ -175,96 +175,96 @@
         "el capitan beach",
         "el cap"
       ],
-      "note": "State beach west of Goleta.",
-      "band": 3
+      "band": 4,
+      "note": "State beach west of Goleta."
     },
     {
       "text": "Refugio State Beach",
       "aliases": [
         "refugio beach"
       ],
-      "note": "State beach west of El Capitan.",
-      "band": 4
+      "band": 4,
+      "note": "State beach west of El Capitan."
     },
     {
       "text": "Gaviota State Beach",
       "aliases": [
         "gaviota beach"
       ],
-      "note": "State beach at Gaviota State Park.",
-      "band": 4
+      "band": 4,
+      "note": "State beach at Gaviota State Park."
     },
     {
       "text": "Jalama Beach",
       "aliases": [
         "jalama beach county park"
       ],
-      "note": "County beach park southwest of Lompoc.",
-      "band": 4
+      "band": 4,
+      "note": "County beach park southwest of Lompoc."
     },
     {
       "text": "Ocean Beach",
       "aliases": [
         "ocean beach park"
       ],
-      "note": "County park beach at the mouth of the Santa Ynez River.",
-      "band": 5
+      "band": 4,
+      "note": "County park beach at the mouth of the Santa Ynez River."
     },
     {
       "text": "Surf Beach",
       "aliases": [
         "surf"
       ],
-      "note": "Beach near Lompoc and the Surf Amtrak station.",
-      "band": 5
+      "band": 4,
+      "note": "Beach near Lompoc and the Surf Amtrak station."
     },
     {
       "text": "Wall Beach",
       "aliases": [],
-      "note": "Beach on Vandenberg Space Force Base.",
-      "band": 5
+      "band": 4,
+      "note": "Beach on Vandenberg Space Force Base."
     },
     {
       "text": "Minuteman Beach",
       "aliases": [],
-      "note": "Beach on Vandenberg Space Force Base.",
-      "band": 5
+      "band": 5,
+      "note": "Beach on Vandenberg Space Force Base."
     },
     {
       "text": "Point Sal State Beach",
       "aliases": [
         "point sal beach"
       ],
-      "note": "Remote state beach in northern Santa Barbara County.",
-      "band": 5
+      "band": 4,
+      "note": "Remote state beach in northern Santa Barbara County."
     },
     {
       "text": "Guadalupe Beach",
       "aliases": [
         "rancho guadalupe beach"
       ],
-      "note": "Beach at Rancho Guadalupe Dunes Preserve.",
-      "band": 5
+      "band": 4,
+      "note": "Beach at Rancho Guadalupe Dunes Preserve."
     },
     {
       "text": "Water Canyon Beach",
       "aliases": [],
-      "note": "Beach on Santa Rosa Island in Channel Islands National Park.",
-      "band": 5
+      "band": 4,
+      "note": "Beach on Santa Rosa Island in Channel Islands National Park."
     },
     {
       "text": "Scorpion Beach",
       "aliases": [],
-      "note": "Beach at Scorpion Anchorage on Santa Cruz Island.",
-      "band": 5
+      "band": 4,
+      "note": "Beach at Scorpion Anchorage on Santa Cruz Island."
     },
     {
       "text": "Smugglers Cove Beach",
       "aliases": [
         "smugglers cove"
       ],
-      "note": "Beach at Smugglers Cove on Santa Cruz Island.",
-      "band": 5
+      "band": 4,
+      "note": "Beach at Smugglers Cove on Santa Cruz Island."
     }
   ]
 }

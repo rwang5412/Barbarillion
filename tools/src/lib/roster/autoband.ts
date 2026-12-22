@@ -10,7 +10,7 @@
 // look at bands 1 to 3 before the prompt ships.
 
 import type { DraftFile } from "@barbarillion/db";
-import { BAND_WEIGHTS, BAND_WEIGHT_MAX } from "@barbarillion/rules";
+import { singleTopFits } from "@barbarillion/rules";
 import { rosterDraft } from "./drafts";
 import { fold } from "./extract";
 
@@ -28,8 +28,8 @@ export const TEAM_PROMINENCE: Record<string, number> = {
   softball: 2,
 };
 
-/** Most answers allowed in bands 1 to 4. Band 4 shrinks if the list would be too heavy. */
-export const BAND_CAPS = [1, 4, 8, 20] as const;
+/** Most answers allowed in bands 1 to 3. Everyone else is band 4, bar the one band 5 answer. */
+export const BAND_CAPS = [1, 4, 8] as const;
 
 export interface Athlete {
   name: string;
@@ -66,32 +66,32 @@ export function athleteScore(a: Athlete): number {
 
 /**
  * Bands for one pool. Athletes are ranked by team prominence, then seniority,
- * then name (so the result never changes between runs), and fill bands 1 to 4
- * up to their caps. Everyone else, and everyone in a smaller sport, is band 5.
+ * then name (so the result never changes between runs), and fill bands 1 to 3
+ * up to their caps. Exactly one athlete, the lowest ranked, is band 5: the
+ * One in a Barbarillion. Everyone else is band 4. A pool too long for that
+ * (over 169 names) is refused by the bank builder: split it by team.
  */
 export function autoBand(pool: Athlete[]): Map<string, number> {
-  const ranked = pool
-    .filter((a) => athleteScore(a) > 0)
-    .sort((a, b) => athleteScore(b) - athleteScore(a) || a.name.localeCompare(b.name));
+  const order = [...pool].sort((a, b) => athleteScore(b) - athleteScore(a) || a.name.localeCompare(b.name));
+  const ranked = order.filter((a) => athleteScore(a) > 0);
   const caps = [...BAND_CAPS] as number[];
-  const weightOf = () => {
-    const placed = Math.min(ranked.length, caps.reduce((s, c) => s + c, 0));
-    let weight = pool.length - placed; // band 5 weighs 1 each
-    let left = ranked.length;
-    caps.forEach((cap, band) => {
-      const n = Math.min(cap, left);
-      weight += n * BAND_WEIGHTS[band]!;
-      left -= n;
-    });
-    return weight;
+  const placed = () => caps.map((cap, band) => Math.min(cap, Math.max(0, ranked.length - caps.slice(0, band).reduce((s, c) => s + c, 0))));
+  const fits = () => {
+    const [c1, c2, c3] = placed() as [number, number, number];
+    return singleTopFits(c1, c2, c3, pool.length - 1 - c1 - c2 - c3);
   };
-  while (weightOf() > BAND_WEIGHT_MAX && caps[3]! > 1) caps[3]! -= 1;
-
-  const bands = new Map<string, number>(pool.map((a) => [fold(a.name), 5]));
+  // A long pool gives up band 3, then band 2, places until the shares fit.
+  while (!fits() && (caps[2]! > 1 || caps[1]! > 1)) {
+    if (caps[2]! > 1) caps[2]! -= 1;
+    else caps[1]! -= 1;
+  }
+  const bands = new Map<string, number>(pool.map((a) => [fold(a.name), 4]));
   let next = 0;
   caps.forEach((cap, band) => {
     for (let i = 0; i < cap && next < ranked.length; i += 1, next += 1) bands.set(fold(ranked[next]!.name), band + 1);
   });
+  const last = order[order.length - 1];
+  if (last) bands.set(fold(last.name), 5);
   return bands;
 }
 

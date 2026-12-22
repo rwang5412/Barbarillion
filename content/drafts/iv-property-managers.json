@@ -10,56 +10,56 @@
       "aliases": [
         "wolfe property management"
       ],
-      "note": "Manages rental properties in Isla Vista.",
-      "band": 1
+      "band": 1,
+      "note": "Manages rental properties in Isla Vista."
     },
     {
       "text": "Sierra Property Management",
       "aliases": [
         "sierra"
       ],
-      "note": "Manages Isla Vista rental housing.",
-      "band": 4
+      "band": 4,
+      "note": "Manages Isla Vista rental housing."
     },
     {
       "text": "The Meridian Group",
       "aliases": [
         "meridian"
       ],
-      "note": "Leases and manages properties in Isla Vista.",
-      "band": 5
+      "band": 5,
+      "note": "Leases and manages properties in Isla Vista."
     },
     {
       "text": "KAMAP",
       "aliases": [
         "kamap property management"
       ],
-      "note": "Manages Isla Vista rental properties.",
-      "band": 5
+      "band": 2,
+      "note": "Manages Isla Vista rental properties."
     },
     {
       "text": "Koto Group",
       "aliases": [
         "koto"
       ],
-      "note": "Leases Isla Vista housing.",
-      "band": 2
+      "band": 4,
+      "note": "Leases Isla Vista housing."
     },
     {
       "text": "St. George & Associates",
       "aliases": [
         "saint george and associates"
       ],
-      "note": "Owns and manages Isla Vista rental properties.",
-      "band": 3
+      "band": 3,
+      "note": "Owns and manages Isla Vista rental properties."
     },
     {
       "text": "Playa Life IV",
       "aliases": [
         "playa life"
       ],
-      "note": "Leases student housing in Isla Vista.",
-      "band": 4
+      "band": 4,
+      "note": "Leases student housing in Isla Vista."
     },
     {
       "text": "Tropicana Student Living",
@@ -67,8 +67,8 @@
         "tropicana",
         "tropicana gardens"
       ],
-      "note": "Provides student housing in Isla Vista.",
-      "band": 5
+      "band": 4,
+      "note": "Provides student housing in Isla Vista."
     },
     {
       "text": "Santa Barbara Student Housing Cooperative",
@@ -76,8 +76,8 @@
         "santa barbara student housing co op",
         "sbshc"
       ],
-      "note": "Operates student housing cooperatives in Isla Vista.",
-      "band": 5
+      "band": 4,
+      "note": "Operates student housing cooperatives in Isla Vista."
     }
   ]
 }

@@ -9,7 +9,7 @@
       "text": "Burrito",
       "aliases": [],
       "band": 1,
-      "seed": 1047
+      "seed": 909
     },
     {
       "text": "Burrito Bowl",
@@ -17,7 +17,7 @@
         "bowl"
       ],
       "band": 4,
-      "seed": 12
+      "seed": 5
     },
     {
       "text": "Tacos",
@@ -25,39 +25,39 @@
         "taco"
       ],
       "band": 4,
-      "seed": 12
+      "seed": 5
     },
     {
       "text": "Quesadilla",
       "aliases": [],
       "band": 3,
-      "seed": 36
+      "seed": 20
     },
     {
       "text": "Nachos",
       "aliases": [],
       "band": 2,
-      "seed": 84
+      "seed": 50
     },
     {
       "text": "Taco Salad",
       "aliases": [],
       "band": 5,
-      "seed": 3
+      "seed": 1
     },
     {
       "text": "Chips and Guacamole",
       "aliases": [
         "chips and guac"
       ],
-      "band": 5,
-      "seed": 3
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Chips and Salsa",
       "aliases": [],
-      "band": 5,
-      "seed": 3
+      "band": 4,
+      "seed": 5
     }
   ],
   "bank": {

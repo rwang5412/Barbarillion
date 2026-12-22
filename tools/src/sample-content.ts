@@ -48,8 +48,8 @@ const SAMPLES: { id: string; text: string; entries: Entry[] }[] = [
   { id: "sample-sevens", text: "SAMPLE: Name a multiple of 7 up to 420", entries: SEVENS },
 ];
 
-/** Each list is in rough order of familiarity: 1, 3, 6 and 20 answers fill bands 1 to 4, the rest band 5. */
-const bandFor = (index: number) => (index < 1 ? 1 : index < 4 ? 2 : index < 10 ? 3 : index < 30 ? 4 : 5);
+/** Each list is in rough order of familiarity: 1, 3 and 6 answers fill bands 1 to 3, the last answer is band 5, the rest band 4. */
+const bandFor = (index: number, count: number) => (index < 1 ? 1 : index < 4 ? 2 : index < 10 ? 3 : index < count - 1 ? 4 : 5);
 
 export function samplePrompts() {
   return SAMPLES.map(({ id, text, entries }) => {
@@ -58,7 +58,7 @@ export function samplePrompts() {
       text,
       kind: "other",
       notes: "Development sample. Not game content.",
-      answers: entries.map(([answer, ...aliases], i) => ({ text: answer, aliases, band: bandFor(i) })),
+      answers: entries.map(([answer, ...aliases], i) => ({ text: answer, aliases, band: bandFor(i, entries.length) })),
     };
     return buildBank(draft, id);
   });

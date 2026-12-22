@@ -11,8 +11,8 @@
         "del playa",
         "dp"
       ],
-      "note": "Coastal street in Isla Vista.",
-      "band": 1
+      "band": 1,
+      "note": "Coastal street in Isla Vista."
     },
     {
       "text": "Sabado Tarde Road",
@@ -54,7 +54,7 @@
       "aliases": [
         "picasso"
       ],
-      "band": 4
+      "band": 3
     },
     {
       "text": "Pardall Road",
@@ -82,49 +82,49 @@
       "aliases": [
         "segovia"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Cordoba Road",
       "aliases": [
         "cordoba"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Seville Road",
       "aliases": [
         "seville"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Fortuna Road",
       "aliases": [
         "fortuna"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "El Greco Road",
       "aliases": [
         "el greco"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Cervantes Road",
       "aliases": [
         "cervantes"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Estero Road",
       "aliases": [
         "estero"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "El Nido Lane",
@@ -145,28 +145,28 @@
       "aliases": [
         "corto"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Camino del Sur",
       "aliases": [
         "camino del sur road"
       ],
-      "band": 3
+      "band": 4
     },
     {
       "text": "Camino Lindo",
       "aliases": [
         "lindo"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Camino Majorca",
       "aliases": [
         "majorca"
       ],
-      "band": 5
+      "band": 4
     },
     {
       "text": "Embarcadero del Mar",
@@ -187,8 +187,8 @@
       "aliases": [
         "storke"
       ],
-      "note": "Runs along the western edge of Isla Vista.",
-      "band": 4
+      "band": 4,
+      "note": "Runs along the western edge of Isla Vista."
     }
   ]
 }

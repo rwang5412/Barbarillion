@@ -34,7 +34,7 @@ export function buildBank(draft: DraftFile, file = "draft"): PromptFile {
   }
 
   const withSeeds = answers.map((a, i) => ({ ...a, seed: seeds[i]! }));
-  const errors = validateBank(withSeeds, { checkBands: method === "bands", minAnswers: draft.minAnswers });
+  const errors = validateBank(withSeeds, { checkBands: method === "bands", singleTop: method === "bands", minAnswers: draft.minAnswers });
   if (errors.length) throw new ContentError(`${file}: ${errors.join("; ")}`);
   return { ...draft, bank: { method }, answers: withSeeds };
 }

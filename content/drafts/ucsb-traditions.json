@@ -10,22 +10,22 @@
       "aliases": [
         "ucsb extravaganza"
       ],
-      "note": "Annual Associated Students music festival.",
-      "band": 2
+      "band": 2,
+      "note": "Annual Associated Students music festival."
     },
     {
       "text": "Deltopia",
       "aliases": [
         "deltopia weekend"
       ],
-      "note": "Annual Isla Vista street party.",
-      "band": 1
+      "band": 1,
+      "note": "Annual Isla Vista street party."
     },
     {
       "text": "Floatopia",
       "aliases": [],
-      "note": "Isla Vista beach and ocean-float party, historically held annually.",
-      "band": 2
+      "band": 2,
+      "note": "Isla Vista beach and ocean-float party, historically held annually."
     },
     {
       "text": "Halloween in Isla Vista",
@@ -33,32 +33,32 @@
         "iv halloween",
         "isla vista halloween"
       ],
-      "note": "Annual Halloween celebrations in Isla Vista.",
-      "band": 1
+      "band": 1,
+      "note": "Annual Halloween celebrations in Isla Vista."
     },
     {
       "text": "Chilla Vista",
       "aliases": [
         "chillavista"
       ],
-      "note": "Isla Vista community music and arts festival.",
-      "band": 3
+      "band": 3,
+      "note": "Isla Vista community music and arts festival."
     },
     {
       "text": "Pardall Carnival",
       "aliases": [
         "pardall carnival and festival"
       ],
-      "note": "Annual Isla Vista community carnival.",
-      "band": 3
+      "band": 4,
+      "note": "Annual Isla Vista community carnival."
     },
     {
       "text": "IV Daze",
       "aliases": [
         "isla vista daze"
       ],
-      "note": "Isla Vista community festival.",
-      "band": 4
+      "band": 4,
+      "note": "Isla Vista community festival."
     },
     {
       "text": "Reel Loud Film & Arts Festival",
@@ -66,60 +66,60 @@
         "reel loud",
         "reel loud film festival"
       ],
-      "note": "UCSB student film festival featuring silent films with live accompaniment.",
-      "band": 4
+      "band": 4,
+      "note": "UCSB student film festival featuring silent films with live accompaniment."
     },
     {
       "text": "UCSB Reads",
       "aliases": [],
-      "note": "Annual campus and community reading program.",
-      "band": 5
+      "band": 4,
+      "note": "Annual campus and community reading program."
     },
     {
       "text": "All Gaucho Reunion",
       "aliases": [
         "ucsb alumni reunion"
       ],
-      "note": "Annual UCSB alumni reunion.",
-      "band": 4
+      "band": 4,
+      "note": "Annual UCSB alumni reunion."
     },
     {
       "text": "Gaucho Gallop",
       "aliases": [],
-      "note": "UCSB alumni and community running event.",
-      "band": 5
+      "band": 5,
+      "note": "UCSB alumni and community running event."
     },
     {
       "text": "UCSB Give Day",
       "aliases": [
         "give day"
       ],
-      "note": "Annual UCSB fundraising event.",
-      "band": 5
+      "band": 4,
+      "note": "Annual UCSB fundraising event."
     },
     {
       "text": "UCSB Powwow",
       "aliases": [
         "ucsb pow wow"
       ],
-      "note": "Annual campus powwow organized by the American Indian and Indigenous Student Association.",
-      "band": 4
+      "band": 4,
+      "note": "Annual campus powwow organized by the American Indian and Indigenous Student Association."
     },
     {
       "text": "UCSB Commencement",
       "aliases": [
         "ucsb graduation"
       ],
-      "note": "Annual university graduation ceremonies.",
-      "band": 4
+      "band": 4,
+      "note": "Annual university graduation ceremonies."
     },
     {
       "text": "UCSB New Student Convocation",
       "aliases": [
         "ucsb convocation"
       ],
-      "note": "Annual welcome ceremony for new students.",
-      "band": 5
+      "band": 4,
+      "note": "Annual welcome ceremony for new students."
     },
     {
       "text": "UCSB Week of Welcome",
@@ -127,8 +127,8 @@
         "ucsb wow",
         "week of welcome"
       ],
-      "note": "Start-of-year program of events for students.",
-      "band": 4
+      "band": 3,
+      "note": "Start-of-year program of events for students."
     },
     {
       "text": "Tortilla tossing at UCSB soccer games",
@@ -136,16 +136,16 @@
         "tortilla toss",
         "throwing tortillas at soccer games"
       ],
-      "note": "Gaucho soccer fan tradition.",
-      "band": 3
+      "band": 3,
+      "note": "Gaucho soccer fan tradition."
     },
     {
       "text": "UCSB Dance Marathon",
       "aliases": [
         "dance marathon at ucsb"
       ],
-      "note": "Student-run fundraising event for Children's Miracle Network Hospitals.",
-      "band": 5
+      "band": 4,
+      "note": "Student-run fundraising event for Children's Miracle Network Hospitals."
     },
     {
       "text": "Relay For Life of UCSB",
@@ -153,8 +153,8 @@
         "ucsb relay for life",
         "relay for life at ucsb"
       ],
-      "note": "Campus fundraising event for the American Cancer Society.",
-      "band": 5
+      "band": 4,
+      "note": "Campus fundraising event for the American Cancer Society."
     },
     {
       "text": "Pilipino Cultural Night",
@@ -162,8 +162,8 @@
         "pcn",
         "ucsb pilipino cultural night"
       ],
-      "note": "Annual cultural production presented by UCSB's Kapatirang Pilipino.",
-      "band": 5
+      "band": 4,
+      "note": "Annual cultural production presented by UCSB's Kapatirang Pilipino."
     },
     {
       "text": "UCSB Black Graduation",
@@ -171,16 +171,16 @@
         "black grad",
         "black graduation"
       ],
-      "note": "Annual celebration recognizing Black graduates.",
-      "band": 5
+      "band": 4,
+      "note": "Annual celebration recognizing Black graduates."
     },
     {
       "text": "UCSB Lavender Graduation",
       "aliases": [
         "lavender graduation"
       ],
-      "note": "Annual celebration recognizing LGBTQ+ graduates.",
-      "band": 5
+      "band": 4,
+      "note": "Annual celebration recognizing LGBTQ+ graduates."
     }
   ]
 }

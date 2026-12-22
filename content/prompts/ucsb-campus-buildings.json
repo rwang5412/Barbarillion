@@ -10,64 +10,64 @@
       "aliases": [
         "engineering i"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Engineering building formerly known as Engineering I.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Engineering II",
       "aliases": [
         "engineering 2"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Engineering building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Engineering Science Building",
       "aliases": [
         "esb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Interdisciplinary engineering research building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Henley Hall",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Home to the Institute for Energy Efficiency.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Elings Hall",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Home to the California NanoSystems Institute at UCSB.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Kohn Hall",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Home to the Kavli Institute for Theoretical Physics.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Broida Hall",
       "aliases": [],
       "band": 3,
       "note": "Physics building.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Physical Sciences North",
       "aliases": [
         "psn"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Physical sciences building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Physical Sciences South",
@@ -76,37 +76,37 @@
       ],
       "band": 5,
       "note": "Physical sciences building.",
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "Chemistry Building",
       "aliases": [],
       "band": 4,
       "note": "Houses chemistry and biochemistry facilities.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Webb Hall",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Houses Earth Science facilities.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Noble Hall",
       "aliases": [],
       "band": 4,
       "note": "Science and laboratory building.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Life Sciences Building",
       "aliases": [
         "lsb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Biological sciences building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Biological Sciences II",
@@ -114,25 +114,25 @@
         "bio ii",
         "biological sciences 2"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Biological sciences building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Marine Science Research Building",
       "aliases": [
         "msrb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Marine science research facility.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Bren Hall",
       "aliases": [],
-      "band": 5,
+      "band": 3,
       "note": "Home to the Bren School of Environmental Science & Management.",
-      "seed": 2
+      "seed": 20
     },
     {
       "text": "Humanities and Social Sciences Building",
@@ -141,95 +141,95 @@
       ],
       "band": 3,
       "note": "Academic building on the eastern side of campus.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Social Sciences and Media Studies Building",
       "aliases": [
         "ssms"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Academic building housing social sciences and media studies.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Education Building",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Home to the Gevirtz Graduate School of Education.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Buchanan Hall",
       "aliases": [],
-      "band": 1,
+      "band": 2,
       "note": "Classroom and lecture-hall building.",
-      "seed": 120
+      "seed": 50
     },
     {
       "text": "Campbell Hall",
       "aliases": [],
       "band": 2,
       "note": "Large lecture and performance hall.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Girvetz Hall",
       "aliases": [],
       "band": 2,
       "note": "Classroom and academic office building.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Phelps Hall",
       "aliases": [],
       "band": 2,
       "note": "Classroom and academic office building.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Ellison Hall",
       "aliases": [],
-      "band": 3,
+      "band": 4,
       "note": "Academic building housing several departments.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "South Hall",
       "aliases": [],
       "band": 3,
       "note": "Academic office and classroom building.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "North Hall",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Academic building and site of the 1968 Black student occupation.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Kerr Hall",
       "aliases": [],
       "band": 4,
       "note": "Campus administrative building.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Cheadle Hall",
       "aliases": [],
       "band": 4,
       "note": "Campus administration building.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Student Affairs and Administrative Services Building",
       "aliases": [
         "saasb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Administrative and student services building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Student Resource Building",
@@ -238,7 +238,7 @@
       ],
       "band": 3,
       "note": "Building housing student support programs and services.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "UCSB Library",
@@ -249,7 +249,7 @@
       ],
       "band": 1,
       "note": "Main campus library, formerly known as the Donald C. Davidson Library.",
-      "seed": 120
+      "seed": 222
     },
     {
       "text": "University Center",
@@ -257,25 +257,25 @@
         "ucen",
         "ucen building"
       ],
-      "band": 2,
+      "band": 1,
       "note": "Campus student union building.",
-      "seed": 56
+      "seed": 222
     },
     {
       "text": "Corwin Pavilion",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Event space adjoining the University Center.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Mosher Alumni House",
       "aliases": [
         "alumni house"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Home to UCSB Alumni.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Robertson Gymnasium",
@@ -285,7 +285,7 @@
       ],
       "band": 4,
       "note": "Campus gymnasium and academic building.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "UCSB Recreation Center",
@@ -296,7 +296,7 @@
       ],
       "band": 3,
       "note": "Campus recreation facility.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "UCSB Events Center",
@@ -304,9 +304,9 @@
         "thunderdome",
         "events center"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Campus arena used for athletics and events.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Student Health Center",
@@ -314,46 +314,46 @@
         "student health",
         "ucsb student health"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Campus student health facility.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Public Safety Building",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Campus building housing public safety services.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Storke Communications Building",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Campus communications and media building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Arts Building",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Campus building housing arts facilities.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Music Building",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Building housing Department of Music facilities.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Theater and Dance Building",
       "aliases": [
         "theatre and dance building"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Building housing theater and dance facilities.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "San Miguel Residence Hall",
@@ -361,9 +361,9 @@
         "san miguel hall",
         "san miguel"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "San Nicolas Residence Hall",
@@ -371,9 +371,9 @@
         "san nicolas hall",
         "san nic"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Santa Cruz Residence Hall",
@@ -382,7 +382,7 @@
       ],
       "band": 4,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Santa Rosa Residence Hall",
@@ -391,7 +391,7 @@
       ],
       "band": 4,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Anacapa Residence Hall",
@@ -401,7 +401,7 @@
       ],
       "band": 4,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "San Rafael Residence Hall",
@@ -411,7 +411,7 @@
       ],
       "band": 4,
       "note": "Residence hall on the main campus.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Carrillo Dining Commons",
@@ -421,7 +421,7 @@
       ],
       "band": 4,
       "note": "Dining commons serving campus residents.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "De La Guerra Dining Commons",
@@ -431,7 +431,7 @@
       ],
       "band": 4,
       "note": "Dining commons near the Channel Islands residence halls.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Ortega Dining Commons",
@@ -441,25 +441,25 @@
       ],
       "band": 4,
       "note": "Dining commons on the main campus.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Loma Pelona Center",
       "aliases": [
         "loma pelona"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Campus meeting and event building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "UCSB Faculty Club",
       "aliases": [
         "faculty club"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Campus dining and event venue.",
-      "seed": 2
+      "seed": 5
     }
   ],
   "bank": {

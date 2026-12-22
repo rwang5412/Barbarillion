@@ -3,7 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { DAY_NAMES, type DayName } from "@barbarillion/rules";
-import { api, ApiError, type AnswerResult, type Summary } from "./api";
+import { api, ApiError, type AnswerResult, type RunStatus, type Summary } from "./api";
 
 export interface ActivePrompt {
   promptId: string;
@@ -39,6 +39,8 @@ interface State {
   rejected: number;
   /** The server is taking no more tries on the current prompt. */
   outOfTries: boolean;
+  /** Where today's run stood when the page opened. Decides the landing button's wording. */
+  run: RunStatus;
 }
 
 const initial: State = {
@@ -53,6 +55,7 @@ const initial: State = {
   history: {},
   rejected: 0,
   outOfTries: false,
+  run: "not_started",
 };
 
 export interface Game extends State {
@@ -135,12 +138,11 @@ export function useGame(): Game {
         const today = await api.today();
         const day = dayOverride() ?? today.day;
         setState((s) => ({ ...s, day, date: today.date, error: null }));
-        // G8: reloading resumes the run, and the clock has kept running.
-        if (today.run === "in_progress") await showNext();
-        else if (today.run === "complete") await showSummary();
-        else setState((s) => ({ ...s, phase: "start" }));
+        // The page always opens on the landing screen. A run in progress or a
+        // finished one is picked up from its button, never on its own (G8).
+        setState((s) => ({ ...s, phase: "start", run: today.run }));
       }),
-    [guarded, showNext, showSummary],
+    [guarded],
   );
 
   useEffect(() => {

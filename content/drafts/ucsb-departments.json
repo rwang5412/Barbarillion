@@ -1,291 +1,393 @@
 {
   "id": "ucsb-departments",
-  "kind": "other",
   "text": "Name an academic department at UCSB",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "kind": "other",
+  "notes": "Departments in the 2026-2027 General Catalog.",
+  "minAnswers": 15,
   "answers": [
     {
-      "text": "Department of Anthropology",
-      "aliases": [
-        "anthropology"
-      ]
+      "text": "Anthropology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Art",
-      "aliases": [
-        "art",
-        "studio art"
-      ]
+      "text": "Art",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Asian American Studies",
-      "aliases": [
-        "asian american studies"
-      ]
+      "text": "Asian American Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Black Studies",
-      "aliases": [
-        "black studies"
-      ]
+      "text": "Bioengineering",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Chemical Engineering",
-      "aliases": [
-        "chemical engineering",
-        "cheme"
-      ]
+      "text": "Black Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Chemistry and Biochemistry",
-      "aliases": [
-        "chemistry and biochemistry",
-        "chemistry",
-        "biochemistry"
-      ]
+      "text": "Chemical Engineering",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Chicana and Chicano Studies",
-      "aliases": [
-        "chicana and chicano studies",
-        "chicano studies",
-        "chicana studies"
-      ]
+      "text": "Chemistry and Biochemistry",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 2
     },
     {
-      "text": "Department of Classics",
-      "aliases": [
-        "classics"
-      ]
+      "text": "Chicana and Chicano Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Communication",
-      "aliases": [
-        "communication",
-        "communications"
-      ]
+      "text": "Classics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Computer Science",
-      "aliases": [
-        "computer science",
-        "cs"
-      ]
+      "text": "Communication",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
     },
     {
-      "text": "Department of Counseling, Clinical, and School Psychology",
-      "aliases": [
-        "counseling psychology",
-        "clinical psychology",
-        "school psychology",
-        "ccsp"
-      ]
+      "text": "Comparative Literature",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of East Asian Languages and Cultural Studies",
-      "aliases": [
-        "east asian languages and cultural studies",
-        "ealcs"
-      ]
+      "text": "Computer Engineering",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Earth Science",
-      "aliases": [
-        "earth science",
-        "geology"
-      ]
+      "text": "Computer Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 2
     },
     {
-      "text": "Department of Ecology, Evolution, and Marine Biology",
-      "aliases": [
-        "ecology evolution and marine biology",
-        "eemb"
-      ]
+      "text": "Counseling, Clinical & School Psychology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Economics",
-      "aliases": [
-        "economics",
-        "econ"
-      ]
+      "text": "Creative Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "note": "Part of the Gevirtz Graduate School of Education.",
-      "text": "Department of Education",
-      "aliases": [
-        "education"
-      ]
+      "text": "Dynamical Neuroscience",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Electrical and Computer Engineering",
-      "aliases": [
-        "electrical and computer engineering",
-        "ece"
-      ]
+      "text": "Earth Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of English",
-      "aliases": [
-        "english"
-      ]
+      "text": "East Asian Languages & Cultural Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Feminist Studies",
-      "aliases": [
-        "feminist studies"
-      ]
+      "text": "Ecology, Evolution & Marine Biology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Film and Media Studies",
-      "aliases": [
-        "film and media studies",
-        "film studies"
-      ]
+      "text": "Economics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 1
     },
     {
-      "text": "Department of French and Italian",
-      "aliases": [
-        "french and italian",
-        "french",
-        "italian"
-      ]
+      "text": "Education",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Geography",
-      "aliases": [
-        "geography"
-      ]
+      "text": "Electrical and Computer Engineering",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Germanic and Slavic Studies",
-      "aliases": [
-        "germanic and slavic studies",
-        "german studies",
-        "slavic studies"
-      ]
+      "text": "Engineering and Technology Leadership",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Global Studies",
-      "aliases": [
-        "global studies"
-      ]
+      "text": "Engineering Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of History",
-      "aliases": [
-        "history"
-      ]
+      "text": "English",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
     },
     {
-      "text": "Department of History of Art and Architecture",
-      "aliases": [
-        "history of art and architecture",
-        "art history"
-      ]
+      "text": "English for Multilingual Students",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Linguistics",
-      "aliases": [
-        "linguistics"
-      ]
+      "text": "Environmental Science & Management",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Materials",
-      "aliases": [
-        "materials",
-        "materials science"
-      ]
+      "text": "Environmental Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
     },
     {
-      "text": "Department of Mathematics",
-      "aliases": [
-        "mathematics",
-        "math"
-      ]
+      "text": "Exercise & Sport Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Mechanical Engineering",
-      "aliases": [
-        "mechanical engineering",
-        "me"
-      ]
+      "text": "Feminist Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Molecular, Cellular, and Developmental Biology",
-      "aliases": [
-        "molecular cellular and developmental biology",
-        "mcdb"
-      ]
+      "text": "Film and Media Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Music",
-      "aliases": [
-        "music"
-      ]
+      "text": "French and Italian",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Philosophy",
-      "aliases": [
-        "philosophy"
-      ]
+      "text": "Geography",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Physics",
-      "aliases": [
-        "physics"
-      ]
+      "text": "Germanic and Slavic Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Political Science",
-      "aliases": [
-        "political science",
-        "poli sci"
-      ]
+      "text": "Global Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Psychological & Brain Sciences",
-      "aliases": [
-        "psychological and brain sciences",
-        "psychology",
-        "pbs"
-      ]
+      "text": "Graduate Division",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Religious Studies",
-      "aliases": [
-        "religious studies"
-      ]
+      "text": "History",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
     },
     {
-      "text": "Department of Sociology",
-      "aliases": [
-        "sociology"
-      ]
+      "text": "History of Art and Architecture",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Spanish and Portuguese",
-      "aliases": [
-        "spanish and portuguese",
-        "spanish",
-        "portuguese"
-      ]
+      "text": "Interdisciplinary",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     },
     {
-      "text": "Department of Statistics and Applied Probability",
-      "aliases": [
-        "statistics and applied probability",
-        "statistics",
-        "pstat"
-      ]
+      "text": "Interdisciplinary Program in Quantitative Biosciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 5
     },
     {
-      "text": "Department of Theater and Dance",
-      "aliases": [
-        "theater and dance",
-        "theatre and dance",
-        "theater",
-        "dance"
-      ]
+      "text": "Latin American and Iberian Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Linguistics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Marine Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Materials",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Mathematics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 2
+    },
+    {
+      "text": "Mechanical Engineering",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
+    },
+    {
+      "text": "Media Arts & Technology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Medieval Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Military Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Molecular, Cellular & Develop. Biology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
+    },
+    {
+      "text": "Music",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Philosophy",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Physics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
+    },
+    {
+      "text": "Political Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 2
+    },
+    {
+      "text": "Psychological and Brain Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 1
+    },
+    {
+      "text": "Religious Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Sociology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 3
+    },
+    {
+      "text": "Spanish and Portuguese",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Speech & Hearing Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Statistics & Applied Probability",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Teacher Education Program",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Technology Management Program",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Theater and Dance",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
+    },
+    {
+      "text": "Writing Program",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/departments",
+      "band": 4
     }
   ]
 }

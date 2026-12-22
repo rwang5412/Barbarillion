@@ -50,7 +50,8 @@ describe("bank builder", () => {
     kind: "place",
     answers: names(count).map((text, i) => ({ text, aliases: [], ...extra(i) })),
   });
-  const band = (i: number) => ({ band: i < 1 ? 1 : i < 4 ? 2 : i < 10 ? 3 : i < 30 ? 4 : 5 });
+  // One band 5 answer per prompt: here it is the second in the list.
+  const band = (i: number) => ({ band: i < 1 ? 1 : i < 2 ? 5 : i < 5 ? 2 : i < 11 ? 3 : 4 });
 
   it("builds a banded bank where every answer lands in its band's tier", () => {
     const prompt = buildBank(draft(60, band));
@@ -58,10 +59,10 @@ describe("bank builder", () => {
     const total = prompt.answers.reduce((s, a) => s + a.seed, 0);
     expect(prompt.answers.map((a) => tierFor(a.seed, total).name)).toEqual([
       "Plankton",
+      "One in a Barbarillion",
       ...Array(3).fill("Schooler"),
       ...Array(6).fill("Rare"),
-      ...Array(20).fill("Deepcut"),
-      ...Array(30).fill("One in a Barbarillion"),
+      ...Array(49).fill("Deepcut"),
     ]);
     expect(() => parseWith(promptFileSchema, prompt, "x")).not.toThrow();
   });
@@ -99,7 +100,7 @@ describe("bank builder", () => {
     expect(() => buildBank(draft(14, band))).toThrow(ContentError);
     expect(() => buildBank({ ...draft(49, band), minAnswers: 50 })).toThrow(/at least 50/);
     // A short roster builds with the default minimum of 15.
-    const roster = buildBank(draft(20, (i) => ({ band: i < 1 ? 1 : i < 4 ? 2 : i < 8 ? 3 : i < 14 ? 4 : 5 })));
+    const roster = buildBank(draft(20, (i) => ({ band: i < 1 ? 1 : i < 4 ? 2 : i < 8 ? 3 : i < 19 ? 4 : 5 })));
     const total = roster.answers.reduce((s, a) => s + a.seed, 0);
     expect(tierFor(roster.answers[0]!.seed, total).name).toBe("Plankton");
     expect(tierFor(roster.answers[19]!.seed, total).name).toBe("One in a Barbarillion");
@@ -130,7 +131,7 @@ describe("draft to live content", () => {
 
     // The editor's step: check each answer and give it a band.
     const draft = parseWith(draftFileSchema, await readJson(`${dir}/drafts/places.json`), "draft");
-    draft.answers.forEach((a, i) => (a.band = i < 1 ? 1 : i < 4 ? 2 : i < 10 ? 3 : i < 30 ? 4 : 5));
+    draft.answers.forEach((a, i, all) => (a.band = i < 1 ? 1 : i < 4 ? 2 : i < 10 ? 3 : i < all.length - 1 ? 4 : 5));
     const prompt = buildBank(draft);
     await writeFile(`${dir}/prompts/places.json`, JSON.stringify(prompt));
 
@@ -208,24 +209,42 @@ describe("development sample content", () => {
 });
 
 describe("suggested bands", () => {
-  it("gives every list from 5 to 1,200 answers a bank that passes the checks", async () => {
+  it("gives every list from 5 to 169 answers exactly one band 5 answer and a bank that passes the checks", async () => {
     const { bandCounts, bandsFromTop } = await import("../src/index");
-    for (const n of [5, 6, 8, 9, 11, 12, 14, 20, 26, 40, 60, 84, 139, 172, 418, 431, 560, 1084, 1200]) {
+    for (let n = 5; n <= 169; n += 1) {
       const counts = bandCounts(n);
       expect(counts.reduce((a, b) => a + b, 0)).toBe(n);
       expect(Math.min(...counts), `n=${n}`).toBeGreaterThanOrEqual(1);
+      expect(counts[4]).toBe(1);
       const bands = bandsFromTop(n, []);
       const seeds = bankFromBands(bands);
-      expect(validateBank(seeds.map((seed, i) => ({ seed, band: bands[i] })), { checkBands: true, minAnswers: 5 }), `n=${n}`).toEqual([]);
+      expect(seeds.reduce((a, b) => a + b, 0), `n=${n}`).toBeLessThanOrEqual(1000);
+      expect(validateBank(seeds.map((seed, i) => ({ seed, band: bands[i] })), { checkBands: true, singleTop: true, minAnswers: 5 }), `n=${n}`).toEqual([]);
     }
   });
-  it("puts the chosen answers on top, ignores bad numbers, and fills a short ranking in list order", async () => {
+  it("refuses a list too long to have a single band 5 answer", async () => {
+    const { bandCounts } = await import("../src/index");
+    expect(() => bandCounts(170)).toThrow(/at most 169/);
+  });
+  it("keeps bands 1 to 3 at 2, 4 and 8 for an ordinary list", async () => {
+    const { bandCounts } = await import("../src/index");
+    expect(bandCounts(54)).toEqual([2, 4, 8, 39, 1]);
+    expect(bandCounts(102)).toEqual([2, 4, 8, 87, 1]);
+  });
+  it("puts the chosen answers on top, the named rarest answer in band 5, and ignores bad numbers", async () => {
     const { bandsFromTop } = await import("../src/index");
-    const bands = bandsFromTop(20, [19, 19, 99, -1, 7]);
+    const bands = bandsFromTop(20, [19, 19, 99, -1, 7], 12);
     expect(bands[19]).toBe(1);
     expect(bands[7]).toBe(1);
     expect(bands[0]).toBe(2); // the first unranked answer follows the two chosen ones
-    expect(bands.filter((b) => b === 5).length).toBe(20 - 2 - 2 - 3 - 5);
+    expect(bands[12]).toBe(5);
+    expect(bands.filter((b) => b === 5).length).toBe(1);
+    // A rarest answer that is also a top answer is ignored: the last answer takes band 5.
+    expect(bandsFromTop(20, [19, 7], 19)[18]).toBe(5);
+  });
+  it("flags a bank with more than one answer in the last tier", () => {
+    const bands = [1, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5];
+    const seeds = bankFromBands(bands);
+    expect(validateBank(seeds.map((seed, i) => ({ seed, band: bands[i] })), { singleTop: true }).join()).toMatch(/exactly one/);
   });
 });
-

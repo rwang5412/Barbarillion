@@ -10,332 +10,332 @@
       "aliases": [
         "inspiration point via jesusita"
       ],
-      "note": "Front-country trail accessed from San Roque Road.",
-      "band": 3
+      "band": 3,
+      "note": "Front-country trail accessed from San Roque Road."
     },
     {
       "text": "Tunnel Trail",
       "aliases": [
         "tunnel road trail"
       ],
-      "note": "Starts at the top of Tunnel Road.",
-      "band": 3
+      "band": 2,
+      "note": "Starts at the top of Tunnel Road."
     },
     {
       "text": "Rattlesnake Canyon Trail",
       "aliases": [
         "rattlesnake trail"
       ],
-      "note": "Starts near Skofield Park.",
-      "band": 2
+      "band": 2,
+      "note": "Starts near Skofield Park."
     },
     {
       "text": "Rattlesnake Connector Trail",
       "aliases": [
         "rattlesnake tunnel connector"
       ],
-      "note": "Connects Rattlesnake Canyon and Tunnel trails.",
-      "band": 5
+      "band": 4,
+      "note": "Connects Rattlesnake Canyon and Tunnel trails."
     },
     {
       "text": "Cold Spring Trail",
       "aliases": [
         "cold springs trail"
       ],
-      "note": "Montecito trail beginning on East Mountain Drive.",
-      "band": 3
+      "band": 3,
+      "note": "Montecito trail beginning on East Mountain Drive."
     },
     {
       "text": "West Fork Cold Spring Trail",
       "aliases": [
         "west fork trail"
       ],
-      "note": "Branch of the Cold Spring Trail.",
-      "band": 4
+      "band": 4,
+      "note": "Branch of the Cold Spring Trail."
     },
     {
       "text": "Hot Springs Canyon Trail",
       "aliases": [
         "montecito hot springs trail"
       ],
-      "note": "Leads toward the hot springs above Montecito.",
-      "band": 2
+      "band": 2,
+      "note": "Leads toward the hot springs above Montecito."
     },
     {
       "text": "San Ysidro Trail",
       "aliases": [
         "san ysidro canyon trail"
       ],
-      "note": "Montecito trail passing San Ysidro Falls.",
-      "band": 4
+      "band": 3,
+      "note": "Montecito trail passing San Ysidro Falls."
     },
     {
       "text": "McMenemy Trail",
       "aliases": [
         "mcmenemy canyon trail"
       ],
-      "note": "Connects with trails in the San Ysidro and Hot Springs areas.",
-      "band": 4
+      "band": 4,
+      "note": "Connects with trails in the San Ysidro and Hot Springs areas."
     },
     {
       "text": "Saddle Rock Trail",
       "aliases": [],
-      "note": "Montecito connector near the McMenemy Trail.",
-      "band": 5
+      "band": 4,
+      "note": "Montecito connector near the McMenemy Trail."
     },
     {
       "text": "Girard Trail",
       "aliases": [],
-      "note": "Montecito trail connecting with the McMenemy Trail.",
-      "band": 5
+      "band": 4,
+      "note": "Montecito trail connecting with the McMenemy Trail."
     },
     {
       "text": "Buena Vista Trail",
       "aliases": [
         "buena vista canyon trail"
       ],
-      "note": "Montecito front-country trail.",
-      "band": 4
+      "band": 4,
+      "note": "Montecito front-country trail."
     },
     {
       "text": "Romero Canyon Trail",
       "aliases": [
         "romero trail"
       ],
-      "note": "Montecito trail through Romero Canyon.",
-      "band": 4
+      "band": 4,
+      "note": "Montecito trail through Romero Canyon."
     },
     {
       "text": "Franklin Trail",
       "aliases": [
         "franklin canyon trail"
       ],
-      "note": "Carpinteria trail beginning near Carpinteria High School.",
-      "band": 4
+      "band": 4,
+      "note": "Carpinteria trail beginning near Carpinteria High School."
     },
     {
       "text": "Santa Monica Canyon Trail",
       "aliases": [
         "santa monica trail"
       ],
-      "note": "Front-country trail above Carpinteria.",
-      "band": 5
+      "band": 4,
+      "note": "Front-country trail above Carpinteria."
     },
     {
       "text": "Cathedral Peak Trail",
       "aliases": [],
-      "note": "Steep route to Cathedral Peak above Mission Canyon.",
-      "band": 3
+      "band": 3,
+      "note": "Steep route to Cathedral Peak above Mission Canyon."
     },
     {
       "text": "Arlington Peak Trail",
       "aliases": [],
-      "note": "Steep route above Santa Barbara.",
-      "band": 4
+      "band": 4,
+      "note": "Steep route above Santa Barbara."
     },
     {
       "text": "Seven Falls Trail",
       "aliases": [
         "7 falls trail"
       ],
-      "note": "Route to pools and cascades near Tunnel Trail.",
-      "band": 2
+      "band": 2,
+      "note": "Route to pools and cascades near Tunnel Trail."
     },
     {
       "text": "Inspiration Point Trail",
       "aliases": [],
-      "note": "Popular hike to a viewpoint above Santa Barbara.",
-      "band": 1
+      "band": 1,
+      "note": "Popular hike to a viewpoint above Santa Barbara."
     },
     {
       "text": "Tangerine Falls Trail",
       "aliases": [],
-      "note": "Informal route to a waterfall in the Cold Spring area.",
-      "band": 3
+      "band": 4,
+      "note": "Informal route to a waterfall in the Cold Spring area."
     },
     {
       "text": "Gaviota Peak Trail",
       "aliases": [],
-      "note": "Climbs to Gaviota Peak in Gaviota State Park.",
-      "band": 2
+      "band": 3,
+      "note": "Climbs to Gaviota Peak in Gaviota State Park."
     },
     {
       "text": "Gaviota Hot Springs Trail",
       "aliases": [
         "gaviota hot springs"
       ],
-      "note": "Short hike to hot springs in Gaviota State Park.",
-      "band": 3
+      "band": 3,
+      "note": "Short hike to hot springs in Gaviota State Park."
     },
     {
       "text": "Trespass Trail",
       "aliases": [],
-      "note": "Gaviota State Park route connecting toward Gaviota Peak.",
-      "band": 5
+      "band": 4,
+      "note": "Gaviota State Park route connecting toward Gaviota Peak."
     },
     {
       "text": "Gaviota Wind Caves Trail",
       "aliases": [
         "wind caves trail"
       ],
-      "note": "Leads to sandstone formations in Gaviota State Park.",
-      "band": 4
+      "band": 4,
+      "note": "Leads to sandstone formations in Gaviota State Park."
     },
     {
       "text": "Beach to Backcountry Trail",
       "aliases": [],
-      "note": "Gaviota State Park trail connecting coastal and inland areas.",
-      "band": 5
+      "band": 4,
+      "note": "Gaviota State Park trail connecting coastal and inland areas."
     },
     {
       "text": "Baron Ranch Trail",
       "aliases": [
         "baron ranch loop"
       ],
-      "note": "Trail at Baron Ranch on the Gaviota Coast.",
-      "band": 5
+      "band": 4,
+      "note": "Trail at Baron Ranch on the Gaviota Coast."
     },
     {
       "text": "Bill Wallace Trail",
       "aliases": [],
-      "note": "Trail in El Capitán State Park.",
-      "band": 5
+      "band": 4,
+      "note": "Trail in El Capitán State Park."
     },
     {
       "text": "Daffodil Trail",
       "aliases": [],
-      "note": "Trail in El Capitán State Park.",
-      "band": 5
+      "band": 4,
+      "note": "Trail in El Capitán State Park."
     },
     {
       "text": "El Capitán State Beach Coastal Trail",
       "aliases": [
         "el capitan coastal trail"
       ],
-      "note": "Coastal route at El Capitán State Beach.",
-      "band": 4
+      "band": 4,
+      "note": "Coastal route at El Capitán State Beach."
     },
     {
       "text": "Ellwood Mesa Coastal Trail",
       "aliases": [
         "ellwood bluffs trail"
       ],
-      "note": "Coastal trail across the Ellwood Mesa in Goleta.",
-      "band": 4
+      "band": 4,
+      "note": "Coastal trail across the Ellwood Mesa in Goleta."
     },
     {
       "text": "Coronado Butterfly Preserve Trail",
       "aliases": [],
-      "note": "Trail through the Goleta butterfly preserve.",
-      "band": 4
+      "band": 4,
+      "note": "Trail through the Goleta butterfly preserve."
     },
     {
       "text": "Carpinteria Bluffs Trail",
       "aliases": [
         "carpinteria bluffs nature preserve trail"
       ],
-      "note": "Coastal trail above the Carpinteria seal rookery.",
-      "band": 4
+      "band": 4,
+      "note": "Coastal trail above the Carpinteria seal rookery."
     },
     {
       "text": "Tar Pits Park Trail",
       "aliases": [],
-      "note": "Coastal trail in Carpinteria.",
-      "band": 5
+      "band": 4,
+      "note": "Coastal trail in Carpinteria."
     },
     {
       "text": "Lizard's Mouth Trail",
       "aliases": [],
-      "note": "Short route to sandstone formations near West Camino Cielo.",
-      "band": 1
+      "band": 1,
+      "note": "Short route to sandstone formations near West Camino Cielo."
     },
     {
       "text": "Knapp's Castle Trail",
       "aliases": [],
-      "note": "Short trail to the ruins near East Camino Cielo.",
-      "band": 3
+      "band": 3,
+      "note": "Short trail to the ruins near East Camino Cielo."
     },
     {
       "text": "Tequepis Trail",
       "aliases": [],
-      "note": "Climbs from the Santa Ynez Valley toward West Camino Cielo.",
-      "band": 5
+      "band": 4,
+      "note": "Climbs from the Santa Ynez Valley toward West Camino Cielo."
     },
     {
       "text": "Santa Cruz Trail",
       "aliases": [],
-      "note": "Backcountry trail beginning near Upper Oso.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail beginning near Upper Oso."
     },
     {
       "text": "Buckhorn Trail",
       "aliases": [],
-      "note": "Backcountry trail in the Santa Ynez Mountains.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail in the Santa Ynez Mountains."
     },
     {
       "text": "Little Pine Trail",
       "aliases": [],
-      "note": "Backcountry trail in the Upper Oso area.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail in the Upper Oso area."
     },
     {
       "text": "Camuesa Connector Trail",
       "aliases": [],
-      "note": "Backcountry route near Upper Oso.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry route near Upper Oso."
     },
     {
       "text": "Blue Canyon Trail",
       "aliases": [],
-      "note": "Santa Ynez backcountry trail accessed from the Romero area.",
-      "band": 5
+      "band": 4,
+      "note": "Santa Ynez backcountry trail accessed from the Romero area."
     },
     {
       "text": "Forbush Trail",
       "aliases": [
         "forbush flat trail"
       ],
-      "note": "Backcountry trail leading toward Forbush Flat.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail leading toward Forbush Flat."
     },
     {
       "text": "Cottam Trail",
       "aliases": [],
-      "note": "Backcountry trail in the Blue Canyon area.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail in the Blue Canyon area."
     },
     {
       "text": "North Cold Spring Trail",
       "aliases": [],
-      "note": "Backcountry trail on the north side of the Santa Ynez Mountains.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail on the north side of the Santa Ynez Mountains."
     },
     {
       "text": "Matias Potrero Trail",
       "aliases": [],
-      "note": "Backcountry trail in the Santa Ynez Mountains.",
-      "band": 5
+      "band": 5,
+      "note": "Backcountry trail in the Santa Ynez Mountains."
     },
     {
       "text": "Aliso Trail",
       "aliases": [],
-      "note": "Backcountry trail near the Santa Ynez River.",
-      "band": 5
+      "band": 4,
+      "note": "Backcountry trail near the Santa Ynez River."
     },
     {
       "text": "San Antonio Creek Trail",
       "aliases": [],
-      "note": "Multiuse trail in the Goleta area.",
-      "band": 5
+      "band": 4,
+      "note": "Multiuse trail in the Goleta area."
     },
     {
       "text": "Obern Trail",
       "aliases": [
         "goleta beach bike path"
       ],
-      "note": "Multiuse path connecting Goleta Beach with inland Goleta.",
-      "band": 5
+      "band": 4,
+      "note": "Multiuse path connecting Goleta Beach with inland Goleta."
     }
   ]
 }

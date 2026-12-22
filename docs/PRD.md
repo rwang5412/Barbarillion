@@ -73,7 +73,7 @@ The server owns every rule; the browser only displays.
 | G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. Nothing looser is corrected, so a guess cannot be turned into an answer. |
 | G6 | After an accepted answer the player sees the canonical answer matched, whether a misspelling was corrected, the answer's rarity share, and the points earned. After a rejected one the player sees only that it was not accepted. |
 | G7 | Points come from the rarity tiers below. A prompt that ends with no accepted answer scores 0. The maximum daily score is 700. |
-| G8 | One run per player per day. Reloading the page resumes the run, and the clock keeps running. |
+| G8 | One run per player per day. The page always opens on the landing screen; a run in progress is resumed from its button ("Resume ascent"), never automatically, and the clock has kept running. A finished run's results open from the same button. |
 | G9 | The end screen shows the total score, a per-prompt breakdown and a share button that copies a spoiler-free text summary. |
 | G10 | Play needs no sign-up. A player is an anonymous ID stored in a cookie. Sign-in is needed only for the leaderboard. |
 | G11 | The game is designed for phone browsers first and works with keyboard and screen reader. |
@@ -348,3 +348,11 @@ Courses and professors come from the official UCSB General Catalog (catalog.ucsb
 
 - Bands may be proposed automatically. `pnpm content:rank` asks the model which answers UCSB undergraduates would give most often, in order; a fixed rule then decides how many answers each band gets (at most 2, 4, 8 and 20 in bands 1 to 4). The editor reviews bands 1 to 3 before a prompt ships. Athlete pools are ranked by team and class year, not by the model.
 - A list too long for the fixed weights (over about 450 answers) is still valid: bands 1 to 4 are scaled up together so each band 5 answer becomes rarer. Every answer stays in its band's tier.
+
+### One answer per prompt is the One in a Barbarillion (decided 2026-12-21)
+
+- Every prompt has exactly one answer in the last tier. Bands 1 to 3 hold up to 2, 4 and 8 answers; every other answer is band 4 (Deepcut), and one answer, the most obscure, is band 5.
+- Seeds for such a prompt, out of 1,000: band 2 gets 50 each, band 3 gets 20, band 4 gets 5, band 5 gets 1, and the band 1 answers split the rest. Tiers are still calculated from share.
+- Because every Deepcut answer needs at least 0.5%, a prompt holds at most 169 answers. A longer list must be narrowed (one team, one GE area) and cannot be banked whole.
+- `pnpm content:rank` asks the model for the single most obscure answer as well as the best-known ones; `pnpm content:bank` refuses a banded prompt with more than one answer in the last tier.
+

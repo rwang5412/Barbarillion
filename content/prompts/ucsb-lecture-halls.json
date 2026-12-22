@@ -12,7 +12,7 @@
       ],
       "band": 1,
       "note": "Large auditorium used for lectures and events.",
-      "seed": 261
+      "seed": 369
     },
     {
       "text": "Buchanan Hall 1910",
@@ -21,16 +21,16 @@
       ],
       "band": 2,
       "note": "Lecture hall in Buchanan Hall.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Buchanan Hall 1920",
       "aliases": [
         "buchanan 1920"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Lecture hall in Buchanan Hall.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Buchanan Hall 1930",
@@ -39,16 +39,16 @@
       ],
       "band": 4,
       "note": "Lecture hall in Buchanan Hall.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Buchanan Hall 1940",
       "aliases": [
         "buchanan 1940"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture hall in Buchanan Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Girvetz Hall 1004",
@@ -57,7 +57,7 @@
       ],
       "band": 3,
       "note": "Large classroom in Girvetz Hall.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Girvetz Hall 1104",
@@ -66,16 +66,16 @@
       ],
       "band": 4,
       "note": "Classroom in Girvetz Hall.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Girvetz Hall 1112",
       "aliases": [
         "girvetz 1112"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Classroom in Girvetz Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Girvetz Hall 1115",
@@ -84,7 +84,7 @@
       ],
       "band": 5,
       "note": "Classroom in Girvetz Hall.",
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "Chemistry 1171",
@@ -93,34 +93,34 @@
       ],
       "band": 3,
       "note": "Lecture hall in the Chemistry building.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Chemistry 1179",
       "aliases": [
         "chem 1179"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture hall in the Chemistry building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Physics 1610",
       "aliases": [
         "physics building 1610"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture hall in the Physics building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Physics 1640",
       "aliases": [
         "physics building 1640"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture hall in the Physics building.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Phelps Hall 1420",
@@ -129,34 +129,34 @@
       ],
       "band": 4,
       "note": "Classroom in Phelps Hall.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Phelps Hall 1440",
       "aliases": [
         "phelps 1440"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Classroom in Phelps Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "North Hall 1006",
       "aliases": [
         "nh 1006"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture room in North Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "South Hall 1431",
       "aliases": [
         "sh 1431"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Classroom in South Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Harold Frank Hall 1104",
@@ -165,16 +165,16 @@
       ],
       "band": 4,
       "note": "Lecture room in Harold Frank Hall.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Elings Hall 1601",
       "aliases": [
         "elings 1601"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Lecture room in Elings Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Webb Hall 1100",
@@ -183,7 +183,7 @@
       ],
       "band": 4,
       "note": "Lecture room in Webb Hall.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Isla Vista Theater 1",
@@ -193,7 +193,7 @@
       ],
       "band": 1,
       "note": "One of the two UCSB classroom theaters in Isla Vista.",
-      "seed": 261
+      "seed": 369
     },
     {
       "text": "Isla Vista Theater 2",
@@ -203,7 +203,7 @@
       ],
       "band": 3,
       "note": "One of the two UCSB classroom theaters in Isla Vista.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Embarcadero Hall",
@@ -212,14 +212,14 @@
       ],
       "band": 2,
       "note": "UCSB classroom venue in Isla Vista.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Corwin Pavilion",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "UCSB venue used for lectures and other events.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Lotte Lehmann Concert Hall",
@@ -227,9 +227,9 @@
         "lehmann hall",
         "llch"
       ],
-      "band": 5,
+      "band": 4,
       "note": "UCSB music venue also used for lectures and classes.",
-      "seed": 2
+      "seed": 5
     }
   ],
   "bank": {

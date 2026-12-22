@@ -13,7 +13,7 @@
       ],
       "band": 1,
       "note": "Coastal street in Isla Vista.",
-      "seed": 257
+      "seed": 367
     },
     {
       "text": "Sabado Tarde Road",
@@ -21,7 +21,7 @@
         "sabado tarde"
       ],
       "band": 1,
-      "seed": 257
+      "seed": 367
     },
     {
       "text": "Trigo Road",
@@ -29,7 +29,7 @@
         "trigo"
       ],
       "band": 2,
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Pasado Road",
@@ -37,7 +37,7 @@
         "pasado"
       ],
       "band": 3,
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Sueno Road",
@@ -45,7 +45,7 @@
         "sueno"
       ],
       "band": 4,
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Abrego Road",
@@ -53,15 +53,15 @@
         "abrego"
       ],
       "band": 3,
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Picasso Road",
       "aliases": [
         "picasso"
       ],
-      "band": 4,
-      "seed": 8
+      "band": 3,
+      "seed": 20
     },
     {
       "text": "Pardall Road",
@@ -69,7 +69,7 @@
         "pardall"
       ],
       "band": 2,
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "El Colegio Road",
@@ -77,7 +77,7 @@
         "el colegio"
       ],
       "band": 3,
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Madrid Road",
@@ -85,63 +85,63 @@
         "madrid"
       ],
       "band": 4,
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Segovia Road",
       "aliases": [
         "segovia"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Cordoba Road",
       "aliases": [
         "cordoba"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Seville Road",
       "aliases": [
         "seville"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Fortuna Road",
       "aliases": [
         "fortuna"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "El Greco Road",
       "aliases": [
         "el greco"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Cervantes Road",
       "aliases": [
         "cervantes"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Estero Road",
       "aliases": [
         "estero"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "El Nido Lane",
@@ -149,7 +149,7 @@
         "el nido"
       ],
       "band": 5,
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "Camino Pescadero",
@@ -157,39 +157,39 @@
         "pescadero"
       ],
       "band": 4,
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Camino Corto",
       "aliases": [
         "corto"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Camino del Sur",
       "aliases": [
         "camino del sur road"
       ],
-      "band": 3,
-      "seed": 24
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Camino Lindo",
       "aliases": [
         "lindo"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Camino Majorca",
       "aliases": [
         "majorca"
       ],
-      "band": 5,
-      "seed": 2
+      "band": 4,
+      "seed": 5
     },
     {
       "text": "Embarcadero del Mar",
@@ -197,7 +197,7 @@
         "embarcadero del mar road"
       ],
       "band": 4,
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Embarcadero del Norte",
@@ -205,7 +205,7 @@
         "embarcadero del norte road"
       ],
       "band": 4,
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Storke Road",
@@ -214,7 +214,7 @@
       ],
       "band": 4,
       "note": "Runs along the western edge of Isla Vista.",
-      "seed": 8
+      "seed": 5
     }
   ],
   "bank": {

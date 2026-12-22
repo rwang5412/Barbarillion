@@ -1,0 +1,687 @@
+{
+  "id": "ucsb-ge-area-d",
+  "text": "Name a lower-division course, by code, that fulfills GE Area D (Social Sciences)",
+  "kind": "other",
+  "notes": "Courses numbered 1 to 99 with General Education Area D in the 2026-2027 General Catalog.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "ANTH 2",
+      "aliases": [
+        "ANTH2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introductory Cultural Anthropology (GE area D)",
+      "band": 2
+    },
+    {
+      "text": "ANTH 3",
+      "aliases": [
+        "ANTH3"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "World Archaeology (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "ANTH 7",
+      "aliases": [
+        "ANTH7"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introductory Biosocial Anthropology (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "ANTH 8",
+      "aliases": [
+        "ANTH8"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Health Beyond Borders (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "ANTH 25",
+      "aliases": [
+        "ANTH25"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Violence and the Japanese State (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "ANTH 3SS",
+      "aliases": [
+        "ANTH3SS"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Archaeology (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "ANTH W 3",
+      "aliases": [
+        "ANTHW3",
+        "ANTHW 3"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "World Archaeology (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 1",
+      "aliases": [
+        "ASAM1",
+        "ASAM 1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Asian American History, 1850-Present (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 2",
+      "aliases": [
+        "ASAM2",
+        "ASAM 2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "American Migration Since 1965: Asians and others in the United States (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 8",
+      "aliases": [
+        "ASAM8",
+        "ASAM 8"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Asian American Gender and Sexuality (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 9",
+      "aliases": [
+        "ASAM9",
+        "ASAM 9"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Race and Resistance: Asian American, Black, Chicana/o and Indigenous Freedom Struggles (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 11",
+      "aliases": [
+        "ASAM11",
+        "ASAM 11"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Community Studies Organizing for Change (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "AS AM 20",
+      "aliases": [
+        "ASAM20",
+        "ASAM 20"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Health Justice & Community (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "AS AMW 1",
+      "aliases": [
+        "ASAMW1",
+        "ASAMW 1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Asian American History, 1850-Present (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 1",
+      "aliases": [
+        "BLST1",
+        "BLST 1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to African-American Studies (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "BL ST 2",
+      "aliases": [
+        "BLST2",
+        "BLST 2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Blackness: Race, Repair and Reparation (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 4",
+      "aliases": [
+        "BLST4",
+        "BLST 4"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Critical Race Theory (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 6",
+      "aliases": [
+        "BLST6",
+        "BLST 6"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The Civil Rights Movement (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 11",
+      "aliases": [
+        "BLST11",
+        "BLST 11"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Community Studies Organizing for Change (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 15",
+      "aliases": [
+        "BLST15",
+        "BLST 15"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "African American Psychology (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "BL ST 68",
+      "aliases": [
+        "BLST68",
+        "BLST 68"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Roots & Routes: History, Politics, Reinventions (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "CH ST 1A",
+      "aliases": [
+        "CHST1A",
+        "CHST 1A"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Chicano/a Studies (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "CH ST 1B",
+      "aliases": [
+        "CHST1B",
+        "CHST 1B"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Chicano/a Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "CH ST 1C",
+      "aliases": [
+        "CHST1C",
+        "CHST 1C"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Chicano/a Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "CH STW 1B",
+      "aliases": [
+        "CHSTW1B",
+        "CHSTW 1B"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Chicano/a Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "CH STW 1C",
+      "aliases": [
+        "CHSTW1C",
+        "CHSTW 1C"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Chicano/a Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "C LIT 60",
+      "aliases": [
+        "CLIT60",
+        "CLIT 60"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Disability Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "COMM 1",
+      "aliases": [
+        "COMM1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Communication (GE area D)",
+      "band": 2
+    },
+    {
+      "text": "EACS 40",
+      "aliases": [
+        "EACS40"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Gender and Sexuality in Modern Asia (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "EACS 56",
+      "aliases": [
+        "EACS56"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Sex, Science, and Society: A Global History (GE area E,D)",
+      "band": 4
+    },
+    {
+      "text": "ECON 1",
+      "aliases": [
+        "ECON1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Principles of Economics-Micro (GE area D)",
+      "band": 2
+    },
+    {
+      "text": "ECON 2",
+      "aliases": [
+        "ECON2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Principles of Economics-Macro (GE area D)",
+      "band": 2
+    },
+    {
+      "text": "ECON 9",
+      "aliases": [
+        "ECON9"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Economics (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "ENV S 1",
+      "aliases": [
+        "ENVS1",
+        "ENVS 1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Environmental Studies (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "FEMST 20",
+      "aliases": [
+        "FEMST20"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Gender and Power: Introduction to Feminist Studies (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "FEMST 30",
+      "aliases": [
+        "FEMST30"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Women, Development and Globalization (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "FEMST 50",
+      "aliases": [
+        "FEMST50"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Feminisms and Social Justice (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "FEMST 60",
+      "aliases": [
+        "FEMST60"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Women of Color: Race, Class, and Ethnicity (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "FEMSTW 20",
+      "aliases": [
+        "FEMSTW20"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Gender and Power: Introduction to Feminist Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "GEOG 2",
+      "aliases": [
+        "GEOG2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "World Regions (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "GEOG 5",
+      "aliases": [
+        "GEOG5"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "People, Place, and Environment (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "GEOG 6",
+      "aliases": [
+        "GEOG6"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Sex, Drugs, & Geography (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "GEOG 20",
+      "aliases": [
+        "GEOG20"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Geography of Surfing (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "GLOBL 2",
+      "aliases": [
+        "GLOBL2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Socioeconomic and Political Processes (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "GLOBL 12",
+      "aliases": [
+        "GLOBL12"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "How to Think Like a Quantitative Social Scientist (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "GLOBLW 13",
+      "aliases": [
+        "GLOBLW13"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Climate Justice from the South (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 5",
+      "aliases": [
+        "HIST5"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The History of the Present (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 7",
+      "aliases": [
+        "HIST7"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Great Issues in the History of Public Policy (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 25",
+      "aliases": [
+        "HIST25"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Violence and the Japanese State (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "HIST 26",
+      "aliases": [
+        "HIST26"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Sex, Science, and Society: A Global History (GE area E,D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 74",
+      "aliases": [
+        "HIST74"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Poverty, Inequality and Social Justice in Historical and Global Context (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "HIST 17A",
+      "aliases": [
+        "HIST17A"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The American People (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 17B",
+      "aliases": [
+        "HIST17B"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The American People (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST 17C",
+      "aliases": [
+        "HIST17C"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The American People (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST W 17B",
+      "aliases": [
+        "HISTW17B",
+        "HISTW 17B"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The American People (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "HIST W 17C",
+      "aliases": [
+        "HISTW17C",
+        "HISTW 17C"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "The American People (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "JAPAN 25",
+      "aliases": [
+        "JAPAN25"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Violence and the Japanese State (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "JAPAN 63",
+      "aliases": [
+        "JAPAN63"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Sociology of Japan (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "LAIS 2",
+      "aliases": [
+        "LAIS2"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Blackness: Race, Repair and Reparation (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "LAIS W 13",
+      "aliases": [
+        "LAISW13",
+        "LAISW 13"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Global Climate Justice from the South (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "LING 20",
+      "aliases": [
+        "LING20"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Language And Linguistics (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "LING 34",
+      "aliases": [
+        "LING34"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Data Science and Data communication (GE area C,D)",
+      "band": 4
+    },
+    {
+      "text": "LING 36",
+      "aliases": [
+        "LING36"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Black American English (GE area D,E)",
+      "band": 4
+    },
+    {
+      "text": "LING 70",
+      "aliases": [
+        "LING70"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Language in Society (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "MS 27",
+      "aliases": [
+        "MS27"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "American Military History and the Evolution of Western Warfare (GE area D)",
+      "band": 5
+    },
+    {
+      "text": "POL S 12",
+      "aliases": [
+        "POLS12",
+        "POLS 12"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "American Government and Politics (GE area D)",
+      "band": 3
+    },
+    {
+      "text": "PSY 1",
+      "aliases": [
+        "PSY1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Psychology (GE area D)",
+      "band": 1
+    },
+    {
+      "text": "PSY W 1",
+      "aliases": [
+        "PSYW1",
+        "PSYW 1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Psychology (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "RG ST 7",
+      "aliases": [
+        "RGST7",
+        "RGST 7"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to American Religion (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "RG ST 14",
+      "aliases": [
+        "RGST14",
+        "RGST 14"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Native American Religious Studies (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "RG ST 35",
+      "aliases": [
+        "RGST35",
+        "RGST 35"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Religion and Politics (GE area D)",
+      "band": 4
+    },
+    {
+      "text": "SOC 1",
+      "aliases": [
+        "SOC1"
+      ],
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "Introduction to Sociology (GE area D)",
+      "band": 1
+    }
+  ]
+}

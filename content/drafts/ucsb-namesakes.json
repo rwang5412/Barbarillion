@@ -11,24 +11,24 @@
         "vernon cheadle",
         "vern cheadle"
       ],
-      "note": "Cheadle Hall; former UCSB chancellor.",
-      "band": 3
+      "band": 3,
+      "note": "Cheadle Hall; former UCSB chancellor."
     },
     {
       "text": "Clarence L. Phelps",
       "aliases": [
         "clarence phelps"
       ],
-      "note": "Phelps Hall; former president of Santa Barbara State College.",
-      "band": 1
+      "band": 2,
+      "note": "Phelps Hall; former president of Santa Barbara State College."
     },
     {
       "text": "Harold Girvetz",
       "aliases": [
         "harold h girvetz"
       ],
-      "note": "Girvetz Hall; UCSB philosophy professor.",
-      "band": 2
+      "band": 3,
+      "note": "Girvetz Hall; UCSB philosophy professor."
     },
     {
       "text": "William Henry Ellison",
@@ -36,8 +36,8 @@
         "william ellison",
         "w h ellison"
       ],
-      "note": "Ellison Hall; historian and former campus provost.",
-      "band": 3
+      "band": 4,
+      "note": "Ellison Hall; historian and former campus provost."
     },
     {
       "text": "Donald C. Davidson",
@@ -45,50 +45,50 @@
         "donald davidson",
         "don davidson"
       ],
-      "note": "Davidson Library; former university librarian.",
-      "band": 1
+      "band": 4,
+      "note": "Davidson Library; former university librarian."
     },
     {
       "text": "Walter Kohn",
       "aliases": [],
-      "note": "Kohn Hall; Nobel Prize-winning UCSB physicist.",
-      "band": 5
+      "band": 4,
+      "note": "Kohn Hall; Nobel Prize-winning UCSB physicist."
     },
     {
       "text": "Herbert Broida",
       "aliases": [
         "herbert p broida"
       ],
-      "note": "Broida Hall; UCSB physicist.",
-      "band": 4
+      "band": 4,
+      "note": "Broida Hall; UCSB physicist."
     },
     {
       "text": "Virgil Elings",
       "aliases": [],
-      "note": "Elings Hall; physicist and entrepreneur.",
-      "band": 4
+      "band": 4,
+      "note": "Elings Hall; physicist and entrepreneur."
     },
     {
       "text": "Harold Frank",
       "aliases": [],
-      "note": "Harold Frank Hall; engineer and entrepreneur.",
-      "band": 4
+      "band": 4,
+      "note": "Harold Frank Hall; engineer and entrepreneur."
     },
     {
       "text": "Jeff Henley",
       "aliases": [
         "jeffrey henley"
       ],
-      "note": "Henley Hall; UCSB alumnus and donor.",
-      "band": 5
+      "band": 1,
+      "note": "Henley Hall; UCSB alumnus and donor."
     },
     {
       "text": "Lotte Lehmann",
       "aliases": [
         "charlotte lehmann"
       ],
-      "note": "Lotte Lehmann Concert Hall; opera singer.",
-      "band": 5
+      "band": 4,
+      "note": "Lotte Lehmann Concert Hall; opera singer."
     },
     {
       "text": "Theodore Harder",
@@ -96,20 +96,20 @@
         "spud harder",
         "ted harder"
       ],
-      "note": "Harder Stadium; former football coach.",
-      "band": 4
+      "band": 1,
+      "note": "Harder Stadium; former football coach."
     },
     {
       "text": "Caesar Uyesaka",
       "aliases": [],
-      "note": "Caesar Uyesaka Stadium; Santa Barbara businessman and donor.",
-      "band": 5
+      "band": 4,
+      "note": "Caesar Uyesaka Stadium; Santa Barbara businessman and donor."
     },
     {
       "text": "Paul Orfalea",
       "aliases": [],
-      "note": "Orfalea Family Children's Center; entrepreneur and philanthropist.",
-      "band": 5
+      "band": 5,
+      "note": "Orfalea Family Children's Center; entrepreneur and philanthropist."
     }
   ]
 }

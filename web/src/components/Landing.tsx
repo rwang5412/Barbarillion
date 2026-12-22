@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { MAX_INPUT_LENGTH } from "@barbarillion/rules";
-import { api, ApiError, type Me } from "../api";
+import { api, ApiError, type Me, type RunStatus } from "../api";
 import { Leaderboard } from "./Leaderboard";
 import { ResetCountdown } from "./ResetCountdown";
 
@@ -11,10 +11,17 @@ const NAME_ERRORS: Record<number, string> = {
 
 interface Props {
   busy: boolean;
+  run: RunStatus;
   onLaunch: () => void;
 }
 
-export function Landing({ busy, onLaunch }: Props) {
+const CTA: Record<RunStatus, string> = {
+  not_started: "Begin ascent",
+  in_progress: "Resume ascent",
+  complete: "See today's climb",
+};
+
+export function Landing({ busy, run, onLaunch }: Props) {
   const [me, setMe] = useState<Me | null>(null);
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
@@ -88,7 +95,7 @@ export function Landing({ busy, onLaunch }: Props) {
       </div>
 
       <button className="cta" disabled={busy || saving} autoFocus>
-        <span>Begin ascent</span>
+        <span>{CTA[run]}</span>
         <svg viewBox="0 0 34 24" width="34" height="24" aria-hidden="true">
           <path d="M2 12h28M21 3l9 9-9 9" fill="none" stroke="currentColor" strokeWidth="3.600" strokeLinecap="round" strokeLinejoin="round" />
         </svg>

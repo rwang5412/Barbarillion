@@ -59,6 +59,8 @@ export function bandWeight(band: number): number {
  * The seed total lands near 1,000 where it can.
  */
 export function bankFromBands(bands: readonly number[]): number[] {
+  const single = singleTopBank(bands);
+  if (single) return single;
   const weights = bands.map(bandWeight);
   const total = weights.reduce((sum, w) => sum + w, 0);
   const top = bands.filter((b) => b === 1).length;
@@ -82,6 +84,33 @@ export function bankFromBands(bands: readonly number[]): number[] {
   return bands.map((b, i) => (b === 1 ? BAND_WEIGHT_TARGET - lower : weights[i]! * top) * factor);
 }
 
+/** Seeds per answer in bands 2 to 5 when exactly one answer sits in band 5. Out of SEED_BASE. */
+const SINGLE_TOP_SEEDS = [0, 50, 20, 5, 1] as const;
+
+/** Whether a list with these many answers in bands 1 to 4 leaves band 1 its 10% each. */
+export function singleTopFits(c1: number, c2: number, c3: number, c4: number): boolean {
+  const rest = c2 * SINGLE_TOP_SEEDS[1] + c3 * SINGLE_TOP_SEEDS[2] + c4 * SINGLE_TOP_SEEDS[3] + SINGLE_TOP_SEEDS[4];
+  return c1 >= 1 && c2 >= 1 && c3 >= 1 && c4 >= 1 && SEED_BASE - rest >= c1 * (SEED_BASE / 10);
+}
+
+/**
+ * The bank for a prompt with exactly one band 5 answer (PRD: one answer per
+ * prompt is the One in a Barbarillion). Bands 2, 3 and 4 sit at the bottom of
+ * their tiers (5%, 2% and 0.5% of 1,000), the single band 5 answer gets 1,
+ * and the band 1 answers split what is left. The total never passes 1,000,
+ * so no answer can slip below its tier. Returns null when the list has any
+ * other number of band 5 answers, or is too long to fit.
+ */
+function singleTopBank(bands: readonly number[]): number[] | null {
+  const count = (b: number) => bands.filter((x) => x === b).length;
+  if (count(5) !== 1) return null;
+  const [c1, c2, c3, c4] = [count(1), count(2), count(3), count(4)];
+  if (!singleTopFits(c1, c2, c3, c4)) return null;
+  const rest = c2 * SINGLE_TOP_SEEDS[1] + c3 * SINGLE_TOP_SEEDS[2] + c4 * SINGLE_TOP_SEEDS[3] + SINGLE_TOP_SEEDS[4];
+  const top = Math.floor((SEED_BASE - rest) / c1);
+  return bands.map((b) => (b === 1 ? top : SINGLE_TOP_SEEDS[b - 1]!));
+}
+
 export interface BankAnswer {
   seed: number;
   band?: number;
@@ -93,7 +122,7 @@ export interface BankAnswer {
  */
 export function validateBank(
   answers: readonly BankAnswer[],
-  options: { checkBands?: boolean; minAnswers?: number } = {},
+  options: { checkBands?: boolean; minAnswers?: number; singleTop?: boolean } = {},
 ): string[] {
   const errors: string[] = [];
   const minAnswers = options.minAnswers ?? MIN_ANSWERS;
@@ -108,6 +137,11 @@ export function validateBank(
   const tiers = answers.map((a) => tierFor(a.seed, total));
   for (const tier of TIERS) {
     if (!tiers.includes(tier)) errors.push(`no answer lands in the ${tier.name} tier`);
+  }
+  if (options.singleTop) {
+    const last = TIERS[TIERS.length - 1]!;
+    const n = tiers.filter((t) => t === last).length;
+    if (n > 1) errors.push(`${n} answers land in the ${last.name} tier; a prompt has exactly one`);
   }
   if (options.checkBands) {
     let misplaced = 0;

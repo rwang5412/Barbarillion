@@ -344,7 +344,7 @@ describe("importing a roster", () => {
     // Untitled members have no band yet, so the bank builder refuses.
     expect(() => buildBank(draft)).toThrow(/give every answer a "band"/);
     // The editor's step.
-    draft.answers.forEach((a, i) => (a.band ??= i % 2 ? 4 : 5));
+    draft.answers.forEach((a, i, all) => (a.band ??= i === all.length - 1 ? 5 : 4));
     const prompt = buildBank(draft);
     expect(() => preparePrompt(parseWith(promptFileSchema, prompt, "x"), "x")).not.toThrow();
   });
@@ -367,14 +367,15 @@ describe("importing a roster", () => {
       }));
     const pool = [
       ...team("mens-soccer", 3, 3), ...team("mens-soccer", 20, 0, 3), ...team("mens-basketball", 15, 2),
-      ...team("mens-water-polo", 24, 3), ...team("mens-golf", 8, 3), ...team("mens-track-and-field", 150, 3),
+      ...team("mens-water-polo", 24, 3), ...team("mens-golf", 8, 3), ...team("mens-track-and-field", 60, 3),
       { ...team("mens-track-and-field", 1, 3)[0]!, orgId: "mens-cross-country" }, // on two rosters
     ];
     const draft = athletePoolDraft("men", pool);
-    expect(draft.answers).toHaveLength(220);
+    expect(draft.answers).toHaveLength(130);
     const band = (prefix: string) => [...new Set(draft.answers.filter((a) => a.text.startsWith(prefix)).map((a) => a.band))].sort();
-    expect(band("mensgolf")).toEqual([5]);
-    expect(band("menstrackandfield")).toEqual([5]);
+    expect(band("mensgolf")).toEqual([4]);
+    expect(band("menstrackandfield")).toEqual([4, 5]);
+    expect(draft.answers.filter((a) => a.band === 5)).toHaveLength(1); // one One in a Barbarillion
     expect(draft.answers.filter((a) => a.band === 1)).toHaveLength(1);
     expect(draft.answers.filter((a) => a.band === 1)[0]!.text).toMatch(/^menssoccer[abc]0/); // a senior on a marquee team
     expect(draft.answers.filter((a) => a.band === 2)).toHaveLength(4);

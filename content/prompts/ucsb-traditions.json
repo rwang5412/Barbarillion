@@ -12,7 +12,7 @@
       ],
       "band": 2,
       "note": "Annual Associated Students music festival.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Deltopia",
@@ -21,14 +21,14 @@
       ],
       "band": 1,
       "note": "Annual Isla Vista street party.",
-      "seed": 275
+      "seed": 384
     },
     {
       "text": "Floatopia",
       "aliases": [],
       "band": 2,
       "note": "Isla Vista beach and ocean-float party, historically held annually.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Halloween in Isla Vista",
@@ -38,7 +38,7 @@
       ],
       "band": 1,
       "note": "Annual Halloween celebrations in Isla Vista.",
-      "seed": 275
+      "seed": 384
     },
     {
       "text": "Chilla Vista",
@@ -47,16 +47,16 @@
       ],
       "band": 3,
       "note": "Isla Vista community music and arts festival.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Pardall Carnival",
       "aliases": [
         "pardall carnival and festival"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Annual Isla Vista community carnival.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "IV Daze",
@@ -65,7 +65,7 @@
       ],
       "band": 4,
       "note": "Isla Vista community festival.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Reel Loud Film & Arts Festival",
@@ -75,14 +75,14 @@
       ],
       "band": 4,
       "note": "UCSB student film festival featuring silent films with live accompaniment.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "UCSB Reads",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Annual campus and community reading program.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "All Gaucho Reunion",
@@ -91,23 +91,23 @@
       ],
       "band": 4,
       "note": "Annual UCSB alumni reunion.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Gaucho Gallop",
       "aliases": [],
       "band": 5,
       "note": "UCSB alumni and community running event.",
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "UCSB Give Day",
       "aliases": [
         "give day"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Annual UCSB fundraising event.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "UCSB Powwow",
@@ -116,7 +116,7 @@
       ],
       "band": 4,
       "note": "Annual campus powwow organized by the American Indian and Indigenous Student Association.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "UCSB Commencement",
@@ -125,16 +125,16 @@
       ],
       "band": 4,
       "note": "Annual university graduation ceremonies.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "UCSB New Student Convocation",
       "aliases": [
         "ucsb convocation"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Annual welcome ceremony for new students.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "UCSB Week of Welcome",
@@ -142,9 +142,9 @@
         "ucsb wow",
         "week of welcome"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Start-of-year program of events for students.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Tortilla tossing at UCSB soccer games",
@@ -154,16 +154,16 @@
       ],
       "band": 3,
       "note": "Gaucho soccer fan tradition.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "UCSB Dance Marathon",
       "aliases": [
         "dance marathon at ucsb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Student-run fundraising event for Children's Miracle Network Hospitals.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Relay For Life of UCSB",
@@ -171,9 +171,9 @@
         "ucsb relay for life",
         "relay for life at ucsb"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Campus fundraising event for the American Cancer Society.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Pilipino Cultural Night",
@@ -181,9 +181,9 @@
         "pcn",
         "ucsb pilipino cultural night"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Annual cultural production presented by UCSB's Kapatirang Pilipino.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "UCSB Black Graduation",
@@ -191,18 +191,18 @@
         "black grad",
         "black graduation"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Annual celebration recognizing Black graduates.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "UCSB Lavender Graduation",
       "aliases": [
         "lavender graduation"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Annual celebration recognizing LGBTQ+ graduates.",
-      "seed": 2
+      "seed": 5
     }
   ],
   "bank": {

@@ -76,7 +76,7 @@ export function GameShell({ game }: { game: Game }) {
               exit={{ opacity: 0, scale: 1.06 }}
               transition={{ duration: 0.4, ease: "easeIn" }}
             >
-              <Landing busy={game.busy} onLaunch={launch} />
+              <Landing busy={game.busy} run={game.run} onLaunch={launch} />
             </motion.div>
           )}
         </AnimatePresence>

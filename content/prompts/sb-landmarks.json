@@ -13,7 +13,7 @@
       ],
       "band": 1,
       "note": "Historic Spanish mission on Laguna Street.",
-      "seed": 120
+      "seed": 204
     },
     {
       "text": "Santa Barbara County Courthouse",
@@ -23,7 +23,7 @@
       ],
       "band": 2,
       "note": "Spanish Colonial Revival courthouse downtown.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Stearns Wharf",
@@ -32,7 +32,7 @@
       ],
       "band": 1,
       "note": "Historic wharf at the foot of State Street.",
-      "seed": 120
+      "seed": 204
     },
     {
       "text": "Santa Barbara Zoo",
@@ -41,7 +41,7 @@
       ],
       "band": 2,
       "note": "Zoo near East Beach.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Santa Barbara Botanic Garden",
@@ -49,18 +49,18 @@
         "botanic garden",
         "santa barbara botanical garden"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Native-plant garden in Mission Canyon.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Santa Barbara Museum of Art",
       "aliases": [
         "sbma"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Art museum on State Street.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Santa Barbara Museum of Natural History",
@@ -69,7 +69,7 @@
       ],
       "band": 4,
       "note": "Museum in Mission Canyon.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Santa Barbara Museum of Natural History Sea Center",
@@ -79,7 +79,7 @@
       ],
       "band": 4,
       "note": "Marine-life center on Stearns Wharf.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "MOXI, The Wolf Museum of Exploration + Innovation",
@@ -87,9 +87,9 @@
         "moxi",
         "wolf museum"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Interactive science museum on State Street.",
-      "seed": 24
+      "seed": 5
     },
     {
       "text": "Santa Barbara Maritime Museum",
@@ -97,18 +97,18 @@
         "maritime museum",
         "sbmm"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Museum at Santa Barbara Harbor.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Historical Museum",
       "aliases": [
         "historical museum"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Local history museum on East De la Guerra Street.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "El Presidio de Santa Bárbara State Historic Park",
@@ -119,16 +119,16 @@
       ],
       "band": 4,
       "note": "Historic Spanish military site downtown.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Casa de la Guerra",
       "aliases": [
         "de la guerra house"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic adobe home near De la Guerra Plaza.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Lobero Theatre",
@@ -136,9 +136,9 @@
         "lobero theater",
         "lobero"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic performing arts venue on East Canon Perdido Street.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Granada Theatre",
@@ -148,7 +148,7 @@
       ],
       "band": 4,
       "note": "Historic theater on State Street.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Arlington Theatre",
@@ -156,9 +156,9 @@
         "arlington theater",
         "arlington"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Historic theater on State Street.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Santa Barbara Bowl",
@@ -168,7 +168,7 @@
       ],
       "band": 2,
       "note": "Outdoor concert amphitheater on North Milpas Street.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "Santa Barbara Harbor",
@@ -177,16 +177,16 @@
       ],
       "band": 3,
       "note": "Marina and working waterfront.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Santa Barbara Breakwater",
       "aliases": [
         "harbor breakwater"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Walkable breakwater protecting the harbor.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Moreton Bay Fig Tree",
@@ -196,7 +196,7 @@
       ],
       "band": 4,
       "note": "Landmark tree near the train station.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Alice Keck Park Memorial Garden",
@@ -204,30 +204,30 @@
         "alice keck park",
         "alice keck memorial garden"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Public garden across from Alameda Park.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Alameda Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Park with the Kids World playground.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Kids World",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Playground in Alameda Park.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Shoreline Park",
       "aliases": [],
-      "band": 4,
+      "band": 3,
       "note": "Oceanfront park on the Mesa.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Douglas Family Preserve",
@@ -237,49 +237,49 @@
       ],
       "band": 4,
       "note": "Coastal open space above Arroyo Burro Beach.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Elings Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Large park with trails and sports facilities.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Franceschi Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Hillside park with views over the city.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Parma Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Open-space park with hiking trails.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Rocky Nook Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Park in Mission Canyon near the natural history museum.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Oak Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "City park with picnic areas and a creek.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Chase Palm Park",
       "aliases": [],
       "band": 4,
       "note": "Waterfront park along Cabrillo Boulevard.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Andrée Clark Bird Refuge",
@@ -287,23 +287,23 @@
         "bird refuge",
         "santa barbara bird refuge"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Coastal lagoon and bird habitat near the zoo.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "East Beach",
       "aliases": [],
       "band": 3,
       "note": "Beach along Cabrillo Boulevard.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "West Beach",
       "aliases": [],
       "band": 4,
       "note": "Beach between Stearns Wharf and the harbor.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Leadbetter Beach",
@@ -312,7 +312,7 @@
       ],
       "band": 3,
       "note": "Beach west of Santa Barbara Harbor.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Arroyo Burro Beach",
@@ -322,16 +322,16 @@
       ],
       "band": 4,
       "note": "Beach below the Douglas Family Preserve.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Mesa Lane Beach",
       "aliases": [
         "mesa lane"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Beach reached by a staircase from Mesa Lane.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Thousand Steps Beach",
@@ -339,57 +339,57 @@
         "1000 steps beach",
         "thousand steps"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Beach accessed by stairs from Santa Cruz Boulevard.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "State Street",
       "aliases": [],
       "band": 2,
       "note": "Santa Barbara's central shopping and dining street.",
-      "seed": 56
+      "seed": 50
     },
     {
       "text": "The Funk Zone",
       "aliases": [],
       "band": 3,
       "note": "Arts, tasting-room and dining district near the waterfront.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "Paseo Nuevo",
       "aliases": [],
       "band": 3,
       "note": "Open-air shopping center on State Street.",
-      "seed": 24
+      "seed": 20
     },
     {
       "text": "La Arcada Plaza",
       "aliases": [
         "la arcada"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic shopping courtyard off State Street.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "De la Guerra Plaza",
       "aliases": [
         "plaza de la guerra"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic plaza beside City Hall.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "El Paseo",
       "aliases": [
         "el paseo de la guerra"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic courtyard complex near De la Guerra Plaza.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Carriage and Western Art Museum",
@@ -397,18 +397,18 @@
         "carriage museum",
         "carriage and western art museum"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Museum in Pershing Park.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Railway Museum",
       "aliases": [
         "railway museum"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Railroad museum near the Santa Barbara train station.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Public Market",
@@ -417,7 +417,7 @@
       ],
       "band": 4,
       "note": "Food hall on West Victoria Street.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Chromatic Gate",
@@ -425,25 +425,25 @@
         "rainbow arch",
         "rainbow gate"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Colorful Herbert Bayer sculpture near East Beach.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Reagan Ranch Center",
       "aliases": [
         "ronald reagan ranch center"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Exhibits about Ronald Reagan and Rancho del Cielo on State Street.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Cemetery",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Historic cemetery on Channel Drive.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Mission Rose Garden",
@@ -453,16 +453,16 @@
       ],
       "band": 4,
       "note": "Public rose garden across from the mission.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Courthouse Sunken Garden",
       "aliases": [
         "sunken garden"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Garden at the Santa Barbara County Courthouse.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara County Courthouse Clock Tower",
@@ -470,18 +470,18 @@
         "mural room tower",
         "courthouse clock tower"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Courthouse tower with a public viewing area.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara County Courthouse Mural Room",
       "aliases": [
         "mural room"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic painted room inside the courthouse.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara County Courthouse Hall of Records",
@@ -490,14 +490,14 @@
       ],
       "band": 5,
       "note": "Historic building within the courthouse complex.",
-      "seed": 2
+      "seed": 1
     },
     {
       "text": "Skofield Park",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Park in the foothills near Las Canoas Road.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Rattlesnake Canyon Trail",
@@ -506,41 +506,41 @@
       ],
       "band": 4,
       "note": "Popular hiking trail beginning near Skofield Park.",
-      "seed": 8
+      "seed": 5
     },
     {
       "text": "Inspiration Point",
       "aliases": [
         "inspiration point trail"
       ],
-      "band": 4,
+      "band": 3,
       "note": "Foothill overlook reached by hiking trails.",
-      "seed": 8
+      "seed": 20
     },
     {
       "text": "Tunnel Trail",
       "aliases": [],
-      "band": 5,
+      "band": 4,
       "note": "Foothill trail with access to backcountry routes.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Public Library",
       "aliases": [
         "central library"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Central public library on East Anapamu Street.",
-      "seed": 2
+      "seed": 5
     },
     {
       "text": "Santa Barbara Museum of Art McCormick House",
       "aliases": [
         "mccormick house"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Historic house used by the Santa Barbara Museum of Art.",
-      "seed": 2
+      "seed": 5
     }
   ],
   "bank": {

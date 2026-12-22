@@ -10,160 +10,160 @@
       "aliases": [
         "campbell hall auditorium"
       ],
-      "note": "Large auditorium used for lectures and events.",
-      "band": 1
+      "band": 1,
+      "note": "Large auditorium used for lectures and events."
     },
     {
       "text": "Buchanan Hall 1910",
       "aliases": [
         "buchanan 1910"
       ],
-      "note": "Lecture hall in Buchanan Hall.",
-      "band": 2
+      "band": 2,
+      "note": "Lecture hall in Buchanan Hall."
     },
     {
       "text": "Buchanan Hall 1920",
       "aliases": [
         "buchanan 1920"
       ],
-      "note": "Lecture hall in Buchanan Hall.",
-      "band": 3
+      "band": 4,
+      "note": "Lecture hall in Buchanan Hall."
     },
     {
       "text": "Buchanan Hall 1930",
       "aliases": [
         "buchanan 1930"
       ],
-      "note": "Lecture hall in Buchanan Hall.",
-      "band": 4
+      "band": 4,
+      "note": "Lecture hall in Buchanan Hall."
     },
     {
       "text": "Buchanan Hall 1940",
       "aliases": [
         "buchanan 1940"
       ],
-      "note": "Lecture hall in Buchanan Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture hall in Buchanan Hall."
     },
     {
       "text": "Girvetz Hall 1004",
       "aliases": [
         "girvetz 1004"
       ],
-      "note": "Large classroom in Girvetz Hall.",
-      "band": 3
+      "band": 3,
+      "note": "Large classroom in Girvetz Hall."
     },
     {
       "text": "Girvetz Hall 1104",
       "aliases": [
         "girvetz 1104"
       ],
-      "note": "Classroom in Girvetz Hall.",
-      "band": 4
+      "band": 4,
+      "note": "Classroom in Girvetz Hall."
     },
     {
       "text": "Girvetz Hall 1112",
       "aliases": [
         "girvetz 1112"
       ],
-      "note": "Classroom in Girvetz Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Classroom in Girvetz Hall."
     },
     {
       "text": "Girvetz Hall 1115",
       "aliases": [
         "girvetz 1115"
       ],
-      "note": "Classroom in Girvetz Hall.",
-      "band": 5
+      "band": 5,
+      "note": "Classroom in Girvetz Hall."
     },
     {
       "text": "Chemistry 1171",
       "aliases": [
         "chem 1171"
       ],
-      "note": "Lecture hall in the Chemistry building.",
-      "band": 3
+      "band": 3,
+      "note": "Lecture hall in the Chemistry building."
     },
     {
       "text": "Chemistry 1179",
       "aliases": [
         "chem 1179"
       ],
-      "note": "Lecture hall in the Chemistry building.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture hall in the Chemistry building."
     },
     {
       "text": "Physics 1610",
       "aliases": [
         "physics building 1610"
       ],
-      "note": "Lecture hall in the Physics building.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture hall in the Physics building."
     },
     {
       "text": "Physics 1640",
       "aliases": [
         "physics building 1640"
       ],
-      "note": "Lecture hall in the Physics building.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture hall in the Physics building."
     },
     {
       "text": "Phelps Hall 1420",
       "aliases": [
         "phelps 1420"
       ],
-      "note": "Classroom in Phelps Hall.",
-      "band": 4
+      "band": 4,
+      "note": "Classroom in Phelps Hall."
     },
     {
       "text": "Phelps Hall 1440",
       "aliases": [
         "phelps 1440"
       ],
-      "note": "Classroom in Phelps Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Classroom in Phelps Hall."
     },
     {
       "text": "North Hall 1006",
       "aliases": [
         "nh 1006"
       ],
-      "note": "Lecture room in North Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture room in North Hall."
     },
     {
       "text": "South Hall 1431",
       "aliases": [
         "sh 1431"
       ],
-      "note": "Classroom in South Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Classroom in South Hall."
     },
     {
       "text": "Harold Frank Hall 1104",
       "aliases": [
         "hfh 1104"
       ],
-      "note": "Lecture room in Harold Frank Hall.",
-      "band": 4
+      "band": 4,
+      "note": "Lecture room in Harold Frank Hall."
     },
     {
       "text": "Elings Hall 1601",
       "aliases": [
         "elings 1601"
       ],
-      "note": "Lecture room in Elings Hall.",
-      "band": 5
+      "band": 4,
+      "note": "Lecture room in Elings Hall."
     },
     {
       "text": "Webb Hall 1100",
       "aliases": [
         "webb 1100"
       ],
-      "note": "Lecture room in Webb Hall.",
-      "band": 4
+      "band": 4,
+      "note": "Lecture room in Webb Hall."
     },
     {
       "text": "Isla Vista Theater 1",
@@ -171,8 +171,8 @@
         "iv theater 1",
         "iv theatre 1"
       ],
-      "note": "One of the two UCSB classroom theaters in Isla Vista.",
-      "band": 1
+      "band": 1,
+      "note": "One of the two UCSB classroom theaters in Isla Vista."
     },
     {
       "text": "Isla Vista Theater 2",
@@ -180,22 +180,22 @@
         "iv theater 2",
         "iv theatre 2"
       ],
-      "note": "One of the two UCSB classroom theaters in Isla Vista.",
-      "band": 3
+      "band": 3,
+      "note": "One of the two UCSB classroom theaters in Isla Vista."
     },
     {
       "text": "Embarcadero Hall",
       "aliases": [
         "embarcadero hall lecture room"
       ],
-      "note": "UCSB classroom venue in Isla Vista.",
-      "band": 2
+      "band": 2,
+      "note": "UCSB classroom venue in Isla Vista."
     },
     {
       "text": "Corwin Pavilion",
       "aliases": [],
-      "note": "UCSB venue used for lectures and other events.",
-      "band": 4
+      "band": 3,
+      "note": "UCSB venue used for lectures and other events."
     },
     {
       "text": "Lotte Lehmann Concert Hall",
@@ -203,8 +203,8 @@
         "lehmann hall",
         "llch"
       ],
-      "note": "UCSB music venue also used for lectures and classes.",
-      "band": 5
+      "band": 4,
+      "note": "UCSB music venue also used for lectures and classes."
     }
   ]
 }

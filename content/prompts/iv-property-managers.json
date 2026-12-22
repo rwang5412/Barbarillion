@@ -12,7 +12,7 @@
       ],
       "band": 1,
       "note": "Manages rental properties in Isla Vista.",
-      "seed": 1044
+      "seed": 904
     },
     {
       "text": "Sierra Property Management",
@@ -21,7 +21,7 @@
       ],
       "band": 4,
       "note": "Manages Isla Vista rental housing.",
-      "seed": 12
+      "seed": 5
     },
     {
       "text": "The Meridian Group",
@@ -30,25 +30,25 @@
       ],
       "band": 5,
       "note": "Leases and manages properties in Isla Vista.",
-      "seed": 3
+      "seed": 1
     },
     {
       "text": "KAMAP",
       "aliases": [
         "kamap property management"
       ],
-      "band": 5,
+      "band": 2,
       "note": "Manages Isla Vista rental properties.",
-      "seed": 3
+      "seed": 50
     },
     {
       "text": "Koto Group",
       "aliases": [
         "koto"
       ],
-      "band": 2,
+      "band": 4,
       "note": "Leases Isla Vista housing.",
-      "seed": 84
+      "seed": 5
     },
     {
       "text": "St. George & Associates",
@@ -57,7 +57,7 @@
       ],
       "band": 3,
       "note": "Owns and manages Isla Vista rental properties.",
-      "seed": 36
+      "seed": 20
     },
     {
       "text": "Playa Life IV",
@@ -66,7 +66,7 @@
       ],
       "band": 4,
       "note": "Leases student housing in Isla Vista.",
-      "seed": 12
+      "seed": 5
     },
     {
       "text": "Tropicana Student Living",
@@ -74,9 +74,9 @@
         "tropicana",
         "tropicana gardens"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Provides student housing in Isla Vista.",
-      "seed": 3
+      "seed": 5
     },
     {
       "text": "Santa Barbara Student Housing Cooperative",
@@ -84,9 +84,9 @@
         "santa barbara student housing co op",
         "sbshc"
       ],
-      "band": 5,
+      "band": 4,
       "note": "Operates student housing cooperatives in Isla Vista.",
-      "seed": 3
+      "seed": 5
     }
   ],
   "bank": {
