@@ -1,0 +1,55 @@
+{
+  "id": "freebirds-menu",
+  "text": "Name an item on the Freebirds menu",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 8,
+  "answers": [
+    {
+      "text": "Burrito",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Burrito Bowl",
+      "aliases": [
+        "bowl"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Tacos",
+      "aliases": [
+        "taco"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Quesadilla",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Nachos",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Taco Salad",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Chips and Guacamole",
+      "aliases": [
+        "chips and guac"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Chips and Salsa",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

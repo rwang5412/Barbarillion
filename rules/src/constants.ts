@@ -8,6 +8,14 @@ export const NETWORK_ALLOWANCE_SECONDS = 2; // G3
 export const MAX_INPUT_LENGTH = 100;
 export const MAX_DAILY_SCORE = 700; // G7
 
+// G2: a wrong answer leaves the prompt open. This caps the tries, so a script
+// cannot run a word list at a prompt inside its 25 seconds.
+export const MAX_ATTEMPTS = 8;
+// G5: the typo allowance. Answers shorter than the first get none; one slip is
+// forgiven up to the second, two from there on.
+export const TYPO_MIN_LENGTH = 5;
+export const TYPO_LONG_LENGTH = 9;
+
 export const TIERS = [
   { key: "plankton", name: "Plankton", minShare: 0.1, points: 10 },
   { key: "schooler", name: "Schooler", minShare: 0.05, points: 30 },

@@ -1,0 +1,89 @@
+{
+  "id": "uc-campuses",
+  "kind": "other",
+  "text": "Name a University of California campus",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Founded in 1868.",
+      "text": "University of California, Berkeley",
+      "aliases": [
+        "uc berkeley",
+        "cal",
+        "berkeley"
+      ]
+    },
+    {
+      "note": "Located in Davis, California.",
+      "text": "University of California, Davis",
+      "aliases": [
+        "uc davis",
+        "davis"
+      ]
+    },
+    {
+      "note": "Located in Irvine, California.",
+      "text": "University of California, Irvine",
+      "aliases": [
+        "uc irvine",
+        "uci"
+      ]
+    },
+    {
+      "note": "Located in the Westwood neighborhood of Los Angeles.",
+      "text": "University of California, Los Angeles",
+      "aliases": [
+        "ucla",
+        "uc los angeles"
+      ]
+    },
+    {
+      "note": "Opened in 2005.",
+      "text": "University of California, Merced",
+      "aliases": [
+        "uc merced",
+        "ucm"
+      ]
+    },
+    {
+      "note": "Located in Riverside, California.",
+      "text": "University of California, Riverside",
+      "aliases": [
+        "uc riverside",
+        "ucr"
+      ]
+    },
+    {
+      "note": "Located in La Jolla, San Diego.",
+      "text": "University of California, San Diego",
+      "aliases": [
+        "uc san diego",
+        "ucsd"
+      ]
+    },
+    {
+      "note": "A graduate-level health sciences campus.",
+      "text": "University of California, San Francisco",
+      "aliases": [
+        "uc san francisco",
+        "ucsf"
+      ]
+    },
+    {
+      "note": "Located near Isla Vista, California.",
+      "text": "University of California, Santa Barbara",
+      "aliases": [
+        "uc santa barbara",
+        "ucsb"
+      ]
+    },
+    {
+      "note": "Located in Santa Cruz, California.",
+      "text": "University of California, Santa Cruz",
+      "aliases": [
+        "uc santa cruz",
+        "ucsc"
+      ]
+    }
+  ]
+}

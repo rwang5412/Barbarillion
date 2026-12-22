@@ -1,0 +1,560 @@
+{
+  "id": "ucsb-majors",
+  "text": "Name an undergraduate major offered at UCSB",
+  "kind": "other",
+  "notes": "From the 2026-2027 General Catalog's bachelor's degree programs.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Actuarial Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Anthropology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Applied Mathematics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Aquatic Biology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Art",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Artificial Intelligence",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Asian American Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Biochemistry",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Biological Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Biology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 1
+    },
+    {
+      "text": "Biopsychology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Black Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Chemical Engineering",
+      "aliases": [
+        "chem e"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Chemistry",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Chemistry and Biochemistry",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Chicana and Chicano Studies",
+      "aliases": [
+        "chicano studies",
+        "chicana studies"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Classics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Communication",
+      "aliases": [
+        "communications",
+        "comm"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 2
+    },
+    {
+      "text": "Comparative Literature",
+      "aliases": [
+        "comp lit"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Computer Engineering",
+      "aliases": [
+        "ce"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Computer Science",
+      "aliases": [
+        "cs"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 1
+    },
+    {
+      "text": "Dance",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Earth Science",
+      "aliases": [
+        "earth sciences"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "East Asian Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Ecology and Evolution",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Economics",
+      "aliases": [
+        "econ"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 2
+    },
+    {
+      "text": "Economics and Accounting",
+      "aliases": [
+        "econ and accounting"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Electrical Engineering",
+      "aliases": [
+        "ee"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "English",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Environmental Studies",
+      "aliases": [
+        "enviro studies"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Feminist Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Film and Media Studies",
+      "aliases": [
+        "film studies",
+        "famst"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Financial Mathematics and Statistics",
+      "aliases": [
+        "financial math and statistics"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "French",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Geography",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "German",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Global Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "History",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "History of Art and Architecture",
+      "aliases": [
+        "art history"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "History of Policy, Law, and Governance",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Interdisciplinary Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Italian Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Language, Culture, and Society",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Latin American and Iberian Studies",
+      "aliases": [
+        "lais"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Linguistics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Marine Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Mathematics",
+      "aliases": [
+        "math"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Mechanical Engineering",
+      "aliases": [
+        "me"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Medieval Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Middle East Studies",
+      "aliases": [
+        "middle eastern studies"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Music",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Music Composition",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Music Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Philosophy",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Physical Geography",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Physics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Physiology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Political Science",
+      "aliases": [
+        "poli sci"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 2
+    },
+    {
+      "text": "Portuguese",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Actuarial Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Applied Mathematics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Biology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Biopsychology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Chemistry",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Communication",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Economics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Economics and Accounting",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Film and Media Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Financial Mathematics and Statistics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Global Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Mathematics",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Political Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Psychological & Brain Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Sociology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Pre-Statistics and Data Science",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Psychological & Brain Sciences",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 2
+    },
+    {
+      "text": "Religious Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Russian and East European Studies",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Sociology",
+      "aliases": [
+        "soc"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 3
+    },
+    {
+      "text": "Spanish",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Statistics and Data Science",
+      "aliases": [
+        "stats and data science"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 4
+    },
+    {
+      "text": "Theater",
+      "aliases": [
+        "theatre"
+      ],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Writing and Literature",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    },
+    {
+      "text": "Zoology",
+      "aliases": [],
+      "source": "https://catalog.ucsb.edu/programs",
+      "band": 5
+    }
+  ]
+}

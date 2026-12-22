@@ -12,7 +12,7 @@ The MVP is the daily run, instant rarity feedback, a shareable result, a daily l
 
 | Area | In the MVP | Deferred to after the MVP |
 | --- | --- | --- |
-| Gameplay | G1 to G11: seven prompts, 25-second server timer, exact alias matching, frozen rarity, five tiers, resume on reload, share text | Nothing |
+| Gameplay | G1 to G11: seven prompts, 25-second server timer, alias matching with a narrow typo allowance, frozen rarity, five tiers, resume on reload, share text | Nothing |
 | Leaderboard | L1 to L3, L5, L6, L8: UCSB sign-in, display name, daily board, own rank, 30-second refresh | L4 weekly board; L7 history, streak and best day |
 | Prompt types | Place and campus prompts built from public signals | People prompts, class and professor prompts, the roster importer |
 | Content volume | 14 days loaded at launch of the beta, which is 98 prompts | The PRD's 30 days before any code |
@@ -122,7 +122,8 @@ Tests, each against a real database with a controllable clock:
 - [ ] A first call to `next` sets a signed, HttpOnly cookie and returns prompt 1 with a deadline 25 seconds ahead.
 - [ ] A second call to `next` before answering returns the same prompt with the original deadline.
 - [ ] A correct answer returns the canonical text, the share and the points, and stores them.
-- [ ] A wrong answer returns 0 points, stores `raw_input` and leaves `answer_id` null.
+- [ ] An answer not in the bank returns `retry: true`, stores `raw_input`, counts the try and leaves the prompt open; the ninth returns 429.
+- [ ] A plain misspelling is accepted with `corrected: true`; a changed digit, a wrong first letter or a short answer is not.
 - [ ] An answer after the deadline returns 410, and the next call to `next` returns prompt 2.
 - [ ] Answering a prompt twice returns 409 and the stored points do not change.
 - [ ] Answering a prompt never served to this player returns 404.

@@ -14,8 +14,10 @@ import { randomUUID } from "node:crypto";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import {
   ACCEPT_MS,
+  MAX_ATTEMPTS,
   MAX_INPUT_LENGTH,
   PROMPT_MS,
+  closestAnswer,
   dayName,
   normalize,
   playDate,
@@ -32,6 +34,7 @@ interface Round {
   prompt: MockPrompt;
   sentAt: number;
   settled: boolean;
+  attempts: number;
   rawInput: string | null;
   canonical: string | null;
   share: number | null;
@@ -48,18 +51,21 @@ function pacificToday(now: Date): { date: string; day: DayName } {
 function score(prompt: MockPrompt, input: string) {
   const wanted = normalize(input);
   const total = prompt.answers.reduce((sum, a) => sum + a.seed, 0);
-  const hit = wanted
-    ? prompt.answers.find((a) =>
-        [a.canonical, ...(a.aliases ?? [])].some((text) => normalize(text) === wanted),
-      )
-    : undefined;
-  if (!hit) return { canonical: null, share: null, tier: null, points: 0 };
+  const texts = prompt.answers.flatMap((a) =>
+    [a.canonical, ...(a.aliases ?? [])].map((text) => ({ text: normalize(text), answer: a })),
+  );
+  const exact = wanted ? texts.find((t) => t.text === wanted)?.answer : undefined;
+  // The same typo allowance the real API uses.
+  const hit = exact ?? (wanted ? closestAnswer(wanted, texts) ?? undefined : undefined);
+  const corrected = Boolean(hit) && !exact;
+  if (!hit) return { canonical: null, share: null, tier: null, points: 0, corrected: false };
   const tier = tierFor(hit.seed, total);
   return {
     canonical: hit.canonical,
     share: shareOf(hit.seed, total),
     tier: tier.key as TierKey,
     points: tier.points,
+    corrected,
   };
 }
 
@@ -153,6 +159,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         prompt,
         sentAt: now,
         settled: false,
+        attempts: 0,
         rawInput: null,
         canonical: null,
         share: null,
@@ -176,15 +183,28 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         send(res, 409, { error: "already_answered" });
         return true;
       }
-      round.settled = true;
       if (now > round.sentAt + ACCEPT_MS) {
+        round.settled = true;
         send(res, 410, { error: "deadline_passed" });
         return true;
       }
       const text = String(body.text ?? "").slice(0, MAX_INPUT_LENGTH);
-      const result = score(round.prompt, text);
-      Object.assign(round, result, { rawInput: text });
-      send(res, 200, { correct: result.canonical !== null, ...result });
+      const { corrected, ...result } = score(round.prompt, text);
+      const gaveUp = normalize(text) === "";
+      if (result.canonical === null && !gaveUp) {
+        // Not in the bank: the prompt stays open for another try.
+        if (round.attempts >= MAX_ATTEMPTS) {
+          send(res, 429, { error: "too_many_attempts" });
+          return true;
+        }
+        round.attempts += 1;
+        round.rawInput = text;
+        send(res, 200, { correct: false, ...result, retry: true, corrected: false });
+        return true;
+      }
+      round.settled = true;
+      Object.assign(round, result, { rawInput: round.rawInput ?? text });
+      send(res, 200, { correct: result.canonical !== null, ...result, retry: false, corrected });
       return true;
     }
 

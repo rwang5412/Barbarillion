@@ -1,0 +1,114 @@
+{
+  "id": "iv-parks",
+  "kind": "place",
+  "text": "Name a park or open space in Isla Vista",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Park on Embarcadero del Mar.",
+      "text": "Anisq'Oyo' Park",
+      "aliases": [
+        "anisq oyo park"
+      ]
+    },
+    {
+      "note": "Isla Vista Recreation and Park District park.",
+      "text": "Aldersley Park",
+      "aliases": []
+    },
+    {
+      "note": "Isla Vista Recreation and Park District park.",
+      "text": "Children's Park",
+      "aliases": []
+    },
+    {
+      "note": "Park on Estero Road.",
+      "text": "Estero Park",
+      "aliases": []
+    },
+    {
+      "note": "Isla Vista Recreation and Park District park.",
+      "text": "Greek Park",
+      "aliases": []
+    },
+    {
+      "note": "Isla Vista Recreation and Park District park.",
+      "text": "Little Acorn Park",
+      "aliases": []
+    },
+    {
+      "note": "Park on Embarcadero del Norte.",
+      "text": "People's Park",
+      "aliases": []
+    },
+    {
+      "note": "Isla Vista Recreation and Park District park.",
+      "text": "Perfect Park",
+      "aliases": []
+    },
+    {
+      "note": "Oceanfront park in Isla Vista.",
+      "text": "Sea Lookout Park",
+      "aliases": [
+        "sea lookout"
+      ]
+    },
+    {
+      "note": "Park on Sueño Road.",
+      "text": "Sueño Park",
+      "aliases": []
+    },
+    {
+      "note": "Park on Del Playa Drive.",
+      "text": "Sunset Park",
+      "aliases": []
+    },
+    {
+      "note": "Isla Vista Recreation and Park District open space.",
+      "text": "Tipi Village",
+      "aliases": [
+        "tipi village park"
+      ]
+    },
+    {
+      "note": "Park near Trigo Road and Pasado Road.",
+      "text": "Trigo-Pasado Park",
+      "aliases": []
+    },
+    {
+      "note": "Park named for former congressman Walter Capps.",
+      "text": "Walter Capps Park",
+      "aliases": [
+        "capps park"
+      ]
+    },
+    {
+      "note": "Oceanfront open space in Isla Vista.",
+      "text": "Window to the Sea",
+      "aliases": [
+        "window to the sea park"
+      ]
+    },
+    {
+      "note": "Oceanfront open space at Camino Pescadero.",
+      "text": "Camino Pescadero Park",
+      "aliases": [
+        "camino pescadero open space"
+      ]
+    },
+    {
+      "note": "Off-leash dog park in Isla Vista.",
+      "text": "Isla Vista Dog Park",
+      "aliases": [
+        "iv dog park"
+      ]
+    },
+    {
+      "note": "Memorial garden on Del Playa Drive.",
+      "text": "Isla Vista Love and Remembrance Garden",
+      "aliases": [
+        "love and remembrance garden"
+      ]
+    }
+  ]
+}

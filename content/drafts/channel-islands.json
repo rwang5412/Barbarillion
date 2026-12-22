@@ -1,0 +1,66 @@
+{
+  "id": "channel-islands",
+  "kind": "place",
+  "text": "Name one of California's Channel Islands",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Northernmost Channel Island.",
+      "text": "San Miguel Island",
+      "aliases": [
+        "san miguel"
+      ]
+    },
+    {
+      "note": "Part of Channel Islands National Park.",
+      "text": "Santa Rosa Island",
+      "aliases": [
+        "santa rosa"
+      ]
+    },
+    {
+      "note": "The largest of California's Channel Islands.",
+      "text": "Santa Cruz Island",
+      "aliases": [
+        "santa cruz"
+      ]
+    },
+    {
+      "note": "Part of Channel Islands National Park.",
+      "text": "Anacapa Island",
+      "aliases": [
+        "anacapa"
+      ]
+    },
+    {
+      "note": "The smallest of the eight main Channel Islands.",
+      "text": "Santa Barbara Island",
+      "aliases": [
+        "santa barbara"
+      ]
+    },
+    {
+      "note": "A U.S. Navy-controlled island.",
+      "text": "San Nicolas Island",
+      "aliases": [
+        "san nicolas"
+      ]
+    },
+    {
+      "note": "Home to the city of Avalon.",
+      "text": "Santa Catalina Island",
+      "aliases": [
+        "catalina island",
+        "catalina",
+        "santa catalina"
+      ]
+    },
+    {
+      "note": "A U.S. Navy-controlled island.",
+      "text": "San Clemente Island",
+      "aliases": [
+        "san clemente"
+      ]
+    }
+  ]
+}

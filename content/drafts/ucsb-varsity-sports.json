@@ -1,0 +1,64 @@
+{
+  "id": "ucsb-varsity-sports",
+  "text": "Name a varsity sport UCSB competes in",
+  "kind": "other",
+  "minAnswers": 11,
+  "notes": "From the organizations table. Add aliases and a band to every answer.",
+  "answers": [
+    {
+      "text": "Baseball",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Basketball",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Cross Country",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Golf",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Soccer",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Swimming and Diving",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Tennis",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Track and Field",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Water Polo",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    },
+    {
+      "text": "Softball",
+      "aliases": [],
+      "source": "https://ucsbgauchos.com"
+    }
+  ]
+}

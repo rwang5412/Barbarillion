@@ -1,0 +1,99 @@
+{
+  "id": "ucsb-mascots-rivals",
+  "kind": "other",
+  "text": "Name a school UCSB plays in the Big West Conference",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Big West member in San Luis Obispo.",
+      "text": "Cal Poly",
+      "aliases": [
+        "california polytechnic state university",
+        "cal poly san luis obispo",
+        "cal poly slo"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "Cal State Bakersfield",
+      "aliases": [
+        "csu bakersfield",
+        "csub",
+        "bakersfield"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "Cal State Fullerton",
+      "aliases": [
+        "csu fullerton",
+        "csuf",
+        "fullerton"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "Cal State Northridge",
+      "aliases": [
+        "csun",
+        "csu northridge",
+        "northridge"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "Long Beach State",
+      "aliases": [
+        "lbsu",
+        "cal state long beach",
+        "csulb",
+        "long beach"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "UC Davis",
+      "aliases": [
+        "university of california davis",
+        "ucd",
+        "davis"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "UC Irvine",
+      "aliases": [
+        "university of california irvine",
+        "uci",
+        "irvine"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "UC Riverside",
+      "aliases": [
+        "university of california riverside",
+        "ucr",
+        "riverside"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "UC San Diego",
+      "aliases": [
+        "university of california san diego",
+        "ucsd"
+      ]
+    },
+    {
+      "note": "Big West member.",
+      "text": "University of Hawaiʻi at Mānoa",
+      "aliases": [
+        "hawaii",
+        "university of hawaii",
+        "uh manoa",
+        "hawaii rainbow warriors"
+      ]
+    }
+  ]
+}

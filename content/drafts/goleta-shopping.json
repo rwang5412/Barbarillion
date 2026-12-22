@@ -1,0 +1,115 @@
+{
+  "id": "goleta-shopping",
+  "kind": "place",
+  "text": "Name a store in a Goleta shopping center",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Target",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Costco",
+      "aliases": [
+        "costco wholesale"
+      ]
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "The Home Depot",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Best Buy",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Ross Dress for Less",
+      "aliases": [
+        "ross"
+      ]
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Michaels",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Petco",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Old Navy",
+      "aliases": []
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "World Market",
+      "aliases": [
+        "cost plus world market"
+      ]
+    },
+    {
+      "note": "Camino Real Marketplace.",
+      "text": "Ulta Beauty",
+      "aliases": [
+        "ulta"
+      ]
+    },
+    {
+      "note": "On Hollister Avenue near Camino Real Marketplace.",
+      "text": "Albertsons",
+      "aliases": []
+    },
+    {
+      "note": "Calle Real Center.",
+      "text": "Trader Joe's",
+      "aliases": []
+    },
+    {
+      "note": "Fairview Shopping Center.",
+      "text": "Vons",
+      "aliases": []
+    },
+    {
+      "note": "Fairview Shopping Center.",
+      "text": "Sprouts Farmers Market",
+      "aliases": [
+        "sprouts"
+      ]
+    },
+    {
+      "note": "Magnolia Shopping Center.",
+      "text": "Ralphs",
+      "aliases": []
+    },
+    {
+      "note": "Calle Real Center.",
+      "text": "Big 5 Sporting Goods",
+      "aliases": [
+        "big 5"
+      ]
+    },
+    {
+      "note": "Calle Real Center.",
+      "text": "Dollar Tree",
+      "aliases": []
+    },
+    {
+      "note": "On Calle Real.",
+      "text": "Smart & Final",
+      "aliases": []
+    },
+    {
+      "note": "On Calle Real.",
+      "text": "Walgreens",
+      "aliases": []
+    }
+  ]
+}

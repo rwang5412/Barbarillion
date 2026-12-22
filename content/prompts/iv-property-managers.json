@@ -1,0 +1,95 @@
+{
+  "id": "iv-property-managers",
+  "text": "Name a property manager or leasing company that rents in Isla Vista",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 9,
+  "answers": [
+    {
+      "text": "Wolfe & Associates",
+      "aliases": [
+        "wolfe property management"
+      ],
+      "band": 1,
+      "note": "Manages rental properties in Isla Vista.",
+      "seed": 1044
+    },
+    {
+      "text": "Sierra Property Management",
+      "aliases": [
+        "sierra"
+      ],
+      "band": 4,
+      "note": "Manages Isla Vista rental housing.",
+      "seed": 12
+    },
+    {
+      "text": "The Meridian Group",
+      "aliases": [
+        "meridian"
+      ],
+      "band": 5,
+      "note": "Leases and manages properties in Isla Vista.",
+      "seed": 3
+    },
+    {
+      "text": "KAMAP",
+      "aliases": [
+        "kamap property management"
+      ],
+      "band": 5,
+      "note": "Manages Isla Vista rental properties.",
+      "seed": 3
+    },
+    {
+      "text": "Koto Group",
+      "aliases": [
+        "koto"
+      ],
+      "band": 2,
+      "note": "Leases Isla Vista housing.",
+      "seed": 84
+    },
+    {
+      "text": "St. George & Associates",
+      "aliases": [
+        "saint george and associates"
+      ],
+      "band": 3,
+      "note": "Owns and manages Isla Vista rental properties.",
+      "seed": 36
+    },
+    {
+      "text": "Playa Life IV",
+      "aliases": [
+        "playa life"
+      ],
+      "band": 4,
+      "note": "Leases student housing in Isla Vista.",
+      "seed": 12
+    },
+    {
+      "text": "Tropicana Student Living",
+      "aliases": [
+        "tropicana",
+        "tropicana gardens"
+      ],
+      "band": 5,
+      "note": "Provides student housing in Isla Vista.",
+      "seed": 3
+    },
+    {
+      "text": "Santa Barbara Student Housing Cooperative",
+      "aliases": [
+        "santa barbara student housing co op",
+        "sbshc"
+      ],
+      "band": 5,
+      "note": "Operates student housing cooperatives in Isla Vista.",
+      "seed": 3
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

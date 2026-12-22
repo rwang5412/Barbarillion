@@ -1,0 +1,202 @@
+{
+  "id": "ucsb-minors",
+  "kind": "other",
+  "text": "Name an undergraduate minor offered at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Anthropology",
+      "aliases": []
+    },
+    {
+      "text": "Applied Psychology",
+      "aliases": []
+    },
+    {
+      "text": "Arabic",
+      "aliases": []
+    },
+    {
+      "text": "Art",
+      "aliases": [
+        "studio art"
+      ]
+    },
+    {
+      "text": "Asian American Studies",
+      "aliases": []
+    },
+    {
+      "text": "Astronomy and Planetary Science",
+      "aliases": [
+        "astronomy"
+      ]
+    },
+    {
+      "text": "Black Studies",
+      "aliases": []
+    },
+    {
+      "text": "Chinese",
+      "aliases": []
+    },
+    {
+      "text": "Classics",
+      "aliases": [
+        "classical studies"
+      ]
+    },
+    {
+      "text": "Comparative Literature",
+      "aliases": []
+    },
+    {
+      "text": "Education",
+      "aliases": []
+    },
+    {
+      "text": "English",
+      "aliases": []
+    },
+    {
+      "text": "Environmental Studies",
+      "aliases": []
+    },
+    {
+      "text": "Feminist Studies",
+      "aliases": []
+    },
+    {
+      "text": "French",
+      "aliases": []
+    },
+    {
+      "text": "Geography",
+      "aliases": []
+    },
+    {
+      "text": "German",
+      "aliases": []
+    },
+    {
+      "text": "Greek",
+      "aliases": [
+        "ancient greek"
+      ]
+    },
+    {
+      "text": "History",
+      "aliases": []
+    },
+    {
+      "text": "History of Art and Architecture",
+      "aliases": [
+        "art history"
+      ]
+    },
+    {
+      "text": "Italian",
+      "aliases": []
+    },
+    {
+      "text": "Japanese",
+      "aliases": []
+    },
+    {
+      "text": "Jewish Studies",
+      "aliases": []
+    },
+    {
+      "text": "Korean",
+      "aliases": []
+    },
+    {
+      "text": "Latin",
+      "aliases": []
+    },
+    {
+      "text": "Latin American and Iberian Studies",
+      "aliases": [
+        "lais"
+      ]
+    },
+    {
+      "text": "Linguistics",
+      "aliases": []
+    },
+    {
+      "text": "Mathematics",
+      "aliases": [
+        "math"
+      ]
+    },
+    {
+      "text": "Medieval Studies",
+      "aliases": []
+    },
+    {
+      "text": "Music",
+      "aliases": []
+    },
+    {
+      "text": "Philosophy",
+      "aliases": []
+    },
+    {
+      "text": "Physics",
+      "aliases": []
+    },
+    {
+      "text": "Portuguese",
+      "aliases": []
+    },
+    {
+      "text": "Poverty, Inequality, and Social Justice",
+      "aliases": [
+        "pisj"
+      ]
+    },
+    {
+      "text": "Professional Writing",
+      "aliases": [
+        "writing"
+      ]
+    },
+    {
+      "text": "Religious Studies",
+      "aliases": []
+    },
+    {
+      "text": "Russian",
+      "aliases": []
+    },
+    {
+      "text": "Science and Mathematics Education",
+      "aliases": []
+    },
+    {
+      "text": "Spanish",
+      "aliases": []
+    },
+    {
+      "text": "Speech and Hearing Sciences",
+      "aliases": []
+    },
+    {
+      "text": "Statistical Science",
+      "aliases": [
+        "statistics"
+      ]
+    },
+    {
+      "text": "Theater",
+      "aliases": [
+        "theatre"
+      ]
+    },
+    {
+      "text": "Translation Studies",
+      "aliases": []
+    }
+  ]
+}

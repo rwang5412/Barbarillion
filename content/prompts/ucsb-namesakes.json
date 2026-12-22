@@ -1,0 +1,132 @@
+{
+  "id": "ucsb-namesakes",
+  "text": "Name a person a UCSB building, hall or venue is named after",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 14,
+  "answers": [
+    {
+      "text": "Vernon I. Cheadle",
+      "aliases": [
+        "vernon cheadle",
+        "vern cheadle"
+      ],
+      "band": 3,
+      "note": "Cheadle Hall; former UCSB chancellor.",
+      "seed": 24
+    },
+    {
+      "text": "Clarence L. Phelps",
+      "aliases": [
+        "clarence phelps"
+      ],
+      "band": 1,
+      "note": "Phelps Hall; former president of Santa Barbara State College.",
+      "seed": 327
+    },
+    {
+      "text": "Harold Girvetz",
+      "aliases": [
+        "harold h girvetz"
+      ],
+      "band": 2,
+      "note": "Girvetz Hall; UCSB philosophy professor.",
+      "seed": 56
+    },
+    {
+      "text": "William Henry Ellison",
+      "aliases": [
+        "william ellison",
+        "w h ellison"
+      ],
+      "band": 3,
+      "note": "Ellison Hall; historian and former campus provost.",
+      "seed": 24
+    },
+    {
+      "text": "Donald C. Davidson",
+      "aliases": [
+        "donald davidson",
+        "don davidson"
+      ],
+      "band": 1,
+      "note": "Davidson Library; former university librarian.",
+      "seed": 327
+    },
+    {
+      "text": "Walter Kohn",
+      "aliases": [],
+      "band": 5,
+      "note": "Kohn Hall; Nobel Prize-winning UCSB physicist.",
+      "seed": 2
+    },
+    {
+      "text": "Herbert Broida",
+      "aliases": [
+        "herbert p broida"
+      ],
+      "band": 4,
+      "note": "Broida Hall; UCSB physicist.",
+      "seed": 8
+    },
+    {
+      "text": "Virgil Elings",
+      "aliases": [],
+      "band": 4,
+      "note": "Elings Hall; physicist and entrepreneur.",
+      "seed": 8
+    },
+    {
+      "text": "Harold Frank",
+      "aliases": [],
+      "band": 4,
+      "note": "Harold Frank Hall; engineer and entrepreneur.",
+      "seed": 8
+    },
+    {
+      "text": "Jeff Henley",
+      "aliases": [
+        "jeffrey henley"
+      ],
+      "band": 5,
+      "note": "Henley Hall; UCSB alumnus and donor.",
+      "seed": 2
+    },
+    {
+      "text": "Lotte Lehmann",
+      "aliases": [
+        "charlotte lehmann"
+      ],
+      "band": 5,
+      "note": "Lotte Lehmann Concert Hall; opera singer.",
+      "seed": 2
+    },
+    {
+      "text": "Theodore Harder",
+      "aliases": [
+        "spud harder",
+        "ted harder"
+      ],
+      "band": 4,
+      "note": "Harder Stadium; former football coach.",
+      "seed": 8
+    },
+    {
+      "text": "Caesar Uyesaka",
+      "aliases": [],
+      "band": 5,
+      "note": "Caesar Uyesaka Stadium; Santa Barbara businessman and donor.",
+      "seed": 2
+    },
+    {
+      "text": "Paul Orfalea",
+      "aliases": [],
+      "band": 5,
+      "note": "Orfalea Family Children's Center; entrepreneur and philanthropist.",
+      "seed": 2
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

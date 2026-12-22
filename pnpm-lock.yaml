@@ -103,6 +103,9 @@ importers:
       '@fontsource-variable/jetbrains-mono':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource/vt323':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource/young-serif':
         specifier: ^5.3.1
         version: 5.3.1
@@ -543,6 +546,9 @@ packages:
 
   '@fontsource-variable/jetbrains-mono@5.3.1':
     resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
+
+  '@fontsource/vt323@5.3.1':
+    resolution: {integrity: sha512-UM/neITYKqD6cuuc12as+f0EMMWmBSGkMJJKkqvdknrV/GMccu7fgb/2oxKJbK5N/HV9Euln7FM1X65dPeAH0Q==}
 
   '@fontsource/young-serif@5.3.1':
     resolution: {integrity: sha512-Iw7FslB3GCn4MhW0+TeJR+MlI00xdo7lBE4lv9zhya+n7FHlSXNGyQ1R/fSflA2SgJt1q7tJbxqlL3R/lkrxwA==}
@@ -1731,6 +1737,8 @@ snapshots:
   '@fontsource-variable/hanken-grotesk@5.3.1': {}
 
   '@fontsource-variable/jetbrains-mono@5.3.1': {}
+
+  '@fontsource/vt323@5.3.1': {}
 
   '@fontsource/young-serif@5.3.1': {}
 

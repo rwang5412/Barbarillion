@@ -1,0 +1,68 @@
+{
+  "id": "extravaganza-artists",
+  "kind": "other",
+  "text": "Name an artist who has performed at UCSB's Extravaganza music festival",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Snoop Dogg",
+      "aliases": [
+        "snoop doggy dogg"
+      ]
+    },
+    {
+      "text": "Drake",
+      "aliases": []
+    },
+    {
+      "text": "Kendrick Lamar",
+      "aliases": [
+        "kendrick",
+        "k dot"
+      ]
+    },
+    {
+      "text": "Chance the Rapper",
+      "aliases": [
+        "chance"
+      ]
+    },
+    {
+      "text": "Sublime",
+      "aliases": []
+    },
+    {
+      "text": "Nas",
+      "aliases": [
+        "nasir jones"
+      ]
+    },
+    {
+      "text": "Run-DMC",
+      "aliases": []
+    },
+    {
+      "text": "A$AP Rocky",
+      "aliases": [
+        "asap rocky",
+        "rocky"
+      ]
+    },
+    {
+      "text": "Jack Johnson",
+      "aliases": []
+    },
+    {
+      "text": "Ludacris",
+      "aliases": [
+        "luda"
+      ]
+    },
+    {
+      "text": "Busta Rhymes",
+      "aliases": [
+        "busta"
+      ]
+    }
+  ]
+}

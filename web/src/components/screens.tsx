@@ -1,4 +1,5 @@
-import { useEffect, useState, type CSSProperties, type FormEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
+import { ResetCountdown } from "./ResetCountdown";
 import {
   MAX_DAILY_SCORE,
   MAX_INPUT_LENGTH,
@@ -45,11 +46,20 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
   const remaining = useRemainingMs(prompt.deadlineAt);
   const expired = remaining === 0;
   const seconds = Math.ceil(remaining / 1000);
-  const { expire } = game;
+  const { expire, rejected, outOfTries } = game;
+  const field = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (expired) expire();
   }, [expired, expire]);
+
+  // The server turned the answer away: clear the field for another try.
+  useEffect(() => {
+    if (!rejected) return;
+    setText("");
+    sound.play("wrong");
+    field.current?.focus();
+  }, [rejected]);
 
   // Ticks through the last five seconds. The low-time styling says the same.
   useEffect(() => {
@@ -59,55 +69,68 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
 
   function onSubmit(e: FormEvent) {
     e.preventDefault();
-    if (text.trim() && !expired) game.submit(text);
+    if (text.trim() && !expired && !outOfTries) game.submit(text);
   }
 
+  const low = seconds <= 5;
+  const left = Math.min(1, remaining / (PROMPT_SECONDS * 1000));
   return (
-    <section className={game.busy ? "panel panel--locking" : "panel"} aria-labelledby="prompt-text">
-      <div className="panel__meta">
-        <span>
+    <>
+      <section className="panel panel--prompt" aria-labelledby="prompt-text">
+        <p className="panel__label">
           Prompt {prompt.position} of {prompt.total}
-        </span>
-        <span
-          key={seconds <= 5 ? seconds : "calm"} // remounting restarts the beat each second
-          role="timer"
-          aria-label={`${seconds} seconds left`}
-          className={seconds <= 5 ? "clock clock--low" : "clock"}
-        >
-          {seconds}
-        </span>
-      </div>
-      <div className={seconds <= 5 ? "bar bar--low" : "bar"} aria-hidden="true">
-        <div className="bar__fill" style={{ transform: `scaleX(${Math.min(1, remaining / (PROMPT_SECONDS * 1000))})` }} />
-      </div>
-      <h2 id="prompt-text" className="prompt">
-        {prompt.text}
-      </h2>
-      <form className="answer" onSubmit={onSubmit}>
-        <input
-          className="field"
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          maxLength={MAX_INPUT_LENGTH}
-          aria-labelledby="prompt-text"
-          placeholder="Type one answer"
-          name="answer"
-          autoFocus
-          autoComplete="off"
-          autoCorrect="off"
-          autoCapitalize="off"
-          spellCheck={false}
-          enterKeyHint="send"
-          disabled={game.busy || expired}
-        />
-        <button className="btn btn--send" aria-label="Lock in" disabled={game.busy || expired || !text.trim()}>
-          <span>Lock in</span>
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-            <path d="M3 8h9M8.5 4.5L12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
+        </p>
+        <h2 id="prompt-text" className="prompt">
+          {prompt.text}
+        </h2>
+        <p className="panel__hint">Rarer answers climb higher</p>
+      </section>
+
+      <p className="notice" role="status" key={outOfTries ? "out" : rejected}>
+        {outOfTries
+          ? "No tries left on this one. The next prompt comes when the clock runs out."
+          : rejected > 0 && "That's not one of today's answers. Try another."}
+      </p>
+
+      <form className={game.busy ? "dock dock--locking" : "dock"} onSubmit={onSubmit}>
+        <div className={low ? "dial dial--low" : "dial"} role="timer" aria-label={`${seconds} seconds left`}>
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="27" className="dial__track" />
+            <circle cx="32" cy="32" r="27" className="dial__left" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - left} />
           </svg>
+          <span key={low ? seconds : "calm"} aria-hidden="true">
+            {seconds}
+          </span>
+        </div>
+        <div className="dock__field">
+          <input
+            ref={field}
+            key={rejected}
+            className={rejected ? "field field--rejected" : "field"}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            maxLength={MAX_INPUT_LENGTH}
+            aria-labelledby="prompt-text"
+            placeholder="Type one answer"
+            name="answer"
+            autoFocus
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="off"
+            spellCheck={false}
+            enterKeyHint="send"
+            disabled={expired || outOfTries}
+            readOnly={game.busy}
+          />
+          <div className={low ? "bar bar--low" : "bar"} aria-hidden="true">
+            <div className="bar__fill" style={{ transform: `scaleX(${left})` }} />
+          </div>
+        </div>
+        <button className="btn btn--go" disabled={game.busy || expired || outOfTries || !text.trim()}>
+          Climb
         </button>
       </form>
-    </section>
+    </>
   );
 }
 
@@ -119,16 +142,12 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
   const points = useCountUp(result.points, 500, reveal + 240);
   const kind = result.missed ? "missed" : result.correct ? "correct" : "wrong";
   return (
+    <>
     <section
       className={`panel panel--result panel--${kind}`}
       style={{ "--reveal": `${reveal}ms` } as CSSProperties}
       aria-labelledby="result-title"
     >
-      <div className="panel__meta">
-        <span>
-          Prompt {result.position} of {result.total}
-        </span>
-      </div>
       <div className="result">
         <Ladder tier={result.tier} />
         <div className="result__text">
@@ -139,22 +158,26 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
           {result.correct && result.share !== null ? (
             <p className="detail">
               <strong>{result.canonical}</strong>
+              {result.corrected && <span className="detail__fixed"> · spelling fixed</span>}
               <br />
               {percent(result.share)} of answers
             </p>
           ) : (
-            <p className="detail">{result.missed ? "The clock ran out on this one." : "That one isn't an accepted answer."}</p>
+            <p className="detail">{result.missed ? "The clock ran out on this one." : "No accepted answer this time."}</p>
           )}
         </div>
       </div>
       <p className="points" aria-label={`${result.points} points`}>
         <span aria-hidden="true">+{points}</span>
       </p>
-      <button type="button" className="btn" onClick={game.next} disabled={game.busy} autoFocus>
-        {last ? "See results" : "Next prompt"}
+    </section>
+    <div className="dock dock--next" style={{ "--reveal": `${reveal}ms` } as CSSProperties}>
+      <button type="button" className="btn btn--go" onClick={game.next} disabled={game.busy} autoFocus>
+        {last ? "See results" : "Keep climbing"}
         <Key>Enter</Key>
       </button>
-    </section>
+    </div>
+    </>
   );
 }
 
@@ -204,7 +227,11 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
       <p className="note" role="status">
         {copied === "done" && "Copied. No spoilers in it."}
         {copied === "failed" && "Couldn't copy. Your browser blocked the clipboard."}
-        {copied === "idle" && "New prompts at midnight Pacific."}
+        {copied === "idle" && (
+          <>
+            New prompts in <ResetCountdown /> (midnight Pacific).
+          </>
+        )}
       </p>
       {import.meta.env.DEV && (
         <button type="button" className="link" onClick={game.devReset}>

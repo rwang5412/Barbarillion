@@ -1,0 +1,54 @@
+{
+  "id": "ucsb-ifc-fraternities",
+  "text": "Name an IFC social fraternity at UCSB",
+  "kind": "other",
+  "minAnswers": 9,
+  "notes": "From the organizations table. Add aliases and a band to every answer.",
+  "answers": [
+    {
+      "text": "Alpha Tau Omega",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Delta Tau Delta",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Kappa Sigma",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Pi Kappa Phi",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Sigma Chi",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Sigma Phi Epsilon",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Sigma Pi",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Zeta Beta Tau",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Zeta Psi",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    }
+  ]
+}

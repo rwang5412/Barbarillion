@@ -44,10 +44,14 @@ No body. Serves the next prompt and starts its clock. A prompt already in progre
 Body: `{ "promptId": "iv-streets", "text": "dp" }`. Text past 100 characters is cut. The server accepts an answer up to 2 seconds after `deadline`.
 
 ```json
-{ "correct": true, "canonical": "Del Playa Drive", "share": 0.184, "tier": "plankton", "points": 10 }
+{ "correct": true, "canonical": "Del Playa Drive", "share": 0.184, "tier": "plankton", "points": 10, "retry": false, "corrected": false }
 ```
 
-A wrong answer is `200` with `{ "correct": false, "canonical": null, "share": null, "tier": null, "points": 0 }`. `share` is a fraction: 0.184 is 18.4%.
+`share` is a fraction: 0.184 is 18.4%. `corrected` is true when the text was accepted as a misspelling of `canonical` ("del plya").
+
+An answer that is not in the prompt's bank is `200` with `{ "correct": false, "canonical": null, "share": null, "tier": null, "points": 0, "retry": true, "corrected": false }`. The prompt is still open on the same deadline: keep it on screen and let the player try again. Up to 8 answers are turned away this way.
+
+Empty text (or only punctuation) gives the prompt up: the same body with `"retry": false`, and the prompt is closed with 0 points. Send it when the countdown ends.
 
 | Status | Code | Meaning |
 | --- | --- | --- |
@@ -55,6 +59,7 @@ A wrong answer is `200` with `{ "correct": false, "canonical": null, "share": nu
 | 404 | `prompt_not_served` | This prompt was not served to this player. |
 | 409 | `already_answered` | The prompt already has an answer. The first one stands. |
 | 410 | `deadline_passed` | Too late. The prompt scores 0; call `next`. |
+| 429 | `too_many_attempts` | 8 answers were already turned away. The prompt stays open until its deadline but takes no more answers; empty text still closes it. |
 
 ### `GET /api/run/summary`
 
@@ -69,7 +74,7 @@ A wrong answer is `200` with `{ "correct": false, "canonical": null, "share": nu
 }
 ```
 
-`status` is `correct`, `wrong` or `expired`. For the last two, `canonical`, `share` and `tier` are null and `points` is 0. Accepted answers the player did not give are never included.
+`status` is `correct`, `wrong` (at least one answer was turned away and none accepted) or `expired` (no answer was sent). For the last two, `canonical`, `share` and `tier` are null and `points` is 0. Accepted answers the player did not give are never included.
 
 | Status | Code | Meaning |
 | --- | --- | --- |

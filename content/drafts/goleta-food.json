@@ -1,0 +1,184 @@
+{
+  "id": "goleta-food",
+  "kind": "place",
+  "text": "Name a restaurant or food spot in Goleta",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "The original Habit opened on Hollister Avenue in Goleta.",
+      "text": "The Habit Burger Grill",
+      "aliases": [
+        "habit",
+        "habit burger"
+      ]
+    },
+    {
+      "note": "Burger restaurant on Calle Real.",
+      "text": "In-N-Out Burger",
+      "aliases": [
+        "in n out"
+      ]
+    },
+    {
+      "note": "Has Goleta locations on Calle Real and Hollister Avenue.",
+      "text": "Kyle's Kitchen",
+      "aliases": []
+    },
+    {
+      "note": "Restaurant on Calle Real.",
+      "text": "The Nugget",
+      "aliases": [
+        "goleta nugget"
+      ]
+    },
+    {
+      "note": "Restaurant at Camino Real Marketplace.",
+      "text": "Jane at the Marketplace",
+      "aliases": [
+        "jane goleta",
+        "jane at the market place"
+      ]
+    },
+    {
+      "note": "Mexican restaurant at Camino Real Marketplace.",
+      "text": "Los Arroyos",
+      "aliases": [
+        "los arroyos mexican restaurant"
+      ]
+    },
+    {
+      "note": "Ramen restaurant on Hollister Avenue.",
+      "text": "Nikka Ramen",
+      "aliases": [
+        "nikka ramen goleta"
+      ]
+    },
+    {
+      "note": "Seafood market and restaurant on Patterson Avenue.",
+      "text": "Nikka Fish Market & Grill",
+      "aliases": [
+        "nikka fish market",
+        "nikka grill"
+      ]
+    },
+    {
+      "note": "Sushi restaurant on Calle Real.",
+      "text": "Sushi Teri",
+      "aliases": [
+        "sushi teri goleta"
+      ]
+    },
+    {
+      "note": "Sushi restaurant on Hollister Avenue.",
+      "text": "Goleta Sushi House",
+      "aliases": [
+        "sushi house goleta"
+      ]
+    },
+    {
+      "note": "Restaurant at Camino Real Marketplace.",
+      "text": "Noodle City",
+      "aliases": [
+        "noodle city goleta"
+      ]
+    },
+    {
+      "note": "Chinese restaurant on Hollister Avenue.",
+      "text": "China Palace",
+      "aliases": [
+        "china palace goleta"
+      ]
+    },
+    {
+      "note": "Breakfast and lunch restaurant on Hollister Avenue.",
+      "text": "Cajun Kitchen Cafe",
+      "aliases": [
+        "cajun kitchen",
+        "cajun kitchen goleta"
+      ]
+    },
+    {
+      "note": "Sandwich shop with a Goleta location.",
+      "text": "South Coast Deli",
+      "aliases": [
+        "south coast deli goleta"
+      ]
+    },
+    {
+      "note": "Chicken and tri-tip restaurant with a Goleta location.",
+      "text": "Santa Barbara Chicken Ranch",
+      "aliases": [
+        "chicken ranch",
+        "sb chicken ranch"
+      ]
+    },
+    {
+      "note": "Mexican restaurant on South Fairview Avenue.",
+      "text": "El Sitio",
+      "aliases": [
+        "el sitio goleta"
+      ]
+    },
+    {
+      "note": "Mexican restaurant on Orange Avenue.",
+      "text": "Pepe's Mexican Food",
+      "aliases": [
+        "pepes",
+        "pepes goleta"
+      ]
+    },
+    {
+      "note": "Restaurant on South Fairview Avenue.",
+      "text": "Himalayan Kitchen",
+      "aliases": [
+        "himalayan kitchen goleta"
+      ]
+    },
+    {
+      "note": "Indian restaurant on Hollister Avenue.",
+      "text": "Masala Spice",
+      "aliases": [
+        "masala spice indian cuisine"
+      ]
+    },
+    {
+      "note": "Pizza chain with a Goleta location.",
+      "text": "Rusty's Pizza Parlor",
+      "aliases": [
+        "rustys pizza",
+        "rustys"
+      ]
+    },
+    {
+      "note": "Longtime restaurant at Goleta Beach.",
+      "text": "Beachside Bar-Cafe",
+      "aliases": [
+        "beachside cafe",
+        "beachside bar and cafe"
+      ]
+    },
+    {
+      "note": "Restaurant at The Ritz-Carlton Bacara.",
+      "text": "Angel Oak",
+      "aliases": [
+        "angel oak goleta"
+      ]
+    },
+    {
+      "note": "Restaurant at the Bacara resort.",
+      "text": "The Bistro at The Ritz-Carlton Bacara",
+      "aliases": [
+        "bistro bacara",
+        "bistro at bacara"
+      ]
+    },
+    {
+      "note": "Former restaurant at the Goodland hotel in Goleta.",
+      "text": "The Outpost",
+      "aliases": [
+        "outpost at the goodland",
+        "outpost goleta"
+      ]
+    }
+  ]
+}

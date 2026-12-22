@@ -1,0 +1,45 @@
+iv-streets	place	Name a street in Isla Vista
+iv-restaurants	place	Name a restaurant, café or food spot in Isla Vista
+iv-parks	place	Name a park or open space in Isla Vista
+ucsb-housing	place	Name a UCSB residence hall or university-owned apartment complex
+ucsb-dining	place	Name a place to get food or coffee on the UCSB campus
+ucsb-buildings	place	Name an academic building on the UCSB campus
+ucsb-lecture-halls	place	Name a lecture hall or large classroom venue at UCSB
+ucsb-venues	place	Name a campus landmark or gathering spot at UCSB
+ucsb-majors	other	Name an undergraduate major offered at UCSB
+ucsb-minors	other	Name an undergraduate minor offered at UCSB
+ucsb-departments	other	Name an academic department at UCSB
+ucsb-colleges	other	Name a college or school within UCSB
+ucsb-research	other	Name a research center or institute at UCSB
+ucsb-nobel	other	Name a Nobel laureate who was on the UCSB faculty
+ucsb-alumni	other	Name a famous UCSB alum
+ucsb-chancellors	other	Name a chancellor of UCSB, past or present
+ucsb-traditions	other	Name a UCSB or Isla Vista tradition or annual event
+ucsb-club-sports	other	Name a club sport at UCSB
+ucsb-intramurals	other	Name an intramural sport offered at UCSB
+ucsb-sororities	other	Name a Panhellenic sorority at UCSB
+ucsb-mascots-rivals	other	Name a school UCSB plays in the Big West Conference
+uc-campuses	other	Name a University of California campus
+sb-beaches	place	Name a beach in Santa Barbara County
+sb-surf-spots	place	Name a surf spot in Santa Barbara County
+sb-cities	place	Name a city or town in Santa Barbara County
+sb-streets	place	Name a street in downtown Santa Barbara
+sb-neighborhoods	place	Name a neighborhood of the city of Santa Barbara
+sb-landmarks	place	Name a landmark or attraction in Santa Barbara
+sb-museums	place	Name a museum in Santa Barbara County
+sb-trails	place	Name a hiking trail in the Santa Barbara area
+sb-parks	place	Name a state park, county park or campground in Santa Barbara County
+sb-101-exits	place	Name a Highway 101 exit between Gaviota and Carpinteria
+goleta-food	place	Name a restaurant or food spot in Goleta
+goleta-streets	place	Name a major street in Goleta
+goleta-shopping	place	Name a store in a Goleta shopping center
+channel-islands	place	Name one of California's Channel Islands
+ca-missions	place	Name a California mission
+central-coast-cities	place	Name a city on California's Central Coast
+mtd-lines	other	Name a Santa Barbara MTD bus line that serves UCSB or Isla Vista
+sb-wineries	place	Name a wine region or wine town in Santa Barbara County
+sb-films	other	Name a film or TV show set or filmed in Santa Barbara
+sb-celebrities	other	Name a celebrity who lives or has lived in Santa Barbara or Montecito
+ucsb-libraries	place	Name a library, collection or study space at UCSB
+ucsb-sports-venues	place	Name a UCSB athletics venue or recreation facility
+sb-colleges	other	Name a college or university in Santa Barbara or Ventura County

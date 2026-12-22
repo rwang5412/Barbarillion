@@ -92,9 +92,12 @@ Each box in the system overview has one chosen tool, and each choice favors fewe
 - **Pick:** React with Vite, built to static files. No screen needs server rendering, so a framework with its own server adds a moving part and no benefit. React is chosen over Svelte because it is the most widely known, which matters for a student-run project.
 - **One look:** the frontend is a single app with one design, a painted sunset campus with Storke Tower at its centre (`web/src/assets/scene.webp`). Earlier designs, seven day-of-week looks and a Beach/Campus pair, are kept unused in `web/src/stash/`.
 - **Landing page:** the controls sit over the painting at positions measured from the design mockup: how to play, today's leaderboard (`GET /api/leaderboard`), the display name (`GET /api/me`, `PUT /api/me/name`; editable only when signed in) and the start button. On tall screens and phones they stack under the scene instead.
-- **Motion:** the scene is three layers in `web/src/components/Scene.tsx`: the painted campus, a tall tower and the gaucho. Starting a run makes him throw a rope up the tower and take hold while the camera closes in; the first prompt is requested only when that shot is nearly over, so it costs none of the 25 seconds. Each answer then hauls him up by what it scored, a miss makes him slip, and the camera follows. The scene is animated with GSAP and the cards with Motion. Decoration only: no rule depends on it, and it is off when the player asks for reduced motion.
+- **Motion:** the scene is three layers in `web/src/components/Scene.tsx`: the painted campus, a tall tower and the gaucho. Starting a run makes him throw a rope up the tower and take hold; the first prompt is requested only when that shot is nearly over, so it costs none of the 25 seconds. Each answer then hauls him up by what it scored, a miss makes him slip, and the camera follows him up without zooming, so the whole landscape stays in view at its true size. The scene is animated with GSAP and the cards with Motion. Decoration only: no rule depends on it, and it is off when the player asks for reduced motion.
+- **Height:** how far he climbs is display fiction in `web/src/height.ts`: each answer is worth `25 ft x sqrt(points / 100)`, so seven perfect answers reach 175 ft and a common answer is still a visible climb. The HUD, the ruler and the scene all read it; no rule or stored value depends on it. During play the camera sits at 1.25x (1.5x on phones), clouds lag behind the tower as a far layer, and birds cross the sky.
+- **Scene art:** `scene.webp` is the painted view with no lettering or buttons in it. The wordmark is live text (JetBrains Mono, flat fill, hard outline, stepped solid shadow) laid over the sky on the landing page and lifted away when a run starts; the tower above the painting (`tower.webp`) is the painted shaft repeated, with a crown on top. Four turtles (`turtle.webp`) wander the plaza on a CSS loop; they are decoration and stop for reduced motion.
+- **Answering:** an answer the server turns away keeps the prompt on screen: the field clears and shakes, a line says it is not one of today's answers, and the clock keeps running. A corrected misspelling is marked on the result card.
 - **Progress strip:** during a run the browser shows a pip per prompt and the score so far, built from the results seen in this page load. After a reload it shows earlier prompts as plain "done" and hides the score, because only the server knows them until the summary.
-- **Art and fonts:** the scene image and the fonts are bundled with the app, so the page loads nothing from a third party.
+- **Art and fonts:** the scene image and the fonts are bundled with the app, so the page loads nothing from a third party. All interface text is set in VT323 (`@fontsource/vt323`), bundled like the rest; the wordmark alone uses JetBrains Mono.
 - **State:** the server is the only authority on what a player has played and scored. The browser holds the player cookie and nothing else, so history and streaks are the same on every device and cannot be edited locally.
 - **Given up:** per-page server rendering, which a one-screen game does not need.
 
@@ -199,7 +202,7 @@ Six tables hold the game and the leaderboard, and two more support the worker. P
 | `schedule` | id, play_date, position (1 to 7), prompt_id | Unique on (play_date, position) |
 | `answers` | id, prompt_id, canonical_text, seed_count | Foreign key to prompts |
 | `aliases` | prompt_id, normalized_text, answer_id | Primary key on (prompt_id, normalized_text) |
-| `submissions` | player_id, schedule_id, sent_at, received_at, raw_input, answer_id, points | Primary key on (player_id, schedule_id); index on (schedule_id, answer_id) |
+| `submissions` | player_id, schedule_id, sent_at, received_at, raw_input, answer_id, points, attempts | Primary key on (player_id, schedule_id); index on (schedule_id, answer_id) |
 | `players` | id, google_account_id, display_name, created_at | Unique on google_account_id; unique on display_name |
 | `content_drafts` | id, kind, prompt_id, play_date, payload (JSON), status, created_at | Unique on (kind, prompt_id, play_date) |
 | `ai_usage` | id, job_id, model, input_tokens, output_tokens, cost_usd, created_at | Index on created_at |
@@ -213,13 +216,13 @@ Two rules keep a day consistent:
 - **Today's content is locked.** The loader throws if a deploy would change the answers, aliases or seed counts of a prompt scheduled for today. Rarity and correctness cannot shift during play.
 - **A run belongs to the date it started.** A run whose first prompt was served before midnight Pacific can finish after midnight on that date's prompts. The bank update for a date runs only after its last run has ended.
 
-A `submissions` row is created when a prompt is served, with `sent_at` set. The answer fills in `received_at`, `raw_input` and `answer_id`. An `answer_id` of null means wrong or expired.
+A `submissions` row is created when a prompt is served, with `sent_at` set. An accepted answer fills in `received_at`, `raw_input` and `answer_id`. A rejected answer adds one to `attempts` and puts its text in `raw_input`, and the row stays open. An `answer_id` of null on a closed row means the prompt ended with no accepted answer.
 
 Three properties follow from this shape:
 
-- The primary key on `submissions` allows one answer per player per prompt, so a retry or double-click can never count twice.
+- The primary key on `submissions` allows one accepted answer per player per prompt, so a retry or double-click can never count twice.
 - Rarity during play is read from seed counts alone. The nightly bank update is a count over `submissions`, so no separate counter can drift out of step.
-- `raw_input` on wrong answers is the data for the daily rejected-input review.
+- `raw_input` on rows with no accepted answer is the data for the daily rejected-input review. It holds the last rejected try; earlier tries on the same prompt, and tries followed by an accepted answer, are not kept.
 
 `points` is written once, when the answer is scored, and never recomputed. The leaderboard sums it.
 
@@ -247,8 +250,8 @@ Each game rule is a pure function with no database access. The request handler f
 
 1. **Check the timer.** The answer is accepted if it arrives within 27 seconds of `sent_at`: the 25-second limit plus a 2-second network allowance.
 2. **Normalize the input.** Lowercase, trim, remove punctuation and accents, collapse spaces, and drop a leading "the".
-3. **Match.** Look up (prompt, normalized text) in `aliases`. A hit gives the answer; a miss is wrong. There is no fuzzy matching.
-4. **Store.** Update the player's `submissions` row.
+3. **Match.** Look up (prompt, normalized text) in `aliases`. On a miss, `closestAnswer` compares the text with the prompt's aliases and returns an answer only for a plain misspelling (PRD G5). Its limits live in the constants file.
+4. **Reject or store.** With no answer, count the try on the `submissions` row and leave it open; the ninth try is refused. With an answer, close the row.
 5. **Look up the share.** The share is the answer's seed count divided by the prompt's seed total. It is fixed for the day.
 6. **Assign points.** Map the share to a tier and save the points on the submission row.
 

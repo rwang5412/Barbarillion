@@ -1,0 +1,126 @@
+{
+  "id": "ucsb-libraries",
+  "kind": "place",
+  "text": "Name a library, collection or study space at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "The main university library.",
+      "text": "UCSB Library",
+      "aliases": [
+        "davidson library",
+        "ucsb davidson library",
+        "main library"
+      ]
+    },
+    {
+      "note": "Former branch library whose collections were moved to the main library.",
+      "text": "UCSB Music Library",
+      "aliases": [
+        "music library"
+      ]
+    },
+    {
+      "note": "UCSB Library department housing rare books, archives and manuscripts.",
+      "text": "Special Research Collections",
+      "aliases": [
+        "ucsb special collections",
+        "special collections"
+      ]
+    },
+    {
+      "note": "An archive within UCSB Library’s Special Research Collections.",
+      "text": "California Ethnic and Multicultural Archives",
+      "aliases": [
+        "cema"
+      ]
+    },
+    {
+      "note": "A research collection held by UCSB Library.",
+      "text": "American Religions Collection",
+      "aliases": [
+        "american religion collection"
+      ]
+    },
+    {
+      "note": "UCSB Library collection focused on American history, including Lincoln and the Civil War.",
+      "text": "Wyles Collection",
+      "aliases": [
+        "wyles collection of american history",
+        "william wyles collection"
+      ]
+    },
+    {
+      "note": "A UCSB Library collection devoted to printing and book arts.",
+      "text": "Skofield Printers’ Collection",
+      "aliases": [
+        "skofield collection",
+        "printers collection"
+      ]
+    },
+    {
+      "note": "A UCSB Library collection of maps and geospatial materials.",
+      "text": "Map & Imagery Laboratory",
+      "aliases": [
+        "mil",
+        "map and imagery lab",
+        "ucsb map library"
+      ]
+    },
+    {
+      "note": "UCSB Library’s collection of digitized cylinder recordings.",
+      "text": "Cylinder Audio Archive",
+      "aliases": [
+        "ucsb cylinder archive",
+        "cylinder preservation and digitization project"
+      ]
+    },
+    {
+      "note": "A UCSB Library space supporting data-intensive research.",
+      "text": "Interdisciplinary Research Collaboratory",
+      "aliases": [
+        "ucsb collaboratory",
+        "research collaboratory"
+      ]
+    },
+    {
+      "note": "A study area in the UCSB Library.",
+      "text": "Learning Commons",
+      "aliases": [
+        "ucsb library learning commons"
+      ]
+    },
+    {
+      "note": "A UCSB space for graduate students.",
+      "text": "Graduate Student Commons",
+      "aliases": [
+        "grad student commons",
+        "grad commons"
+      ]
+    },
+    {
+      "note": "An archival collection at UCSB’s Art, Design & Architecture Museum.",
+      "text": "Architecture and Design Collection",
+      "aliases": [
+        "adc",
+        "ucsb architecture and design collection"
+      ]
+    },
+    {
+      "note": "A research collection of plant specimens.",
+      "text": "UCSB Herbarium",
+      "aliases": [
+        "university of california santa barbara herbarium",
+        "ucsb plant collection"
+      ]
+    },
+    {
+      "note": "Campus museum with art and architecture collections.",
+      "text": "UCSB Art, Design & Architecture Museum",
+      "aliases": [
+        "ad and a museum",
+        "ucsb art museum"
+      ]
+    }
+  ]
+}

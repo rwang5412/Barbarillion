@@ -20,7 +20,7 @@ export interface ServedPrompt {
   now: number; // server clock when the response was written
 }
 
-export interface AnswerResult {
+export interface Scored {
   correct: boolean;
   canonical: string | null;
   share: number | null;
@@ -28,7 +28,14 @@ export interface AnswerResult {
   points: number;
 }
 
-export interface SummaryRow extends AnswerResult {
+export interface AnswerResult extends Scored {
+  /** Not in the answer bank and the prompt is still open: try again. */
+  retry: boolean;
+  /** Accepted as a misspelling of `canonical`. */
+  corrected: boolean;
+}
+
+export interface SummaryRow extends Scored {
   position: number;
   prompt: string;
 }

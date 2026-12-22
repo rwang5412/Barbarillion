@@ -1,0 +1,1232 @@
+{
+  "id": "ucsb-subject-codes",
+  "text": "Name a course subject code used in GOLD",
+  "kind": "other",
+  "notes": "Every subject code in the 2026-2027 General Catalog.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "ANTH",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "139 courses",
+      "seed": 24
+    },
+    {
+      "text": "ANTH W",
+      "aliases": [
+        "ANTHW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ARB",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "16 courses",
+      "seed": 2
+    },
+    {
+      "text": "ART",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "67 courses",
+      "seed": 8
+    },
+    {
+      "text": "ART CS",
+      "aliases": [
+        "ARTCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "13 courses",
+      "seed": 2
+    },
+    {
+      "text": "ARTHI",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "151 courses",
+      "seed": 8
+    },
+    {
+      "text": "ARTHIW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "AS AM",
+      "aliases": [
+        "ASAM"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "87 courses",
+      "seed": 2
+    },
+    {
+      "text": "AS AMW",
+      "aliases": [
+        "ASAMW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ASTRO",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 8
+    },
+    {
+      "text": "ASTROW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "BIOE",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "34 courses",
+      "seed": 2
+    },
+    {
+      "text": "BIOL CS",
+      "aliases": [
+        "BIOLCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "9 courses",
+      "seed": 2
+    },
+    {
+      "text": "BL ST",
+      "aliases": [
+        "BLST"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "93 courses",
+      "seed": 2
+    },
+    {
+      "text": "CH E",
+      "aliases": [
+        "CHE"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "74 courses",
+      "seed": 2
+    },
+    {
+      "text": "CHEM",
+      "aliases": [],
+      "band": 1,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "168 courses",
+      "seed": 120
+    },
+    {
+      "text": "CHEM CS",
+      "aliases": [
+        "CHEMCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "CHEM W",
+      "aliases": [
+        "CHEMW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "CHIN",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "75 courses",
+      "seed": 2
+    },
+    {
+      "text": "CHIN W",
+      "aliases": [
+        "CHINW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "CH ST",
+      "aliases": [
+        "CHST"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "101 courses",
+      "seed": 2
+    },
+    {
+      "text": "CH STW",
+      "aliases": [
+        "CHSTW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "CLASS",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "51 courses",
+      "seed": 8
+    },
+    {
+      "text": "CLASSW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "C LIT",
+      "aliases": [
+        "CLIT"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "111 courses",
+      "seed": 2
+    },
+    {
+      "text": "C LITW",
+      "aliases": [
+        "CLITW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "CMPSC",
+      "aliases": [],
+      "band": 2,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "127 courses",
+      "seed": 56
+    },
+    {
+      "text": "CMPSCW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "CMPTGCS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "14 courses",
+      "seed": 2
+    },
+    {
+      "text": "CNCSP",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "74 courses",
+      "seed": 2
+    },
+    {
+      "text": "CNCSPW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "COMM",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "153 courses",
+      "seed": 24
+    },
+    {
+      "text": "COMM W",
+      "aliases": [
+        "COMMW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "6 courses",
+      "seed": 2
+    },
+    {
+      "text": "DANCE",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "115 courses",
+      "seed": 2
+    },
+    {
+      "text": "DANCEW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "DYNS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "EACS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "44 courses",
+      "seed": 2
+    },
+    {
+      "text": "EARTH",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "156 courses",
+      "seed": 8
+    },
+    {
+      "text": "EARTHW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ECE",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "179 courses",
+      "seed": 8
+    },
+    {
+      "text": "ECON",
+      "aliases": [],
+      "band": 2,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "142 courses",
+      "seed": 56
+    },
+    {
+      "text": "ECON W",
+      "aliases": [
+        "ECONW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "142 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED A",
+      "aliases": [
+        "EDA"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED E",
+      "aliases": [
+        "EDE"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED EC",
+      "aliases": [
+        "EDEC"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED HSS",
+      "aliases": [
+        "EDHSS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "6 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED IA",
+      "aliases": [
+        "EDIA"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED L",
+      "aliases": [
+        "EDL"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED LA",
+      "aliases": [
+        "EDLA"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED M",
+      "aliases": [
+        "EDM"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED S",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "EDS",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "18 courses",
+      "seed": 8
+    },
+    {
+      "text": "ED W",
+      "aliases": [
+        "EDW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ED WL",
+      "aliases": [
+        "EDWL"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "EEMB",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "170 courses",
+      "seed": 8
+    },
+    {
+      "text": "EEMB W",
+      "aliases": [
+        "EEMBW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ENGL",
+      "aliases": [],
+      "band": 2,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "231 courses",
+      "seed": 56
+    },
+    {
+      "text": "ENGR",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "9 courses",
+      "seed": 2
+    },
+    {
+      "text": "ENGR W",
+      "aliases": [
+        "ENGRW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "ENV S",
+      "aliases": [
+        "ENVS"
+      ],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "149 courses",
+      "seed": 8
+    },
+    {
+      "text": "ES 1-",
+      "aliases": [
+        "ES1-"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "ESM",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "91 courses",
+      "seed": 2
+    },
+    {
+      "text": "ESS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "17 courses",
+      "seed": 2
+    },
+    {
+      "text": "ESS W",
+      "aliases": [
+        "ESSW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "FAMST",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "216 courses",
+      "seed": 8
+    },
+    {
+      "text": "FAMSTW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "FEMST",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "74 courses",
+      "seed": 8
+    },
+    {
+      "text": "FEMSTW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "FR",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "77 courses",
+      "seed": 2
+    },
+    {
+      "text": "GEOG",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "140 courses",
+      "seed": 8
+    },
+    {
+      "text": "GEOG W",
+      "aliases": [
+        "GEOGW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "GER",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "45 courses",
+      "seed": 2
+    },
+    {
+      "text": "GLOBL",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "109 courses",
+      "seed": 8
+    },
+    {
+      "text": "GLOBLW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "GRAD",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "7 courses",
+      "seed": 2
+    },
+    {
+      "text": "GRAD W",
+      "aliases": [
+        "GRADW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "GREEK",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "33 courses",
+      "seed": 2
+    },
+    {
+      "text": "HEB",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "6 courses",
+      "seed": 2
+    },
+    {
+      "text": "HIST",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "275 courses",
+      "seed": 24
+    },
+    {
+      "text": "HIST W",
+      "aliases": [
+        "HISTW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "7 courses",
+      "seed": 2
+    },
+    {
+      "text": "INT",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "695 courses",
+      "seed": 2
+    },
+    {
+      "text": "INT CS",
+      "aliases": [
+        "INTCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "INT W",
+      "aliases": [
+        "INTW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "IQB",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "76 courses",
+      "seed": 2
+    },
+    {
+      "text": "ITAL",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "53 courses",
+      "seed": 2
+    },
+    {
+      "text": "JAPAN",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "58 courses",
+      "seed": 2
+    },
+    {
+      "text": "JAPANW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "KOR",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "18 courses",
+      "seed": 2
+    },
+    {
+      "text": "KOR W",
+      "aliases": [
+        "KORW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "LAIS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "30 courses",
+      "seed": 2
+    },
+    {
+      "text": "LAIS W",
+      "aliases": [
+        "LAISW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "LATIN",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "34 courses",
+      "seed": 2
+    },
+    {
+      "text": "LING",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "152 courses",
+      "seed": 8
+    },
+    {
+      "text": "LING W",
+      "aliases": [
+        "LINGW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "7 courses",
+      "seed": 2
+    },
+    {
+      "text": "MARINCS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "24 courses",
+      "seed": 2
+    },
+    {
+      "text": "MARSC",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "MAT",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "65 courses",
+      "seed": 2
+    },
+    {
+      "text": "MATH",
+      "aliases": [],
+      "band": 1,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "126 courses",
+      "seed": 120
+    },
+    {
+      "text": "MATH CS",
+      "aliases": [
+        "MATHCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "28 courses",
+      "seed": 2
+    },
+    {
+      "text": "MATRL",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "106 courses",
+      "seed": 2
+    },
+    {
+      "text": "MCDB",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "168 courses",
+      "seed": 8
+    },
+    {
+      "text": "MCDB W",
+      "aliases": [
+        "MCDBW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "ME",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "171 courses",
+      "seed": 8
+    },
+    {
+      "text": "MES",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "ME ST",
+      "aliases": [
+        "MEST"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "ME W",
+      "aliases": [
+        "MEW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "MS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "18 courses",
+      "seed": 2
+    },
+    {
+      "text": "MUS",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "236 courses",
+      "seed": 8
+    },
+    {
+      "text": "MUS A",
+      "aliases": [
+        "MUSA"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "79 courses",
+      "seed": 2
+    },
+    {
+      "text": "MUS CS",
+      "aliases": [
+        "MUSCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "22 courses",
+      "seed": 2
+    },
+    {
+      "text": "PER",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "24 courses",
+      "seed": 2
+    },
+    {
+      "text": "PHIL",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "126 courses",
+      "seed": 8
+    },
+    {
+      "text": "PHYS",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "124 courses",
+      "seed": 24
+    },
+    {
+      "text": "PHYS CS",
+      "aliases": [
+        "PHYSCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "14 courses",
+      "seed": 2
+    },
+    {
+      "text": "POL S",
+      "aliases": [
+        "POLS"
+      ],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "150 courses",
+      "seed": 24
+    },
+    {
+      "text": "POL SW",
+      "aliases": [
+        "POLSW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "PORT",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "53 courses",
+      "seed": 2
+    },
+    {
+      "text": "PORT W",
+      "aliases": [
+        "PORTW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "PSTAT",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "95 courses",
+      "seed": 24
+    },
+    {
+      "text": "PSTATW",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "5 courses",
+      "seed": 2
+    },
+    {
+      "text": "PSY",
+      "aliases": [],
+      "band": 2,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "162 courses",
+      "seed": 56
+    },
+    {
+      "text": "PSY W",
+      "aliases": [
+        "PSYW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "2 courses",
+      "seed": 2
+    },
+    {
+      "text": "RG ST",
+      "aliases": [
+        "RGST"
+      ],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "255 courses",
+      "seed": 8
+    },
+    {
+      "text": "RUSS",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "14 courses",
+      "seed": 2
+    },
+    {
+      "text": "RUSS W",
+      "aliases": [
+        "RUSSW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "SLAV",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "32 courses",
+      "seed": 2
+    },
+    {
+      "text": "SOC",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "130 courses",
+      "seed": 24
+    },
+    {
+      "text": "SOC W",
+      "aliases": [
+        "SOCW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "7 courses",
+      "seed": 2
+    },
+    {
+      "text": "SPAN",
+      "aliases": [],
+      "band": 4,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "146 courses",
+      "seed": 8
+    },
+    {
+      "text": "SPAN W",
+      "aliases": [
+        "SPANW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "3 courses",
+      "seed": 2
+    },
+    {
+      "text": "THTR",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "150 courses",
+      "seed": 2
+    },
+    {
+      "text": "THTR W",
+      "aliases": [
+        "THTRW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "4 courses",
+      "seed": 2
+    },
+    {
+      "text": "TMP",
+      "aliases": [],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "80 courses",
+      "seed": 2
+    },
+    {
+      "text": "TMP W",
+      "aliases": [
+        "TMPW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "1 courses",
+      "seed": 2
+    },
+    {
+      "text": "W L CS",
+      "aliases": [
+        "WLCS"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "42 courses",
+      "seed": 2
+    },
+    {
+      "text": "WRIT",
+      "aliases": [],
+      "band": 3,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "94 courses",
+      "seed": 24
+    },
+    {
+      "text": "WRIT W",
+      "aliases": [
+        "WRITW"
+      ],
+      "band": 5,
+      "source": "https://catalog.ucsb.edu/courses",
+      "note": "6 courses",
+      "seed": 2
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

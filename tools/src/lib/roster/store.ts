@@ -5,7 +5,7 @@ import { type Member, fold } from "./extract";
 export const organizationSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "lowercase letters, digits and hyphens only"),
   name: z.string().trim().min(1).max(80),
-  category: z.enum(["athletics", "ifc", "professional"]),
+  category: z.enum(["athletics", "ifc", "professional", "department"]),
   websiteUrl: z.url().optional(),
   rosterUrl: z.url().optional(),
   notes: z.string().optional(),
@@ -16,7 +16,7 @@ export type OrganizationInput = z.infer<typeof organizationSchema>;
 export interface Organization {
   id: string;
   name: string;
-  category: "athletics" | "ifc" | "professional";
+  category: "athletics" | "ifc" | "professional" | "department";
   website_url: string | null;
   roster_url: string | null;
 }

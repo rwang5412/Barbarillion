@@ -1,18 +1,8 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { MAX_INPUT_LENGTH, PROMPT_SECONDS, PROMPTS_PER_DAY } from "@barbarillion/rules";
+import { MAX_INPUT_LENGTH } from "@barbarillion/rules";
 import { api, ApiError, type Me } from "../api";
 import { Leaderboard } from "./Leaderboard";
-
-function dateLabel(date: string | null): string {
-  if (!date) return "";
-  // The date is already a Pacific calendar day from the server; format it as written.
-  return new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", {
-    weekday: "short",
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  });
-}
+import { ResetCountdown } from "./ResetCountdown";
 
 const NAME_ERRORS: Record<number, string> = {
   409: "Someone already has that name.",
@@ -20,12 +10,11 @@ const NAME_ERRORS: Record<number, string> = {
 };
 
 interface Props {
-  date: string | null;
   busy: boolean;
   onLaunch: () => void;
 }
 
-export function Landing({ date, busy, onLaunch }: Props) {
+export function Landing({ busy, onLaunch }: Props) {
   const [me, setMe] = useState<Me | null>(null);
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
@@ -70,18 +59,10 @@ export function Landing({ date, busy, onLaunch }: Props) {
         Barbarillion, UC Santa Barbara edition
       </h1>
 
-      <div className="howto">
-        <p className="howto__tag">How to play</p>
-        <p className="howto__box">
-          {PROMPTS_PER_DAY} prompts, {PROMPT_SECONDS} seconds each.
-          <br />
-          Rarer answers score more.
-          <br />
-          Climb Storke Tower to the top.
-          <br />
-          One scored play per day.
-        </p>
-      </div>
+      <p className="reset">
+        <span>New prompts in</span>
+        <ResetCountdown reloadAtZero />
+      </p>
 
       <Leaderboard />
 
@@ -107,21 +88,16 @@ export function Landing({ date, busy, onLaunch }: Props) {
       </div>
 
       <button className="cta" disabled={busy || saving} autoFocus>
-        <span>Start today&rsquo;s climb</span>
+        <span>Begin ascent</span>
         <svg viewBox="0 0 34 24" width="34" height="24" aria-hidden="true">
           <path d="M2 12h28M21 3l9 9-9 9" fill="none" stroke="currentColor" strokeWidth="3.600" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </button>
 
-      <p className="datepill">
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="2.500" y="4" width="15" height="13.500" rx="2" />
-          <path d="M2.500 8.500h15M6.500 2v4M13.500 2v4" strokeLinecap="round" />
-        </svg>
-        <span>
-          Barbarillion <span aria-hidden="true">·</span> {dateLabel(date)}
-        </span>
-      </p>
+      <button type="button" className="party" disabled>
+        <span>DP Party</span>
+        <em>Coming soon</em>
+      </button>
     </form>
   );
 }

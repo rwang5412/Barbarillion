@@ -1,0 +1,174 @@
+{
+  "id": "sb-cities",
+  "kind": "place",
+  "text": "Name a city or town in Santa Barbara County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Incorporated city and county seat.",
+      "text": "Santa Barbara",
+      "aliases": [
+        "sb"
+      ]
+    },
+    {
+      "note": "Incorporated city in northern Santa Barbara County.",
+      "text": "Santa Maria",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated city in the Lompoc Valley.",
+      "text": "Lompoc",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated city west of Santa Barbara.",
+      "text": "Goleta",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated coastal city.",
+      "text": "Carpinteria",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated city in the Santa Ynez Valley.",
+      "text": "Solvang",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated city in the Santa Ynez Valley.",
+      "text": "Buellton",
+      "aliases": []
+    },
+    {
+      "note": "Incorporated city near the county's northern border.",
+      "text": "Guadalupe",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community next to UCSB.",
+      "text": "Isla Vista",
+      "aliases": [
+        "iv"
+      ]
+    },
+    {
+      "note": "Unincorporated community east of Santa Barbara.",
+      "text": "Montecito",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated coastal community east of Montecito.",
+      "text": "Summerland",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community south of Santa Maria.",
+      "text": "Orcutt",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community north of Lompoc.",
+      "text": "Vandenberg Village",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community near Lompoc.",
+      "text": "Mission Hills",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community along U.S. 101.",
+      "text": "Los Alamos",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community in the Santa Ynez Valley.",
+      "text": "Los Olivos",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community in the Santa Ynez Valley.",
+      "text": "Santa Ynez",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community in the Santa Ynez Valley.",
+      "text": "Ballard",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community in the Cuyama Valley.",
+      "text": "New Cuyama",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community distinct from New Cuyama.",
+      "text": "Cuyama",
+      "aliases": [
+        "old cuyama"
+      ]
+    },
+    {
+      "note": "Unincorporated community southwest of Santa Maria.",
+      "text": "Casmalia",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community in northern Santa Barbara County.",
+      "text": "Garey",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community southeast of Santa Maria.",
+      "text": "Sisquoc",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community between Montecito and Carpinteria.",
+      "text": "Toro Canyon",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community north of Santa Barbara.",
+      "text": "Mission Canyon",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated residential community west of Santa Barbara.",
+      "text": "Hope Ranch",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated coastal community west of Goleta.",
+      "text": "Gaviota",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community near Santa Maria.",
+      "text": "Tanglewood",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community near Lompoc.",
+      "text": "Mesa Oaks",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community east of Santa Maria.",
+      "text": "Tepusquet",
+      "aliases": []
+    },
+    {
+      "note": "Small mountain community in the Santa Ynez Mountains.",
+      "text": "Painted Cave",
+      "aliases": []
+    },
+    {
+      "note": "Unincorporated community near Gaviota.",
+      "text": "Las Cruces",
+      "aliases": []
+    }
+  ]
+}

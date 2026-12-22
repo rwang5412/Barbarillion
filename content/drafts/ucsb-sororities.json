@@ -1,0 +1,69 @@
+{
+  "id": "ucsb-sororities",
+  "kind": "other",
+  "text": "Name a Panhellenic sorority at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Alpha Chi Omega",
+      "aliases": [
+        "axo",
+        "a chi o"
+      ]
+    },
+    {
+      "text": "Alpha Delta Pi",
+      "aliases": [
+        "adpi"
+      ]
+    },
+    {
+      "text": "Alpha Phi",
+      "aliases": [
+        "aphi"
+      ]
+    },
+    {
+      "text": "Delta Delta Delta",
+      "aliases": [
+        "tri delta",
+        "tri delt",
+        "ddd"
+      ]
+    },
+    {
+      "text": "Delta Gamma",
+      "aliases": [
+        "dg",
+        "dee gee"
+      ]
+    },
+    {
+      "text": "Gamma Phi Beta",
+      "aliases": [
+        "gamma phi",
+        "gphi"
+      ]
+    },
+    {
+      "text": "Kappa Alpha Theta",
+      "aliases": [
+        "theta",
+        "kat"
+      ]
+    },
+    {
+      "text": "Kappa Kappa Gamma",
+      "aliases": [
+        "kappa",
+        "kkg"
+      ]
+    },
+    {
+      "text": "Pi Beta Phi",
+      "aliases": [
+        "pi phi"
+      ]
+    }
+  ]
+}

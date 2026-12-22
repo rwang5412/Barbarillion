@@ -1,5 +1,6 @@
 import type { Game } from "../useGame";
 import { useCountUp } from "../useCountUp";
+import { totalFeet } from "../height";
 
 /**
  * The strip under the header during a run: one pip per prompt, colored by the
@@ -25,18 +26,27 @@ export function Hud({ game }: { game: Game }) {
   });
   const scoreKnown = pips.every((p) => p !== "done");
 
+  const feet = Math.round(totalFeet(Object.values(game.history)));
   return (
     <div className="hud">
-      <ol className="hud__pips" aria-hidden="true">
-        {pips.map((state, i) => (
-          <li key={i} className={`pip pip--${state}`} />
-        ))}
-      </ol>
-      {scoreKnown && (
-        <p className="hud__score" aria-label={`Score so far: ${points}`}>
-          <span aria-hidden="true">{shown}</span>
+      <p className="stat" aria-hidden="true">
+        <span>Height</span>
+        <strong>{scoreKnown ? `${feet} ft` : "–"}</strong>
+      </p>
+      <div className="hud__mid">
+        <ol className="hud__pips" aria-hidden="true">
+          {pips.map((state, i) => (
+            <li key={i} className={`pip pip--${state}`} />
+          ))}
+        </ol>
+        <p className="hud__label">
+          Prompt {position} of {total}
         </p>
-      )}
+      </div>
+      <p className="stat stat--score" aria-label={scoreKnown ? `Score so far: ${points}` : undefined}>
+        <span aria-hidden="true">Score</span>
+        <strong aria-hidden="true">{scoreKnown ? shown : "–"}</strong>
+      </p>
     </div>
   );
 }

@@ -1,0 +1,411 @@
+{
+  "id": "ucsb-campus-buildings",
+  "text": "Name a building on the UCSB main campus",
+  "kind": "place",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Harold Frank Hall",
+      "aliases": [
+        "engineering i"
+      ],
+      "note": "Engineering building formerly known as Engineering I.",
+      "band": 3
+    },
+    {
+      "text": "Engineering II",
+      "aliases": [
+        "engineering 2"
+      ],
+      "note": "Engineering building.",
+      "band": 5
+    },
+    {
+      "text": "Engineering Science Building",
+      "aliases": [
+        "esb"
+      ],
+      "note": "Interdisciplinary engineering research building.",
+      "band": 5
+    },
+    {
+      "text": "Henley Hall",
+      "aliases": [],
+      "note": "Home to the Institute for Energy Efficiency.",
+      "band": 5
+    },
+    {
+      "text": "Elings Hall",
+      "aliases": [],
+      "note": "Home to the California NanoSystems Institute at UCSB.",
+      "band": 5
+    },
+    {
+      "text": "Kohn Hall",
+      "aliases": [],
+      "note": "Home to the Kavli Institute for Theoretical Physics.",
+      "band": 5
+    },
+    {
+      "text": "Broida Hall",
+      "aliases": [],
+      "note": "Physics building.",
+      "band": 3
+    },
+    {
+      "text": "Physical Sciences North",
+      "aliases": [
+        "psn"
+      ],
+      "note": "Physical sciences building.",
+      "band": 5
+    },
+    {
+      "text": "Physical Sciences South",
+      "aliases": [
+        "pss"
+      ],
+      "note": "Physical sciences building.",
+      "band": 5
+    },
+    {
+      "text": "Chemistry Building",
+      "aliases": [],
+      "note": "Houses chemistry and biochemistry facilities.",
+      "band": 4
+    },
+    {
+      "text": "Webb Hall",
+      "aliases": [],
+      "note": "Houses Earth Science facilities.",
+      "band": 5
+    },
+    {
+      "text": "Noble Hall",
+      "aliases": [],
+      "note": "Science and laboratory building.",
+      "band": 4
+    },
+    {
+      "text": "Life Sciences Building",
+      "aliases": [
+        "lsb"
+      ],
+      "note": "Biological sciences building.",
+      "band": 5
+    },
+    {
+      "text": "Biological Sciences II",
+      "aliases": [
+        "bio ii",
+        "biological sciences 2"
+      ],
+      "note": "Biological sciences building.",
+      "band": 5
+    },
+    {
+      "text": "Marine Science Research Building",
+      "aliases": [
+        "msrb"
+      ],
+      "note": "Marine science research facility.",
+      "band": 5
+    },
+    {
+      "text": "Bren Hall",
+      "aliases": [],
+      "note": "Home to the Bren School of Environmental Science & Management.",
+      "band": 5
+    },
+    {
+      "text": "Humanities and Social Sciences Building",
+      "aliases": [
+        "hssb"
+      ],
+      "note": "Academic building on the eastern side of campus.",
+      "band": 3
+    },
+    {
+      "text": "Social Sciences and Media Studies Building",
+      "aliases": [
+        "ssms"
+      ],
+      "note": "Academic building housing social sciences and media studies.",
+      "band": 3
+    },
+    {
+      "text": "Education Building",
+      "aliases": [],
+      "note": "Home to the Gevirtz Graduate School of Education.",
+      "band": 5
+    },
+    {
+      "text": "Buchanan Hall",
+      "aliases": [],
+      "note": "Classroom and lecture-hall building.",
+      "band": 1
+    },
+    {
+      "text": "Campbell Hall",
+      "aliases": [],
+      "note": "Large lecture and performance hall.",
+      "band": 2
+    },
+    {
+      "text": "Girvetz Hall",
+      "aliases": [],
+      "note": "Classroom and academic office building.",
+      "band": 2
+    },
+    {
+      "text": "Phelps Hall",
+      "aliases": [],
+      "note": "Classroom and academic office building.",
+      "band": 2
+    },
+    {
+      "text": "Ellison Hall",
+      "aliases": [],
+      "note": "Academic building housing several departments.",
+      "band": 3
+    },
+    {
+      "text": "South Hall",
+      "aliases": [],
+      "note": "Academic office and classroom building.",
+      "band": 3
+    },
+    {
+      "text": "North Hall",
+      "aliases": [],
+      "note": "Academic building and site of the 1968 Black student occupation.",
+      "band": 5
+    },
+    {
+      "text": "Kerr Hall",
+      "aliases": [],
+      "note": "Campus administrative building.",
+      "band": 4
+    },
+    {
+      "text": "Cheadle Hall",
+      "aliases": [],
+      "note": "Campus administration building.",
+      "band": 4
+    },
+    {
+      "text": "Student Affairs and Administrative Services Building",
+      "aliases": [
+        "saasb"
+      ],
+      "note": "Administrative and student services building.",
+      "band": 5
+    },
+    {
+      "text": "Student Resource Building",
+      "aliases": [
+        "srb"
+      ],
+      "note": "Building housing student support programs and services.",
+      "band": 3
+    },
+    {
+      "text": "UCSB Library",
+      "aliases": [
+        "davidson library",
+        "davidson",
+        "ucsb main library"
+      ],
+      "note": "Main campus library, formerly known as the Donald C. Davidson Library.",
+      "band": 1
+    },
+    {
+      "text": "University Center",
+      "aliases": [
+        "ucen",
+        "ucen building"
+      ],
+      "note": "Campus student union building.",
+      "band": 2
+    },
+    {
+      "text": "Corwin Pavilion",
+      "aliases": [],
+      "note": "Event space adjoining the University Center.",
+      "band": 5
+    },
+    {
+      "text": "Mosher Alumni House",
+      "aliases": [
+        "alumni house"
+      ],
+      "note": "Home to UCSB Alumni.",
+      "band": 5
+    },
+    {
+      "text": "Robertson Gymnasium",
+      "aliases": [
+        "rob gym",
+        "robertson gym"
+      ],
+      "note": "Campus gymnasium and academic building.",
+      "band": 4
+    },
+    {
+      "text": "UCSB Recreation Center",
+      "aliases": [
+        "rec cen",
+        "rec center",
+        "recreation center"
+      ],
+      "note": "Campus recreation facility.",
+      "band": 3
+    },
+    {
+      "text": "UCSB Events Center",
+      "aliases": [
+        "thunderdome",
+        "events center"
+      ],
+      "note": "Campus arena used for athletics and events.",
+      "band": 5
+    },
+    {
+      "text": "Student Health Center",
+      "aliases": [
+        "student health",
+        "ucsb student health"
+      ],
+      "note": "Campus student health facility.",
+      "band": 5
+    },
+    {
+      "text": "Public Safety Building",
+      "aliases": [],
+      "note": "Campus building housing public safety services.",
+      "band": 5
+    },
+    {
+      "text": "Storke Communications Building",
+      "aliases": [],
+      "note": "Campus communications and media building.",
+      "band": 5
+    },
+    {
+      "text": "Arts Building",
+      "aliases": [],
+      "note": "Campus building housing arts facilities.",
+      "band": 5
+    },
+    {
+      "text": "Music Building",
+      "aliases": [],
+      "note": "Building housing Department of Music facilities.",
+      "band": 5
+    },
+    {
+      "text": "Theater and Dance Building",
+      "aliases": [
+        "theatre and dance building"
+      ],
+      "note": "Building housing theater and dance facilities.",
+      "band": 5
+    },
+    {
+      "text": "San Miguel Residence Hall",
+      "aliases": [
+        "san miguel hall",
+        "san miguel"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "San Nicolas Residence Hall",
+      "aliases": [
+        "san nicolas hall",
+        "san nic"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "Santa Cruz Residence Hall",
+      "aliases": [
+        "santa cruz hall"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "Santa Rosa Residence Hall",
+      "aliases": [
+        "santa rosa hall"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "Anacapa Residence Hall",
+      "aliases": [
+        "anacapa hall",
+        "anacapa"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "San Rafael Residence Hall",
+      "aliases": [
+        "san rafael hall",
+        "san raf"
+      ],
+      "note": "Residence hall on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "Carrillo Dining Commons",
+      "aliases": [
+        "carrillo commons",
+        "carrillo dining hall"
+      ],
+      "note": "Dining commons serving campus residents.",
+      "band": 4
+    },
+    {
+      "text": "De La Guerra Dining Commons",
+      "aliases": [
+        "dlg",
+        "de la guerra commons"
+      ],
+      "note": "Dining commons near the Channel Islands residence halls.",
+      "band": 4
+    },
+    {
+      "text": "Ortega Dining Commons",
+      "aliases": [
+        "ortega commons",
+        "ortega dining hall"
+      ],
+      "note": "Dining commons on the main campus.",
+      "band": 4
+    },
+    {
+      "text": "Loma Pelona Center",
+      "aliases": [
+        "loma pelona"
+      ],
+      "note": "Campus meeting and event building.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Faculty Club",
+      "aliases": [
+        "faculty club"
+      ],
+      "note": "Campus dining and event venue.",
+      "band": 5
+    }
+  ]
+}

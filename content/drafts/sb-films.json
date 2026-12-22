@@ -1,0 +1,85 @@
+{
+  "id": "sb-films",
+  "kind": "other",
+  "text": "Name a film or TV show set or filmed in Santa Barbara",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Daytime soap opera set in Santa Barbara.",
+      "text": "Santa Barbara",
+      "aliases": [
+        "santa barbara soap opera"
+      ]
+    },
+    {
+      "note": "Detective comedy set in Santa Barbara.",
+      "text": "Psych",
+      "aliases": []
+    },
+    {
+      "note": "The characters return to Santa Barbara to help Lassiter.",
+      "text": "Psych 2: Lassie Come Home",
+      "aliases": [
+        "psych 2"
+      ]
+    },
+    {
+      "note": "Television film set in Santa Barbara.",
+      "text": "Psych 3: This Is Gus",
+      "aliases": [
+        "psych 3"
+      ]
+    },
+    {
+      "note": "The first season is set in Santa Barbara.",
+      "text": "The Politician",
+      "aliases": []
+    },
+    {
+      "note": "Romantic comedy set in Santa Barbara.",
+      "text": "It's Complicated",
+      "aliases": []
+    },
+    {
+      "note": "The climactic wedding takes place in Santa Barbara.",
+      "text": "The Graduate",
+      "aliases": []
+    },
+    {
+      "note": "Filmed and set in Santa Barbara County wine country.",
+      "text": "Sideways",
+      "aliases": []
+    },
+    {
+      "note": "El Fureidis estate in Montecito was used for Tony Montana's mansion.",
+      "text": "Scarface",
+      "aliases": [
+        "scarface 1983"
+      ]
+    },
+    {
+      "note": "Cecil B. DeMille's 1923 film used the Guadalupe-Nipomo Dunes for its Egyptian sets.",
+      "text": "The Ten Commandments",
+      "aliases": [
+        "ten commandments 1923"
+      ]
+    },
+    {
+      "note": "Surfing film shot partly at Hollister Ranch in Santa Barbara County.",
+      "text": "Big Wednesday",
+      "aliases": []
+    },
+    {
+      "note": "The 2018 film shot concert scenes at the Santa Barbara Bowl.",
+      "text": "A Star Is Born",
+      "aliases": [
+        "a star is born 2018"
+      ]
+    },
+    {
+      "note": "Lifestyle series filmed in Montecito.",
+      "text": "With Love, Meghan",
+      "aliases": []
+    }
+  ]
+}

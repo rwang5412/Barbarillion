@@ -1,0 +1,479 @@
+{
+  "id": "ucsb-dining-dishes",
+  "text": "Name a dish served in a UCSB dining commons",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Cheese pizza",
+      "aliases": [
+        "plain pizza"
+      ],
+      "note": "Pizza is a dining commons staple.",
+      "band": 1
+    },
+    {
+      "text": "Pepperoni pizza",
+      "aliases": [],
+      "note": "A common pizza option.",
+      "band": 1
+    },
+    {
+      "text": "Macaroni and cheese",
+      "aliases": [
+        "mac and cheese",
+        "mac n cheese"
+      ],
+      "note": "A common pasta entrée or side.",
+      "band": 2
+    },
+    {
+      "text": "Spaghetti with marinara sauce",
+      "aliases": [
+        "spaghetti marinara"
+      ],
+      "note": "A common pasta option.",
+      "band": 3
+    },
+    {
+      "text": "Spaghetti with meat sauce",
+      "aliases": [
+        "spaghetti bolognese"
+      ],
+      "note": "A common pasta entrée.",
+      "band": 5
+    },
+    {
+      "text": "Fettuccine Alfredo",
+      "aliases": [
+        "fettuccini alfredo"
+      ],
+      "note": "Pasta served with Alfredo sauce.",
+      "band": 4
+    },
+    {
+      "text": "Lasagna",
+      "aliases": [
+        "lasagne"
+      ],
+      "note": "A baked pasta entrée.",
+      "band": 4
+    },
+    {
+      "text": "Chicken Alfredo",
+      "aliases": [],
+      "note": "Chicken and pasta with Alfredo sauce.",
+      "band": 5
+    },
+    {
+      "text": "Hamburger",
+      "aliases": [
+        "burger"
+      ],
+      "note": "A common grill option.",
+      "band": 2
+    },
+    {
+      "text": "Cheeseburger",
+      "aliases": [
+        "cheese burger"
+      ],
+      "note": "A common grill option.",
+      "band": 3
+    },
+    {
+      "text": "Veggie burger",
+      "aliases": [
+        "vegetarian burger"
+      ],
+      "note": "A vegetarian grill option.",
+      "band": 4
+    },
+    {
+      "text": "Hot dog",
+      "aliases": [
+        "hotdog"
+      ],
+      "note": "A common grill option.",
+      "band": 5
+    },
+    {
+      "text": "Grilled cheese sandwich",
+      "aliases": [
+        "grilled cheese"
+      ],
+      "note": "A toasted cheese sandwich.",
+      "band": 4
+    },
+    {
+      "text": "Chicken sandwich",
+      "aliases": [],
+      "note": "A common sandwich entrée.",
+      "band": 5
+    },
+    {
+      "text": "Turkey sandwich",
+      "aliases": [],
+      "note": "A common deli option.",
+      "band": 5
+    },
+    {
+      "text": "BLT sandwich",
+      "aliases": [
+        "blt",
+        "bacon lettuce and tomato sandwich"
+      ],
+      "note": "A sandwich with bacon, lettuce and tomato.",
+      "band": 5
+    },
+    {
+      "text": "Chicken tenders",
+      "aliases": [
+        "chicken strips",
+        "chicken fingers"
+      ],
+      "note": "Breaded chicken pieces.",
+      "band": 2
+    },
+    {
+      "text": "Chicken nuggets",
+      "aliases": [
+        "nuggets"
+      ],
+      "note": "Bite-sized breaded chicken.",
+      "band": 4
+    },
+    {
+      "text": "Fried chicken",
+      "aliases": [],
+      "note": "A common chicken entrée.",
+      "band": 4
+    },
+    {
+      "text": "Grilled chicken breast",
+      "aliases": [
+        "grilled chicken"
+      ],
+      "note": "A grilled chicken entrée.",
+      "band": 4
+    },
+    {
+      "text": "Chicken wings",
+      "aliases": [
+        "wings"
+      ],
+      "note": "A common chicken entrée.",
+      "band": 5
+    },
+    {
+      "text": "Barbecue chicken",
+      "aliases": [
+        "bbq chicken"
+      ],
+      "note": "Chicken served with barbecue sauce.",
+      "band": 5
+    },
+    {
+      "text": "Meatloaf",
+      "aliases": [
+        "meat loaf"
+      ],
+      "note": "A baked ground-meat entrée.",
+      "band": 5
+    },
+    {
+      "text": "Beef tacos",
+      "aliases": [],
+      "note": "A taco entrée.",
+      "band": 4
+    },
+    {
+      "text": "Chicken tacos",
+      "aliases": [],
+      "note": "A taco entrée.",
+      "band": 4
+    },
+    {
+      "text": "Bean and cheese burrito",
+      "aliases": [
+        "bean burrito"
+      ],
+      "note": "A vegetarian burrito option.",
+      "band": 5
+    },
+    {
+      "text": "Chicken burrito",
+      "aliases": [],
+      "note": "A burrito entrée.",
+      "band": 5
+    },
+    {
+      "text": "Cheese quesadilla",
+      "aliases": [
+        "quesadilla"
+      ],
+      "note": "A tortilla filled with cheese.",
+      "band": 4
+    },
+    {
+      "text": "Chicken quesadilla",
+      "aliases": [],
+      "note": "A quesadilla filled with chicken.",
+      "band": 5
+    },
+    {
+      "text": "Nachos",
+      "aliases": [],
+      "note": "Tortilla chips served with toppings.",
+      "band": 5
+    },
+    {
+      "text": "Cheese enchiladas",
+      "aliases": [],
+      "note": "A vegetarian enchilada entrée.",
+      "band": 5
+    },
+    {
+      "text": "Chicken enchiladas",
+      "aliases": [],
+      "note": "An enchilada entrée.",
+      "band": 5
+    },
+    {
+      "text": "Fried rice",
+      "aliases": [],
+      "note": "A rice-based entrée or side.",
+      "band": 3
+    },
+    {
+      "text": "Chicken stir-fry",
+      "aliases": [],
+      "note": "Chicken and vegetables cooked together.",
+      "band": 5
+    },
+    {
+      "text": "Vegetable stir-fry",
+      "aliases": [
+        "veggie stir fry"
+      ],
+      "note": "A vegetable-based entrée or side.",
+      "band": 5
+    },
+    {
+      "text": "Teriyaki chicken",
+      "aliases": [
+        "chicken teriyaki"
+      ],
+      "note": "Chicken served with teriyaki sauce.",
+      "band": 4
+    },
+    {
+      "text": "Orange chicken",
+      "aliases": [],
+      "note": "Chicken served in an orange-flavored sauce.",
+      "band": 3
+    },
+    {
+      "text": "Tofu stir-fry",
+      "aliases": [],
+      "note": "A tofu and vegetable entrée.",
+      "band": 5
+    },
+    {
+      "text": "Scrambled eggs",
+      "aliases": [],
+      "note": "A common breakfast option.",
+      "band": 4
+    },
+    {
+      "text": "Hard-boiled eggs",
+      "aliases": [],
+      "note": "A breakfast or salad-bar option.",
+      "band": 5
+    },
+    {
+      "text": "Omelet",
+      "aliases": [
+        "omelette"
+      ],
+      "note": "An egg-based breakfast dish.",
+      "band": 5
+    },
+    {
+      "text": "Pancakes",
+      "aliases": [
+        "hotcakes",
+        "flapjacks"
+      ],
+      "note": "A common breakfast option.",
+      "band": 3
+    },
+    {
+      "text": "Waffles",
+      "aliases": [
+        "waffle"
+      ],
+      "note": "A common breakfast option.",
+      "band": 3
+    },
+    {
+      "text": "French toast",
+      "aliases": [],
+      "note": "A common breakfast option.",
+      "band": 5
+    },
+    {
+      "text": "Breakfast burrito",
+      "aliases": [],
+      "note": "A burrito served at breakfast.",
+      "band": 3
+    },
+    {
+      "text": "Oatmeal",
+      "aliases": [
+        "porridge"
+      ],
+      "note": "A hot breakfast cereal.",
+      "band": 5
+    },
+    {
+      "text": "Hash browns",
+      "aliases": [
+        "hashbrowns"
+      ],
+      "note": "A potato breakfast side.",
+      "band": 5
+    },
+    {
+      "text": "Breakfast potatoes",
+      "aliases": [
+        "home fries"
+      ],
+      "note": "A potato breakfast side.",
+      "band": 5
+    },
+    {
+      "text": "French fries",
+      "aliases": [
+        "fries"
+      ],
+      "note": "A common potato side.",
+      "band": 2
+    },
+    {
+      "text": "Mashed potatoes",
+      "aliases": [],
+      "note": "A common potato side.",
+      "band": 4
+    },
+    {
+      "text": "Baked potato",
+      "aliases": [
+        "jacket potato"
+      ],
+      "note": "A potato side or entrée.",
+      "band": 5
+    },
+    {
+      "text": "Roasted vegetables",
+      "aliases": [
+        "roast vegetables"
+      ],
+      "note": "A vegetable side.",
+      "band": 5
+    },
+    {
+      "text": "Caesar salad",
+      "aliases": [],
+      "note": "A salad with Caesar dressing.",
+      "band": 4
+    },
+    {
+      "text": "Garden salad",
+      "aliases": [
+        "green salad",
+        "house salad"
+      ],
+      "note": "A mixed-vegetable salad.",
+      "band": 5
+    },
+    {
+      "text": "Coleslaw",
+      "aliases": [
+        "cole slaw",
+        "slaw"
+      ],
+      "note": "A cabbage-based side salad.",
+      "band": 5
+    },
+    {
+      "text": "Potato salad",
+      "aliases": [],
+      "note": "A potato-based side salad.",
+      "band": 5
+    },
+    {
+      "text": "Pasta salad",
+      "aliases": [],
+      "note": "A cold pasta side.",
+      "band": 5
+    },
+    {
+      "text": "Chicken noodle soup",
+      "aliases": [],
+      "note": "A soup option.",
+      "band": 5
+    },
+    {
+      "text": "Tomato soup",
+      "aliases": [],
+      "note": "A soup option.",
+      "band": 5
+    },
+    {
+      "text": "Clam chowder",
+      "aliases": [],
+      "note": "A soup option.",
+      "band": 5
+    },
+    {
+      "text": "Chili",
+      "aliases": [
+        "chili con carne"
+      ],
+      "note": "A bean-and-meat stew.",
+      "band": 5
+    },
+    {
+      "text": "Vegetarian chili",
+      "aliases": [
+        "veggie chili"
+      ],
+      "note": "A meatless chili.",
+      "band": 5
+    },
+    {
+      "text": "Brownie",
+      "aliases": [
+        "brownies"
+      ],
+      "note": "A common dessert.",
+      "band": 4
+    },
+    {
+      "text": "Chocolate chip cookie",
+      "aliases": [
+        "chocolate chip cookies"
+      ],
+      "note": "A common dessert.",
+      "band": 4
+    },
+    {
+      "text": "Ice cream",
+      "aliases": [],
+      "note": "A common dessert.",
+      "band": 3
+    }
+  ]
+}

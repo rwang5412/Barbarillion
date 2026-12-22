@@ -41,7 +41,7 @@ export async function importOrganization(deps: ImportDeps, org: Organization): P
   const found = new Map<string, Member & { sourceUrl: string }>();
   const read = async (url: string): Promise<void> => {
     const page = await deps.fetchPage(url);
-    const result = await extractMembers(deps.ai, org.name, page);
+    const result = await extractMembers(deps.ai, org.name, page, org.category === "department" ? "faculty" : "members");
     report.rejected.push(...result.rejected);
     if (!result.listsMembers) return;
     report.pages.push(page.url);

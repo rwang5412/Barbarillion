@@ -1,0 +1,136 @@
+{
+  "id": "ucsb-housing",
+  "kind": "place",
+  "text": "Name a UCSB residence hall or university-owned apartment complex",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "UCSB residence hall.",
+      "text": "Anacapa Residence Hall",
+      "aliases": [
+        "anacapa hall",
+        "anacapa"
+      ]
+    },
+    {
+      "note": "UCSB residence hall.",
+      "text": "San Miguel Residence Hall",
+      "aliases": [
+        "san miguel hall",
+        "san miguel"
+      ]
+    },
+    {
+      "note": "UCSB residence hall.",
+      "text": "San Nicolas Residence Hall",
+      "aliases": [
+        "san nicolas hall",
+        "san nicolas",
+        "san nic"
+      ]
+    },
+    {
+      "note": "UCSB residence hall.",
+      "text": "San Rafael Residence Hall",
+      "aliases": [
+        "san rafael hall",
+        "san rafael",
+        "san raf"
+      ]
+    },
+    {
+      "note": "UCSB residence hall.",
+      "text": "Santa Cruz Residence Hall",
+      "aliases": [
+        "santa cruz hall",
+        "santa cruz"
+      ]
+    },
+    {
+      "note": "UCSB residence hall.",
+      "text": "Santa Rosa Residence Hall",
+      "aliases": [
+        "santa rosa hall",
+        "santa rosa"
+      ]
+    },
+    {
+      "note": "Formerly known as Francisco Torres.",
+      "text": "Santa Catalina Residence Hall",
+      "aliases": [
+        "santa catalina hall",
+        "santa catalina",
+        "francisco torres",
+        "ft"
+      ]
+    },
+    {
+      "note": "UCSB residence hall community.",
+      "text": "Manzanita Village",
+      "aliases": [
+        "manzanita"
+      ]
+    },
+    {
+      "note": "UCSB undergraduate apartments in Isla Vista.",
+      "text": "El Dorado Apartments",
+      "aliases": [
+        "el dorado"
+      ]
+    },
+    {
+      "note": "UCSB undergraduate apartments in Isla Vista.",
+      "text": "Santa Ynez Apartments",
+      "aliases": [
+        "santa ynez"
+      ]
+    },
+    {
+      "note": "UCSB undergraduate apartments.",
+      "text": "Westgate Apartments",
+      "aliases": [
+        "westgate"
+      ]
+    },
+    {
+      "note": "UCSB undergraduate apartments.",
+      "text": "San Joaquin Villages",
+      "aliases": [
+        "san joaquin",
+        "san joaquin apartments"
+      ]
+    },
+    {
+      "note": "UCSB undergraduate apartments.",
+      "text": "Sierra Madre Villages",
+      "aliases": [
+        "sierra madre",
+        "sierra madre apartments"
+      ]
+    },
+    {
+      "note": "UCSB graduate student apartments.",
+      "text": "San Clemente Villages",
+      "aliases": [
+        "san clemente",
+        "san clemente apartments"
+      ]
+    },
+    {
+      "note": "UCSB family student housing.",
+      "text": "Storke Apartments",
+      "aliases": [
+        "storke",
+        "storke family student housing"
+      ]
+    },
+    {
+      "note": "UCSB family student housing.",
+      "text": "West Campus Apartments",
+      "aliases": [
+        "west campus family student housing",
+        "west campus family housing"
+      ]
+    }
+  ]
+}

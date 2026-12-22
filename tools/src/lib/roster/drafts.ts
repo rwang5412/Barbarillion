@@ -7,9 +7,9 @@ import { type Organization, listOrganizations } from "./store";
 export const MIN_ROSTER = 8;
 
 export function promptText(org: Organization): string {
-  return org.category === "athletics"
-    ? `Name a player on the UCSB ${org.name} roster`
-    : `Name an active member of ${org.name} at UCSB`;
+  if (org.category === "athletics") return `Name a player on the UCSB ${org.name} roster`;
+  if (org.category === "department") return `Name a professor in UCSB's ${org.name} department`;
+  return `Name an active member of ${org.name} at UCSB`;
 }
 
 /**
@@ -49,9 +49,9 @@ export function rosterDraft(org: Organization, members: { name: string; role: st
       const aliases: string[] = [];
       // "First Last" for someone listed with a middle name.
       if (parts.length > 2) aliases.push(`${parts[0]} ${parts[parts.length - 1]}`);
-      // Athletes are known by surname. Only when no teammate shares it.
+      // Athletes and professors are known by surname. Only when nobody on the list shares it.
       const last = parts[parts.length - 1]!;
-      if (org.category === "athletics" && parts.length > 1 && last.length > 2 && lastNames.get(last) === 1) aliases.push(last);
+      if ((org.category === "athletics" || org.category === "department") && parts.length > 1 && last.length > 2 && lastNames.get(last) === 1) aliases.push(last);
       const band = suggestBand(m.role);
       return {
         text: m.name,

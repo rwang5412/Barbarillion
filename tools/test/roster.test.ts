@@ -7,6 +7,9 @@ import {
   type Page,
   type PageFetcher,
   appearsOn,
+  courseFromCatalog,
+  departmentId,
+  saveCourses,
   athletePoolDraft,
   seniorityNear,
   buildBank,
@@ -385,5 +388,33 @@ describe("importing a roster", () => {
     expect(seniorityNear("Bo Lindgren", text)).toBe(0);
     expect(seniorityNear("Cy Okonkwo", text)).toBeUndefined();
     expect(seniorityNear("Di Petrova", text)).toBeUndefined();
+  });
+});
+
+describe("catalog", () => {
+  const raw = (code: string, extra: object = {}) => ({
+    code, subjectCode: code.split(" ")[0], courseNumber: code.split(" ")[1], longName: `Title of  ${code}`, name: "short",
+    college: "College of Engineering", status: "Active", credits: { numberOfCredits: 4, creditHours: { min: 4 } }, ...extra,
+  });
+  it("reads a course, and skips entries that are inactive or incomplete", () => {
+    expect(courseFromCatalog(raw("CMPSC 16"))).toEqual({
+      code: "CMPSC 16", subjectCode: "CMPSC", courseNumber: "16", title: "Title of CMPSC 16", units: 4, college: "College of Engineering", geAreas: [], specialAreas: [],
+    });
+    expect(courseFromCatalog(raw("PHIL 3", { customFields: { generalSubjectAreas: ["E"], specialSubjectAreas: ["WRT"] } }))).toMatchObject({ geAreas: ["E"], specialAreas: ["WRT"] });
+    expect(courseFromCatalog(raw("CMPSC 99", { credits: { creditHours: { min: 1, max: 5 } } }))!.units).toBeNull(); // variable units
+    expect(courseFromCatalog(raw("CMPSC 8", { status: "Inactive" }))).toBeNull();
+    expect(courseFromCatalog({ code: "CMPSC 8" })).toBeNull();
+    expect(courseFromCatalog(null)).toBeNull();
+    expect(departmentId("CMPSC")).toBe("dept-cmpsc");
+  });
+  it("stores a department's courses and retires ones that leave the catalog", async () => {
+    await upsertOrganizations(pool, [{ id: "dept-cmpsc", name: "Computer Science", category: "department" }]);
+    const meta = { catalogYear: "2026-2027", sourceUrl: "https://catalog.example/cmpsc", now: NOW };
+    const list = (n: number) => Array.from({ length: n }, (_, i) => courseFromCatalog(raw(`CMPSC ${i + 1}`))!);
+    expect(await saveCourses(pool, "dept-cmpsc", list(12), meta)).toEqual({ stored: 12, added: 12, retired: 0 });
+    expect(await saveCourses(pool, "dept-cmpsc", list(11), meta)).toEqual({ stored: 11, added: 0, retired: 1 });
+    // A suspiciously short read retires nothing.
+    expect(await saveCourses(pool, "dept-cmpsc", list(3), meta)).toEqual({ stored: 3, added: 0, retired: 0 });
+    expect((await pool.query("SELECT count(*) AS n FROM courses WHERE current")).rows[0].n).toBe(11);
   });
 });

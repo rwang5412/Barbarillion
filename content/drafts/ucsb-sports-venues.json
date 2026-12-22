@@ -1,0 +1,102 @@
+{
+  "id": "ucsb-sports-venues",
+  "kind": "place",
+  "text": "Name a UCSB athletics venue or recreation facility",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Home stadium for UCSB soccer.",
+      "text": "Harder Stadium",
+      "aliases": [
+        "meredith field at harder stadium",
+        "ucsb soccer stadium"
+      ]
+    },
+    {
+      "note": "Home arena for UCSB basketball and volleyball.",
+      "text": "UCSB Events Center",
+      "aliases": [
+        "thunderdome"
+      ]
+    },
+    {
+      "note": "Home of UCSB baseball.",
+      "text": "Caesar Uyesaka Stadium",
+      "aliases": [
+        "uyesaka stadium",
+        "ucsb baseball stadium"
+      ]
+    },
+    {
+      "note": "Home field for UCSB softball.",
+      "text": "Campus Diamond",
+      "aliases": [
+        "ucsb softball field",
+        "ucsb softball stadium"
+      ]
+    },
+    {
+      "note": "Home facility for UCSB tennis.",
+      "text": "Arnhold Tennis Center",
+      "aliases": [
+        "ucsb tennis center",
+        "arnhold tennis courts"
+      ]
+    },
+    {
+      "note": "UCSB track and field facility.",
+      "text": "Pauley Track",
+      "aliases": [
+        "ucsb track"
+      ]
+    },
+    {
+      "note": "UCSB gymnasium used for athletics and recreation.",
+      "text": "Robertson Gymnasium",
+      "aliases": [
+        "rob gym",
+        "robertson gym"
+      ]
+    },
+    {
+      "note": "Campus recreation and fitness complex.",
+      "text": "UCSB Recreation Center",
+      "aliases": [
+        "rec cen",
+        "ucsb rec center",
+        "ucsb gym"
+      ]
+    },
+    {
+      "note": "Outdoor campus swimming pool.",
+      "text": "Campus Pool",
+      "aliases": [
+        "ucsb campus pool"
+      ]
+    },
+    {
+      "note": "Climbing facility at the Recreation Center.",
+      "text": "UCSB Recreation Center Climbing Wall",
+      "aliases": [
+        "ucsb climbing wall",
+        "rec cen climbing wall",
+        "ucsb rock wall"
+      ]
+    },
+    {
+      "note": "Outdoor team-building facility operated by Adventure Programs.",
+      "text": "UCSB Challenge Course",
+      "aliases": [
+        "ucsb ropes course",
+        "ucsb adventure programs challenge course"
+      ]
+    },
+    {
+      "note": "UCSB recreational playing fields.",
+      "text": "Storke Field",
+      "aliases": [
+        "storke fields"
+      ]
+    }
+  ]
+}

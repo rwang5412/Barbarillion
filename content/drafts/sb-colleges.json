@@ -1,0 +1,123 @@
+{
+  "id": "sb-colleges",
+  "kind": "other",
+  "text": "Name a college or university in Santa Barbara or Ventura County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Public research university near Goleta.",
+      "text": "University of California, Santa Barbara",
+      "aliases": [
+        "ucsb",
+        "uc santa barbara"
+      ]
+    },
+    {
+      "note": "Community college in Santa Barbara.",
+      "text": "Santa Barbara City College",
+      "aliases": [
+        "sbcc"
+      ]
+    },
+    {
+      "note": "Christian liberal arts college in Montecito.",
+      "text": "Westmont College",
+      "aliases": [
+        "westmont"
+      ]
+    },
+    {
+      "note": "Antioch University campus in Santa Barbara.",
+      "text": "Antioch University Santa Barbara",
+      "aliases": [
+        "ausb",
+        "antioch santa barbara"
+      ]
+    },
+    {
+      "note": "Graduate university headquartered in Santa Barbara.",
+      "text": "Fielding Graduate University",
+      "aliases": [
+        "fielding"
+      ]
+    },
+    {
+      "note": "Graduate school with campuses near Santa Barbara.",
+      "text": "Pacifica Graduate Institute",
+      "aliases": [
+        "pacifica"
+      ]
+    },
+    {
+      "note": "Community college in Santa Maria.",
+      "text": "Allan Hancock College",
+      "aliases": [
+        "hancock college",
+        "ahc"
+      ]
+    },
+    {
+      "note": "Public university in Camarillo.",
+      "text": "California State University Channel Islands",
+      "aliases": [
+        "csu channel islands",
+        "csuci",
+        "cal state channel islands"
+      ]
+    },
+    {
+      "note": "Private university in Thousand Oaks.",
+      "text": "California Lutheran University",
+      "aliases": [
+        "cal lutheran",
+        "clu"
+      ]
+    },
+    {
+      "note": "Catholic college near Santa Paula.",
+      "text": "Thomas Aquinas College",
+      "aliases": [
+        "tac"
+      ]
+    },
+    {
+      "note": "Community college in Ventura.",
+      "text": "Ventura College",
+      "aliases": []
+    },
+    {
+      "note": "Community college in Moorpark.",
+      "text": "Moorpark College",
+      "aliases": []
+    },
+    {
+      "note": "Community college in Oxnard.",
+      "text": "Oxnard College",
+      "aliases": []
+    },
+    {
+      "note": "Law school with Santa Barbara and Ventura campuses.",
+      "text": "The Santa Barbara & Ventura Colleges of Law",
+      "aliases": [
+        "colleges of law",
+        "santa barbara college of law",
+        "ventura college of law"
+      ]
+    },
+    {
+      "note": "Former photography and arts school; closed in 2016.",
+      "text": "Brooks Institute",
+      "aliases": [
+        "brooks institute of photography"
+      ]
+    },
+    {
+      "note": "Former career college founded in Santa Barbara.",
+      "text": "Santa Barbara Business College",
+      "aliases": [
+        "sbbcollege",
+        "sbbc"
+      ]
+    }
+  ]
+}

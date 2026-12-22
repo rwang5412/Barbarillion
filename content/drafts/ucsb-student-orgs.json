@@ -1,0 +1,6417 @@
+{
+  "id": "ucsb-student-orgs",
+  "text": "Name a registered student organization at UCSB",
+  "kind": "other",
+  "notes": "Organization names from the Shoreline directory, read 2026-12-21. Names only, no members.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "180 Degrees Consulting",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "4Corners International",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "70 plus",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "A Good Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AI Safety Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AI and Entrepreneurship Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AI and Machine Learning Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ALL ALTERNATIVE GIRLS",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS America Reads",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Bike Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Bike Shop",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Black Women’s Health Collaborative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Book Bank",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Cashier and Ticket Office",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Coastal Fund",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Commission on Disability Equality",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Commission on Student Well Being",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Committee on Committees",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Community Affairs Board",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Community Financial Fund",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Community Volunteer Foundation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Department of Public Worms",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Elections Board",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Environmental Affairs Board",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS External Affairs Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS External Vice President for Local Affairs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS External Vice President for Statewide Affairs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Finance Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Food Bank",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Global Gaucho Commission",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Human Rights Board",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Internal Vice President",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Investments Advisory Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Isla Vista Community Relations Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Isla Vista Tenants Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Judicial Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Legal Resource Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Living History Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Lobby Corps",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Media Center and Creative Media Unit",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Pardall Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS President",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Program Board",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 2
+    },
+    {
+      "text": "AS Program Board Street Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Public Safety Commission",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Public and Mental Health Commission",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Publications",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Recycling",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Senate",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Student Advocate General",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Student Commission on Racial Equity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Take Back the Night",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Technology and Media Services Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Trans and Queer Commission",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Transfer Student Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS UCIV",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AS Zero Waste Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ASUCSB Staff",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AUX Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Achayot",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Active Minds",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Acts2fellowship Christian Fellowship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Actuarial Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ad-Hoc Memorial Preservation Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Adventure Programs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Advocacy for All Animals",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Afghan Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "African diasporic Cultural Resource Center - EOP",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Agni at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Albanian Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alexander Hamilton Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alive",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Alpha Alpha ( Tri-Alpha )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Chi Omega",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Delta Pi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Epsilon Delta",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Gamma Alpha Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Kappa Alpha Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Kappa Psi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Omega Campus Ministry",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Phi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Alpha Phi Alpha Fraternity Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Phi Omega",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Sigma Kappa Sorority",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alpha Tau Omega",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alternative Investment Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Alumni Affairs at UC Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Amateur Radio Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Amateur Theatrical Productions and Gatherings",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Association of University Women",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian Graduate Student Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian Science and Engineering Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian Student Support Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian and Indigenous Collective",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian and Indigenous Cultural Resource Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Indian and Indigenous Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Institute of Chemical Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Marketing Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Red Cross Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "American Society of Mechanical Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Anacapa Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Anime Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Anthropology Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Anthropology Graduate Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Applied Clinical Skills Collective at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Applied Economics Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Aquarium Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Architecture and Design Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Armenian Pre-Health Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Armenian Pre-Law Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Armenian Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Art History Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Art History Graduate Students Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Art, Design and Architecture Museum",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Artmosphere at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Arts and Crafts at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Arts and Lectures",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ascend Consulting Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian American Christian Fellowship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian American Studies Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian Board Games Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian Pacific Islander Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian Pacific Islander Graduate Student Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Asian Resource Center - EOP",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Aspiring Educators at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Assistive Technology Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Associated Students",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 2
+    },
+    {
+      "text": "Association for Computing Machinery at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Association for Women in Mathematics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Astronomy Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Aurum at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Autism Advocacy and Awareness",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "AutoSub Robotics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Aviation Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Baba Nana Drama Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Badminton at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Balkan Gauchos Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bangladeshi Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Baseball Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Basketball Association at UCSB.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Be The Match UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Beachside Bhangra",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "BeatDrop",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bellatrix Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Best Bowlers Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Best Buddies UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Beyond Academia at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Beyond the Injury",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bhagat Puran Singh Health Initiative at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "BioBiz SB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bioengineering Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bioethics Bowl at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Biology Research Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Birding Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Black Graduate Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Black Leadership Council at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Black Quare",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Black Student Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Blockchain at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Blum Center on Poverty, Inequality, and Democracy",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Brain Exercise Initiative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Brainiacs Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Brazilian Jiu Jitsu",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Brazilian Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Breaching Biotech",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bren Energy Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Bren Sustainability Committee ( grad students )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Brothas From Otha Mothas A Cappella",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Built4Joy UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Burmese Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Butterfly Conservation Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CHINESE UNION UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CLAS - Writing and Languages",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CLAS Academic Skills",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "COVID-19 Response Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CTRL AI",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CalCPA Student Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CalTeach slash UC Math and Science Initiative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CalTeachTogether",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "California Entrepreneurship Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "California NanoSystems Institute",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "California Public Interest Research Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CampMed UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Campus Advocacy, Resources and Education",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Campus Democrats at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Campus Learning Assistance Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Campus Staff Advisors Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Candela Latin Dance Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Caribbean Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Carsey-Wolf Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Center for Middle East Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Central American Student Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Central American Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chabad UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Champions League Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chancellor’s Staff Advisory Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cheer Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cheese Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chem E Car",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chemical Engineering GSA",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chemistry Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chemistry Professional Development",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chess Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Chi Alpha Christian Fellowship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chi Delta Theta Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chi Omega",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chicanx slash Latinx Cultural Resource Center - EOP",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chinese Christian Fellowship at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chinese Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chinese Student Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chinese Students and Scholars Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Chronic Illness Community, ADvocacy, And Support",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Circle K International",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CivicRoots at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Clash Royale Club @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Class of 2022",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Class of 2024",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Class of 2025",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Class of 2026",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Class of 2027",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Classical guitar club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Climbing Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Club Golf Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Club Gymnastics Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Coalition Engaged in a Smoke-Free Effort",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Coastal Conversations",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Collaborate Student Support Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Collective of Pueblos Originarios in Diaspora",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "College Republicans at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "College of Creative Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "College of Creative Studies Community Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "College of Engineering - Undergraduate Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Collegiate Panhellenic Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Collegiate Sales Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Communication Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Community Emergency Response Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Comparative Literature",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Comparative Literature Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Competitive Pickleball Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Comunidad Latinx Graduaci├│n ( CLG )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Consult Your Community",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cookbook Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Coptic Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Corazon de Vida UCSB club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cosplay Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Craft with Yarn",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "CreativeXChange",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Creatives in Fashion",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Creators in Business Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Creatures of the Night Production Company",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Crescendo for a Cause",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Crochet Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Cub Support",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cube Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Curiosity Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cybersecurity Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Cycling Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "DND Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dance Company 2024-25 at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dance Company at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dance Marathon at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dance Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dancesport at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Data Analysis and Coding Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Data Intelligence Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Data Science Collaborative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Data Science at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Debate Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Delta Sigma",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Epsilon Kappa",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Epsilon Mu",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Gamma",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Kappa Alpha",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Sigma Pi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Sigma Theta Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Delta Tau Delta",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dementia Art Therapy Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dental Buddies at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department Of Military Science - Army ROTC",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Anthropology",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Chemical Engineering",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Chemistry and Biochemistry",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Chemistry and Biochemistry - Graduate Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Communication",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Earth Science",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Economics ( Undergraduate Advising Office )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Geography",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Global Studies Undergraduate Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Music",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Recreation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Spanish and Portuguese",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Statistics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Department of Theater and Dance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Deployed",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dermatological",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Deutsch Klub at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dhadkan at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Dialectical Humanists Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Diplomacy Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Directed Reading Program at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Disabled Students Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Disc Golf Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Distribution and Logistical Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Doctors Without Borders Chapter at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Doctors Without Borders FriendsMSF",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Doppelganger Film Festival Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Drag Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EAOP Outreach Interns",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ECE STUDENT AFFAIRS OFFICE",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ED 20 Discussion Leader Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EEMB Graduate Student Symposium",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EEMB Undergraduate Research Symposium",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EOP Student Staff",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EOP Summer Transfer Transition Programs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Early Childhood Care and Education Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Earth Online Outdoor",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Earthnova Youth Sustainability Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "East African Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "East Asia Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Eastern European and Eurasian Film and Culture Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Edible Campus Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Educate and Teach",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Education Abroad Program ( EAP )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EducationPlus",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Educational Opportunity Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "El Centro, Arnulfo Casillas",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "El Centro, Arnulfo Casillas - EOP",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "El Congreso de UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Electrochemical Society at UC Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "EmpowerED Connections",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "End Overdose at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Engaging Humanities",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Engineering Student Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Engineers Without Borders",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "English Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "English for Multilingual Students",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Enjoyers of Christ",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Enrollment Services Resource Fair",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Entrepreneurship Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Environmental Justice Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Environmental Justice Club at Bren School",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Environmental Law Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Environmental Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Envision at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Epic Movement",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Esports at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Eta Sigma Phi ( Classics Club )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ethics Bowl at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Every Black Obinrin Needs Ife",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "FROUG",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Faculty and Staff Wellness Events",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fair Trade Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Family Student Housing",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Family Vacation Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fashion Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "FeelGoodSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fellowship of Christian Athletes",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Feminist Movie Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fencing Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fiat Lux Campus Ministry",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Field Hockey Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fighting Game Community at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Figure Drawing Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Figure Skating Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Filipino American Student Transfers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Filipinx Association for Health Careers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Filipinxs In Education Reaffirming Community Empowerment",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Film Co-op",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Film Photography Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Film and Media Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Finance Connection at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Financial Literacy Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "First Generation, Low-Income Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "First-Gen Staff and Faculty Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Floating Doctors at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Focus Media Journal",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Food Forward at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Fraternity and Sorority Life",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Freedom 4 Youth Advocates",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "French Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "French and Italian",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Full Horsepower",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Furries at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Future Leaders in Government at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GOAT Climbing Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GROOVE Dance Group @UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Game Development Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gamma Phi Beta",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gamma Zeta Alpha Fraternity, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Animation Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Automotive Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Big Catch Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Creative Marketing Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho FYI: Mandatory Education for Incoming Students",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Game Lab",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Gaming",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Garage",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Gastronomy and Cooking Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Golf Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Graphics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Green Dot",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Marks",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Mentor Connection",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Pep Band",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Political Discussion Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Real Estate Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Riders Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Rocket Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Sports Analytics Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Think Tank",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Tour Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gaucho Voice Staff Edition",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GauchoRun: Club Track and Field at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos Get Stitchin’ UCSB Embroidery Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos Go Green",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos for Election Reform",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos for Ending Overdose",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos for Life",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos for Recovery",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gauchos in Business at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Generation Up UCSB Chapter",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GeoTrans",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Geography Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "German Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Germanic and Slavic",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gevirtz Graduate School of Education",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Girl Gains",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Girl Up",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Girls Just Wanna Golf",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Girls Run Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Girls Who Code ( UCSB Girls Who Code College Loop )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Affairs Journal at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Alliance for Medical Innovation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Dental Brigades at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Engagement",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Environmental Justice Project ( closed lab )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Global Medical Missions Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GoGaucho",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Goleta Coast Audubon Society Student Conservation Chapter",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Golf Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Good Future US",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Goods4Good Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Google Developers Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Grad Hiking and Movement Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "GradGuide",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Division",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Professional Development",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Scholars Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Student Association - Education",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Student Ministry",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Student Parents",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Graduate Union of Molecular Biology lnvestigators",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Gravity Water Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Greek Intervarsity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Greek Life Pre-Health Network at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Greek Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Grief Support Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Growing Hearts Foundation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hacky Sack Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Harmonic Youth Orchestra",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Healing Through Hustle",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Health Profession’s Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Health and Equity Alliance at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Health and Wellness",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Her Campus at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hermanas Unidas Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hike n’ Hang SB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hindu YUVA UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "History Club @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "History Graduate Students Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "History of Art and Architecture",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hong Kong Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Horse Boarder’s Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Horseplay Improv",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hot Girl Hustle",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Human Resource Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Human Rights Watch Collegiate Counsel",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Human Trafficking Action Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Hydrology Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "IDEAS",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "IV Small Artists Co-op",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "IVUnderground",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Iaorana Te Otea",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ice Hockey Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Immigrant Student Coalition",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Impact Mentorship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Improvability",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Impulse @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Inclusive Excellence",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Indian Association @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Indian Classical Music",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Indivisible Isla Vista",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Indus",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Information Security",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Institute for Energy Efficiency",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Institute of Electrical and Electronics Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Inter-Greek Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "InterVals A Cappella",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "InterVarsity Christian Fellowship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Interdisciplinary Humanities Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Interfraternity Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "International Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "International Student Film Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Investment Connection at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Iranian Graduate Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Iranian Jewish Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Irish Appreciation Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Isla Vista Compost Collective",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Isla Vista NatureTrack",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Isla Vista Surfrider",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Isla Vista Trading Post",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Italian Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Japanese Language Cafe",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Japanese Student Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jasmine Echo -- Traditional Chinese Music Ensemble",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jesus Burgers Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jewish Faculty and Staff Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jewish Voice for Peace",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jigsaw Puzzle Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Jort Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Journal Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Judo Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Juggling Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Just Dance Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "JustServe Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "KCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Kapatirang Pilipino",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Kappa Alpha Pi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kappa Alpha Psi Fraternity, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kappa Alpha Theta",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kappa Kappa Gamma",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kappa Sigma",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kendo Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kesem at UC Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Keshet at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kids in Nutrition",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Knit Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kobold’s Korner TTRPG",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Korean American Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Korean Language Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Korean Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kristos Campus Missions",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Kung Fu and Self-Defense at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "L and S Transfer Student Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "LARP@UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "LGBTQ Staff and Faculty Collective",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "La Familia De Colores",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Phi Epsilon International Fraternity Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Pi Eta",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Sigma Gamma Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Sigma Upsilon Latino Fraternity, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Theta Alpha Latin Sorority, Incorporated",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lambda Theta Nu Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latin American and Iberian Studies Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latinas Elevating Y Enfrentando el Sistema",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latinos for Politics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latinx Business Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latinx Pre-Law Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latinx UCSB Network Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Latter-day Saint Student Organization at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Laughology at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "League of Women Voters at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lean On Me: UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Learning Unity for Virtual Reality Research",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lebanese Social Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Legal Education Association for Diversity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lemon Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Letters and Science Academic Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Letters of Love at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Library",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Lilt Chinese Dance Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Linguistics Undergraduate Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Literature Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Living Learning Communities",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Logic and Oratory Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Los Curanderos",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Los Ingenieros",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MCC Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MCDB DEI Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MEDLIFE",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Magic Wave",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Magic the Gathering at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mahjong Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MakeCare at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MakeSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Making Adventures Possible for All Students",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Marginalized Genders in Gaming at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Master of Technology Management",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Materials Research Laboratory Education Programs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Math Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mauka to Makai",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "McNair Scholars Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mechanical Engineering Graduate Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MedResponse Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Media Fields",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Medical Brigades",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Medical Reallocation Initiative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Medics In Armenia",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men asterix Advocating for Gender Equity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mental Health Peers - CAPS",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Beach Volleyball at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Club Basketball at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Club Volleyball at the RecCen",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Lacrosse Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Rugby Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Soccer Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Ultimate Frisbee Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Volleyball Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Men’s Water Polo Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mergers and Acquisitions Group at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Middle Eastern and North African Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Military Medicine Community",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mindful Mentors",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mindfulness Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mixed Student Union @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mock Trial Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Model United Nations at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Mood Psychology",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Moonlanders Challenge Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Moot Court at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mother Nature’s Closet",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Movie Madness Monday Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Mu Delta Pre-Medical Fraternity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "MultiCultural Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Music Production Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Muslim Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "NMDP Chapter at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Naked Voices A Cappella",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "National Alzheimer’s Buddies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "National Residence Hall Honorary",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "National Society of Black Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "National Student Speech Language Hearing Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "NeuroNotes",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "NeuroTech@UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Neurodivergent Student Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Neuroscience Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "NextUpHigherEducation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Nigerian Students Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Nikkei Student Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "No Empty Seats",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Non-Traditional Student Resource Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Non-competitive Soccer",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Not Just Tourists at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Nursing Club UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ONDAS Student Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Off Campus Housing at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Off The Grid",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of Black Student Development",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of Financial Aid and Scholarships",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of International Students and Scholars",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of Teaching and Learning",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of the Executive Vice Chancellor",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of the Ombuds",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Office of the Registrar",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Old Town Goleta Neighborhood Creek Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "One Body SB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "One Love UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "PATH UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "PERMIAS SB slash CC",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "PUENTE",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pakistani Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pan-African Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Paper Airplanes",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Partners in Health UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Partners in Wellness",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Peer Education Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "People of the Pacific",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Period Poverty Project @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Persian Community of Hillel",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Persian Student Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Alpha Delta Fraternity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Beta Kappa",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Delta Epsilon",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Lambda Rho Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Sigma Pi National Honor Fraternity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Phi Sigma Rho",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Photography Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Photonics Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Physical Education and Exercise Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Physics Discord at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Physics Organization for Innovation and Technology",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pi Beta Phi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pi Kappa Phi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pickleball Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Pilipino Cultural Night",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pilipino Graduation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Planned Parenthood Generation Action",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Plant Futures UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Plaztic Collaborative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Poets’ Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Poker Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Policy Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Polo at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pond Project UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pool slash Billiards Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pops Orchestra at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Powerlifting at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre- Veterinary Medical Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Dental Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Law Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Occupational Therapy and Physical Therapy Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Pharmacy Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Physician Assistant Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Pre-Physician Associate Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Premedical Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Private Equity and Venture Capital Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Procurement",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Professional Development in Physics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Professional Fraternity Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Professional Women’s Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project CARE",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project Moonlight UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project Room Bloom",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project Shifa",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project Sunshine at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Project Vision Optometry Outreach",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Prose and Cons",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Psi Chi, The International Honor Society in Psychology",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Psych for Progress",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Psychedelic Club of UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Psychic Academy",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Psychological and Brain Sciences",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Public Speaking and Leadership Alliance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Publishing Press",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Puppy Packers at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Quant Connection",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Quantitative Biology Club @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Queer Trans Community",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Queer and Trans Graduate Student Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Queer in Engineering",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Quizbowl at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "RBG ( Ready Beat Go! ) Dance Crew",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "REACH",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "REALITY UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ROTC Surfrider Battalion",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rapid Rehousing",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ravaani",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Raíces de Mi Tierra",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Real Life",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rec Tennis at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Reel Loud Film and Arts Festival",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Reformed University Fellowship",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Regents Scholars Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ReproducibiliTEA at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Research Mentorship Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Research-Prep Mentorship Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Residential Housing Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Residential and Community Living",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Resource Center for Sexual and Gender Diversity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rho Psi Eta: Pre-Health Sorority",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Robotics Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Robotics Master Gauchos",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rock N’ Rollers Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Roller Hockey Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rotaract at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Rowing Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Running Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 2
+    },
+    {
+      "text": "Russian-Speaking Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SA Academic Initiatives",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SA Collaborators",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SAGE Center for the Study of the Mind",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SAND Club at UCSB- support, advocacy, network, diversity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SB Creative Lab",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SB Hacks",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "SB Line Dancing at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SB Surf Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 2
+    },
+    {
+      "text": "SBVenture",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SCUBA and Freedive Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "SEEDS",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SKY Breathwork and Meditation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SS805",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SSR Animation Comics and Game Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "STEMming Artists",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Safe Homes Movement at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sailing Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "San Clemente Villages",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "San Miguel Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "San Nicolas Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "San Rafael Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Aeronautics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Belles",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Case Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Hillel - A Jewish Community",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Santa Barbara Sales Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Student Housing Co-op",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Student Life Savers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Catalina South",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Cruz Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Rosa Hall",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Santa Ynez, El Dorado and Westgate Apartments",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "School on Wheels at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SciTrek",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SciTrek- How Science Works",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Science Communication Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Science Olympiad at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Science of Flourishing",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Scientific Undergraduate Research Journal",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Scottish Heritage Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Self-Improvement Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Semester at Sea Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Seoul’d Out",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sephardic American Mizrahi Initiative",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SexInfoOnCampus",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Shrunken Heads Production Company",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sierra Madre and San Joaquin Villages",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Alpha Zeta Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Chi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Eta Pi - Entrepreneurship Fraternity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Kappa Chi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Lambda Beta International Fraternity, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Lambda Gamma National Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Omega Nu Latina Interest Sorority, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Phi Epsilon",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sigma Pi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sikh Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Siren’s Cove Book Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Skateboard Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ski and Snowboarding Team at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Slackline Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Smash Bros. Club @ UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Soccer by the Sea",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sociedad Eterna",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society for Creative Anachronism ( UCSB Chapter ) .",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society of Asian Scientists and Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society of Cosmetic Chemist: UCSB Chapter",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society of Physics Students at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society of Undergraduate Psychologists",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Society of Women Engineers",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Sociology Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Soluna at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Soul Shelter Foundation",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "South Indian Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "South Indian Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Southeast Asian Union",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Spanish Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Spare a Pair at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Speech Forensics at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Spikeball Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sports Management Career Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "SproutUp",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Staff Assembly",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Staff Engagement Workgroup",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Staff Marketplace",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "StartUC",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "StartUp Link UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Stella Polaris",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Strikers Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Academic Support Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Affairs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Apartment Community Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Commuters at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Engagement and Leadership ( SEAL )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Fee Advisory Committee",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Health",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Homes Coalition UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Life ( AVCDOS )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Mental Health Coordination Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Parent Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Resource Building",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student Veterans Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Student-Initiated Outreach Program ( SIOP )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Students Against Poverty at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Students Against Sexual Assault ( SASA )",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Students Demand Action - UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Students Supporting Israel",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Students for Justice in Palestine at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 3
+    },
+    {
+      "text": "Students for a National Health Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Successful Student Transitions",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Summer Research Academies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Summer Sessions",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Sunrise Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Supporting Epilepsy Awareness",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Surf Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 1
+    },
+    {
+      "text": "Surfing Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Surplus Sales",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Swifties of UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Swim Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Swing and Ballroom Dance Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Synthesizer Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Systemic Arts",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TA Development Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TAMID Group at UC Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TEDxUCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TESOL Minor- Linguistics Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TRANScended",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "TRUST Chapter",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Taara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Table Tennis Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tabletop Gaming Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Taiwanese American Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Taiwanese Student Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Take Back the Tap",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tang Soo Do Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tau Beta Pi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tau Sigma National Honors Society for Transfer Students",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Taubman Symposia in Jewish Studies",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Teach 4 Speech",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Teatro Caló",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Technology Management",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Technology Network at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tennis Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Terrarium and Aquarium Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Testing Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Thai Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Amnesty International USA Student Group at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Archery Division",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Art Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Black Book: Community Resource Guide",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Bottom Line",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Center for Science and Engineering Partnerships",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Diabetes Link",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The EOP Summer Transitional Enrichment Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The EOP Summer Transitional Enrichment Program 2021`",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Entertainment Business club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Excursion Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 1
+    },
+    {
+      "text": "The Foundry Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Goopy Gathering",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Hamster Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Humanity Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The International Policy and Law Collective",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The John Quincy Adams Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Legacy Project at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Luddite Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Masculinities Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Mustard Seed Project",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Public Domain Players",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Queer Book Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Real Food Challenge UCSB Chapter",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Story Project at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Teddy Bear Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Thomistic Institute at Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Undergraduate Economics Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Wildlife Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Women’s Network UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The Young People’s Alliance Chapter at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "The plus Wave Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Theta Nu Kappa Fraternity, Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Theta Nu Kappa Multicultural and Academic Fraternity Inc.",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Theta Tau at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Thrive, Encourage, Accomplish, and Make Friends",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Thrive: Basic Needs at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tide Together",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tinned Fish Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tomorrow’s Trees at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Trafficking Action Group ( TAG ) at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Transfer Edge 2020-2021",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Transfer Edge 2021",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Transfer Student Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Transfers for Positive Change",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Trebled Waters A Cappella",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Triathlon Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Tricking, Parkour, and Tumbling Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Turkish Students and Scholars Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Turning Point USA",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Turtle Up at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UC STEM Conference at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UC Santa Barbara Professional and Continuing Education",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UC Santa Barbara Work-Life",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Administrative Management Professionals",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Archery",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Capital Internship Programs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Choirs",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Climate Convos",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Community Labor Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Conference and Hospitality Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Counseling and Psychological Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB DECA",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB DJ Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Dawg Days",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Department of Geography",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB First",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Gemini Campus Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Girls Into VC",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Graduate Center for Literary Research",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Grilling Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Health Professions Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Human Resources",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Memorials",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB PHYSICS DEPARTMENT",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Peaks and Professors",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Pre-Law Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Print Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Project Reboot",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Roundnet ( Spikeball ) Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Scholars",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Staff",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Sustainability",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Teacher Education Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Undergraduate Law Journal",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Veterans and Staff Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSB Wellbeing",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UCSBreakin’",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "UFO Frisbee Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Ukrainian Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Um...Magazine",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undeclared and Transitions Advising Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undergraduate Accounting Society",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undergraduate Diversity and Inclusion in Physics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undergraduate Research and Creative Activities",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undergraduate Sociology Advising",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Undergraduate Women in Physics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Underground Scholars Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Unforged TTRPG Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Unheard Cries- UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "United Nations Association at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "United Sorority and Fraternity Council",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "United Student Labor Action Coalition",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Unity in Diversity Graduate Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "University Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Untitled Dance Company",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "VR slash AR Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Vantage Consulting Group",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Veterans and Military Services",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Victory Loves Books",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Vietnamese Student Association",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Vision Sciences at UC Santa Barbara",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "VocalMotion",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Volunteer Income Tax Assistance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Volunteer SB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "WEMech at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "WORD Magazine",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Walter H. Capps Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Waterfall Club of Isla Vista",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Week of Welcome and Beyond",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Weightlifting Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Wellness Society at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Wing It Acting Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women In Business",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Women in Computer Science",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Women in Electrical and Computer Engineering",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women in Finance",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women in Law",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Women in Media",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Women in Science and Engineering",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 4
+    },
+    {
+      "text": "Women, Gender, and Sexual Equity Department",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Womentum, Women in Physics",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Basketball Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Beach Volleyball Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Center",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Flag Football Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Lacrosse Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Recreational Volleyball Club UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Rugby Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Soccer Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Ultimate Frisbee Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Volleyball Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Women’s Water Polo Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Worldhealer’s Global Awareness Club at UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Wrestling Team",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Writer’s Room",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Yardi Scholars for Environmental Justice",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Yeehaw! Country Line Dancing Organization",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "You Are Loved Club",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "You Matter UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Young Americans for Freedom - UCSB",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Young Entrepreneurs Program",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Young Professionals Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Youth Investing Network",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Youth Movement Against Alzheimer’s",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "YouthBridge Housing CA",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Zeta Beta Tau",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Zeta Phi Rho Fraternity",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "Zeta Psi",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "gauchoCatholic",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "out in Science, Technology, Engineering, and Math",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "ucsbBlack!",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    },
+    {
+      "text": "“Leaning In“",
+      "aliases": [],
+      "source": "https://shoreline.ucsb.edu/club_signup",
+      "band": 5
+    }
+  ]
+}

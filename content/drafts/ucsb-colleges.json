@@ -1,0 +1,50 @@
+{
+  "id": "ucsb-colleges",
+  "kind": "other",
+  "text": "Name a college or school within UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "UCSB's largest undergraduate college.",
+      "text": "College of Letters and Science",
+      "aliases": [
+        "letters and science",
+        "l and s"
+      ]
+    },
+    {
+      "note": "UCSB's engineering college.",
+      "text": "College of Engineering",
+      "aliases": [
+        "engineering",
+        "coe"
+      ]
+    },
+    {
+      "note": "UCSB's undergraduate college focused on advanced independent work.",
+      "text": "College of Creative Studies",
+      "aliases": [
+        "creative studies",
+        "ccs"
+      ]
+    },
+    {
+      "note": "UCSB graduate school focused on environmental science and management.",
+      "text": "Bren School of Environmental Science & Management",
+      "aliases": [
+        "bren school",
+        "bren"
+      ]
+    },
+    {
+      "note": "UCSB graduate school of education.",
+      "text": "Gevirtz Graduate School of Education",
+      "aliases": [
+        "gevirtz school",
+        "gevirtz",
+        "ggse",
+        "graduate school of education"
+      ]
+    }
+  ]
+}

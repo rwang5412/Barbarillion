@@ -1,0 +1,136 @@
+{
+  "id": "ucsb-club-sports",
+  "kind": "other",
+  "text": "Name a club sport at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Baseball",
+      "aliases": []
+    },
+    {
+      "text": "Basketball",
+      "aliases": []
+    },
+    {
+      "text": "Boxing",
+      "aliases": []
+    },
+    {
+      "text": "Cycling",
+      "aliases": [
+        "biking"
+      ]
+    },
+    {
+      "text": "Equestrian",
+      "aliases": [
+        "horseback riding"
+      ]
+    },
+    {
+      "text": "Fencing",
+      "aliases": []
+    },
+    {
+      "text": "Field hockey",
+      "aliases": []
+    },
+    {
+      "text": "Ice hockey",
+      "aliases": [
+        "hockey"
+      ]
+    },
+    {
+      "text": "Lacrosse",
+      "aliases": [
+        "lax"
+      ]
+    },
+    {
+      "text": "Rowing",
+      "aliases": [
+        "crew"
+      ]
+    },
+    {
+      "text": "Rugby",
+      "aliases": []
+    },
+    {
+      "text": "Sailing",
+      "aliases": []
+    },
+    {
+      "text": "Soccer",
+      "aliases": [
+        "football"
+      ]
+    },
+    {
+      "text": "Surfing",
+      "aliases": [
+        "surf"
+      ]
+    },
+    {
+      "text": "Swimming",
+      "aliases": [
+        "swim"
+      ]
+    },
+    {
+      "text": "Tennis",
+      "aliases": []
+    },
+    {
+      "text": "Triathlon",
+      "aliases": []
+    },
+    {
+      "text": "Ultimate Frisbee",
+      "aliases": [
+        "ultimate",
+        "ultimate disc"
+      ]
+    },
+    {
+      "text": "Volleyball",
+      "aliases": []
+    },
+    {
+      "text": "Water polo",
+      "aliases": []
+    },
+    {
+      "text": "Skiing and snowboarding",
+      "aliases": [
+        "ski team",
+        "snowboard team"
+      ]
+    },
+    {
+      "text": "Badminton",
+      "aliases": []
+    },
+    {
+      "text": "Judo",
+      "aliases": []
+    },
+    {
+      "text": "Gymnastics",
+      "aliases": []
+    },
+    {
+      "text": "Softball",
+      "aliases": []
+    },
+    {
+      "text": "Running",
+      "aliases": [
+        "running club"
+      ]
+    }
+  ]
+}

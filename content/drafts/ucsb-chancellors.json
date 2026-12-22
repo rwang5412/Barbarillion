@@ -1,0 +1,53 @@
+{
+  "id": "ucsb-chancellors",
+  "kind": "other",
+  "text": "Name a chancellor of UCSB, past or present",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "UCSB chancellor from 1959 to 1962.",
+      "text": "Samuel B. Gould",
+      "aliases": [
+        "samuel gould",
+        "sam gould"
+      ]
+    },
+    {
+      "note": "UCSB chancellor from 1962 to 1977.",
+      "text": "Vernon I. Cheadle",
+      "aliases": [
+        "vernon cheadle"
+      ]
+    },
+    {
+      "note": "UCSB chancellor from 1977 to 1986.",
+      "text": "Robert A. Huttenback",
+      "aliases": [
+        "robert huttenback",
+        "bob huttenback"
+      ]
+    },
+    {
+      "note": "Acting UCSB chancellor from 1986 to 1987.",
+      "text": "Daniel G. Aldrich Jr.",
+      "aliases": [
+        "daniel aldrich",
+        "dan aldrich"
+      ]
+    },
+    {
+      "note": "UCSB chancellor from 1987 to 1994.",
+      "text": "Barbara S. Uehling",
+      "aliases": [
+        "barbara uehling"
+      ]
+    },
+    {
+      "note": "UCSB chancellor from 1994 to 2025.",
+      "text": "Henry T. Yang",
+      "aliases": [
+        "henry yang"
+      ]
+    }
+  ]
+}

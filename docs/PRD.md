@@ -67,12 +67,12 @@ The server owns every rule; the browser only displays.
 | ID | Requirement |
 | --- | --- |
 | G1 | All players get the same seven prompts on a given calendar day, in Pacific time. |
-| G2 | Each prompt has many correct answers. The player submits one free-text answer per prompt. |
+| G2 | Each prompt has many correct answers. The player types free-text answers until one is accepted: an answer that is not in the prompt's answer bank is turned away and the player may try again while the clock runs, up to 8 tries. The first accepted answer is final. |
 | G3 | Each prompt has a 25-second limit, enforced by the server with a 2-second network allowance. |
 | G4 | The next prompt is revealed only after the current one is answered or has expired. |
-| G5 | An answer is correct only if, after normalization, it exactly matches an accepted answer or one of its aliases. |
-| G6 | After each answer the player sees: correct or not, the canonical answer matched, the answer's rarity share, and the points earned. |
-| G7 | Points come from the rarity tiers below. A wrong or missing answer scores 0. The maximum daily score is 700. |
+| G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. Nothing looser is corrected, so a guess cannot be turned into an answer. |
+| G6 | After an accepted answer the player sees the canonical answer matched, whether a misspelling was corrected, the answer's rarity share, and the points earned. After a rejected one the player sees only that it was not accepted. |
+| G7 | Points come from the rarity tiers below. A prompt that ends with no accepted answer scores 0. The maximum daily score is 700. |
 | G8 | One run per player per day. Reloading the page resumes the run, and the clock keeps running. |
 | G9 | The end screen shows the total score, a per-prompt breakdown and a share button that copies a spoiler-free text summary. |
 | G10 | Play needs no sign-up. A player is an anonymous ID stored in a cookie. Sign-in is needed only for the leaderboard. |
@@ -301,7 +301,7 @@ The largest risks are about content and audience size, not infrastructure.
 | --- | --- | --- |
 | Prompts run out | The game is down for everyone | 14-day buffer, a deploy check, and an API that fails loudly |
 | Small audience makes rarity noisy | Early players get meaningless scores | A rarity bank for every prompt, built before play |
-| Honest typos are rejected | Players feel cheated and leave | Generous aliases plus the daily rejected-input review |
+| Honest typos are rejected | Players feel cheated and leave | The typo allowance (G5), generous aliases and the daily rejected-input review |
 | Players clear cookies and replay | Scores can be gamed | Ranked play requires UCSB sign-in, one account per student. Scouting the day's prompts anonymously before a ranked run remains possible |
 | Similarity to Krillion | A complaint from the original game's creator | Original name, wording and visuals; get legal advice before charging money |
 | Use of UCSB names and marks | A complaint from the university | No official logos or seals; check the university's trademark policy before launch |
@@ -334,3 +334,17 @@ People prompts are built from rosters held in Postgres (`organizations`, `org_me
 - A short roster uses a lower answer minimum and the short-list band rule: bands 2 to 5 keep shares of 7%, 3%, 1% and 0.25%, and band 1 takes the remainder.
 - `pnpm roster remove "<name>"` deletes a person, blocks re-import and lists live prompts that still hold the name.
 - Roster files and people prompt files are git-ignored while the repository is public.
+
+### Course catalog and faculty (added 2026-12-21)
+
+Courses and professors come from the official UCSB General Catalog (catalog.ucsb.edu), whose robots.txt allows every page. `pnpm ucsb:catalog import` stores every department, its courses (code, title, units, college) and the faculty its catalog page lists.
+
+- Faculty are stored like any other roster: a name and an academic title, with the catalog page as the source. They are university employees named by the university in a professional capacity. Emeriti and staff are left out.
+- The same reading rule applies: the model copies names from the page, and a name not written on it is dropped.
+- UCSBPlat, RateMyProfessors and other third-party course or professor sites are never a source. No grades, ratings or reviews are stored.
+- The removal process covers faculty as well.
+
+### Suggested bands and very long lists (added 2026-12-21)
+
+- Bands may be proposed automatically. `pnpm content:rank` asks the model which answers UCSB undergraduates would give most often, in order; a fixed rule then decides how many answers each band gets (at most 2, 4, 8 and 20 in bands 1 to 4). The editor reviews bands 1 to 3 before a prompt ships. Athlete pools are ranked by team and class year, not by the model.
+- A list too long for the fixed weights (over about 450 answers) is still valid: bands 1 to 4 are scaled up together so each band 5 answer becomes rarer. Every answer stays in its band's tier.

@@ -1,0 +1,216 @@
+{
+  "id": "ucsb-alumni",
+  "kind": "other",
+  "text": "Name a famous UCSB alum",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Actor; graduated from UCSB in 1968.",
+      "text": "Michael Douglas",
+      "aliases": []
+    },
+    {
+      "note": "Actor; attended UCSB.",
+      "text": "Gwyneth Paltrow",
+      "aliases": []
+    },
+    {
+      "note": "Singer-songwriter; graduated from UCSB in 1997.",
+      "text": "Jack Johnson",
+      "aliases": []
+    },
+    {
+      "note": "DJ and producer; graduated from UCSB.",
+      "text": "Steve Aoki",
+      "aliases": []
+    },
+    {
+      "note": "Guitarist for the Doors; attended UCSB.",
+      "text": "Robby Krieger",
+      "aliases": [
+        "robbie krieger"
+      ]
+    },
+    {
+      "note": "Singer-songwriter; attended UCSB.",
+      "text": "David Crosby",
+      "aliases": []
+    },
+    {
+      "note": "Nobel Prize-winning biologist; earned her bachelor's degree at UCSB.",
+      "text": "Carol Greider",
+      "aliases": [
+        "carol w greider"
+      ]
+    },
+    {
+      "note": "Journalist and broadcaster; graduated from UCSB.",
+      "text": "Katy Tur",
+      "aliases": [
+        "katherine tur"
+      ]
+    },
+    {
+      "note": "Journalist and novelist; graduated from UCSB.",
+      "text": "Héctor Tobar",
+      "aliases": []
+    },
+    {
+      "note": "Former U.S. representative; earned a master's degree at UCSB.",
+      "text": "Lois Capps",
+      "aliases": []
+    },
+    {
+      "note": "U.S. representative; graduated from UCSB.",
+      "text": "Salud Carbajal",
+      "aliases": []
+    },
+    {
+      "note": "Former U.S. representative; earned an engineering degree at UCSB.",
+      "text": "Tony Cárdenas",
+      "aliases": []
+    },
+    {
+      "note": "California politician; earned a master's degree at UCSB.",
+      "text": "Das Williams",
+      "aliases": []
+    },
+    {
+      "note": "California assemblymember; graduated from UCSB.",
+      "text": "Gregg Hart",
+      "aliases": []
+    },
+    {
+      "note": "NASA astronaut; earned a master's degree at UCSB.",
+      "text": "José Hernández",
+      "aliases": []
+    },
+    {
+      "note": "NASA astronaut; earned master's and doctoral degrees at UCSB.",
+      "text": "Leroy Chiao",
+      "aliases": []
+    },
+    {
+      "note": "NASA astronaut; earned her doctorate at UCSB.",
+      "text": "Megan McArthur",
+      "aliases": [
+        "k megan mcarthur",
+        "katherine megan mcarthur"
+      ]
+    },
+    {
+      "note": "NBA player and coach; played basketball at UCSB.",
+      "text": "Brian Shaw",
+      "aliases": []
+    },
+    {
+      "note": "NBA player; played basketball at UCSB.",
+      "text": "Gabe Vincent",
+      "aliases": [
+        "gabriel vincent"
+      ]
+    },
+    {
+      "note": "Professional basketball player; played at UCSB.",
+      "text": "Orlando Johnson",
+      "aliases": []
+    },
+    {
+      "note": "Professional basketball player; played at UCSB.",
+      "text": "Alan Williams",
+      "aliases": []
+    },
+    {
+      "note": "Professional basketball player; played at UCSB.",
+      "text": "James Nunnally",
+      "aliases": []
+    },
+    {
+      "note": "NBA player; played basketball at UCSB.",
+      "text": "Ajay Mitchell",
+      "aliases": []
+    },
+    {
+      "note": "Professional basketball player; played at UCSB.",
+      "text": "Max Heidegger",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball pitcher; played at UCSB.",
+      "text": "Shane Bieber",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball infielder; played at UCSB.",
+      "text": "Michael Young",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball player and manager; played at UCSB.",
+      "text": "Skip Schumaker",
+      "aliases": [
+        "jared schumaker"
+      ]
+    },
+    {
+      "note": "Major League Baseball pitcher; attended and played at UCSB.",
+      "text": "Barry Zito",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball pitcher; played at UCSB.",
+      "text": "Dillon Tate",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball pitcher; played at UCSB.",
+      "text": "Kyle Nelson",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball pitcher; played at UCSB.",
+      "text": "Mario Hollands",
+      "aliases": []
+    },
+    {
+      "note": "Major League Baseball pitcher; played at UCSB.",
+      "text": "Michael McGreevy",
+      "aliases": []
+    },
+    {
+      "note": "Professional soccer player; played at UCSB.",
+      "text": "Chris Pontius",
+      "aliases": []
+    },
+    {
+      "note": "New Zealand international soccer player; played at UCSB.",
+      "text": "Michael Boxall",
+      "aliases": []
+    },
+    {
+      "note": "Professional soccer player; played at UCSB.",
+      "text": "Luis Silva",
+      "aliases": []
+    },
+    {
+      "note": "Professional soccer player; played at UCSB.",
+      "text": "Eric Avila",
+      "aliases": []
+    },
+    {
+      "note": "New Zealand international soccer player; played at UCSB.",
+      "text": "Tony Lochhead",
+      "aliases": []
+    },
+    {
+      "note": "Professional soccer goalkeeper; played at UCSB.",
+      "text": "Dan Kennedy",
+      "aliases": []
+    },
+    {
+      "note": "Professional soccer player; played at UCSB.",
+      "text": "Nick DePuy",
+      "aliases": []
+    }
+  ]
+}

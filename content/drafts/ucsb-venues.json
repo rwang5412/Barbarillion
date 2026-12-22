@@ -1,0 +1,393 @@
+{
+  "id": "ucsb-venues",
+  "kind": "place",
+  "text": "Name a campus landmark or gathering spot at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Landmark bell tower in the center of campus.",
+      "text": "Storke Tower",
+      "aliases": [
+        "storke campanile"
+      ]
+    },
+    {
+      "note": "Plaza surrounding Storke Tower.",
+      "text": "Storke Plaza",
+      "aliases": []
+    },
+    {
+      "note": "Outdoor food and gathering area near the library.",
+      "text": "The Arbor",
+      "aliases": []
+    },
+    {
+      "note": "Main campus library.",
+      "text": "UCSB Library",
+      "aliases": [
+        "davidson library",
+        "ucsb main library"
+      ]
+    },
+    {
+      "note": "Student center with dining and meeting spaces.",
+      "text": "University Center",
+      "aliases": [
+        "ucen",
+        "ucsb ucen"
+      ]
+    },
+    {
+      "note": "Café and gathering spot in the University Center.",
+      "text": "Coral Tree Café",
+      "aliases": [
+        "coral tree"
+      ]
+    },
+    {
+      "note": "Event and dining space in the University Center.",
+      "text": "The Hub",
+      "aliases": []
+    },
+    {
+      "note": "Campus cultural center in the University Center.",
+      "text": "Multicultural Center",
+      "aliases": [
+        "mcc"
+      ]
+    },
+    {
+      "note": "Houses student services and community spaces.",
+      "text": "Student Resource Building",
+      "aliases": [
+        "srb"
+      ]
+    },
+    {
+      "note": "Student support and gathering space in the Student Resource Building.",
+      "text": "Women's Center",
+      "aliases": [
+        "ucsb womens center"
+      ]
+    },
+    {
+      "note": "LGBTQ+ resource center in the Student Resource Building.",
+      "text": "Resource Center for Sexual and Gender Diversity",
+      "aliases": [
+        "rcsgd"
+      ]
+    },
+    {
+      "note": "Alumni center and event venue.",
+      "text": "Mosher Alumni House",
+      "aliases": [
+        "alumni house"
+      ]
+    },
+    {
+      "note": "Landmark gateway at the eastern entrance to campus.",
+      "text": "Henley Gate",
+      "aliases": [
+        "east gate"
+      ]
+    },
+    {
+      "note": "Bicycle and pedestrian tunnel linking campus and Isla Vista.",
+      "text": "Pardall Tunnel",
+      "aliases": [
+        "pardall bike tunnel"
+      ]
+    },
+    {
+      "note": "Large campus lecture hall and performance venue.",
+      "text": "Campbell Hall",
+      "aliases": []
+    },
+    {
+      "note": "Campus arena for sports and other events.",
+      "text": "UCSB Events Center",
+      "aliases": [
+        "thunderdome",
+        "events center"
+      ]
+    },
+    {
+      "note": "UCSB's soccer stadium.",
+      "text": "Harder Stadium",
+      "aliases": [
+        "meredith field at harder stadium"
+      ]
+    },
+    {
+      "note": "UCSB's baseball stadium.",
+      "text": "Caesar Uyesaka Stadium",
+      "aliases": [
+        "uyesaka stadium"
+      ]
+    },
+    {
+      "note": "Campus gymnasium and athletics venue.",
+      "text": "Robertson Gymnasium",
+      "aliases": [
+        "rob gym",
+        "robertson gym"
+      ]
+    },
+    {
+      "note": "Campus fitness and recreation complex.",
+      "text": "UCSB Recreation Center",
+      "aliases": [
+        "rec cen",
+        "rec center"
+      ]
+    },
+    {
+      "note": "Outdoor pool near Robertson Gymnasium.",
+      "text": "Campus Pool",
+      "aliases": []
+    },
+    {
+      "note": "Coastal lagoon on the main campus.",
+      "text": "Campus Lagoon",
+      "aliases": [
+        "ucsb lagoon",
+        "college lagoon"
+      ]
+    },
+    {
+      "note": "Landform in the Campus Lagoon.",
+      "text": "Lagoon Island",
+      "aliases": []
+    },
+    {
+      "note": "Coastal overlook and surf spot on campus.",
+      "text": "Campus Point",
+      "aliases": [
+        "ucsb campus point"
+      ]
+    },
+    {
+      "note": "Beach along the UCSB campus shoreline.",
+      "text": "Campus Beach",
+      "aliases": []
+    },
+    {
+      "note": "Residence hall complex near the coast.",
+      "text": "Manzanita Village",
+      "aliases": [
+        "manzanita"
+      ]
+    },
+    {
+      "note": "Residence hall overlooking the lagoon.",
+      "text": "San Rafael Hall",
+      "aliases": [
+        "san raf"
+      ]
+    },
+    {
+      "note": "Residence hall near the campus shoreline.",
+      "text": "San Nicolas Hall",
+      "aliases": [
+        "san nic"
+      ]
+    },
+    {
+      "note": "Campus residence hall.",
+      "text": "San Miguel Hall",
+      "aliases": []
+    },
+    {
+      "note": "Campus residence hall.",
+      "text": "Santa Cruz Hall",
+      "aliases": []
+    },
+    {
+      "note": "Campus residence hall.",
+      "text": "Santa Rosa Hall",
+      "aliases": []
+    },
+    {
+      "note": "Campus residence hall.",
+      "text": "Anacapa Hall",
+      "aliases": []
+    },
+    {
+      "note": "Residence hall complex on UCSB's Storke Campus.",
+      "text": "Santa Catalina Hall",
+      "aliases": [
+        "ft",
+        "francisco torres"
+      ]
+    },
+    {
+      "note": "Dining commons near the Channel Islands residence halls.",
+      "text": "De La Guerra Dining Commons",
+      "aliases": [
+        "dlg",
+        "de la guerra"
+      ]
+    },
+    {
+      "note": "Campus dining commons.",
+      "text": "Ortega Dining Commons",
+      "aliases": [
+        "ortega"
+      ]
+    },
+    {
+      "note": "Dining commons in Manzanita Village.",
+      "text": "Carrillo Dining Commons",
+      "aliases": [
+        "carrillo"
+      ]
+    },
+    {
+      "note": "Dining commons at Santa Catalina Hall.",
+      "text": "Portola Dining Commons",
+      "aliases": [
+        "portola"
+      ]
+    },
+    {
+      "note": "College building near the lagoon.",
+      "text": "College of Creative Studies",
+      "aliases": [
+        "ccs",
+        "old little theater"
+      ]
+    },
+    {
+      "note": "Home of the Bren School of Environmental Science & Management.",
+      "text": "Bren Hall",
+      "aliases": []
+    },
+    {
+      "note": "Engineering building formerly called Engineering I.",
+      "text": "Harold Frank Hall",
+      "aliases": [
+        "frank hall"
+      ]
+    },
+    {
+      "note": "Engineering building on the main campus.",
+      "text": "Engineering II",
+      "aliases": [
+        "engineering 2",
+        "e2"
+      ]
+    },
+    {
+      "note": "Research building housing the California NanoSystems Institute.",
+      "text": "Elings Hall",
+      "aliases": []
+    },
+    {
+      "note": "Research and teaching building on the main campus.",
+      "text": "Bioengineering Building",
+      "aliases": [
+        "bioe building"
+      ]
+    },
+    {
+      "note": "Campus physics building.",
+      "text": "Broida Hall",
+      "aliases": []
+    },
+    {
+      "note": "Academic building near the center of campus.",
+      "text": "Phelps Hall",
+      "aliases": []
+    },
+    {
+      "note": "Classroom and academic building.",
+      "text": "Girvetz Hall",
+      "aliases": []
+    },
+    {
+      "note": "Lecture hall building near the Arbor.",
+      "text": "Buchanan Hall",
+      "aliases": []
+    },
+    {
+      "note": "Academic building and site of the 1968 North Hall takeover.",
+      "text": "North Hall",
+      "aliases": []
+    },
+    {
+      "note": "Academic building near the center of campus.",
+      "text": "South Hall",
+      "aliases": []
+    },
+    {
+      "note": "Academic building housing earth science facilities.",
+      "text": "Webb Hall",
+      "aliases": []
+    },
+    {
+      "note": "Biological sciences building.",
+      "text": "Noble Hall",
+      "aliases": []
+    },
+    {
+      "note": "Biological sciences research and teaching building.",
+      "text": "Life Sciences Building",
+      "aliases": [
+        "lsb"
+      ]
+    },
+    {
+      "note": "Outdoor performance space near the music buildings.",
+      "text": "Music Bowl",
+      "aliases": [
+        "ucsb music bowl"
+      ]
+    },
+    {
+      "note": "Campus concert venue.",
+      "text": "Lotte Lehmann Concert Hall",
+      "aliases": [
+        "lotte lehmann hall"
+      ]
+    },
+    {
+      "note": "Campus performing arts building.",
+      "text": "Theater and Dance Building",
+      "aliases": [
+        "theatre and dance building"
+      ]
+    },
+    {
+      "note": "UCSB's campus art and architecture museum.",
+      "text": "Art, Design & Architecture Museum",
+      "aliases": [
+        "ad and a museum"
+      ]
+    },
+    {
+      "note": "Campus administrative building.",
+      "text": "Cheadle Hall",
+      "aliases": []
+    },
+    {
+      "note": "Campus health center.",
+      "text": "Student Health Service",
+      "aliases": [
+        "student health",
+        "ucsb student health"
+      ]
+    },
+    {
+      "note": "UCSB-managed coastal reserve on West Campus.",
+      "text": "Coal Oil Point Reserve",
+      "aliases": [
+        "copr"
+      ]
+    },
+    {
+      "note": "Coastal bluffs on UCSB's West Campus.",
+      "text": "West Campus Bluffs",
+      "aliases": []
+    }
+  ]
+}

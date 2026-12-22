@@ -35,6 +35,10 @@ interface State {
   busy: boolean;
   /** Results seen in this page load, by prompt position. Display only. */
   history: Record<number, RoundResult>;
+  /** Answers the server turned away on the current prompt. Display only. */
+  rejected: number;
+  /** The server is taking no more tries on the current prompt. */
+  outOfTries: boolean;
 }
 
 const initial: State = {
@@ -47,6 +51,8 @@ const initial: State = {
   error: null,
   busy: false,
   history: {},
+  rejected: 0,
+  outOfTries: false,
 };
 
 export interface Game extends State {
@@ -107,6 +113,8 @@ export function useGame(): Game {
         ...s,
         phase: "prompt",
         result: null,
+        rejected: 0,
+        outOfTries: false,
         prompt: {
           promptId: p.promptId,
           position: p.position,
@@ -147,13 +155,20 @@ export function useGame(): Game {
         const { position, total } = prompt;
         try {
           const r = await api.answer(prompt.promptId, text);
+          if (r.retry) {
+            // Not in the bank. The prompt and its clock carry on.
+            setState((s) => ({ ...s, rejected: s.rejected + 1 }));
+            return;
+          }
           const result = { ...r, missed, position, total };
           setState((s) => ({ ...s, phase: "result", result, history: { ...s.history, [position]: result } }));
         } catch (err) {
           if (err instanceof ApiError && err.status === 410) {
-            const none = { correct: false, canonical: null, share: null, tier: null, points: 0 };
+            const none = { correct: false, canonical: null, share: null, tier: null, points: 0, retry: false, corrected: false };
             const result = { ...none, missed: true, position, total };
             setState((s) => ({ ...s, phase: "result", result, history: { ...s.history, [position]: result } }));
+          } else if (err instanceof ApiError && err.status === 429) {
+            setState((s) => ({ ...s, outOfTries: true }));
           } else if (err instanceof ApiError && err.status === 409) {
             await showNext(); // already answered, e.g. in another tab
           } else throw err;

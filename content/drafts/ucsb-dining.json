@@ -1,0 +1,99 @@
+{
+  "id": "ucsb-dining",
+  "kind": "place",
+  "text": "Name a place to get food or coffee on the UCSB campus",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Campus convenience store and café near Davidson Library.",
+      "text": "The Arbor",
+      "aliases": []
+    },
+    {
+      "note": "Café in the University Center.",
+      "text": "Coral Tree Café",
+      "aliases": [
+        "coral tree"
+      ]
+    },
+    {
+      "note": "Campus café near the engineering buildings.",
+      "text": "Courtyard Café",
+      "aliases": []
+    },
+    {
+      "note": "Coffee house near the Davidson Library.",
+      "text": "Nicoletti's Coffee House",
+      "aliases": [
+        "nicolettis"
+      ]
+    },
+    {
+      "note": "Plant-forward dining venue in the University Center.",
+      "text": "Root 217",
+      "aliases": [
+        "root217"
+      ]
+    },
+    {
+      "note": "Restaurant in the University Center.",
+      "text": "Panda Express",
+      "aliases": [
+        "panda"
+      ]
+    },
+    {
+      "note": "Sandwich shop in the University Center.",
+      "text": "Subway",
+      "aliases": []
+    },
+    {
+      "note": "Smoothie shop in the University Center.",
+      "text": "Jamba",
+      "aliases": [
+        "jamba juice"
+      ]
+    },
+    {
+      "note": "Dining commons near San Rafael and Manzanita Village.",
+      "text": "Carrillo Dining Commons",
+      "aliases": [
+        "carrillo",
+        "carrillo dining hall"
+      ]
+    },
+    {
+      "note": "Dining commons near the Channel Islands residence halls.",
+      "text": "De La Guerra Dining Commons",
+      "aliases": [
+        "dlg",
+        "de la guerra",
+        "de la guerra dining hall"
+      ]
+    },
+    {
+      "note": "UCSB dining commons; check current operating status.",
+      "text": "Ortega Dining Commons",
+      "aliases": [
+        "ortega",
+        "ortega dining hall"
+      ]
+    },
+    {
+      "note": "Dining commons at Santa Catalina residence hall.",
+      "text": "Portola Dining Commons",
+      "aliases": [
+        "portola",
+        "portola dining hall"
+      ]
+    },
+    {
+      "note": "Campus club and guest house with dining facilities.",
+      "text": "The Club & Guest House",
+      "aliases": [
+        "ucsb faculty club",
+        "faculty club"
+      ]
+    }
+  ]
+}

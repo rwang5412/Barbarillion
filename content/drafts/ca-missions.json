@@ -1,0 +1,179 @@
+{
+  "id": "ca-missions",
+  "kind": "place",
+  "text": "Name a California mission",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "San Diego; founded in 1769.",
+      "text": "Mission San Diego de Alcalá",
+      "aliases": [
+        "san diego mission",
+        "mission san diego"
+      ]
+    },
+    {
+      "note": "Carmel-by-the-Sea; founded in 1770.",
+      "text": "Mission San Carlos Borromeo de Carmelo",
+      "aliases": [
+        "carmel mission",
+        "mission san carlos",
+        "san carlos borromeo"
+      ]
+    },
+    {
+      "note": "Monterey County; founded in 1771.",
+      "text": "Mission San Antonio de Padua",
+      "aliases": [
+        "mission san antonio",
+        "san antonio mission"
+      ]
+    },
+    {
+      "note": "San Gabriel; founded in 1771.",
+      "text": "Mission San Gabriel Arcángel",
+      "aliases": [
+        "mission san gabriel",
+        "san gabriel mission"
+      ]
+    },
+    {
+      "note": "San Luis Obispo; founded in 1772.",
+      "text": "Mission San Luis Obispo de Tolosa",
+      "aliases": [
+        "mission san luis obispo",
+        "san luis obispo mission"
+      ]
+    },
+    {
+      "note": "San Francisco; founded in 1776.",
+      "text": "Mission San Francisco de Asís",
+      "aliases": [
+        "mission dolores",
+        "san francisco mission",
+        "mission san francisco"
+      ]
+    },
+    {
+      "note": "San Juan Capistrano; founded in 1776.",
+      "text": "Mission San Juan Capistrano",
+      "aliases": [
+        "san juan capistrano mission",
+        "mission capistrano"
+      ]
+    },
+    {
+      "note": "Santa Clara; founded in 1777.",
+      "text": "Mission Santa Clara de Asís",
+      "aliases": [
+        "mission santa clara",
+        "santa clara mission"
+      ]
+    },
+    {
+      "note": "Ventura; founded in 1782.",
+      "text": "Mission San Buenaventura",
+      "aliases": [
+        "san buenaventura mission",
+        "ventura mission",
+        "mission ventura"
+      ]
+    },
+    {
+      "note": "Santa Barbara; founded in 1786.",
+      "text": "Mission Santa Bárbara",
+      "aliases": [
+        "santa barbara mission",
+        "old mission santa barbara"
+      ]
+    },
+    {
+      "note": "Near Lompoc; founded in 1787.",
+      "text": "Mission La Purísima Concepción",
+      "aliases": [
+        "la purisima mission",
+        "mission la purisima",
+        "la purisima concepcion"
+      ]
+    },
+    {
+      "note": "Santa Cruz; founded in 1791.",
+      "text": "Mission Santa Cruz",
+      "aliases": [
+        "santa cruz mission"
+      ]
+    },
+    {
+      "note": "Near Soledad; founded in 1791.",
+      "text": "Mission Nuestra Señora de la Soledad",
+      "aliases": [
+        "mission soledad",
+        "soledad mission",
+        "nuestra senora de la soledad"
+      ]
+    },
+    {
+      "note": "Fremont; founded in 1797.",
+      "text": "Mission San José",
+      "aliases": [
+        "san jose mission"
+      ]
+    },
+    {
+      "note": "San Juan Bautista; founded in 1797.",
+      "text": "Mission San Juan Bautista",
+      "aliases": [
+        "san juan bautista mission"
+      ]
+    },
+    {
+      "note": "San Miguel; founded in 1797.",
+      "text": "Mission San Miguel Arcángel",
+      "aliases": [
+        "mission san miguel",
+        "san miguel mission"
+      ]
+    },
+    {
+      "note": "Mission Hills, Los Angeles; founded in 1797.",
+      "text": "Mission San Fernando Rey de España",
+      "aliases": [
+        "mission san fernando",
+        "san fernando mission"
+      ]
+    },
+    {
+      "note": "Oceanside; founded in 1798.",
+      "text": "Mission San Luis Rey de Francia",
+      "aliases": [
+        "mission san luis rey",
+        "san luis rey mission"
+      ]
+    },
+    {
+      "note": "Solvang; founded in 1804.",
+      "text": "Mission Santa Inés",
+      "aliases": [
+        "mission santa ynez",
+        "santa ines mission",
+        "old mission santa ines"
+      ]
+    },
+    {
+      "note": "San Rafael; founded in 1817.",
+      "text": "Mission San Rafael Arcángel",
+      "aliases": [
+        "mission san rafael",
+        "san rafael mission"
+      ]
+    },
+    {
+      "note": "Sonoma; founded in 1823.",
+      "text": "Mission San Francisco Solano",
+      "aliases": [
+        "sonoma mission",
+        "mission sonoma"
+      ]
+    }
+  ]
+}

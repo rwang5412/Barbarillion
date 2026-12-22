@@ -1,0 +1,48 @@
+{
+  "id": "mtd-lines",
+  "kind": "other",
+  "text": "Name a Santa Barbara MTD bus line that serves UCSB or Isla Vista",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "State/Hollister/UCSB line.",
+      "text": "Line 11",
+      "aliases": [
+        "11",
+        "route 11"
+      ]
+    },
+    {
+      "note": "SBCC/UCSB Express.",
+      "text": "Line 15x",
+      "aliases": [
+        "15x",
+        "route 15x"
+      ]
+    },
+    {
+      "note": "UCSB Express.",
+      "text": "Line 24x",
+      "aliases": [
+        "24x",
+        "route 24x"
+      ]
+    },
+    {
+      "note": "UCSB and Isla Vista shuttle.",
+      "text": "Line 27",
+      "aliases": [
+        "27",
+        "route 27"
+      ]
+    },
+    {
+      "note": "UCSB and Isla Vista shuttle.",
+      "text": "Line 28",
+      "aliases": [
+        "28",
+        "route 28"
+      ]
+    }
+  ]
+}

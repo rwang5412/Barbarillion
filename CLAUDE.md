@@ -55,8 +55,10 @@ pnpm typecheck:web
 pnpm content:load      # the loader: content/ into Postgres
 pnpm content:enqueue   # add a worker job
 pnpm content:export    # write the worker's drafts into content/
+pnpm content:rank      # propose a band for every answer in a draft
 pnpm content:bank      # build a rarity bank from a reviewed draft
-pnpm roster <orgs|import|add|status|drafts|remove>   # rosters for people prompts
+pnpm roster <orgs|import|add|status|drafts|autoband|remove>   # rosters for people prompts
+pnpm ucsb:catalog <import|status>   # courses and faculty from the official General Catalog
 ```
 
 Tests use the database `barbarillion_test` and refuse any database whose name does not end in `_test`. Test files share that database, so they run one at a time.
@@ -69,11 +71,11 @@ These are the invariants the design depends on. A change that breaks one is wron
 2. **Accepted answers never reach the browser before the player has answered.** Not in a response, not in the bundle.
 3. **Today's content is locked.** Nothing changes the answers, aliases or seed counts of a prompt scheduled for today.
 4. **Rarity is frozen for the day.** Share is seed count over seed total. No live counting on the answer path.
-5. **Matching is exact, after normalization.** No fuzzy matching and no AI judging at play time. The loader and the matcher use the same `normalize` function.
+5. **Matching is exact after normalization, plus one narrow typo allowance.** `closestAnswer` in `rules/` is the only looser match: one slip (two in long answers), never in short answers, never a first letter or a digit, never when two answers are equally close. Do not widen it without changing PRD G5. No AI judging at play time. The loader and the matcher use the same `normalize` function.
 6. **Points are written once.** Never recompute a stored submission's points.
 7. **The loader is the only path into the game tables.** Content changes go through files in `content/` and a reviewed pull request.
 8. **The worker is off the play path.** The API never calls OpenAI and never waits on a job. The worker writes drafts and never writes to the game tables.
-9. **AI output is a draft.** Nothing from OpenAI reaches players without editor review. The model never sets rarity and never supplies a person's name from memory; it may only copy names from a fetched official roster page, and each name must appear on that page.
+9. **AI output is a draft.** Nothing from OpenAI reaches players without editor review. The model may propose bands by ranking which answers players would give most often (`pnpm content:rank`, decided 2026-12-21); the number of answers per band is fixed by rule, the bank builder checks the result, and the editor reviews bands 1 to 3. The model never supplies a person's name from memory; it may only copy names from a fetched official page, and each name must appear on that page.
 10. **The API keeps no game state in memory.** Only the 10-second leaderboard copy and rate-limit counters.
 11. **Days are Pacific time.** A run belongs to the date it started.
 12. **No personal data beyond what the PRD lists.** No email addresses or real names are stored. People prompts store a name and a role only.

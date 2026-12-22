@@ -1,0 +1,51 @@
+{
+  "id": "ucsb-nobel",
+  "kind": "other",
+  "text": "Name a Nobel laureate who was on the UCSB faculty",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "UCSB physics professor; 1998 Nobel Prize in Chemistry.",
+      "text": "Walter Kohn",
+      "aliases": []
+    },
+    {
+      "note": "UCSB physics professor; 2000 Nobel Prize in Chemistry.",
+      "text": "Alan J. Heeger",
+      "aliases": [
+        "alan heeger"
+      ]
+    },
+    {
+      "note": "UCSB electrical engineering professor; 2000 Nobel Prize in Physics.",
+      "text": "Herbert Kroemer",
+      "aliases": []
+    },
+    {
+      "note": "UCSB physics professor; 2004 Nobel Prize in Physics.",
+      "text": "David J. Gross",
+      "aliases": [
+        "david gross"
+      ]
+    },
+    {
+      "note": "UCSB economics professor; 2004 Nobel Memorial Prize in Economic Sciences.",
+      "text": "Finn E. Kydland",
+      "aliases": [
+        "finn kydland"
+      ]
+    },
+    {
+      "note": "UCSB materials professor; 2014 Nobel Prize in Physics.",
+      "text": "Shuji Nakamura",
+      "aliases": []
+    },
+    {
+      "note": "Former UCSB psychology professor; 2002 Nobel Memorial Prize in Economic Sciences.",
+      "text": "Daniel Kahneman",
+      "aliases": [
+        "danny kahneman"
+      ]
+    }
+  ]
+}

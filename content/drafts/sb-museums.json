@@ -1,0 +1,243 @@
+{
+  "id": "sb-museums",
+  "kind": "place",
+  "text": "Name a museum in Santa Barbara County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Art museum on State Street.",
+      "text": "Santa Barbara Museum of Art",
+      "aliases": [
+        "sbma"
+      ]
+    },
+    {
+      "note": "Natural history museum near Mission Santa Barbara.",
+      "text": "Santa Barbara Museum of Natural History",
+      "aliases": [
+        "sbmnh"
+      ]
+    },
+    {
+      "note": "Marine science museum on Stearns Wharf.",
+      "text": "Santa Barbara Museum of Natural History Sea Center",
+      "aliases": [
+        "sea center",
+        "santa barbara sea center"
+      ]
+    },
+    {
+      "note": "Local history museum on East De la Guerra Street.",
+      "text": "Santa Barbara Historical Museum",
+      "aliases": []
+    },
+    {
+      "note": "Maritime museum at Santa Barbara Harbor.",
+      "text": "Santa Barbara Maritime Museum",
+      "aliases": [
+        "sbmm"
+      ]
+    },
+    {
+      "note": "Interactive science and technology museum on State Street.",
+      "text": "MOXI, The Wolf Museum of Exploration + Innovation",
+      "aliases": [
+        "moxi",
+        "wolf museum"
+      ]
+    },
+    {
+      "note": "Museum of historic carriages and Western art.",
+      "text": "Carriage and Western Art Museum of Santa Barbara",
+      "aliases": [
+        "santa barbara carriage museum",
+        "carriage museum"
+      ]
+    },
+    {
+      "note": "Contemporary art museum in downtown Santa Barbara.",
+      "text": "Museum of Contemporary Art Santa Barbara",
+      "aliases": [
+        "mcasb"
+      ]
+    },
+    {
+      "note": "Art museum at UC Santa Barbara.",
+      "text": "Art, Design & Architecture Museum",
+      "aliases": [
+        "ucsb art museum",
+        "ucsb museum"
+      ]
+    },
+    {
+      "note": "Historic house museum in downtown Santa Barbara.",
+      "text": "Casa de la Guerra",
+      "aliases": [
+        "de la guerra house"
+      ]
+    },
+    {
+      "note": "Historic house and garden in Montecito.",
+      "text": "Casa del Herrero",
+      "aliases": [
+        "house of the blacksmith"
+      ]
+    },
+    {
+      "note": "Museum at Old Mission Santa Barbara.",
+      "text": "Old Mission Santa Barbara Museum",
+      "aliases": [
+        "santa barbara mission museum",
+        "mission santa barbara museum"
+      ]
+    },
+    {
+      "note": "Historic site with exhibits about the Spanish presidio.",
+      "text": "Santa Barbara Presidio",
+      "aliases": [
+        "el presidio de santa barbara state historic park",
+        "el presidio"
+      ]
+    },
+    {
+      "note": "Downtown Santa Barbara center with exhibits about Ronald Reagan and his ranch.",
+      "text": "Reagan Ranch Center",
+      "aliases": [
+        "ronald reagan ranch center"
+      ]
+    },
+    {
+      "note": "Manuscript museum in Santa Barbara.",
+      "text": "Karpeles Manuscript Library Museum",
+      "aliases": [
+        "karpeles manuscript museum"
+      ]
+    },
+    {
+      "note": "Santa Barbara collection devoted to Mexican folk art.",
+      "text": "Casa Dolores",
+      "aliases": [
+        "center for the study of the popular arts of mexico"
+      ]
+    },
+    {
+      "note": "Railroad museum at the historic Goleta Depot.",
+      "text": "South Coast Railroad Museum",
+      "aliases": [
+        "goleta railroad museum"
+      ]
+    },
+    {
+      "note": "Historic house museum in Goleta.",
+      "text": "Stow House",
+      "aliases": [
+        "rancho la patera and stow house",
+        "stow house museum"
+      ]
+    },
+    {
+      "note": "Local history museum in Carpinteria.",
+      "text": "Carpinteria Valley Museum of History",
+      "aliases": [
+        "carpinteria historical museum"
+      ]
+    },
+    {
+      "note": "Local history and archaeology museum in Lompoc.",
+      "text": "Lompoc Museum",
+      "aliases": []
+    },
+    {
+      "note": "Art gallery in Lompoc.",
+      "text": "Lompoc Valley Art Association's Cypress Gallery",
+      "aliases": [
+        "cypress gallery"
+      ]
+    },
+    {
+      "note": "Historic schoolhouse museum in Lompoc.",
+      "text": "Artesia School Museum",
+      "aliases": [
+        "artesia schoolhouse"
+      ]
+    },
+    {
+      "note": "Aviation museum at Santa Maria Airport.",
+      "text": "Santa Maria Museum of Flight",
+      "aliases": []
+    },
+    {
+      "note": "Children's museum in Santa Maria.",
+      "text": "Santa Maria Valley Discovery Museum",
+      "aliases": [
+        "discovery museum"
+      ]
+    },
+    {
+      "note": "Local history museum in Santa Maria.",
+      "text": "Santa Maria Valley Historical Society Museum",
+      "aliases": [
+        "santa maria valley historical museum"
+      ]
+    },
+    {
+      "note": "Natural history museum in Santa Maria.",
+      "text": "Santa Maria Valley Natural History Museum",
+      "aliases": [
+        "santa maria natural history museum"
+      ]
+    },
+    {
+      "note": "Guadalupe museum and education center focused on the dunes.",
+      "text": "Guadalupe-Nipomo Dunes Center",
+      "aliases": [
+        "dunes center"
+      ]
+    },
+    {
+      "note": "Local history museum and carriage collection in Santa Ynez.",
+      "text": "Santa Ynez Valley Historical Museum",
+      "aliases": [
+        "santa ynez valley historical society museum",
+        "parks janeway carriage house"
+      ]
+    },
+    {
+      "note": "Museum of Solvang history, Danish heritage and art.",
+      "text": "Elverhøj Museum of History and Art",
+      "aliases": [
+        "elverhøj museum",
+        "elverhoj museum"
+      ]
+    },
+    {
+      "note": "Art and nature museum in Solvang.",
+      "text": "Wildling Museum of Art and Nature",
+      "aliases": [
+        "wildling museum"
+      ]
+    },
+    {
+      "note": "Solvang museum dedicated to the Danish author.",
+      "text": "Hans Christian Andersen Museum",
+      "aliases": [
+        "hans christian andersen museum solvang"
+      ]
+    },
+    {
+      "note": "Motorcycle collection in Solvang.",
+      "text": "Solvang Vintage Motorcycle Museum",
+      "aliases": [
+        "vintage motorcycle museum"
+      ]
+    },
+    {
+      "note": "Buellton collection of gas pumps and automotive memorabilia.",
+      "text": "Mendenhall's Museum of Gasoline Pumps and Petroliana",
+      "aliases": [
+        "mendenhalls museum",
+        "mendenhall museum"
+      ]
+    }
+  ]
+}

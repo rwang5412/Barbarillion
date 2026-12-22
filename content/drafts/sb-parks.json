@@ -1,0 +1,288 @@
+{
+  "id": "sb-parks",
+  "kind": "place",
+  "text": "Name a state park, county park or campground in Santa Barbara County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "State park west of Goleta.",
+      "text": "Gaviota State Park",
+      "aliases": [
+        "gaviota"
+      ]
+    },
+    {
+      "note": "State beach on the Gaviota Coast.",
+      "text": "El Capitán State Beach",
+      "aliases": [
+        "el capitan"
+      ]
+    },
+    {
+      "note": "State beach on the Gaviota Coast.",
+      "text": "Refugio State Beach",
+      "aliases": [
+        "refugio"
+      ]
+    },
+    {
+      "note": "State beach in Carpinteria.",
+      "text": "Carpinteria State Beach",
+      "aliases": [
+        "carpinteria beach"
+      ]
+    },
+    {
+      "note": "State historic park near Lompoc.",
+      "text": "La Purísima Mission State Historic Park",
+      "aliases": [
+        "la purisima mission",
+        "la purisima state historic park"
+      ]
+    },
+    {
+      "note": "State historic park in the Santa Ynez Mountains.",
+      "text": "Chumash Painted Cave State Historic Park",
+      "aliases": [
+        "painted cave",
+        "chumash painted cave"
+      ]
+    },
+    {
+      "note": "State beach on the northern Santa Barbara County coast.",
+      "text": "Point Sal State Beach",
+      "aliases": [
+        "point sal"
+      ]
+    },
+    {
+      "note": "County recreation area with camping on Lake Cachuma.",
+      "text": "Cachuma Lake Recreation Area",
+      "aliases": [
+        "lake cachuma",
+        "cachuma lake",
+        "cachuma lake county park"
+      ]
+    },
+    {
+      "note": "County beach park and campground south of Lompoc.",
+      "text": "Jalama Beach County Park",
+      "aliases": [
+        "jalama beach",
+        "jalama"
+      ]
+    },
+    {
+      "note": "County beach park near UCSB.",
+      "text": "Goleta Beach County Park",
+      "aliases": [
+        "goleta beach",
+        "goleta beach park"
+      ]
+    },
+    {
+      "note": "County beach park in Santa Barbara.",
+      "text": "Arroyo Burro Beach County Park",
+      "aliases": [
+        "arroyo burro beach",
+        "hendrys beach"
+      ]
+    },
+    {
+      "note": "County beach park in Summerland.",
+      "text": "Lookout Park",
+      "aliases": [
+        "summerland lookout park"
+      ]
+    },
+    {
+      "note": "County park near Summerland.",
+      "text": "Toro Canyon Park",
+      "aliases": [
+        "toro canyon county park"
+      ]
+    },
+    {
+      "note": "County park in the Goleta area.",
+      "text": "Tucker's Grove Park",
+      "aliases": [
+        "tuckers grove",
+        "san antonio creek park"
+      ]
+    },
+    {
+      "note": "County park near Santa Maria.",
+      "text": "Waller Park",
+      "aliases": [
+        "waller county park",
+        "waller"
+      ]
+    },
+    {
+      "note": "County park near Solvang.",
+      "text": "Nojoqui Falls Park",
+      "aliases": [
+        "nojoqui falls",
+        "nojoqui falls county park"
+      ]
+    },
+    {
+      "note": "County park near the Santa Barbara Mission.",
+      "text": "Rocky Nook Park",
+      "aliases": [
+        "rocky nook county park"
+      ]
+    },
+    {
+      "note": "County park in Montecito.",
+      "text": "Manning Park",
+      "aliases": [
+        "manning county park"
+      ]
+    },
+    {
+      "note": "County beach park near Carpinteria.",
+      "text": "Rincon Beach Park",
+      "aliases": [
+        "rincon beach county park",
+        "rincon beach"
+      ]
+    },
+    {
+      "note": "County coastal preserve near Guadalupe.",
+      "text": "Rancho Guadalupe Dunes Preserve",
+      "aliases": [
+        "guadalupe dunes county park",
+        "rancho guadalupe dunes county park"
+      ]
+    },
+    {
+      "note": "County beach park west of Lompoc.",
+      "text": "Ocean Beach Park",
+      "aliases": [
+        "ocean beach county park",
+        "surf beach county park"
+      ]
+    },
+    {
+      "note": "County park in Orcutt.",
+      "text": "Orcutt Community Park",
+      "aliases": [
+        "orcutt park"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground near the Manzana Creek trailhead.",
+      "text": "Nira Campground",
+      "aliases": [
+        "nira camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground near Figueroa Mountain.",
+      "text": "Davy Brown Campground",
+      "aliases": [
+        "davy brown camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground near Figueroa Mountain.",
+      "text": "Figueroa Campground",
+      "aliases": [
+        "figueroa mountain campground"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground near Figueroa Mountain.",
+      "text": "Sunset Valley Campground",
+      "aliases": [
+        "sunset valley camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground in the Santa Ynez Mountains.",
+      "text": "Upper Oso Campground",
+      "aliases": [
+        "upper oso"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground in the Santa Ynez Mountains.",
+      "text": "Lower Oso Campground",
+      "aliases": [
+        "lower oso"
+      ]
+    },
+    {
+      "note": "Group campground in the Santa Ynez Recreation Area.",
+      "text": "Sage Hill Campground",
+      "aliases": [
+        "sage hill"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground along the Santa Ynez River.",
+      "text": "Paradise Campground",
+      "aliases": [
+        "paradise camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground in the Santa Ynez Recreation Area.",
+      "text": "Fremont Campground",
+      "aliases": [
+        "fremont camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground along the Santa Ynez River.",
+      "text": "White Rock Campground",
+      "aliases": [
+        "white rock camp"
+      ]
+    },
+    {
+      "note": "Los Padres National Forest campground along the Santa Ynez River.",
+      "text": "P-Bar Flat Campground",
+      "aliases": [
+        "p bar flat"
+      ]
+    },
+    {
+      "note": "Backcountry campground in Los Padres National Forest.",
+      "text": "Middle Santa Ynez Campground",
+      "aliases": [
+        "middle santa ynez"
+      ]
+    },
+    {
+      "note": "Backcountry campground in the San Rafael Wilderness.",
+      "text": "Manzana Narrows Campground",
+      "aliases": [
+        "manzana narrows"
+      ]
+    },
+    {
+      "note": "Campground in Channel Islands National Park.",
+      "text": "Santa Barbara Island Campground",
+      "aliases": [
+        "santa barbara island camp"
+      ]
+    },
+    {
+      "note": "Campground in Channel Islands National Park.",
+      "text": "San Miguel Island Campground",
+      "aliases": [
+        "san miguel campground"
+      ]
+    },
+    {
+      "note": "Campground on Santa Rosa Island in Channel Islands National Park.",
+      "text": "Water Canyon Campground",
+      "aliases": [
+        "santa rosa island campground",
+        "water canyon camp"
+      ]
+    }
+  ]
+}

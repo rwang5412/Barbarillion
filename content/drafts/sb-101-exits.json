@@ -1,0 +1,229 @@
+{
+  "id": "sb-101-exits",
+  "kind": "place",
+  "text": "Name a Highway 101 exit between Gaviota and Carpinteria",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "US 101 exit for Gaviota State Park.",
+      "text": "Gaviota State Park",
+      "aliases": [
+        "gaviota beach"
+      ]
+    },
+    {
+      "note": "US 101 exit west of Refugio State Beach.",
+      "text": "Mariposa Reina",
+      "aliases": []
+    },
+    {
+      "note": "US 101 exit for Refugio State Beach.",
+      "text": "Refugio State Beach",
+      "aliases": [
+        "refugio beach",
+        "refugio road"
+      ]
+    },
+    {
+      "note": "US 101 exit for El Capitán State Beach.",
+      "text": "El Capitán State Beach",
+      "aliases": [
+        "el capitan beach",
+        "el capitan"
+      ]
+    },
+    {
+      "note": "US 101 exit west of Goleta.",
+      "text": "Dos Pueblos Canyon Road",
+      "aliases": [
+        "dos pueblos canyon"
+      ]
+    },
+    {
+      "note": "US 101 exit at the western edge of Goleta.",
+      "text": "Winchester Canyon Road",
+      "aliases": [
+        "winchester canyon"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Goleta.",
+      "text": "Glen Annie Road / Storke Road",
+      "aliases": [
+        "glen annie",
+        "storke road",
+        "storke"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Goleta.",
+      "text": "Los Carneros Road",
+      "aliases": [
+        "los carneros"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Goleta.",
+      "text": "Fairview Avenue",
+      "aliases": [
+        "fairview"
+      ]
+    },
+    {
+      "note": "US 101 interchange in the Goleta area.",
+      "text": "Patterson Avenue",
+      "aliases": [
+        "patterson"
+      ]
+    },
+    {
+      "note": "US 101 interchange west of Santa Barbara.",
+      "text": "Turnpike Road",
+      "aliases": [
+        "turnpike"
+      ]
+    },
+    {
+      "note": "US 101 interchange with State Street and Highway 154.",
+      "text": "State Street",
+      "aliases": [
+        "highway 154",
+        "san marcos pass"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "La Cumbre Road",
+      "aliases": [
+        "la cumbre"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "Las Positas Road",
+      "aliases": [
+        "las positas"
+      ]
+    },
+    {
+      "note": "Northbound US 101 exit in Santa Barbara.",
+      "text": "Pueblo Street",
+      "aliases": [
+        "pueblo"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "Mission Street",
+      "aliases": [
+        "mission"
+      ]
+    },
+    {
+      "note": "US 101 interchange in downtown Santa Barbara.",
+      "text": "Carrillo Street",
+      "aliases": [
+        "carrillo"
+      ]
+    },
+    {
+      "note": "US 101 exit serving downtown Santa Barbara.",
+      "text": "Castillo Street",
+      "aliases": [
+        "castillo"
+      ]
+    },
+    {
+      "note": "Northbound US 101 exit in downtown Santa Barbara.",
+      "text": "Bath Street",
+      "aliases": [
+        "bath"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "Garden Street",
+      "aliases": [
+        "garden"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "Milpas Street",
+      "aliases": [
+        "milpas"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Santa Barbara.",
+      "text": "Salinas Street",
+      "aliases": [
+        "salinas"
+      ]
+    },
+    {
+      "note": "US 101 exit near the Santa Barbara–Montecito boundary.",
+      "text": "Cabrillo Boulevard",
+      "aliases": [
+        "cabrillo",
+        "cabrillo boulevard coast village road"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Montecito.",
+      "text": "Olive Mill Road",
+      "aliases": [
+        "olive mill"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Montecito.",
+      "text": "San Ysidro Road",
+      "aliases": [
+        "san ysidro"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Montecito.",
+      "text": "Sheffield Drive",
+      "aliases": [
+        "sheffield"
+      ]
+    },
+    {
+      "note": "US 101 interchange west of Carpinteria.",
+      "text": "Padaro Lane",
+      "aliases": [
+        "padaro"
+      ]
+    },
+    {
+      "note": "US 101 interchange west of Carpinteria.",
+      "text": "Santa Claus Lane",
+      "aliases": [
+        "santa claus"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Carpinteria.",
+      "text": "Linden Avenue",
+      "aliases": [
+        "linden"
+      ]
+    },
+    {
+      "note": "US 101 interchange in Carpinteria.",
+      "text": "Casitas Pass Road",
+      "aliases": [
+        "casitas pass"
+      ]
+    },
+    {
+      "note": "US 101 interchange at the eastern end of Carpinteria.",
+      "text": "Bailard Avenue",
+      "aliases": [
+        "bailard"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1164 @@
+{
+  "id": "extravaganza",
+  "text": "Name an artist who has performed at Extravaganza",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Ludacris",
+      "aliases": [
+        "luda"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Oasis",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "John Kay",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Steppenwolf",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Cecilio & Kapono",
+      "aliases": [
+        "c and k"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Kaikea Roe",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Kapono Lizama",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Missing Persons",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Eric Burdon",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Beat",
+      "aliases": [
+        "english beat"
+      ],
+      "band": 5,
+      "note": "Verify which band called The Beat performed.",
+      "seed": 2
+    },
+    {
+      "text": "20/20",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Tommy Tutone",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Ventures",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Mr. Mister",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Michael Jackson",
+      "aliases": [],
+      "band": 4,
+      "note": "Verify the performer and appearance.",
+      "seed": 8
+    },
+    {
+      "text": "Lone Justice",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Busboys",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Fishbone",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Common Sense",
+      "aliases": [],
+      "band": 5,
+      "note": "Verify the band and appearance.",
+      "seed": 2
+    },
+    {
+      "text": "Stevie Nicks",
+      "aliases": [
+        "stephanie nicks"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Jane's Addiction",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Mary's Danish",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Toad The Wet Sprocket",
+      "aliases": [
+        "toad"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Agent Orange",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Havalina",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Everlast",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "No Doubt",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Ugly Kid Joe",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Eleven",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Skankin' Pickle",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Pharcyde",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Half Way Home",
+      "aliases": [
+        "halfway home"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Sun-60",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "They Might Be Giants",
+      "aliases": [
+        "tmbg"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Del tha Funkee Homosapien",
+      "aliases": [
+        "del the funky homosapien",
+        "del the funkee homosapien",
+        "deltron",
+        "del"
+      ],
+      "band": 5,
+      "note": "The editor's two Del entries are the same artist.",
+      "seed": 2
+    },
+    {
+      "text": "Frente!",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Casual",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Muffs",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Grays",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Ben Harper",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Sublime",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Coolio",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Untouchables",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Mojo Nixon",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Nonce",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Spencer the Gardener",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Ziggens",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Simi Valley Star",
+      "aliases": [],
+      "band": 5,
+      "note": "Verify performer and appearance.",
+      "seed": 2
+    },
+    {
+      "text": "NOFX",
+      "aliases": [
+        "no fx"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Tha Alkaholiks",
+      "aliases": [
+        "alkaholiks"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Aceyalone",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Big Bad Voodoo Daddy",
+      "aliases": [
+        "bbvd"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Los Angeles Times",
+      "aliases": [
+        "la times"
+      ],
+      "band": 5,
+      "note": "Newspaper, not an artist; verify why it appears in the source.",
+      "seed": 2
+    },
+    {
+      "text": "Dance Hall Crashers",
+      "aliases": [
+        "dhc"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Down By Law",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Kurtis Blow",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Five For Fighting",
+      "aliases": [
+        "five 4 fighting"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Leftovers",
+      "aliases": [],
+      "band": 5,
+      "note": "Verify the band and appearance.",
+      "seed": 2
+    },
+    {
+      "text": "1997–98 El Niño event",
+      "aliases": [
+        "1997 98 el nino",
+        "el nino"
+      ],
+      "band": 5,
+      "note": "Weather event, not an artist; verify why it appears in the source.",
+      "seed": 2
+    },
+    {
+      "text": "Social Distortion",
+      "aliases": [
+        "social d"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Roots",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Royal Crown Revue",
+      "aliases": [
+        "rcr"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Ozomatli",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Animal Liberation Orchestra",
+      "aliases": [
+        "alo"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Run-DMC",
+      "aliases": [
+        "run d m c"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Vandals",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Hepcat",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Michael Franti",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Black Eyed Peas",
+      "aliases": [
+        "bep"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Aquabats",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Pressure 4-5",
+      "aliases": [
+        "pressure 45"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Save Ferris",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Jack Johnson",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Ozma",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "De La Soul",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Breeders",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Zebrahead",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Dilated Peoples",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Slightly Stoopid",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Eve 6",
+      "aliases": [
+        "eve six"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Nerf Herder",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Dredg",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "MxPx",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Talib Kweli",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Donavon Frankenreiter",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Bronx",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "MF Doom",
+      "aliases": [
+        "doom"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Busta Rhymes",
+      "aliases": [
+        "busta"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Damian Marley",
+      "aliases": [
+        "damian jr gong marley",
+        "jr gong"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "RJD2",
+      "aliases": [
+        "rjd 2"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Walkmen",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "E-40",
+      "aliases": [
+        "e40"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Pepper",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Rebelution",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "T.I.",
+      "aliases": [
+        "ti"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Ben Kweller",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Mickey Avalon",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Suburban Legends",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Nas",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Saosin",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Hellogoodbye",
+      "aliases": [
+        "hello goodbye"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Blue Scholars",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Asher Roth",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Girl Talk",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Cold War Kids",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Cool Kids",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Willy Northpole",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Drake",
+      "aliases": [],
+      "band": 1,
+      "seed": 120
+    },
+    {
+      "text": "Birdman",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Chromeo",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Edward Sharpe and the Magnetic Zeros",
+      "aliases": [
+        "edward sharpe"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "CeeLo Green",
+      "aliases": [
+        "cee lo green",
+        "ceelo"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Rusko",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Expendables",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Snoop Dogg",
+      "aliases": [
+        "snoop",
+        "snoop lion"
+      ],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "Wolfgang Gartner",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Iration",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Surfer Blood",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Kendrick Lamar",
+      "aliases": [
+        "kendrick",
+        "k dot"
+      ],
+      "band": 1,
+      "seed": 120
+    },
+    {
+      "text": "Dada Life",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "J-Boog",
+      "aliases": [
+        "jboog"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "The Growlers",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Diplo",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Local Natives",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Chance the Rapper",
+      "aliases": [
+        "chance"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Jhené Aiko",
+      "aliases": [
+        "jhene"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Miguel",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Madeon",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "AlunaGeorge",
+      "aliases": [
+        "aluna george"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Joey Badass",
+      "aliases": [
+        "joey bada",
+        "joey bad ass"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Bad Rabbits",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Odesza",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Rae Sremmurd",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Anderson Paak",
+      "aliases": [
+        "anderson pak"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Zella Day",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Emancipator",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Schoolboy Q",
+      "aliases": [
+        "schoolboy"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "GRiZ",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Tinashe",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Thundercat",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Twin Peaks",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Dillon Francis",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Charli XCX",
+      "aliases": [
+        "charli",
+        "charlie xcx"
+      ],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "DRAM",
+      "aliases": [
+        "shelley fka dram"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Coast Modern",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Playboi Carti",
+      "aliases": [
+        "playboy carti",
+        "carti"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Aminé",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Deorro",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Empress Of",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Peach Pit",
+      "aliases": [],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Hasan Minhaj",
+      "aliases": [],
+      "band": 5,
+      "note": "Comedian; verify festival appearance.",
+      "seed": 2
+    },
+    {
+      "text": "Dominic Fike",
+      "aliases": [],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "Niki",
+      "aliases": [],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "A$AP Ferg",
+      "aliases": [
+        "asap ferg",
+        "ferg"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Dayglow",
+      "aliases": [],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Valentino Khan",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Galantis",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Remi Wolf",
+      "aliases": [],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Destroy Lonely",
+      "aliases": [
+        "destroylonely"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Steve Aoki",
+      "aliases": [],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "Blxst",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Disco Lines",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Briston Maroney",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Willie O’Donnell",
+      "aliases": [],
+      "band": 5,
+      "note": "Verify performer and appearance.",
+      "seed": 2
+    },
+    {
+      "text": "Chris Lake",
+      "aliases": [],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Ravyn Lenae",
+      "aliases": [
+        "raven lenae"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Snow Strippers",
+      "aliases": [],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Zacari",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "JT",
+      "aliases": [],
+      "band": 5,
+      "note": "Verify performer and appearance.",
+      "seed": 2
+    },
+    {
+      "text": "Earl Sweatshirt",
+      "aliases": [
+        "earl"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Jane Remover",
+      "aliases": [],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Storke Tower",
+      "aliases": [
+        "storke"
+      ],
+      "band": 5,
+      "note": "UCSB landmark, not an artist; verify why it appears in the source.",
+      "seed": 2
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

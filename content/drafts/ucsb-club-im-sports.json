@@ -1,0 +1,218 @@
+{
+  "id": "ucsb-club-im-sports",
+  "text": "Name a club sport or intramural sport at UCSB",
+  "kind": "other",
+  "notes": "Club sports and intramural sports drafts combined.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Baseball",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Basketball",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Boxing",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Cycling",
+      "aliases": [
+        "biking"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Equestrian",
+      "aliases": [
+        "horseback riding"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Fencing",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Field hockey",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Ice hockey",
+      "aliases": [
+        "hockey"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Lacrosse",
+      "aliases": [
+        "lax"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Rowing",
+      "aliases": [
+        "crew"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Rugby",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Sailing",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Soccer",
+      "aliases": [
+        "football"
+      ],
+      "band": 1
+    },
+    {
+      "text": "Surfing",
+      "aliases": [
+        "surf"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Swimming",
+      "aliases": [
+        "swim"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Tennis",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Triathlon",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Ultimate Frisbee",
+      "aliases": [
+        "ultimate",
+        "ultimate disc"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Water polo",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Skiing and snowboarding",
+      "aliases": [
+        "ski team",
+        "snowboard team"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Badminton",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Judo",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Gymnastics",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Softball",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Running",
+      "aliases": [
+        "running club"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Flag football",
+      "aliases": [
+        "flag"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Beach volleyball",
+      "aliases": [
+        "sand volleyball"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Pickleball",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Dodgeball",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Table tennis",
+      "aliases": [
+        "ping pong"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Kickball",
+      "aliases": [],
+      "band": 5
+    },
+    {
+      "text": "Inner tube water polo",
+      "aliases": [
+        "innertube water polo"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Spikeball",
+      "aliases": [
+        "roundnet"
+      ],
+      "band": 5
+    },
+    {
+      "text": "Racquetball",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

@@ -7,3 +7,5 @@ export * from "./lib/roster/store";
 export * from "./lib/roster/import";
 export * from "./lib/roster/drafts";
 export * from "./lib/roster/autoband";
+export * from "./lib/catalog";
+export * from "./lib/rank";

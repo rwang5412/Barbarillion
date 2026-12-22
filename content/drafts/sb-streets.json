@@ -1,0 +1,195 @@
+{
+  "id": "sb-streets",
+  "kind": "place",
+  "text": "Name a street in downtown Santa Barbara",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "State Street",
+      "aliases": [
+        "state st"
+      ]
+    },
+    {
+      "text": "Chapala Street",
+      "aliases": [
+        "chapala st"
+      ]
+    },
+    {
+      "text": "De la Vina Street",
+      "aliases": [
+        "de la vina st"
+      ]
+    },
+    {
+      "text": "Bath Street",
+      "aliases": [
+        "bath st"
+      ]
+    },
+    {
+      "text": "Castillo Street",
+      "aliases": [
+        "castillo st"
+      ]
+    },
+    {
+      "text": "Anacapa Street",
+      "aliases": [
+        "anacapa st"
+      ]
+    },
+    {
+      "text": "Santa Barbara Street",
+      "aliases": [
+        "santa barbara st"
+      ]
+    },
+    {
+      "text": "Garden Street",
+      "aliases": [
+        "garden st"
+      ]
+    },
+    {
+      "text": "Laguna Street",
+      "aliases": [
+        "laguna st"
+      ]
+    },
+    {
+      "text": "Olive Street",
+      "aliases": [
+        "olive st"
+      ]
+    },
+    {
+      "text": "Salsipuedes Street",
+      "aliases": [
+        "salsipuedes st"
+      ]
+    },
+    {
+      "text": "Haley Street",
+      "aliases": [
+        "haley st"
+      ]
+    },
+    {
+      "text": "Cota Street",
+      "aliases": [
+        "cota st"
+      ]
+    },
+    {
+      "text": "Ortega Street",
+      "aliases": [
+        "ortega st"
+      ]
+    },
+    {
+      "text": "De la Guerra Street",
+      "aliases": [
+        "de la guerra st"
+      ]
+    },
+    {
+      "text": "Canon Perdido Street",
+      "aliases": [
+        "canon perdido st"
+      ]
+    },
+    {
+      "text": "Carrillo Street",
+      "aliases": [
+        "carrillo st"
+      ]
+    },
+    {
+      "text": "Figueroa Street",
+      "aliases": [
+        "figueroa st"
+      ]
+    },
+    {
+      "text": "Anapamu Street",
+      "aliases": [
+        "anapamu st"
+      ]
+    },
+    {
+      "text": "Victoria Street",
+      "aliases": [
+        "victoria st"
+      ]
+    },
+    {
+      "text": "Sola Street",
+      "aliases": [
+        "sola st"
+      ]
+    },
+    {
+      "text": "Micheltorena Street",
+      "aliases": [
+        "micheltorena st"
+      ]
+    },
+    {
+      "text": "Arrellaga Street",
+      "aliases": [
+        "arrellaga st"
+      ]
+    },
+    {
+      "text": "Valerio Street",
+      "aliases": [
+        "valerio st"
+      ]
+    },
+    {
+      "text": "Gutiérrez Street",
+      "aliases": [
+        "gutierrez st"
+      ]
+    },
+    {
+      "text": "Montecito Street",
+      "aliases": [
+        "montecito st"
+      ]
+    },
+    {
+      "text": "Yanonali Street",
+      "aliases": [
+        "yanonali st"
+      ]
+    },
+    {
+      "text": "Mason Street",
+      "aliases": [
+        "mason st"
+      ]
+    },
+    {
+      "note": "Runs along the waterfront.",
+      "text": "Cabrillo Boulevard",
+      "aliases": [
+        "cabrillo blvd"
+      ]
+    },
+    {
+      "text": "Rancheria Street",
+      "aliases": [
+        "rancheria st"
+      ]
+    },
+    {
+      "text": "San Pascual Street",
+      "aliases": [
+        "san pascual st"
+      ]
+    }
+  ]
+}

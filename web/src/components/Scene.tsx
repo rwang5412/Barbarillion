@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, type CSSProperties } from "react";
 import gsap from "gsap";
+import { PROMPT_SECONDS, PROMPTS_PER_DAY } from "@barbarillion/rules";
 import armArt from "../assets/gaucho-arm.webp";
 import bodyArt from "../assets/gaucho-body.webp";
 import coilArt from "../assets/gaucho-coil.webp";
@@ -7,20 +8,43 @@ import legLeftArt from "../assets/gaucho-leg-l.webp";
 import legRightArt from "../assets/gaucho-leg-r.webp";
 import scene from "../assets/scene.webp";
 import tower from "../assets/tower.webp";
+import turtle from "../assets/turtle.webp";
 
 // Everything here is measured in mockup pixels: the painting is 1683 wide.
 const WIDTH = 1683;
-const FEET_GROUND = 724; // where he stands on the steps
-const FEET_ROPE = 690; // where he hangs once he is on the rope
-const FEET_TOP = -1850; // just under the tower's crown
+const FEET_GROUND = 748; // where he stands on the steps
+const FEET_ROPE = 714; // where he hangs once he is on the rope
+const FEET_TOP = -1050; // just under the tower's crown
 const BODY = 164; // his height
 const TO_ROPE = -30; // sideways step that puts his hand on the rope
-const TOWER_HIDDEN = 2242; // tower above this many px from its top is behind the wordmark
-const ZOOM = 1.6;
+// The play camera sits a little closer than the landing page; a narrow phone
+// closes in further, or he would be too small to read.
+const zoom = () => (window.innerHeight > window.innerWidth ? 1.5 : 1.25);
+// Clouds are far away: they slide past at this fraction of the tower's speed.
+const FAR = 0.65;
 
+// Clouds up the height of the climb: left (% of the sky layer), top and size.
 const CLOUDS = [
-  [8, -160, 1.2], [70, -330, 0.9], [26, -560, 1.4], [82, -760, 1], [12, -980, 0.8],
-  [62, -1180, 1.3], [34, -1420, 1], [78, -1640, 0.9], [18, -1820, 1.1],
+  [29, -150, 1.25], [60, -330, 0.9], [34, -610, 1.4], [64, -840, 1.05], [27, -1090, 0.85],
+  [58, -1330, 1.3], [38, -1600, 1], [66, -1840, 0.9], [30, -2080, 1.15],
+] as const;
+// Birds crossing the sky: height, seconds per crossing, head start and size.
+const BIRDS = [
+  { y: 150, seconds: 34, delay: -6, size: 1, back: false },
+  { y: 245, seconds: 46, delay: -30, size: 0.7, back: true },
+  { y: -260, seconds: 30, delay: -12, size: 1.1, back: true },
+  { y: -700, seconds: 38, delay: -3, size: 0.9, back: false },
+  { y: -1150, seconds: 28, delay: -20, size: 1.2, back: true },
+  { y: -1500, seconds: 40, delay: -9, size: 0.8, back: false },
+] as const;
+
+// The plaza turtles: where each starts (left edge and feet, in mockup pixels),
+// how far it wanders to the right, and how long a round trip takes.
+const TURTLES = [
+  { x: 372, y: 880, roam: 62, seconds: 19, delay: -4 },
+  { x: 478, y: 856, roam: 84, seconds: 26, delay: -15 },
+  { x: 584, y: 864, roam: 48, seconds: 16, delay: -9 },
+  { x: 918, y: 857, roam: 66, seconds: 22, delay: -1 },
 ] as const;
 
 interface Props {
@@ -48,9 +72,10 @@ export function Scene({ playing, progress, rounds, still }: Props) {
   const legLeft = useRef<HTMLImageElement>(null);
   const legRight = useRef<HTMLImageElement>(null);
   const rope = useRef<HTMLDivElement>(null);
-  const shaft = useRef<HTMLImageElement>(null);
+  const title = useRef<HTMLDivElement>(null);
   const sky = useRef<HTMLDivElement>(null);
   const shade = useRef<HTMLDivElement>(null);
+  const far = useRef<HTMLDivElement>(null);
   const seen = useRef({ playing, progress, rounds, mounted: false });
 
   useLayoutEffect(() => {
@@ -60,10 +85,14 @@ export function Scene({ playing, progress, rounds, still }: Props) {
     /** Where the camera must sit for him to be in the lower part of the screen. */
     const camera = (feetAt: number) => {
       const tall = window.innerHeight > window.innerWidth;
-      return window.innerHeight * (tall ? 0.74 : 0.7) - el.offsetTop - (feetAt - BODY / 2) * unit() * ZOOM;
+      const y = window.innerHeight * (tall ? 0.76 : 0.6) - el.offsetTop - (feetAt - BODY / 2) * unit() * zoom();
+      // On wide screens the ground never lifts off the bottom of the screen.
+      return tall ? y : Math.max(-(zoom() - 1) * el.offsetHeight, y);
     };
+    /** Where the far layer sits for a camera position: it lags behind the tower. */
+    const lag = (cameraY: number) => (-cameraY * (1 - FAR)) / zoom();
     const limbs = [arm.current, legLeft.current, legRight.current];
-    const parts = [el, hero.current, body.current, coil.current, rope.current, shaft.current, sky.current, shade.current, ...limbs];
+    const parts = [el, hero.current, body.current, coil.current, rope.current, title.current, far.current, sky.current, shade.current, ...limbs];
 
     /** Puts every layer where it belongs with no animation. */
     function settle(isPlaying: boolean, p: number) {
@@ -74,16 +103,18 @@ export function Scene({ playing, progress, rounds, still }: Props) {
       gsap.set(coil.current, { opacity: isPlaying ? 0 : 1, x: 0, y: 0, scale: 1, rotation: 0 });
       if (!isPlaying) {
         gsap.set(el, { scale: 1, y: 0 });
+        gsap.set(far.current, { y: 0 });
         gsap.set(hero.current, { x: 0, y: 0 });
         gsap.set(rope.current, { scaleY: 0 });
-        gsap.set(shaft.current, { clipPath: `inset(${TOWER_HIDDEN * u}px 0px 0px 0px)` });
+        gsap.set(title.current, { opacity: 1, y: 0 });
         gsap.set([sky.current, shade.current], { opacity: 0 });
         return;
       }
-      gsap.set(el, { scale: ZOOM, y: camera(feet(p)) });
+      gsap.set(el, { scale: zoom(), y: camera(feet(p)) });
+      gsap.set(far.current, { y: lag(camera(feet(p))) });
       gsap.set(hero.current, { x: TO_ROPE * u, y: (feet(p) - FEET_GROUND) * u });
       gsap.set(rope.current, { scaleY: 1 });
-      gsap.set(shaft.current, { clipPath: "inset(0px 0px 0px 0px)" });
+      gsap.set(title.current, { opacity: 0 });
       gsap.set([sky.current, shade.current], { opacity: 1 });
     }
 
@@ -106,8 +137,9 @@ export function Scene({ playing, progress, rounds, still }: Props) {
         .to(arm.current, { rotation: 0, duration: 0.4, ease: "back.out(1.6)" }, 0.5)
         .to(body.current, { rotation: 0, y: 0, duration: 0.4 }, 0.5)
         .to([sky.current, shade.current], { opacity: 1, duration: 0.4, ease: "power1.out" }, 0.08)
-        .to(shaft.current, { clipPath: "inset(0px 0px 0px 0px)", duration: 0.45, ease: "power1.inOut" }, 0.42)
-        .to(el, { scale: ZOOM, y: camera(FEET_ROPE), duration: 1.3, ease: "power2.inOut" }, 0.12)
+        .to(title.current, { opacity: 0, y: -30 * u, duration: 0.35, ease: "power2.in" }, 0.05)
+        .to(el, { scale: zoom(), y: camera(FEET_ROPE), duration: 1.3, ease: "power2.inOut" }, 0.12)
+        .to(far.current, { y: lag(camera(FEET_ROPE)), duration: 1.3, ease: "power2.inOut" }, 0.12)
         // jump for the rope: crouch, spring, catch
         .to(legs(), { yPercent: -2.2, duration: 0.12 }, 0.98)
         .to(hero.current, { x: TO_ROPE * u, y: (FEET_ROPE - FEET_GROUND) * u, duration: 0.36, ease: "back.out(2.2)" }, 1.08)
@@ -128,7 +160,7 @@ export function Scene({ playing, progress, rounds, still }: Props) {
     function climb(from: number, to: number) {
       const u = unit();
       const rise = (feet(from) - feet(to)) * u;
-      const pulls = Math.min(8, Math.max(2, Math.round((feet(from) - feet(to)) / 45)));
+      const pulls = Math.min(9, Math.max(2, Math.round((feet(from) - feet(to)) / 34)));
       const beat = 0.17;
       const startY = (feet(from) - FEET_GROUND) * u;
       const tl = gsap.timeline({ delay: 0.5 });
@@ -148,6 +180,7 @@ export function Scene({ playing, progress, rounds, still }: Props) {
       const total = pulls * beat * 2;
       tl.to(arm.current, { rotation: 0, duration: 0.25, ease: "back.out(2)" }, total);
       tl.to(el, { y: camera(feet(to)), duration: total + 0.4, ease: "power1.inOut" }, 0.1);
+      tl.to(far.current, { y: lag(camera(feet(to))), duration: total + 0.4, ease: "power1.inOut" }, 0.1);
     }
 
     /** A miss: he loses his grip, drops, kicks, and catches himself. */
@@ -184,11 +217,61 @@ export function Scene({ playing, progress, rounds, still }: Props) {
         <img className="stage__scene" src={scene} alt="" draggable={false} />
         <div className="sky" ref={sky}>
           <div className="sky__stars" />
-          {CLOUDS.map(([left, top, size]) => (
-            <i key={top} className="cloud" style={{ left: `${left}%`, "--top": top, "--size": size } as CSSProperties} />
+          <div className="sky__far" ref={far}>
+            {CLOUDS.map(([left, top, size]) => (
+              <svg key={top} className="cloud" viewBox="0 0 240 96" style={{ left: `${left}%`, "--top": top, "--size": size } as CSSProperties}>
+                <g fill="#f2a3c2">
+                  <ellipse cx="66" cy="62" rx="50" ry="26" />
+                  <ellipse cx="128" cy="50" rx="58" ry="38" />
+                  <ellipse cx="186" cy="64" rx="42" ry="24" />
+                  <rect x="30" y="62" width="190" height="24" rx="12" />
+                </g>
+                <g fill="#fff4ee">
+                  <ellipse cx="66" cy="54" rx="46" ry="23" />
+                  <ellipse cx="126" cy="40" rx="54" ry="34" />
+                  <ellipse cx="184" cy="56" rx="38" ry="21" />
+                  <rect x="34" y="52" width="180" height="20" rx="10" />
+                </g>
+              </svg>
+            ))}
+          </div>
+        </div>
+        <div className="birds">
+          {BIRDS.map((b) => (
+            <svg
+              key={b.y}
+              className={b.back ? "bird bird--back" : "bird"}
+              viewBox="0 0 40 20"
+              style={{ "--y": b.y, "--t": `${b.seconds}s`, "--wait": `${b.delay}s`, "--size": b.size } as CSSProperties}
+            >
+              <path className="bird__wing bird__wing--l" d="M20 13 Q12 2 2 8" />
+              <path className="bird__wing bird__wing--r" d="M20 13 Q28 2 38 8" />
+            </svg>
           ))}
         </div>
-        <img className="tower" ref={shaft} src={tower} alt="" draggable={false} />
+        <img className="tower" src={tower} alt="" draggable={false} />
+        <div className="masthead" ref={title}>
+          <div className="wordmark">Barbarillion</div>
+          <p className="tagline">
+            <span className="tagline__name">The Daily Climb</span>
+            <span className="tagline__facts">
+              {PROMPTS_PER_DAY} prompts <i aria-hidden="true">·</i> {PROMPT_SECONDS} seconds each{" "}
+              <i className="tagline__turn" aria-hidden="true">
+                ·
+              </i>{" "}
+              <span className="tagline__last">rarer answers climb higher</span>
+            </span>
+          </p>
+        </div>
+        {TURTLES.map((t) => (
+          <div
+            key={t.x}
+            className="turtle"
+            style={{ "--x": t.x, "--y": t.y, "--roam": t.roam, "--t": `${t.seconds}s`, "--wait": `${t.delay}s` } as CSSProperties}
+          >
+            <img src={turtle} alt="" draggable={false} />
+          </div>
+        ))}
         <div className="rope" ref={rope} />
         <div className="gaucho" ref={hero}>
           <div className="gaucho__sway">

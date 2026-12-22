@@ -1,0 +1,228 @@
+{
+  "id": "iv-restaurants",
+  "text": "Name a restaurant in Isla Vista",
+  "kind": "place",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Freebirds World Burrito",
+      "aliases": [
+        "freebirds",
+        "free birds"
+      ],
+      "band": 1,
+      "note": "Burrito restaurant on Pardall Road.",
+      "seed": 262
+    },
+    {
+      "text": "Woodstock's Pizza Isla Vista",
+      "aliases": [
+        "woodstocks",
+        "woodstocks pizza"
+      ],
+      "band": 1,
+      "note": "Pizza restaurant on Embarcadero del Norte.",
+      "seed": 262
+    },
+    {
+      "text": "The Bagel Cafe",
+      "aliases": [
+        "iv bagel cafe"
+      ],
+      "band": 4,
+      "note": "Bagel shop on Pardall Road.",
+      "seed": 8
+    },
+    {
+      "text": "Blenders in the Grass",
+      "aliases": [
+        "blenders"
+      ],
+      "band": 4,
+      "note": "Smoothie shop with an Isla Vista location.",
+      "seed": 8
+    },
+    {
+      "text": "Cajé Coffee Roasters",
+      "aliases": [
+        "caje",
+        "caje coffee"
+      ],
+      "band": 5,
+      "note": "Coffee shop on Pardall Road.",
+      "seed": 2
+    },
+    {
+      "text": "Hana Kitchen",
+      "aliases": [
+        "hana"
+      ],
+      "band": 2,
+      "note": "Asian-inspired restaurant in Isla Vista.",
+      "seed": 56
+    },
+    {
+      "text": "Naan Stop",
+      "aliases": [
+        "naanstop"
+      ],
+      "band": 3,
+      "note": "Indian restaurant in Isla Vista.",
+      "seed": 24
+    },
+    {
+      "text": "Buddha Bowls",
+      "aliases": [
+        "buddha bowl"
+      ],
+      "band": 3,
+      "note": "Isla Vista restaurant known for bowls served in bread.",
+      "seed": 24
+    },
+    {
+      "text": "IV Deli Mart",
+      "aliases": [
+        "isla vista deli mart",
+        "iv deli"
+      ],
+      "band": 3,
+      "note": "Deli and market in Isla Vista.",
+      "seed": 24
+    },
+    {
+      "text": "Super Cucas",
+      "aliases": [
+        "cucas"
+      ],
+      "band": 2,
+      "note": "Mexican restaurant with an Isla Vista location.",
+      "seed": 56
+    },
+    {
+      "text": "Gio's Pizza",
+      "aliases": [
+        "giovannis pizza",
+        "giovannis"
+      ],
+      "band": 3,
+      "note": "Pizza restaurant on Pardall Road.",
+      "seed": 24
+    },
+    {
+      "text": "Sam's To Go",
+      "aliases": [
+        "sams"
+      ],
+      "band": 5,
+      "note": "Sandwich shop in Isla Vista.",
+      "seed": 2
+    },
+    {
+      "text": "Silvergreens",
+      "aliases": [
+        "silver greens"
+      ],
+      "band": 4,
+      "note": "Former Isla Vista restaurant serving salads and sandwiches.",
+      "seed": 8
+    },
+    {
+      "text": "Rockfire Grill",
+      "aliases": [
+        "rockfire"
+      ],
+      "band": 4,
+      "note": "Grill restaurant on Pardall Road.",
+      "seed": 8
+    },
+    {
+      "text": "The Habit Burger Grill",
+      "aliases": [
+        "habit",
+        "habit burger"
+      ],
+      "band": 5,
+      "note": "Burger chain with an Isla Vista location.",
+      "seed": 2
+    },
+    {
+      "text": "Pizza My Heart",
+      "aliases": [],
+      "band": 4,
+      "note": "Pizza chain with an Isla Vista location.",
+      "seed": 8
+    },
+    {
+      "text": "Deja Vu Cafe",
+      "aliases": [
+        "deja vu"
+      ],
+      "band": 5,
+      "note": "Restaurant on Embarcadero del Mar.",
+      "seed": 2
+    },
+    {
+      "text": "The Study Hall",
+      "aliases": [],
+      "band": 5,
+      "note": "Isla Vista bar and food spot.",
+      "seed": 2
+    },
+    {
+      "text": "Isla Vista Food Co-op",
+      "aliases": [
+        "iv food co op",
+        "iv food coop",
+        "isla vista food coop"
+      ],
+      "band": 5,
+      "note": "Community grocery and food shop on Seville Road.",
+      "seed": 2
+    },
+    {
+      "text": "Tacos de Acapulco",
+      "aliases": [
+        "acapulco tacos"
+      ],
+      "band": 5,
+      "note": "Taco restaurant on Pardall Road.",
+      "seed": 2
+    },
+    {
+      "text": "Sushiya",
+      "aliases": [
+        "sushi ya"
+      ],
+      "band": 4,
+      "note": "Sushi restaurant in Isla Vista.",
+      "seed": 8
+    },
+    {
+      "text": "Domino's Pizza",
+      "aliases": [
+        "dominos"
+      ],
+      "band": 5,
+      "note": "Pizza chain with an Isla Vista location.",
+      "seed": 2
+    },
+    {
+      "text": "Subway",
+      "aliases": [],
+      "band": 5,
+      "note": "Sandwich chain with an Isla Vista location.",
+      "seed": 2
+    },
+    {
+      "text": "Starbucks",
+      "aliases": [],
+      "band": 5,
+      "note": "Coffee chain with an Isla Vista location.",
+      "seed": 2
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

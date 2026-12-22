@@ -1,0 +1,184 @@
+{
+  "id": "goleta-streets",
+  "kind": "place",
+  "text": "Name a major street in Goleta",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Hollister Avenue",
+      "aliases": [
+        "hollister ave"
+      ]
+    },
+    {
+      "text": "Calle Real",
+      "aliases": []
+    },
+    {
+      "text": "Storke Road",
+      "aliases": [
+        "storke rd"
+      ]
+    },
+    {
+      "text": "Los Carneros Road",
+      "aliases": [
+        "los carneros rd"
+      ]
+    },
+    {
+      "text": "Fairview Avenue",
+      "aliases": [
+        "fairview ave"
+      ]
+    },
+    {
+      "text": "Patterson Avenue",
+      "aliases": [
+        "patterson ave"
+      ]
+    },
+    {
+      "text": "Cathedral Oaks Road",
+      "aliases": [
+        "cathedral oaks rd"
+      ]
+    },
+    {
+      "text": "El Colegio Road",
+      "aliases": [
+        "el colegio rd"
+      ]
+    },
+    {
+      "text": "Glen Annie Road",
+      "aliases": [
+        "glen annie rd"
+      ]
+    },
+    {
+      "text": "Winchester Canyon Road",
+      "aliases": [
+        "winchester canyon rd"
+      ]
+    },
+    {
+      "text": "Kellogg Avenue",
+      "aliases": [
+        "kellogg ave"
+      ]
+    },
+    {
+      "text": "La Patera Lane",
+      "aliases": [
+        "la patera ln"
+      ]
+    },
+    {
+      "text": "Phelps Road",
+      "aliases": [
+        "phelps rd"
+      ]
+    },
+    {
+      "text": "Santa Felicia Drive",
+      "aliases": [
+        "santa felicia dr"
+      ]
+    },
+    {
+      "text": "Brandon Drive",
+      "aliases": [
+        "brandon dr"
+      ]
+    },
+    {
+      "text": "Evergreen Drive",
+      "aliases": [
+        "evergreen dr"
+      ]
+    },
+    {
+      "text": "Encina Road",
+      "aliases": [
+        "encina rd"
+      ]
+    },
+    {
+      "text": "Aero Camino",
+      "aliases": []
+    },
+    {
+      "text": "Castilian Drive",
+      "aliases": [
+        "castilian dr"
+      ]
+    },
+    {
+      "text": "Coromar Drive",
+      "aliases": [
+        "coromar dr"
+      ]
+    },
+    {
+      "text": "Cremona Drive",
+      "aliases": [
+        "cremona dr"
+      ]
+    },
+    {
+      "text": "Ekwill Street",
+      "aliases": [
+        "ekwill st"
+      ]
+    },
+    {
+      "text": "Armitos Avenue",
+      "aliases": [
+        "armitos ave"
+      ]
+    },
+    {
+      "text": "Carson Street",
+      "aliases": [
+        "carson st"
+      ]
+    },
+    {
+      "text": "Magnolia Avenue",
+      "aliases": [
+        "magnolia ave"
+      ]
+    },
+    {
+      "text": "Pine Avenue",
+      "aliases": [
+        "pine ave"
+      ]
+    },
+    {
+      "text": "Orange Avenue",
+      "aliases": [
+        "orange ave"
+      ]
+    },
+    {
+      "text": "Nectarine Avenue",
+      "aliases": [
+        "nectarine ave"
+      ]
+    },
+    {
+      "text": "Santa Barbara Shores Drive",
+      "aliases": [
+        "santa barbara shores dr"
+      ]
+    },
+    {
+      "text": "Ellwood Beach Drive",
+      "aliases": [
+        "ellwood beach dr"
+      ]
+    }
+  ]
+}

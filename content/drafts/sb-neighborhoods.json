@@ -1,0 +1,208 @@
+{
+  "id": "sb-neighborhoods",
+  "kind": "place",
+  "text": "Name a neighborhood of the city of Santa Barbara",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Coastal neighborhood west of the harbor.",
+      "text": "The Mesa",
+      "aliases": []
+    },
+    {
+      "note": "Hillside neighborhood above the Mesa.",
+      "text": "Alta Mesa",
+      "aliases": []
+    },
+    {
+      "note": "Eastern section of the Mesa.",
+      "text": "East Mesa",
+      "aliases": []
+    },
+    {
+      "note": "Western section of the Mesa.",
+      "text": "West Mesa",
+      "aliases": []
+    },
+    {
+      "note": "Hillside neighborhood overlooking downtown.",
+      "text": "The Riviera",
+      "aliases": [
+        "santa barbara riviera"
+      ]
+    },
+    {
+      "note": "Neighborhood on the lower Riviera slopes.",
+      "text": "Lower Riviera",
+      "aliases": []
+    },
+    {
+      "note": "Neighborhood on the upper Riviera slopes.",
+      "text": "Upper Riviera",
+      "aliases": []
+    },
+    {
+      "note": "Neighborhood near the Santa Barbara Mission.",
+      "text": "Upper East",
+      "aliases": [
+        "upper eastside",
+        "upper east side"
+      ]
+    },
+    {
+      "note": "Neighborhood east of downtown.",
+      "text": "Lower East",
+      "aliases": [
+        "lower eastside",
+        "lower east side"
+      ]
+    },
+    {
+      "note": "Neighborhood east of downtown.",
+      "text": "Eastside",
+      "aliases": [
+        "east side"
+      ]
+    },
+    {
+      "note": "Neighborhood west of downtown.",
+      "text": "Westside",
+      "aliases": [
+        "west side"
+      ]
+    },
+    {
+      "note": "Neighborhood west of downtown.",
+      "text": "Lower West",
+      "aliases": [
+        "lower westside",
+        "lower west side"
+      ]
+    },
+    {
+      "note": "Central Santa Barbara neighborhood.",
+      "text": "Downtown",
+      "aliases": [
+        "downtown santa barbara"
+      ]
+    },
+    {
+      "note": "Neighborhood on the western side of downtown.",
+      "text": "West Downtown",
+      "aliases": []
+    },
+    {
+      "note": "Residential neighborhood near downtown.",
+      "text": "Laguna",
+      "aliases": [
+        "laguna neighborhood"
+      ]
+    },
+    {
+      "note": "Neighborhood around Oak Park.",
+      "text": "Oak Park",
+      "aliases": []
+    },
+    {
+      "note": "Residential neighborhood north of downtown.",
+      "text": "San Roque",
+      "aliases": [
+        "san roque neighborhood"
+      ]
+    },
+    {
+      "note": "Neighborhood west of State Street.",
+      "text": "Samarkand",
+      "aliases": []
+    },
+    {
+      "note": "Hillside neighborhood west of downtown.",
+      "text": "Bel Air",
+      "aliases": [
+        "bel air knolls"
+      ]
+    },
+    {
+      "note": "Residential neighborhood west of downtown.",
+      "text": "Hidden Valley",
+      "aliases": []
+    },
+    {
+      "note": "Hillside neighborhood near the Montecito boundary.",
+      "text": "Eucalyptus Hill",
+      "aliases": []
+    },
+    {
+      "note": "Coastal neighborhood near East Beach.",
+      "text": "East Beach",
+      "aliases": []
+    },
+    {
+      "note": "Waterfront neighborhood near the harbor.",
+      "text": "West Beach",
+      "aliases": []
+    },
+    {
+      "note": "Arts and dining district near the waterfront.",
+      "text": "The Funk Zone",
+      "aliases": []
+    },
+    {
+      "note": "Neighborhood and commercial area along upper State Street.",
+      "text": "North State",
+      "aliases": [
+        "north state street"
+      ]
+    },
+    {
+      "note": "Neighborhood near Hope Avenue.",
+      "text": "Hope",
+      "aliases": [
+        "hope neighborhood"
+      ]
+    },
+    {
+      "note": "Neighborhood near Hitchcock Way.",
+      "text": "Hitchcock",
+      "aliases": [
+        "hitchcock neighborhood"
+      ]
+    },
+    {
+      "note": "Neighborhood around Las Positas Road.",
+      "text": "Las Positas",
+      "aliases": []
+    },
+    {
+      "note": "Hillside neighborhood on the city's western edge.",
+      "text": "Campanil",
+      "aliases": [
+        "campanil hill"
+      ]
+    },
+    {
+      "note": "Hillside neighborhood above the Riviera.",
+      "text": "Cielito",
+      "aliases": []
+    },
+    {
+      "note": "Neighborhood around the Santa Barbara Mission.",
+      "text": "Mission",
+      "aliases": [
+        "mission neighborhood"
+      ]
+    },
+    {
+      "note": "Residential neighborhood near downtown.",
+      "text": "Bungalow Haven",
+      "aliases": []
+    },
+    {
+      "note": "Historic residential area near downtown.",
+      "text": "Brinkerhoff",
+      "aliases": [
+        "brinkerhoff avenue neighborhood"
+      ]
+    }
+  ]
+}

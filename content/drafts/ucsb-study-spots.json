@@ -1,0 +1,266 @@
+{
+  "id": "ucsb-study-spots",
+  "text": "Name a place on campus to study that is not the library",
+  "kind": "place",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "University Center",
+      "aliases": [
+        "ucen",
+        "ucsb university center"
+      ],
+      "note": "Student center with seating and dining areas.",
+      "band": 1
+    },
+    {
+      "text": "Arbor",
+      "aliases": [],
+      "note": "Outdoor seating area and campus food court.",
+      "band": 1
+    },
+    {
+      "text": "Student Resource Building",
+      "aliases": [
+        "srb"
+      ],
+      "note": "Student services building with spaces for students to gather.",
+      "band": 2
+    },
+    {
+      "text": "Multicultural Center",
+      "aliases": [
+        "mcc",
+        "ucsb multicultural center"
+      ],
+      "note": "Student center in the University Center complex.",
+      "band": 4
+    },
+    {
+      "text": "Music Library",
+      "aliases": [
+        "ucsb music library"
+      ],
+      "note": "Music collection and study space in the Music Building.",
+      "band": 5
+    },
+    {
+      "text": "Elings Hall",
+      "aliases": [],
+      "note": "Academic building with common spaces.",
+      "band": 5
+    },
+    {
+      "text": "Henley Hall",
+      "aliases": [],
+      "note": "Engineering and science building with communal spaces.",
+      "band": 5
+    },
+    {
+      "text": "Engineering Science Building",
+      "aliases": [
+        "esb"
+      ],
+      "note": "Engineering building with common areas.",
+      "band": 5
+    },
+    {
+      "text": "Engineering II",
+      "aliases": [
+        "engineering 2",
+        "e2"
+      ],
+      "note": "Engineering building with indoor and outdoor common spaces.",
+      "band": 5
+    },
+    {
+      "text": "Harold Frank Hall",
+      "aliases": [
+        "hfh"
+      ],
+      "note": "Engineering building formerly known as Engineering I.",
+      "band": 4
+    },
+    {
+      "text": "Phelps Hall",
+      "aliases": [],
+      "note": "Classroom and office building with a courtyard.",
+      "band": 3
+    },
+    {
+      "text": "South Hall",
+      "aliases": [],
+      "note": "Academic building with outdoor seating nearby.",
+      "band": 4
+    },
+    {
+      "text": "H. Bren Hall",
+      "aliases": [
+        "bren hall"
+      ],
+      "note": "Environmental science building with courtyards and common areas.",
+      "band": 4
+    },
+    {
+      "text": "Marine Science Research Building",
+      "aliases": [
+        "msrb"
+      ],
+      "note": "Marine science building on the eastern campus lagoon.",
+      "band": 5
+    },
+    {
+      "text": "Life Sciences Building",
+      "aliases": [
+        "lsb"
+      ],
+      "note": "Biology teaching and research building.",
+      "band": 5
+    },
+    {
+      "text": "Biological Sciences Instructional Facility",
+      "aliases": [
+        "bsif"
+      ],
+      "note": "Life sciences teaching building.",
+      "band": 5
+    },
+    {
+      "text": "Interdisciplinary Humanities Center",
+      "aliases": [
+        "ihc"
+      ],
+      "note": "Humanities center on the sixth floor of the Humanities and Social Sciences Building.",
+      "band": 5
+    },
+    {
+      "text": "Humanities and Social Sciences Building",
+      "aliases": [
+        "hssb"
+      ],
+      "note": "Academic building with indoor and outdoor common spaces.",
+      "band": 3
+    },
+    {
+      "text": "Girvetz Hall",
+      "aliases": [],
+      "note": "Classroom building near the center of campus.",
+      "band": 3
+    },
+    {
+      "text": "Campbell Hall",
+      "aliases": [],
+      "note": "Lecture and performance hall; seating is available when open.",
+      "band": 3
+    },
+    {
+      "text": "Storke Plaza",
+      "aliases": [],
+      "note": "Outdoor plaza beneath Storke Tower.",
+      "band": 2
+    },
+    {
+      "text": "Manzanita Village",
+      "aliases": [],
+      "note": "Residence hall complex with student common areas.",
+      "band": 4
+    },
+    {
+      "text": "San Rafael Hall",
+      "aliases": [
+        "san raf"
+      ],
+      "note": "Residence hall with student lounges.",
+      "band": 4
+    },
+    {
+      "text": "Santa Cruz Hall",
+      "aliases": [],
+      "note": "Residence hall with student lounges.",
+      "band": 5
+    },
+    {
+      "text": "Santa Rosa Hall",
+      "aliases": [],
+      "note": "Residence hall with student lounges.",
+      "band": 5
+    },
+    {
+      "text": "Anacapa Hall",
+      "aliases": [],
+      "note": "Residence hall with student lounges.",
+      "band": 5
+    },
+    {
+      "text": "San Miguel Hall",
+      "aliases": [],
+      "note": "Residence hall with student lounges.",
+      "band": 5
+    },
+    {
+      "text": "San Nicolas Hall",
+      "aliases": [
+        "san nic"
+      ],
+      "note": "Residence hall with student lounges.",
+      "band": 5
+    },
+    {
+      "text": "Tropicana Del Norte",
+      "aliases": [
+        "trop del norte"
+      ],
+      "note": "Student housing near campus with study and common areas.",
+      "band": 5
+    },
+    {
+      "text": "Campus Lagoon",
+      "aliases": [
+        "ucsb lagoon",
+        "college lagoon"
+      ],
+      "note": "Outdoor area with paths and places to sit.",
+      "band": 2
+    },
+    {
+      "text": "Faculty Club",
+      "aliases": [
+        "ucsb faculty club"
+      ],
+      "note": "Campus dining venue with indoor and outdoor seating; access may be limited.",
+      "band": 5
+    },
+    {
+      "text": "Coral Tree Café",
+      "aliases": [
+        "coral tree"
+      ],
+      "note": "Campus café in the University Center.",
+      "band": 4
+    },
+    {
+      "text": "Courtyard Café",
+      "aliases": [],
+      "note": "Campus café in the Student Resource Building.",
+      "band": 4
+    },
+    {
+      "text": "Davidson Library Lawn",
+      "aliases": [
+        "library lawn"
+      ],
+      "note": "Outdoor lawn adjacent to the main library.",
+      "band": 3
+    },
+    {
+      "text": "Recreation Center",
+      "aliases": [
+        "rec cen",
+        "ucsb rec center"
+      ],
+      "note": "Campus recreation facility with seating and common areas.",
+      "band": 4
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "id": "ucsb-departments",
+  "kind": "other",
+  "text": "Name an academic department at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Department of Anthropology",
+      "aliases": [
+        "anthropology"
+      ]
+    },
+    {
+      "text": "Department of Art",
+      "aliases": [
+        "art",
+        "studio art"
+      ]
+    },
+    {
+      "text": "Department of Asian American Studies",
+      "aliases": [
+        "asian american studies"
+      ]
+    },
+    {
+      "text": "Department of Black Studies",
+      "aliases": [
+        "black studies"
+      ]
+    },
+    {
+      "text": "Department of Chemical Engineering",
+      "aliases": [
+        "chemical engineering",
+        "cheme"
+      ]
+    },
+    {
+      "text": "Department of Chemistry and Biochemistry",
+      "aliases": [
+        "chemistry and biochemistry",
+        "chemistry",
+        "biochemistry"
+      ]
+    },
+    {
+      "text": "Department of Chicana and Chicano Studies",
+      "aliases": [
+        "chicana and chicano studies",
+        "chicano studies",
+        "chicana studies"
+      ]
+    },
+    {
+      "text": "Department of Classics",
+      "aliases": [
+        "classics"
+      ]
+    },
+    {
+      "text": "Department of Communication",
+      "aliases": [
+        "communication",
+        "communications"
+      ]
+    },
+    {
+      "text": "Department of Computer Science",
+      "aliases": [
+        "computer science",
+        "cs"
+      ]
+    },
+    {
+      "text": "Department of Counseling, Clinical, and School Psychology",
+      "aliases": [
+        "counseling psychology",
+        "clinical psychology",
+        "school psychology",
+        "ccsp"
+      ]
+    },
+    {
+      "text": "Department of East Asian Languages and Cultural Studies",
+      "aliases": [
+        "east asian languages and cultural studies",
+        "ealcs"
+      ]
+    },
+    {
+      "text": "Department of Earth Science",
+      "aliases": [
+        "earth science",
+        "geology"
+      ]
+    },
+    {
+      "text": "Department of Ecology, Evolution, and Marine Biology",
+      "aliases": [
+        "ecology evolution and marine biology",
+        "eemb"
+      ]
+    },
+    {
+      "text": "Department of Economics",
+      "aliases": [
+        "economics",
+        "econ"
+      ]
+    },
+    {
+      "note": "Part of the Gevirtz Graduate School of Education.",
+      "text": "Department of Education",
+      "aliases": [
+        "education"
+      ]
+    },
+    {
+      "text": "Department of Electrical and Computer Engineering",
+      "aliases": [
+        "electrical and computer engineering",
+        "ece"
+      ]
+    },
+    {
+      "text": "Department of English",
+      "aliases": [
+        "english"
+      ]
+    },
+    {
+      "text": "Department of Feminist Studies",
+      "aliases": [
+        "feminist studies"
+      ]
+    },
+    {
+      "text": "Department of Film and Media Studies",
+      "aliases": [
+        "film and media studies",
+        "film studies"
+      ]
+    },
+    {
+      "text": "Department of French and Italian",
+      "aliases": [
+        "french and italian",
+        "french",
+        "italian"
+      ]
+    },
+    {
+      "text": "Department of Geography",
+      "aliases": [
+        "geography"
+      ]
+    },
+    {
+      "text": "Department of Germanic and Slavic Studies",
+      "aliases": [
+        "germanic and slavic studies",
+        "german studies",
+        "slavic studies"
+      ]
+    },
+    {
+      "text": "Department of Global Studies",
+      "aliases": [
+        "global studies"
+      ]
+    },
+    {
+      "text": "Department of History",
+      "aliases": [
+        "history"
+      ]
+    },
+    {
+      "text": "Department of History of Art and Architecture",
+      "aliases": [
+        "history of art and architecture",
+        "art history"
+      ]
+    },
+    {
+      "text": "Department of Linguistics",
+      "aliases": [
+        "linguistics"
+      ]
+    },
+    {
+      "text": "Department of Materials",
+      "aliases": [
+        "materials",
+        "materials science"
+      ]
+    },
+    {
+      "text": "Department of Mathematics",
+      "aliases": [
+        "mathematics",
+        "math"
+      ]
+    },
+    {
+      "text": "Department of Mechanical Engineering",
+      "aliases": [
+        "mechanical engineering",
+        "me"
+      ]
+    },
+    {
+      "text": "Department of Molecular, Cellular, and Developmental Biology",
+      "aliases": [
+        "molecular cellular and developmental biology",
+        "mcdb"
+      ]
+    },
+    {
+      "text": "Department of Music",
+      "aliases": [
+        "music"
+      ]
+    },
+    {
+      "text": "Department of Philosophy",
+      "aliases": [
+        "philosophy"
+      ]
+    },
+    {
+      "text": "Department of Physics",
+      "aliases": [
+        "physics"
+      ]
+    },
+    {
+      "text": "Department of Political Science",
+      "aliases": [
+        "political science",
+        "poli sci"
+      ]
+    },
+    {
+      "text": "Department of Psychological & Brain Sciences",
+      "aliases": [
+        "psychological and brain sciences",
+        "psychology",
+        "pbs"
+      ]
+    },
+    {
+      "text": "Department of Religious Studies",
+      "aliases": [
+        "religious studies"
+      ]
+    },
+    {
+      "text": "Department of Sociology",
+      "aliases": [
+        "sociology"
+      ]
+    },
+    {
+      "text": "Department of Spanish and Portuguese",
+      "aliases": [
+        "spanish and portuguese",
+        "spanish",
+        "portuguese"
+      ]
+    },
+    {
+      "text": "Department of Statistics and Applied Probability",
+      "aliases": [
+        "statistics and applied probability",
+        "statistics",
+        "pstat"
+      ]
+    },
+    {
+      "text": "Department of Theater and Dance",
+      "aliases": [
+        "theater and dance",
+        "theatre and dance",
+        "theater",
+        "dance"
+      ]
+    }
+  ]
+}

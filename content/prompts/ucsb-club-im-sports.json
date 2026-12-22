@@ -1,0 +1,256 @@
+{
+  "id": "ucsb-club-im-sports",
+  "text": "Name a club sport or intramural sport at UCSB",
+  "kind": "other",
+  "notes": "Club sports and intramural sports drafts combined.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Baseball",
+      "aliases": [],
+      "band": 3,
+      "seed": 36
+    },
+    {
+      "text": "Basketball",
+      "aliases": [],
+      "band": 1,
+      "seed": 180
+    },
+    {
+      "text": "Boxing",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Cycling",
+      "aliases": [
+        "biking"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Equestrian",
+      "aliases": [
+        "horseback riding"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Fencing",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Field hockey",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Ice hockey",
+      "aliases": [
+        "hockey"
+      ],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Lacrosse",
+      "aliases": [
+        "lax"
+      ],
+      "band": 3,
+      "seed": 36
+    },
+    {
+      "text": "Rowing",
+      "aliases": [
+        "crew"
+      ],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Rugby",
+      "aliases": [],
+      "band": 3,
+      "seed": 36
+    },
+    {
+      "text": "Sailing",
+      "aliases": [],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Soccer",
+      "aliases": [
+        "football"
+      ],
+      "band": 1,
+      "seed": 180
+    },
+    {
+      "text": "Surfing",
+      "aliases": [
+        "surf"
+      ],
+      "band": 2,
+      "seed": 84
+    },
+    {
+      "text": "Swimming",
+      "aliases": [
+        "swim"
+      ],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Tennis",
+      "aliases": [],
+      "band": 3,
+      "seed": 36
+    },
+    {
+      "text": "Triathlon",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Ultimate Frisbee",
+      "aliases": [
+        "ultimate",
+        "ultimate disc"
+      ],
+      "band": 2,
+      "seed": 84
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [],
+      "band": 2,
+      "seed": 84
+    },
+    {
+      "text": "Water polo",
+      "aliases": [],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Skiing and snowboarding",
+      "aliases": [
+        "ski team",
+        "snowboard team"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Badminton",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Judo",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Gymnastics",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Softball",
+      "aliases": [],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Running",
+      "aliases": [
+        "running club"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Flag football",
+      "aliases": [
+        "flag"
+      ],
+      "band": 3,
+      "seed": 36
+    },
+    {
+      "text": "Beach volleyball",
+      "aliases": [
+        "sand volleyball"
+      ],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Pickleball",
+      "aliases": [],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Dodgeball",
+      "aliases": [],
+      "band": 4,
+      "seed": 12
+    },
+    {
+      "text": "Table tennis",
+      "aliases": [
+        "ping pong"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Kickball",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Inner tube water polo",
+      "aliases": [
+        "innertube water polo"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Spikeball",
+      "aliases": [
+        "roundnet"
+      ],
+      "band": 5,
+      "seed": 3
+    },
+    {
+      "text": "Racquetball",
+      "aliases": [],
+      "band": 5,
+      "seed": 3
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

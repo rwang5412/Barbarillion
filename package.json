@@ -25,7 +25,9 @@
     "typecheck:web": "pnpm --filter @barbarillion/web typecheck",
     "roster": "tsx --env-file-if-exists=.env tools/src/roster.ts",
     "db:migrate:prod": "tsx --env-file=.env.production db/src/cli-migrate.ts",
-    "content:load:prod": "tsx --env-file=.env.production tools/src/load-content.ts"
+    "content:load:prod": "tsx --env-file=.env.production tools/src/load-content.ts",
+    "ucsb:catalog": "tsx --env-file-if-exists=.env tools/src/catalog.ts",
+    "content:rank": "tsx --env-file-if-exists=.env tools/src/rank-bands.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

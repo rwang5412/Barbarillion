@@ -1,0 +1,239 @@
+{
+  "id": "central-coast-cities",
+  "kind": "place",
+  "text": "Name a city on California's Central Coast",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Monterey County",
+      "text": "Monterey",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Carmel-by-the-Sea",
+      "aliases": [
+        "carmel"
+      ]
+    },
+    {
+      "note": "Monterey County",
+      "text": "Pacific Grove",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Marina",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Seaside",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Sand City",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Salinas",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Gonzales",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Soledad",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Greenfield",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "King City",
+      "aliases": []
+    },
+    {
+      "note": "Monterey County",
+      "text": "Del Rey Oaks",
+      "aliases": []
+    },
+    {
+      "note": "Santa Cruz County",
+      "text": "Santa Cruz",
+      "aliases": []
+    },
+    {
+      "note": "Santa Cruz County",
+      "text": "Capitola",
+      "aliases": []
+    },
+    {
+      "note": "Santa Cruz County",
+      "text": "Watsonville",
+      "aliases": []
+    },
+    {
+      "note": "Santa Cruz County",
+      "text": "Scotts Valley",
+      "aliases": []
+    },
+    {
+      "note": "San Benito County",
+      "text": "Hollister",
+      "aliases": []
+    },
+    {
+      "note": "San Benito County",
+      "text": "San Juan Bautista",
+      "aliases": []
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "San Luis Obispo",
+      "aliases": [
+        "slo"
+      ]
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Morro Bay",
+      "aliases": []
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Atascadero",
+      "aliases": []
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Paso Robles",
+      "aliases": [
+        "paso"
+      ]
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Pismo Beach",
+      "aliases": [
+        "pismo"
+      ]
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Grover Beach",
+      "aliases": []
+    },
+    {
+      "note": "San Luis Obispo County",
+      "text": "Arroyo Grande",
+      "aliases": [
+        "ag"
+      ]
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Santa Barbara",
+      "aliases": [
+        "sb"
+      ]
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Goleta",
+      "aliases": []
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Carpinteria",
+      "aliases": [
+        "carp"
+      ]
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Solvang",
+      "aliases": []
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Buellton",
+      "aliases": []
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Lompoc",
+      "aliases": []
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Santa Maria",
+      "aliases": []
+    },
+    {
+      "note": "Santa Barbara County",
+      "text": "Guadalupe",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Ventura",
+      "aliases": [
+        "san buenaventura"
+      ]
+    },
+    {
+      "note": "Ventura County",
+      "text": "Oxnard",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Camarillo",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Port Hueneme",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Thousand Oaks",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Simi Valley",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Moorpark",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Fillmore",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Santa Paula",
+      "aliases": []
+    },
+    {
+      "note": "Ventura County",
+      "text": "Ojai",
+      "aliases": []
+    }
+  ]
+}

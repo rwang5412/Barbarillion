@@ -1,0 +1,83 @@
+{
+  "id": "iv-property-managers",
+  "text": "Name a property manager or leasing company that rents in Isla Vista",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 9,
+  "answers": [
+    {
+      "text": "Wolfe & Associates",
+      "aliases": [
+        "wolfe property management"
+      ],
+      "note": "Manages rental properties in Isla Vista.",
+      "band": 1
+    },
+    {
+      "text": "Sierra Property Management",
+      "aliases": [
+        "sierra"
+      ],
+      "note": "Manages Isla Vista rental housing.",
+      "band": 4
+    },
+    {
+      "text": "The Meridian Group",
+      "aliases": [
+        "meridian"
+      ],
+      "note": "Leases and manages properties in Isla Vista.",
+      "band": 5
+    },
+    {
+      "text": "KAMAP",
+      "aliases": [
+        "kamap property management"
+      ],
+      "note": "Manages Isla Vista rental properties.",
+      "band": 5
+    },
+    {
+      "text": "Koto Group",
+      "aliases": [
+        "koto"
+      ],
+      "note": "Leases Isla Vista housing.",
+      "band": 2
+    },
+    {
+      "text": "St. George & Associates",
+      "aliases": [
+        "saint george and associates"
+      ],
+      "note": "Owns and manages Isla Vista rental properties.",
+      "band": 3
+    },
+    {
+      "text": "Playa Life IV",
+      "aliases": [
+        "playa life"
+      ],
+      "note": "Leases student housing in Isla Vista.",
+      "band": 4
+    },
+    {
+      "text": "Tropicana Student Living",
+      "aliases": [
+        "tropicana",
+        "tropicana gardens"
+      ],
+      "note": "Provides student housing in Isla Vista.",
+      "band": 5
+    },
+    {
+      "text": "Santa Barbara Student Housing Cooperative",
+      "aliases": [
+        "santa barbara student housing co op",
+        "sbshc"
+      ],
+      "note": "Operates student housing cooperatives in Isla Vista.",
+      "band": 5
+    }
+  ]
+}

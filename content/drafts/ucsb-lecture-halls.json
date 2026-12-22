@@ -1,0 +1,210 @@
+{
+  "id": "ucsb-lecture-halls",
+  "text": "Name a lecture hall or large classroom at UCSB",
+  "kind": "place",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Campbell Hall",
+      "aliases": [
+        "campbell hall auditorium"
+      ],
+      "note": "Large auditorium used for lectures and events.",
+      "band": 1
+    },
+    {
+      "text": "Buchanan Hall 1910",
+      "aliases": [
+        "buchanan 1910"
+      ],
+      "note": "Lecture hall in Buchanan Hall.",
+      "band": 2
+    },
+    {
+      "text": "Buchanan Hall 1920",
+      "aliases": [
+        "buchanan 1920"
+      ],
+      "note": "Lecture hall in Buchanan Hall.",
+      "band": 3
+    },
+    {
+      "text": "Buchanan Hall 1930",
+      "aliases": [
+        "buchanan 1930"
+      ],
+      "note": "Lecture hall in Buchanan Hall.",
+      "band": 4
+    },
+    {
+      "text": "Buchanan Hall 1940",
+      "aliases": [
+        "buchanan 1940"
+      ],
+      "note": "Lecture hall in Buchanan Hall.",
+      "band": 5
+    },
+    {
+      "text": "Girvetz Hall 1004",
+      "aliases": [
+        "girvetz 1004"
+      ],
+      "note": "Large classroom in Girvetz Hall.",
+      "band": 3
+    },
+    {
+      "text": "Girvetz Hall 1104",
+      "aliases": [
+        "girvetz 1104"
+      ],
+      "note": "Classroom in Girvetz Hall.",
+      "band": 4
+    },
+    {
+      "text": "Girvetz Hall 1112",
+      "aliases": [
+        "girvetz 1112"
+      ],
+      "note": "Classroom in Girvetz Hall.",
+      "band": 5
+    },
+    {
+      "text": "Girvetz Hall 1115",
+      "aliases": [
+        "girvetz 1115"
+      ],
+      "note": "Classroom in Girvetz Hall.",
+      "band": 5
+    },
+    {
+      "text": "Chemistry 1171",
+      "aliases": [
+        "chem 1171"
+      ],
+      "note": "Lecture hall in the Chemistry building.",
+      "band": 3
+    },
+    {
+      "text": "Chemistry 1179",
+      "aliases": [
+        "chem 1179"
+      ],
+      "note": "Lecture hall in the Chemistry building.",
+      "band": 5
+    },
+    {
+      "text": "Physics 1610",
+      "aliases": [
+        "physics building 1610"
+      ],
+      "note": "Lecture hall in the Physics building.",
+      "band": 5
+    },
+    {
+      "text": "Physics 1640",
+      "aliases": [
+        "physics building 1640"
+      ],
+      "note": "Lecture hall in the Physics building.",
+      "band": 5
+    },
+    {
+      "text": "Phelps Hall 1420",
+      "aliases": [
+        "phelps 1420"
+      ],
+      "note": "Classroom in Phelps Hall.",
+      "band": 4
+    },
+    {
+      "text": "Phelps Hall 1440",
+      "aliases": [
+        "phelps 1440"
+      ],
+      "note": "Classroom in Phelps Hall.",
+      "band": 5
+    },
+    {
+      "text": "North Hall 1006",
+      "aliases": [
+        "nh 1006"
+      ],
+      "note": "Lecture room in North Hall.",
+      "band": 5
+    },
+    {
+      "text": "South Hall 1431",
+      "aliases": [
+        "sh 1431"
+      ],
+      "note": "Classroom in South Hall.",
+      "band": 5
+    },
+    {
+      "text": "Harold Frank Hall 1104",
+      "aliases": [
+        "hfh 1104"
+      ],
+      "note": "Lecture room in Harold Frank Hall.",
+      "band": 4
+    },
+    {
+      "text": "Elings Hall 1601",
+      "aliases": [
+        "elings 1601"
+      ],
+      "note": "Lecture room in Elings Hall.",
+      "band": 5
+    },
+    {
+      "text": "Webb Hall 1100",
+      "aliases": [
+        "webb 1100"
+      ],
+      "note": "Lecture room in Webb Hall.",
+      "band": 4
+    },
+    {
+      "text": "Isla Vista Theater 1",
+      "aliases": [
+        "iv theater 1",
+        "iv theatre 1"
+      ],
+      "note": "One of the two UCSB classroom theaters in Isla Vista.",
+      "band": 1
+    },
+    {
+      "text": "Isla Vista Theater 2",
+      "aliases": [
+        "iv theater 2",
+        "iv theatre 2"
+      ],
+      "note": "One of the two UCSB classroom theaters in Isla Vista.",
+      "band": 3
+    },
+    {
+      "text": "Embarcadero Hall",
+      "aliases": [
+        "embarcadero hall lecture room"
+      ],
+      "note": "UCSB classroom venue in Isla Vista.",
+      "band": 2
+    },
+    {
+      "text": "Corwin Pavilion",
+      "aliases": [],
+      "note": "UCSB venue used for lectures and other events.",
+      "band": 4
+    },
+    {
+      "text": "Lotte Lehmann Concert Hall",
+      "aliases": [
+        "lehmann hall",
+        "llch"
+      ],
+      "note": "UCSB music venue also used for lectures and classes.",
+      "band": 5
+    }
+  ]
+}

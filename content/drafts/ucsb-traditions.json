@@ -1,0 +1,186 @@
+{
+  "id": "ucsb-traditions",
+  "text": "Name an Isla Vista tradition, annual event or piece of lore",
+  "kind": "other",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Extravaganza",
+      "aliases": [
+        "ucsb extravaganza"
+      ],
+      "note": "Annual Associated Students music festival.",
+      "band": 2
+    },
+    {
+      "text": "Deltopia",
+      "aliases": [
+        "deltopia weekend"
+      ],
+      "note": "Annual Isla Vista street party.",
+      "band": 1
+    },
+    {
+      "text": "Floatopia",
+      "aliases": [],
+      "note": "Isla Vista beach and ocean-float party, historically held annually.",
+      "band": 2
+    },
+    {
+      "text": "Halloween in Isla Vista",
+      "aliases": [
+        "iv halloween",
+        "isla vista halloween"
+      ],
+      "note": "Annual Halloween celebrations in Isla Vista.",
+      "band": 1
+    },
+    {
+      "text": "Chilla Vista",
+      "aliases": [
+        "chillavista"
+      ],
+      "note": "Isla Vista community music and arts festival.",
+      "band": 3
+    },
+    {
+      "text": "Pardall Carnival",
+      "aliases": [
+        "pardall carnival and festival"
+      ],
+      "note": "Annual Isla Vista community carnival.",
+      "band": 3
+    },
+    {
+      "text": "IV Daze",
+      "aliases": [
+        "isla vista daze"
+      ],
+      "note": "Isla Vista community festival.",
+      "band": 4
+    },
+    {
+      "text": "Reel Loud Film & Arts Festival",
+      "aliases": [
+        "reel loud",
+        "reel loud film festival"
+      ],
+      "note": "UCSB student film festival featuring silent films with live accompaniment.",
+      "band": 4
+    },
+    {
+      "text": "UCSB Reads",
+      "aliases": [],
+      "note": "Annual campus and community reading program.",
+      "band": 5
+    },
+    {
+      "text": "All Gaucho Reunion",
+      "aliases": [
+        "ucsb alumni reunion"
+      ],
+      "note": "Annual UCSB alumni reunion.",
+      "band": 4
+    },
+    {
+      "text": "Gaucho Gallop",
+      "aliases": [],
+      "note": "UCSB alumni and community running event.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Give Day",
+      "aliases": [
+        "give day"
+      ],
+      "note": "Annual UCSB fundraising event.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Powwow",
+      "aliases": [
+        "ucsb pow wow"
+      ],
+      "note": "Annual campus powwow organized by the American Indian and Indigenous Student Association.",
+      "band": 4
+    },
+    {
+      "text": "UCSB Commencement",
+      "aliases": [
+        "ucsb graduation"
+      ],
+      "note": "Annual university graduation ceremonies.",
+      "band": 4
+    },
+    {
+      "text": "UCSB New Student Convocation",
+      "aliases": [
+        "ucsb convocation"
+      ],
+      "note": "Annual welcome ceremony for new students.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Week of Welcome",
+      "aliases": [
+        "ucsb wow",
+        "week of welcome"
+      ],
+      "note": "Start-of-year program of events for students.",
+      "band": 4
+    },
+    {
+      "text": "Tortilla tossing at UCSB soccer games",
+      "aliases": [
+        "tortilla toss",
+        "throwing tortillas at soccer games"
+      ],
+      "note": "Gaucho soccer fan tradition.",
+      "band": 3
+    },
+    {
+      "text": "UCSB Dance Marathon",
+      "aliases": [
+        "dance marathon at ucsb"
+      ],
+      "note": "Student-run fundraising event for Children's Miracle Network Hospitals.",
+      "band": 5
+    },
+    {
+      "text": "Relay For Life of UCSB",
+      "aliases": [
+        "ucsb relay for life",
+        "relay for life at ucsb"
+      ],
+      "note": "Campus fundraising event for the American Cancer Society.",
+      "band": 5
+    },
+    {
+      "text": "Pilipino Cultural Night",
+      "aliases": [
+        "pcn",
+        "ucsb pilipino cultural night"
+      ],
+      "note": "Annual cultural production presented by UCSB's Kapatirang Pilipino.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Black Graduation",
+      "aliases": [
+        "black grad",
+        "black graduation"
+      ],
+      "note": "Annual celebration recognizing Black graduates.",
+      "band": 5
+    },
+    {
+      "text": "UCSB Lavender Graduation",
+      "aliases": [
+        "lavender graduation"
+      ],
+      "note": "Annual celebration recognizing LGBTQ+ graduates.",
+      "band": 5
+    }
+  ]
+}

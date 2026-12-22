@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, MotionConfig } from "motion/react";
-import { MAX_DAILY_SCORE, TIERS } from "@barbarillion/rules";
+import { TIERS } from "@barbarillion/rules";
+import { TOWER_FEET, totalFeet } from "../height";
 import { prefersReducedMotion } from "../useCountUp";
 import type { Game } from "../useGame";
 import { useGameSounds } from "../useSound";
+import { Gauge } from "./Gauge";
 import { Header } from "./Header";
 import { Landing } from "./Landing";
 import { Scene } from "./Scene";
@@ -53,8 +55,7 @@ export function GameShell({ game }: { game: Game }) {
 
   const beforeRun = phase === "start" || phase === "loading" || (phase === "error" && !game.prompt && !game.summary);
   const playing = !beforeRun || launching;
-  const points = game.summary?.total ?? Object.values(game.history).reduce((sum, r) => sum + r.points, 0);
-  const progress = Math.min(1, points / MAX_DAILY_SCORE);
+  const progress = totalFeet(game.summary?.results ?? Object.values(game.history)) / TOWER_FEET;
 
   let screen: { key: string; node: React.ReactNode } | null = null;
   if (phase === "prompt" && game.prompt) screen = { key: `p${game.prompt.promptId}`, node: <PromptScreen game={game} prompt={game.prompt} /> };
@@ -65,7 +66,7 @@ export function GameShell({ game }: { game: Game }) {
   return (
     <MotionConfig reducedMotion="user">
       <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase}>
-        <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length} still={still} />
+        <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length + game.rejected} still={still} />
         <Header game={game} />
         <AnimatePresence initial={false}>
           {phase === "start" && !launching && (
@@ -75,7 +76,7 @@ export function GameShell({ game }: { game: Game }) {
               exit={{ opacity: 0, scale: 1.06 }}
               transition={{ duration: 0.4, ease: "easeIn" }}
             >
-              <Landing date={game.date} busy={game.busy} onLaunch={launch} />
+              <Landing busy={game.busy} onLaunch={launch} />
             </motion.div>
           )}
         </AnimatePresence>
@@ -88,6 +89,7 @@ export function GameShell({ game }: { game: Game }) {
             )}
           </AnimatePresence>
         </main>
+        {(phase === "prompt" || phase === "result" || phase === "end") && <Gauge progress={progress} />}
         <p className="sr-only" aria-live="assertive">
           {announcement(game)}
         </p>

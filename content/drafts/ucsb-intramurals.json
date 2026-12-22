@@ -1,0 +1,92 @@
+{
+  "id": "ucsb-intramurals",
+  "kind": "other",
+  "text": "Name an intramural sport offered at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "text": "Basketball",
+      "aliases": [
+        "hoops"
+      ]
+    },
+    {
+      "text": "Soccer",
+      "aliases": [
+        "football",
+        "indoor soccer"
+      ]
+    },
+    {
+      "text": "Flag football",
+      "aliases": [
+        "flag"
+      ]
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [
+        "indoor volleyball"
+      ]
+    },
+    {
+      "text": "Beach volleyball",
+      "aliases": [
+        "sand volleyball"
+      ]
+    },
+    {
+      "text": "Softball",
+      "aliases": []
+    },
+    {
+      "text": "Tennis",
+      "aliases": []
+    },
+    {
+      "text": "Pickleball",
+      "aliases": []
+    },
+    {
+      "text": "Dodgeball",
+      "aliases": []
+    },
+    {
+      "text": "Ultimate Frisbee",
+      "aliases": [
+        "ultimate"
+      ]
+    },
+    {
+      "text": "Badminton",
+      "aliases": []
+    },
+    {
+      "text": "Table tennis",
+      "aliases": [
+        "ping pong"
+      ]
+    },
+    {
+      "text": "Kickball",
+      "aliases": []
+    },
+    {
+      "text": "Inner tube water polo",
+      "aliases": [
+        "water polo",
+        "innertube water polo"
+      ]
+    },
+    {
+      "text": "Spikeball",
+      "aliases": [
+        "roundnet"
+      ]
+    },
+    {
+      "text": "Racquetball",
+      "aliases": []
+    }
+  ]
+}

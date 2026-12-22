@@ -1,0 +1,254 @@
+{
+  "id": "ucsb-buildings",
+  "kind": "place",
+  "text": "Name an academic building on the UCSB campus",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Houses the Department of Physics.",
+      "text": "Broida Hall",
+      "aliases": [
+        "broida"
+      ]
+    },
+    {
+      "note": "A classroom and lecture hall building.",
+      "text": "Buchanan Hall",
+      "aliases": [
+        "buchanan"
+      ]
+    },
+    {
+      "note": "Contains classrooms and academic offices.",
+      "text": "Girvetz Hall",
+      "aliases": [
+        "girvetz"
+      ]
+    },
+    {
+      "note": "Contains classrooms and academic departments.",
+      "text": "Phelps Hall",
+      "aliases": [
+        "phelps"
+      ]
+    },
+    {
+      "note": "Houses academic departments, including geography.",
+      "text": "Ellison Hall",
+      "aliases": [
+        "ellison"
+      ]
+    },
+    {
+      "note": "Contains classrooms and academic offices.",
+      "text": "North Hall",
+      "aliases": []
+    },
+    {
+      "note": "Houses mathematics and other academic departments.",
+      "text": "South Hall",
+      "aliases": []
+    },
+    {
+      "note": "Houses Earth science facilities.",
+      "text": "Webb Hall",
+      "aliases": [
+        "webb"
+      ]
+    },
+    {
+      "note": "Contains science classrooms and laboratories.",
+      "text": "Noble Hall",
+      "aliases": [
+        "noble"
+      ]
+    },
+    {
+      "note": "Contains academic offices and classrooms.",
+      "text": "Kerr Hall",
+      "aliases": [
+        "kerr"
+      ]
+    },
+    {
+      "note": "A large lecture hall and performance venue.",
+      "text": "Campbell Hall",
+      "aliases": []
+    },
+    {
+      "note": "Home of the Gevirtz Graduate School of Education.",
+      "text": "Gevirtz Hall",
+      "aliases": [
+        "gevirtz"
+      ]
+    },
+    {
+      "note": "Home of the Bren School of Environmental Science & Management.",
+      "text": "Bren Hall",
+      "aliases": [
+        "donald bren hall"
+      ]
+    },
+    {
+      "note": "An engineering building formerly known as Engineering I.",
+      "text": "Harold Frank Hall",
+      "aliases": [
+        "frank hall",
+        "hfh"
+      ]
+    },
+    {
+      "note": "An engineering research and teaching building.",
+      "text": "Engineering II",
+      "aliases": [
+        "engineering 2",
+        "engineering two"
+      ]
+    },
+    {
+      "note": "Houses engineering research and laboratories.",
+      "text": "Engineering Science Building",
+      "aliases": [
+        "esb"
+      ]
+    },
+    {
+      "note": "Houses interdisciplinary bioengineering research.",
+      "text": "Bioengineering Building",
+      "aliases": []
+    },
+    {
+      "note": "Houses the California NanoSystems Institute.",
+      "text": "Elings Hall",
+      "aliases": [
+        "elings"
+      ]
+    },
+    {
+      "note": "Houses the Institute for Energy Efficiency.",
+      "text": "Henley Hall",
+      "aliases": [
+        "henley"
+      ]
+    },
+    {
+      "note": "Home of the Kavli Institute for Theoretical Physics.",
+      "text": "Kohn Hall",
+      "aliases": [
+        "kohn"
+      ]
+    },
+    {
+      "note": "Contains chemistry teaching and research facilities.",
+      "text": "Chemistry Building",
+      "aliases": []
+    },
+    {
+      "note": "A physical sciences research building.",
+      "text": "Physical Sciences North",
+      "aliases": [
+        "psn"
+      ]
+    },
+    {
+      "note": "A physical sciences research building.",
+      "text": "Physical Sciences South",
+      "aliases": [
+        "pss"
+      ]
+    },
+    {
+      "note": "Contains life sciences research facilities.",
+      "text": "Life Sciences Building",
+      "aliases": [
+        "lsb"
+      ]
+    },
+    {
+      "note": "A biological sciences teaching and research building.",
+      "text": "Biological Sciences II",
+      "aliases": [
+        "biological sciences 2",
+        "bio ii",
+        "bio 2"
+      ]
+    },
+    {
+      "note": "Houses psychological and brain sciences facilities.",
+      "text": "Psychology Building",
+      "aliases": []
+    },
+    {
+      "note": "Contains psychological and brain sciences facilities.",
+      "text": "Psychology East",
+      "aliases": []
+    },
+    {
+      "note": "Houses humanities and social sciences departments.",
+      "text": "Humanities and Social Sciences Building",
+      "aliases": [
+        "hssb"
+      ]
+    },
+    {
+      "note": "Houses social sciences and media studies facilities.",
+      "text": "Social Sciences and Media Studies Building",
+      "aliases": [
+        "ssms"
+      ]
+    },
+    {
+      "note": "Contains art department facilities.",
+      "text": "Arts Building",
+      "aliases": []
+    },
+    {
+      "note": "Houses Department of Music facilities.",
+      "text": "Music Building",
+      "aliases": []
+    },
+    {
+      "note": "Contains performing arts facilities.",
+      "text": "Theater and Dance Building",
+      "aliases": [
+        "theatre and dance building"
+      ]
+    },
+    {
+      "note": "A theater and dance department building.",
+      "text": "Snidecor Hall",
+      "aliases": [
+        "snidecor"
+      ]
+    },
+    {
+      "note": "A campus theater used for teaching and productions.",
+      "text": "Hatlen Theater",
+      "aliases": [
+        "hatlen theatre"
+      ]
+    },
+    {
+      "note": "A music department performance venue.",
+      "text": "Lotte Lehmann Concert Hall",
+      "aliases": [
+        "lehmann hall"
+      ]
+    },
+    {
+      "note": "A Marine Science Institute education facility.",
+      "text": "Ocean Science Education Building",
+      "aliases": [
+        "oseb"
+      ]
+    },
+    {
+      "note": "Includes facilities used for academic and physical activity instruction.",
+      "text": "Robertson Gymnasium",
+      "aliases": [
+        "robertson gym",
+        "rob gym"
+      ]
+    }
+  ]
+}

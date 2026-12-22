@@ -1,0 +1,275 @@
+{
+  "id": "sb-celebrities",
+  "kind": "other",
+  "text": "Name a celebrity who lives or has lived in Santa Barbara or Montecito",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Owns a Montecito estate known as the Promised Land.",
+      "text": "Oprah Winfrey",
+      "aliases": [
+        "oprah"
+      ]
+    },
+    {
+      "note": "Lives in Montecito with Meghan, Duchess of Sussex.",
+      "text": "Prince Harry",
+      "aliases": [
+        "duke of sussex",
+        "harry mountbatten windsor"
+      ]
+    },
+    {
+      "note": "Lives in Montecito with Prince Harry.",
+      "text": "Meghan, Duchess of Sussex",
+      "aliases": [
+        "meghan markle",
+        "meghan sussex"
+      ]
+    },
+    {
+      "note": "Former Montecito resident and homeowner.",
+      "text": "Ellen DeGeneres",
+      "aliases": [
+        "ellen"
+      ]
+    },
+    {
+      "note": "Lived in Montecito with Ellen DeGeneres.",
+      "text": "Portia de Rossi",
+      "aliases": [
+        "portia degeneres"
+      ]
+    },
+    {
+      "note": "Longtime Montecito resident.",
+      "text": "Rob Lowe",
+      "aliases": []
+    },
+    {
+      "note": "Built a home in Montecito.",
+      "text": "Gwyneth Paltrow",
+      "aliases": [
+        "gwyneth"
+      ]
+    },
+    {
+      "note": "Grew up in Santa Barbara and later bought a Montecito home.",
+      "text": "Katy Perry",
+      "aliases": [
+        "katheryn hudson"
+      ]
+    },
+    {
+      "note": "Has lived in Montecito with Katy Perry.",
+      "text": "Orlando Bloom",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Ariana Grande",
+      "aliases": [
+        "ari"
+      ]
+    },
+    {
+      "note": "Has owned a Montecito home with Behati Prinsloo.",
+      "text": "Adam Levine",
+      "aliases": []
+    },
+    {
+      "note": "Has owned a Montecito home with Adam Levine.",
+      "text": "Behati Prinsloo",
+      "aliases": []
+    },
+    {
+      "note": "Longtime Santa Barbara-area resident and former Montecito homeowner.",
+      "text": "Jeff Bridges",
+      "aliases": [
+        "dude"
+      ]
+    },
+    {
+      "note": "Has owned a home in Montecito.",
+      "text": "Julia Louis-Dreyfus",
+      "aliases": []
+    },
+    {
+      "note": "Has owned property in Montecito.",
+      "text": "George Lucas",
+      "aliases": []
+    },
+    {
+      "note": "Has owned a home in Montecito.",
+      "text": "Steven Spielberg",
+      "aliases": []
+    },
+    {
+      "note": "Bought a Montecito home from Oprah Winfrey.",
+      "text": "Jennifer Aniston",
+      "aliases": [
+        "jen aniston"
+      ]
+    },
+    {
+      "note": "Has owned a Montecito home with Benji Madden.",
+      "text": "Cameron Diaz",
+      "aliases": []
+    },
+    {
+      "note": "Has owned a Montecito home with Cameron Diaz.",
+      "text": "Benji Madden",
+      "aliases": []
+    },
+    {
+      "note": "Longtime Montecito resident.",
+      "text": "Carol Burnett",
+      "aliases": []
+    },
+    {
+      "note": "Former Santa Barbara resident.",
+      "text": "John Cleese",
+      "aliases": []
+    },
+    {
+      "note": "His Montecito home was destroyed in the 2008 Tea Fire.",
+      "text": "Christopher Lloyd",
+      "aliases": []
+    },
+    {
+      "note": "Former Santa Barbara-area resident; attended UCSB.",
+      "text": "Michael Douglas",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Kirk Douglas",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Whoopi Goldberg",
+      "aliases": [
+        "whoopi"
+      ]
+    },
+    {
+      "note": "Former Montecito homeowner; married Will Kopelman at her estate there.",
+      "text": "Drew Barrymore",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Rob Reiner",
+      "aliases": []
+    },
+    {
+      "note": "Has owned a home in Montecito.",
+      "text": "Larry David",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Steve Martin",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Diane Keaton",
+      "aliases": []
+    },
+    {
+      "note": "Longtime Montecito resident.",
+      "text": "Dennis Miller",
+      "aliases": []
+    },
+    {
+      "note": "Longtime Santa Barbara resident.",
+      "text": "Kenny Loggins",
+      "aliases": []
+    },
+    {
+      "note": "Has lived in Santa Barbara with Chynna Phillips.",
+      "text": "Billy Baldwin",
+      "aliases": [
+        "william baldwin"
+      ]
+    },
+    {
+      "note": "Has lived in Santa Barbara with Billy Baldwin.",
+      "text": "Chynna Phillips",
+      "aliases": [
+        "chynna phillips baldwin"
+      ]
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Jane Lynch",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Ellen Pompeo",
+      "aliases": []
+    },
+    {
+      "note": "Former Montecito homeowner.",
+      "text": "Natalie Portman",
+      "aliases": []
+    },
+    {
+      "note": "Lived in Montecito and died there in 2013.",
+      "text": "Jonathan Winters",
+      "aliases": []
+    },
+    {
+      "note": "Lived in Santa Barbara and operated a hotel there.",
+      "text": "Fess Parker",
+      "aliases": []
+    },
+    {
+      "note": "Former vice president and Montecito homeowner.",
+      "text": "Al Gore",
+      "aliases": [
+        "albert gore"
+      ]
+    },
+    {
+      "note": "Tennis champion and longtime Santa Barbara-area resident.",
+      "text": "Jimmy Connors",
+      "aliases": [
+        "jimbo connors"
+      ]
+    },
+    {
+      "note": "Mystery writer who lived in Montecito.",
+      "text": "Sue Grafton",
+      "aliases": []
+    },
+    {
+      "note": "Writer who lives in a Frank Lloyd Wright-designed house in Montecito.",
+      "text": "T. C. Boyle",
+      "aliases": [
+        "tc boyle",
+        "thomas coraghessan boyle"
+      ]
+    },
+    {
+      "note": "Mystery writer who lived in Santa Barbara.",
+      "text": "Ross Macdonald",
+      "aliases": [
+        "kenneth millar"
+      ]
+    },
+    {
+      "note": "Moved to Santa Barbara in her later years.",
+      "text": "Julia Child",
+      "aliases": []
+    },
+    {
+      "note": "Celebrity chef who has lived in Santa Barbara.",
+      "text": "Cat Cora",
+      "aliases": []
+    }
+  ]
+}

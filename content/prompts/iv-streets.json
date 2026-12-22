@@ -1,0 +1,223 @@
+{
+  "id": "iv-streets",
+  "text": "Name a street in Isla Vista",
+  "kind": "place",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Del Playa Drive",
+      "aliases": [
+        "del playa",
+        "dp"
+      ],
+      "band": 1,
+      "note": "Coastal street in Isla Vista.",
+      "seed": 257
+    },
+    {
+      "text": "Sabado Tarde Road",
+      "aliases": [
+        "sabado tarde"
+      ],
+      "band": 1,
+      "seed": 257
+    },
+    {
+      "text": "Trigo Road",
+      "aliases": [
+        "trigo"
+      ],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "Pasado Road",
+      "aliases": [
+        "pasado"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Sueno Road",
+      "aliases": [
+        "sueno"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Abrego Road",
+      "aliases": [
+        "abrego"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Picasso Road",
+      "aliases": [
+        "picasso"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Pardall Road",
+      "aliases": [
+        "pardall"
+      ],
+      "band": 2,
+      "seed": 56
+    },
+    {
+      "text": "El Colegio Road",
+      "aliases": [
+        "el colegio"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Madrid Road",
+      "aliases": [
+        "madrid"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Segovia Road",
+      "aliases": [
+        "segovia"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Cordoba Road",
+      "aliases": [
+        "cordoba"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Seville Road",
+      "aliases": [
+        "seville"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Fortuna Road",
+      "aliases": [
+        "fortuna"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "El Greco Road",
+      "aliases": [
+        "el greco"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Cervantes Road",
+      "aliases": [
+        "cervantes"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Estero Road",
+      "aliases": [
+        "estero"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "El Nido Lane",
+      "aliases": [
+        "el nido"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Camino Pescadero",
+      "aliases": [
+        "pescadero"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Camino Corto",
+      "aliases": [
+        "corto"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Camino del Sur",
+      "aliases": [
+        "camino del sur road"
+      ],
+      "band": 3,
+      "seed": 24
+    },
+    {
+      "text": "Camino Lindo",
+      "aliases": [
+        "lindo"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Camino Majorca",
+      "aliases": [
+        "majorca"
+      ],
+      "band": 5,
+      "seed": 2
+    },
+    {
+      "text": "Embarcadero del Mar",
+      "aliases": [
+        "embarcadero del mar road"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Embarcadero del Norte",
+      "aliases": [
+        "embarcadero del norte road"
+      ],
+      "band": 4,
+      "seed": 8
+    },
+    {
+      "text": "Storke Road",
+      "aliases": [
+        "storke"
+      ],
+      "band": 4,
+      "note": "Runs along the western edge of Isla Vista.",
+      "seed": 8
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

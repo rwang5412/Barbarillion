@@ -1,0 +1,134 @@
+{
+  "id": "sb-wineries",
+  "kind": "place",
+  "text": "Name a wine region or wine town in Santa Barbara County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "American Viticultural Area in northern Santa Barbara County.",
+      "text": "Santa Maria Valley",
+      "aliases": [
+        "santa maria valley ava"
+      ]
+    },
+    {
+      "note": "American Viticultural Area encompassing several smaller AVAs.",
+      "text": "Santa Ynez Valley",
+      "aliases": [
+        "santa ynez valley ava",
+        "syv"
+      ]
+    },
+    {
+      "note": "American Viticultural Area west of Buellton.",
+      "text": "Sta. Rita Hills",
+      "aliases": [
+        "santa rita hills",
+        "sta rita hills ava",
+        "santa rita hills ava"
+      ]
+    },
+    {
+      "note": "American Viticultural Area within the Santa Ynez Valley.",
+      "text": "Ballard Canyon",
+      "aliases": [
+        "ballard canyon ava"
+      ]
+    },
+    {
+      "note": "American Viticultural Area in the eastern Santa Ynez Valley.",
+      "text": "Happy Canyon of Santa Barbara",
+      "aliases": [
+        "happy canyon",
+        "happy canyon ava",
+        "happy canyon of santa barbara ava"
+      ]
+    },
+    {
+      "note": "American Viticultural Area in the Santa Ynez Valley.",
+      "text": "Los Olivos District",
+      "aliases": [
+        "los olivos district ava"
+      ]
+    },
+    {
+      "note": "American Viticultural Area between Santa Maria and Los Alamos.",
+      "text": "Alisos Canyon",
+      "aliases": [
+        "alisos canyon ava"
+      ]
+    },
+    {
+      "note": "Wine-growing area along Foxen Canyon Road.",
+      "text": "Foxen Canyon",
+      "aliases": [
+        "foxen canyon wine trail"
+      ]
+    },
+    {
+      "note": "Wine-growing valley around Los Alamos.",
+      "text": "Los Alamos Valley",
+      "aliases": []
+    },
+    {
+      "note": "Santa Ynez Valley town known for wineries and tasting rooms.",
+      "text": "Los Olivos",
+      "aliases": []
+    },
+    {
+      "note": "Santa Ynez Valley city with wine-tasting rooms.",
+      "text": "Solvang",
+      "aliases": []
+    },
+    {
+      "note": "Santa Ynez Valley city with wineries and tasting rooms.",
+      "text": "Buellton",
+      "aliases": []
+    },
+    {
+      "note": "Santa Ynez Valley town with wineries and tasting rooms.",
+      "text": "Santa Ynez",
+      "aliases": []
+    },
+    {
+      "note": "Santa Ynez Valley community near vineyards and wineries.",
+      "text": "Ballard",
+      "aliases": []
+    },
+    {
+      "note": "Wine town between Santa Maria and Buellton.",
+      "text": "Los Alamos",
+      "aliases": []
+    },
+    {
+      "note": "City with wineries and tasting rooms, including the Lompoc Wine Ghetto.",
+      "text": "Lompoc",
+      "aliases": []
+    },
+    {
+      "note": "City in the Santa Maria Valley wine region.",
+      "text": "Santa Maria",
+      "aliases": []
+    },
+    {
+      "note": "Community near Santa Maria with wine-tasting rooms.",
+      "text": "Orcutt",
+      "aliases": []
+    },
+    {
+      "note": "City with numerous urban wineries and tasting rooms.",
+      "text": "Santa Barbara",
+      "aliases": []
+    },
+    {
+      "note": "City west of Santa Barbara with wineries and tasting rooms.",
+      "text": "Goleta",
+      "aliases": []
+    },
+    {
+      "note": "Coastal city with wineries and tasting rooms.",
+      "text": "Carpinteria",
+      "aliases": []
+    }
+  ]
+}

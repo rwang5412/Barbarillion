@@ -6,6 +6,8 @@ import {
   addDays,
   bankFromBands,
   checkTimer,
+  closestAnswer,
+  editDistance,
   dayName,
   inRolloverGrace,
   isDateClosed,
@@ -24,6 +26,56 @@ const banked = (counts: number[]) => {
   const b = bands(counts);
   return bankFromBands(b).map((seed, i) => ({ seed, band: b[i]! }));
 };
+
+describe("the typo allowance", () => {
+  const bank = (...texts: string[]) => texts.map((text) => ({ text, answer: text }));
+  const streets = bank("del playa", "sabado tarde", "trigo", "pardall", "sueno", "camino pescadero", "camino del sur", "el nido", "cs 16", "cs 24", "anacapa", "santa rosa", "santa cruz");
+
+  it("counts adds, drops, changes and swaps as one edit each", () => {
+    expect(editDistance("del playa", "del playa", 2)).toBe(0);
+    expect(editDistance("del plya", "del playa", 2)).toBe(1);
+    expect(editDistance("del playaa", "del playa", 2)).toBe(1);
+    expect(editDistance("del pleya", "del playa", 2)).toBe(1);
+    expect(editDistance("del palya", "del playa", 2)).toBe(1);
+    expect(editDistance("abcdef", "uvwxyz", 2)).toBe(3);
+  });
+
+  it("forgives one slip, and two in a long answer", () => {
+    expect(closestAnswer("del plya", streets)).toBe("del playa");
+    expect(closestAnswer("pardal", streets)).toBe("pardall");
+    expect(closestAnswer("sabado trade", streets)).toBe("sabado tarde");
+    expect(closestAnswer("sabdo tarrde", streets)).toBe("sabado tarde");
+    expect(closestAnswer("camino pescadaro", streets)).toBe("camino pescadero");
+  });
+
+  it("does not correct short answers at all", () => {
+    expect(closestAnswer("trgo", streets)).toBeNull();
+    expect(closestAnswer("suen", streets)).toBeNull();
+    expect(closestAnswer("trigi", streets)).toBe("trigo");
+  });
+
+  it("does not correct a guess that is merely nearby", () => {
+    expect(closestAnswer("del pl", streets)).toBeNull(); // too many letters missing
+    expect(closestAnswer("playa", streets)).toBeNull();
+    expect(closestAnswer("bel playa", streets)).toBeNull(); // wrong first letter
+    expect(closestAnswer("sabado noche", streets)).toBeNull();
+    expect(closestAnswer("camino", streets)).toBeNull();
+    expect(closestAnswer("anacapaxyz", streets)).toBeNull();
+  });
+
+  it("never changes a number", () => {
+    expect(closestAnswer("cs 26", streets)).toBeNull();
+    expect(closestAnswer("cs 1 6", bank("cs 16"))).toBeNull();
+    expect(closestAnswer("phys 16", bank("physics 16", "phys 6l"))).toBeNull();
+  });
+
+  it("refuses to choose between two answers that are equally close", () => {
+    expect(closestAnswer("santa rosz", streets)).toBe("santa rosa");
+    expect(closestAnswer("santa cros", bank("santa cruz", "santa rosa"))).toBeNull();
+    // Two aliases of the same answer are not a tie.
+    expect(closestAnswer("del plaia", [{ text: "del playa", answer: 1 }, { text: "del playa drive", answer: 1 }])).toBe(1);
+  });
+});
 
 describe("normalize", () => {
   it("lowercases, trims, strips punctuation and drops a leading 'the'", () => {
@@ -117,16 +169,25 @@ describe("rarity bank", () => {
     expect(validateBank(banked([1, 1, 2, 2, 2]), { checkBands: true, minAnswers: 8 })).toEqual([]);
     expect(validateBank(banked([1, 3, 6, 20, 19]), { minAnswers: 50 }).join(" ")).toContain("49");
   });
-  it("uses the fixed weights from a total weight of 281 up to 560, and rejects 561", () => {
+  it("uses the fixed weights from a total weight of 281 up to 560", () => {
     const w281 = [1, 3, 6, 5, 45];
     const w560 = [2, 6, 10, 30, 32];
-    const w561 = [2, 6, 10, 30, 33];
     for (const counts of [w281, w560]) {
       const seeds = bankFromBands(bands(counts));
       expect(seeds[0]! / seeds[seeds.length - 1]!).toBe(60); // band 1 is 60 times band 5
       expect(validateBank(banked(counts), { checkBands: true })).toEqual([]);
     }
-    expect(validateBank(banked(w561), { checkBands: true }).join(" ")).toContain("weight 561");
+  });
+  it("makes band 5 rarer on a very long list, so 400 athletes or 1,000 clubs still fit", () => {
+    for (const counts of [[2, 6, 10, 30, 33], [1, 4, 8, 20, 385], [1, 4, 8, 20, 1050], [2, 4, 8, 20, 3000]]) {
+      expect(validateBank(banked(counts), { checkBands: true }), counts.join("/")).toEqual([]);
+    }
+    const seeds = bankFromBands(bands([1, 4, 8, 20, 1050]));
+    const total = seeds.reduce((a, b) => a + b, 0);
+    expect(seeds[0]! / total).toBeGreaterThanOrEqual(0.1);
+    expect(seeds[seeds.length - 1]! / total).toBeLessThan(0.005);
+    // Bands 1 to 4 too heavy on their own: no scaling can fix that.
+    expect(validateBank(banked([3, 8, 14, 10, 5]), { checkBands: true }).join(" ")).toContain("bands 1 to 4");
   });
   it("lets band 1 take up the difference on a short list", () => {
     // A 20-person roster: far too light for the fixed weights (total 222).

@@ -73,6 +73,14 @@ Return the people the page presents as CURRENT members: active members, officers
 - Leave out alumni, founders, advisors, coaches, staff, sponsors and anyone quoted or mentioned in passing.
 - If the page does not list current members, set lists_current_members to false and return an empty list.`;
 
+const FACULTY_SYSTEM = `You copy a faculty list out of the text of a web page. The page is an academic department's page in the official UC Santa Barbara General Catalog.
+
+Return the people the page lists as CURRENT faculty of the department.
+- Copy each name exactly as it is written on the page. Never complete, correct or guess a name. Never add a person who is not on the page.
+- "role" is the person's academic title as written (Professor, Associate Professor, Assistant Professor, Teaching Professor, Lecturer), without degrees, universities, years or research areas.
+- Leave out emeriti and emeritae, affiliated faculty whose home is another department, staff, advisors, and anyone named only as a contact.
+- If the page does not list faculty, set lists_current_members to false and return an empty list.`;
+
 export interface ExtractResult {
   listsMembers: boolean;
   members: Member[];
@@ -81,12 +89,17 @@ export interface ExtractResult {
   truncated: boolean;
 }
 
-export async function extractMembers(ai: AiClient, orgName: string, page: Page): Promise<ExtractResult> {
+export async function extractMembers(
+  ai: AiClient,
+  orgName: string,
+  page: Page,
+  kind: "members" | "faculty" = "members",
+): Promise<ExtractResult> {
   const truncated = page.text.length > MAX_PAGE_CHARS;
   const text = page.text.slice(0, MAX_PAGE_CHARS);
   const result = await ai.completeJson({
     purpose: "roster-extract",
-    system: MEMBERS_SYSTEM,
+    system: kind === "faculty" ? FACULTY_SYSTEM : MEMBERS_SYSTEM,
     user: `Organization: ${orgName}\nPage: ${page.url}\n\nPage text:\n${text}`,
     schemaName: "member_list",
     jsonSchema: MEMBERS_SCHEMA,

@@ -14,7 +14,7 @@ import {
   promptFileSchema,
 } from "@barbarillion/db";
 import { TEST_DATABASE_URL, fixtureContent, fixturePrompt, resetDb, setupTestDb } from "@barbarillion/db/testing";
-import { tierFor } from "@barbarillion/rules";
+import { tierFor, validateBank, bankFromBands } from "@barbarillion/rules";
 import { type AiClient, bankUpdate, draftPrompt } from "@barbarillion/worker";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { buildBank, exportDrafts } from "../src/index";
@@ -206,3 +206,26 @@ describe("development sample content", () => {
     expect(hit.rows).toEqual([{ canonical_text: "Ivory Coast" }]);
   });
 });
+
+describe("suggested bands", () => {
+  it("gives every list from 5 to 1,200 answers a bank that passes the checks", async () => {
+    const { bandCounts, bandsFromTop } = await import("../src/index");
+    for (const n of [5, 6, 8, 9, 11, 12, 14, 20, 26, 40, 60, 84, 139, 172, 418, 431, 560, 1084, 1200]) {
+      const counts = bandCounts(n);
+      expect(counts.reduce((a, b) => a + b, 0)).toBe(n);
+      expect(Math.min(...counts), `n=${n}`).toBeGreaterThanOrEqual(1);
+      const bands = bandsFromTop(n, []);
+      const seeds = bankFromBands(bands);
+      expect(validateBank(seeds.map((seed, i) => ({ seed, band: bands[i] })), { checkBands: true, minAnswers: 5 }), `n=${n}`).toEqual([]);
+    }
+  });
+  it("puts the chosen answers on top, ignores bad numbers, and fills a short ranking in list order", async () => {
+    const { bandsFromTop } = await import("../src/index");
+    const bands = bandsFromTop(20, [19, 19, 99, -1, 7]);
+    expect(bands[19]).toBe(1);
+    expect(bands[7]).toBe(1);
+    expect(bands[0]).toBe(2); // the first unranked answer follows the two chosen ones
+    expect(bands.filter((b) => b === 5).length).toBe(20 - 2 - 2 - 3 - 5);
+  });
+});
+

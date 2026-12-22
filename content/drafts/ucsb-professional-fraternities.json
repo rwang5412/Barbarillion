@@ -1,0 +1,59 @@
+{
+  "id": "ucsb-professional-fraternities",
+  "text": "Name a professional fraternity at UCSB",
+  "kind": "other",
+  "minAnswers": 10,
+  "notes": "From the organizations table. Add aliases and a band to every answer.",
+  "answers": [
+    {
+      "text": "Alpha Kappa Psi",
+      "aliases": [],
+      "source": "https://www.ucsb-akpsi.com"
+    },
+    {
+      "text": "Alpha Sigma Kappa",
+      "aliases": [],
+      "source": "https://ucsb-ask.weebly.com/"
+    },
+    {
+      "text": "Delta Epsilon Mu",
+      "aliases": [],
+      "source": "https://www.ucsbdem.com"
+    },
+    {
+      "text": "Delta Sigma Pi",
+      "aliases": [],
+      "source": "https://www.ucsb-dsp.com"
+    },
+    {
+      "text": "Mu Delta",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Phi Alpha Delta",
+      "aliases": [],
+      "source": "https://membershipucsbpad.wixsite.com/my-site-1"
+    },
+    {
+      "text": "Phi Delta Epsilon",
+      "aliases": [],
+      "source": "https://www.ucsbphide.org"
+    },
+    {
+      "text": "Rho Psi Eta",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Sigma Eta Pi",
+      "aliases": [],
+      "source": "UCSB chapter directory"
+    },
+    {
+      "text": "Theta Tau",
+      "aliases": [],
+      "source": "https://www.ucsbthetatau.com"
+    }
+  ]
+}

@@ -11,3 +11,6 @@ content/drafts/people-*.json
 content/prompts/people-*.json
 rosters/
 .neon
+
+# Database exports and backups: contain names.
+exports/

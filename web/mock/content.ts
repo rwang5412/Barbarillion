@@ -1,4 +1,13 @@
-// DEV FIXTURES ONLY. Not game content.
+import { existsSync, readFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+// DEV ONLY. The dev server plays day 1 of the real content: the first date in
+// `content/schedule.json`, read straight from the reviewed files in
+// `content/prompts/`. It reads them on the server side, so no answer reaches
+// the browser (rule 2), and it writes nothing: the game tables are still
+// filled only by the loader (rule 7). If the content files are missing it
+// falls back to the short made-up lists below.
 //
 // Real content lives in `content/` and reaches the game only through the
 // loader (rule 7). These short lists and made-up seed counts exist so the
@@ -17,7 +26,7 @@ export interface MockPrompt {
   answers: MockAnswer[];
 }
 
-export const MOCK_PROMPTS: MockPrompt[] = [
+const FIXTURE_PROMPTS: MockPrompt[] = [
   {
     id: "mock-res-hall",
     text: "Name a UCSB residence hall",
@@ -134,3 +143,41 @@ export const MOCK_PROMPTS: MockPrompt[] = [
     ],
   },
 ];
+
+
+interface ContentFile {
+  id: string;
+  text: string;
+  answers: { text: string; aliases?: string[]; seed: number }[];
+}
+
+function contentDir(): string | null {
+  const here = dirname(fileURLToPath(import.meta.url));
+  const candidates = [resolve(here, "../../content"), resolve(process.cwd(), "../content"), resolve(process.cwd(), "content")];
+  return candidates.find((dir) => existsSync(resolve(dir, "schedule.json"))) ?? null;
+}
+
+/** Day 1 of the real schedule, or null if it cannot be read. */
+function dayOne(): MockPrompt[] | null {
+  try {
+    const dir = contentDir();
+    if (!dir) return null;
+    const schedule = JSON.parse(readFileSync(resolve(dir, "schedule.json"), "utf8")) as Record<string, string[]>;
+    const first = Object.keys(schedule).sort()[0];
+    const ids = first ? schedule[first] : undefined;
+    if (!ids?.length) return null;
+    return ids.map((id) => {
+      const file = JSON.parse(readFileSync(resolve(dir, "prompts", `${id}.json`), "utf8")) as ContentFile;
+      return {
+        id: file.id,
+        text: file.text,
+        answers: file.answers.map((a) => ({ canonical: a.text, seed: a.seed, aliases: a.aliases })),
+      };
+    });
+  } catch (err) {
+    console.warn(`[mock] could not read day 1 from content/: ${(err as Error).message}. Using fixtures.`);
+    return null;
+  }
+}
+
+export const MOCK_PROMPTS: MockPrompt[] = dayOne() ?? FIXTURE_PROMPTS;

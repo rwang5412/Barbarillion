@@ -49,12 +49,29 @@ export function bandWeight(band: number): number {
  * their weight gives on a total of 400 (7%, 3%, 1% and 0.25%) and the band 1
  * answers split what is left, which is always more than 10% each.
  *
- * The seed total lands near 1,000 either way.
+ * A very long list, such as every athlete or every student organization, has
+ * so many band 5 answers that their combined weight would push the top bands
+ * below their tiers. There, bands 1 to 4 are scaled up by a whole number
+ * until the list fits again, which makes each band 5 answer rarer. That is
+ * allowed: the last tier has no lower limit. It cannot rescue a list whose
+ * bands 1 to 4 are too heavy on their own.
+ *
+ * The seed total lands near 1,000 where it can.
  */
 export function bankFromBands(bands: readonly number[]): number[] {
   const weights = bands.map(bandWeight);
   const total = weights.reduce((sum, w) => sum + w, 0);
   const top = bands.filter((b) => b === 1).length;
+  if (total > BAND_WEIGHT_MAX) {
+    const deepest = BAND_WEIGHTS.length;
+    const tail = bands.filter((b) => b === deepest).length; // band 5 weighs 1 each
+    const upper = total - tail;
+    if (upper < BAND_WEIGHT_MAX && tail > 0) {
+      const scale = Math.ceil(tail / (BAND_WEIGHT_MAX - upper));
+      const factor = Math.max(1, Math.round(SEED_BASE / (upper * scale + tail)));
+      return bands.map((b, i) => (b === deepest ? 1 : weights[i]! * scale) * factor);
+    }
+  }
   if (total > BAND_WEIGHT_MIN || top === 0) {
     const factor = Math.max(1, Math.round(SEED_BASE / total));
     return weights.map((w) => w * factor);
@@ -101,12 +118,12 @@ export function validateBank(
       const weight = answers.reduce((sum, a) => sum + (a.band ? bandWeight(a.band) : 0), 0);
       const hint =
         weight > BAND_WEIGHT_MAX
-          ? "too many answers sit in the top bands: move answers down a band or split the prompt"
+          ? "too many answers sit in bands 1 to 4: move answers down a band or split the prompt"
           : weight <= BAND_WEIGHT_MIN
             ? "a short list needs at least one answer in band 1"
             : "check the bands";
       errors.push(
-        `${misplaced} answers fall outside their band's tier (total weight ${weight}, at most ${BAND_WEIGHT_MAX} allowed); ${hint}`,
+        `${misplaced} answers fall outside their band's tier (total weight ${weight}); ${hint}`,
       );
     }
   }

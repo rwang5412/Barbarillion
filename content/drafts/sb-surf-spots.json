@@ -1,0 +1,286 @@
+{
+  "id": "sb-surf-spots",
+  "kind": "place",
+  "text": "Name a surf spot in Santa Barbara County",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "Point break at the Santa Barbara–Ventura county line.",
+      "text": "Rincon Point",
+      "aliases": [
+        "rincon",
+        "queen of the coast"
+      ]
+    },
+    {
+      "note": "A section of the Rincon surf break.",
+      "text": "The Cove",
+      "aliases": [
+        "rincon cove"
+      ]
+    },
+    {
+      "note": "A section of Rincon near the creek mouth.",
+      "text": "Rivermouth",
+      "aliases": [
+        "rincon rivermouth"
+      ]
+    },
+    {
+      "note": "The outer section of the Rincon surf break.",
+      "text": "Indicator",
+      "aliases": [
+        "rincon indicator"
+      ]
+    },
+    {
+      "note": "Beach break in Carpinteria.",
+      "text": "Carpinteria State Beach",
+      "aliases": [
+        "carpinteria beach"
+      ]
+    },
+    {
+      "note": "Surf spot east of Carpinteria State Beach.",
+      "text": "Tar Pits",
+      "aliases": [
+        "carpinteria tar pits"
+      ]
+    },
+    {
+      "note": "Beach break west of Carpinteria.",
+      "text": "Santa Claus Lane",
+      "aliases": [
+        "santa claus beach"
+      ]
+    },
+    {
+      "note": "Surf spot near Santa Claus Lane.",
+      "text": "Sand Point",
+      "aliases": []
+    },
+    {
+      "note": "Surf spot near Summerland.",
+      "text": "Loon Point",
+      "aliases": []
+    },
+    {
+      "note": "Surf spot below the community of Summerland.",
+      "text": "Summerland Beach",
+      "aliases": [
+        "summerland"
+      ]
+    },
+    {
+      "note": "Summerland beach and surf spot.",
+      "text": "Lookout Park",
+      "aliases": [
+        "lookout"
+      ]
+    },
+    {
+      "note": "Surf break in the Montecito area.",
+      "text": "Fernald Point",
+      "aliases": [
+        "fernalds"
+      ]
+    },
+    {
+      "note": "Reef break off Montecito.",
+      "text": "Hammonds",
+      "aliases": [
+        "hammonds reef"
+      ]
+    },
+    {
+      "note": "Surf spot in Montecito.",
+      "text": "Miramar Beach",
+      "aliases": [
+        "miramar"
+      ]
+    },
+    {
+      "note": "Beach break in Montecito.",
+      "text": "Butterfly Beach",
+      "aliases": [
+        "butterfly"
+      ]
+    },
+    {
+      "note": "Santa Barbara beach with surfable waves.",
+      "text": "East Beach",
+      "aliases": []
+    },
+    {
+      "note": "Break beside the Santa Barbara Harbor entrance.",
+      "text": "Santa Barbara Sandspit",
+      "aliases": [
+        "sandspit",
+        "spit"
+      ]
+    },
+    {
+      "note": "Point break west of Santa Barbara Harbor.",
+      "text": "Leadbetter Point",
+      "aliases": [
+        "leadbetter",
+        "leadbetter beach"
+      ]
+    },
+    {
+      "note": "Santa Barbara surf spot below Mesa Lane.",
+      "text": "Mesa Lane",
+      "aliases": [
+        "mesa lane beach"
+      ]
+    },
+    {
+      "note": "Santa Barbara surf spot accessed from the Mesa.",
+      "text": "Thousand Steps",
+      "aliases": [
+        "1000 steps",
+        "thousand steps beach"
+      ]
+    },
+    {
+      "note": "Santa Barbara beach break.",
+      "text": "Arroyo Burro Beach",
+      "aliases": [
+        "hendrys beach",
+        "hendrys"
+      ]
+    },
+    {
+      "note": "Surf spot below the More Mesa bluffs.",
+      "text": "More Mesa",
+      "aliases": [
+        "more mesa beach"
+      ]
+    },
+    {
+      "note": "Beach break east of UCSB.",
+      "text": "Goleta Beach",
+      "aliases": [
+        "goleta beach park"
+      ]
+    },
+    {
+      "note": "Point break on the UCSB campus.",
+      "text": "Campus Point",
+      "aliases": [
+        "campus",
+        "ucsb point"
+      ]
+    },
+    {
+      "note": "Surf spot along the UCSB and Isla Vista shoreline.",
+      "text": "Depressions",
+      "aliases": []
+    },
+    {
+      "note": "Surf spot west of Isla Vista.",
+      "text": "Devereux",
+      "aliases": [
+        "devs",
+        "devereux beach"
+      ]
+    },
+    {
+      "note": "Beach break at Coal Oil Point Reserve.",
+      "text": "Sands Beach",
+      "aliases": [
+        "sands"
+      ]
+    },
+    {
+      "note": "Point and surf area at the western edge of Isla Vista.",
+      "text": "Coal Oil Point",
+      "aliases": [
+        "coal oil"
+      ]
+    },
+    {
+      "note": "Surf spot near the Ritz-Carlton Bacara in Goleta.",
+      "text": "Haskell's Beach",
+      "aliases": [
+        "haskells"
+      ]
+    },
+    {
+      "note": "Surf area west of Goleta.",
+      "text": "Dos Pueblos",
+      "aliases": [
+        "dos pueblos beach"
+      ]
+    },
+    {
+      "note": "Reef break on the Gaviota Coast.",
+      "text": "Naples",
+      "aliases": [
+        "naples reef"
+      ]
+    },
+    {
+      "note": "Surf spot along the Gaviota Coast.",
+      "text": "Tajiguas",
+      "aliases": [
+        "tajiguas beach"
+      ]
+    },
+    {
+      "note": "Gaviota Coast point break.",
+      "text": "El Capitán State Beach",
+      "aliases": [
+        "el capitan",
+        "el cap"
+      ]
+    },
+    {
+      "note": "Gaviota Coast beach and surf spot.",
+      "text": "Refugio State Beach",
+      "aliases": [
+        "refugio"
+      ]
+    },
+    {
+      "note": "Beach and surf area at Gaviota.",
+      "text": "Gaviota State Beach",
+      "aliases": [
+        "gaviota"
+      ]
+    },
+    {
+      "note": "Beach breaks near Lompoc.",
+      "text": "Jalama Beach",
+      "aliases": [
+        "jalama"
+      ]
+    },
+    {
+      "note": "Surf break at Jalama Beach.",
+      "text": "Tarantulas",
+      "aliases": [
+        "tarantula"
+      ]
+    },
+    {
+      "note": "Beach near Lompoc with surfable waves; access may be restricted.",
+      "text": "Surf Beach",
+      "aliases": [
+        "surf"
+      ]
+    },
+    {
+      "note": "Remote surf area on the northern Santa Barbara County coast.",
+      "text": "Point Sal",
+      "aliases": []
+    },
+    {
+      "note": "Coastal dune area with beach-break surf at the county's northern edge.",
+      "text": "Guadalupe-Nipomo Dunes",
+      "aliases": [
+        "guadalupe dunes"
+      ]
+    }
+  ]
+}

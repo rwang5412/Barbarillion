@@ -1,0 +1,332 @@
+{
+  "id": "ucsb-research",
+  "kind": "other",
+  "text": "Name a research center or institute at UCSB",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "answers": [
+    {
+      "note": "UCSB institute for theoretical physics research.",
+      "text": "Kavli Institute for Theoretical Physics",
+      "aliases": [
+        "kitp"
+      ]
+    },
+    {
+      "note": "UCSB institute focused on nanoscale science and technology.",
+      "text": "California NanoSystems Institute",
+      "aliases": [
+        "cnsi"
+      ]
+    },
+    {
+      "note": "Biotechnology research institute headquartered at UCSB.",
+      "text": "Institute for Collaborative Biotechnologies",
+      "aliases": [
+        "icb"
+      ]
+    },
+    {
+      "note": "UCSB institute for energy-efficiency research.",
+      "text": "Institute for Energy Efficiency",
+      "aliases": [
+        "iee"
+      ]
+    },
+    {
+      "note": "UCSB institute studying Earth systems through computation.",
+      "text": "Institute for Computational Earth System Science",
+      "aliases": [
+        "icess"
+      ]
+    },
+    {
+      "note": "UCSB institute for interdisciplinary Earth science.",
+      "text": "Earth Research Institute",
+      "aliases": [
+        "eri"
+      ]
+    },
+    {
+      "note": "UCSB institute for marine research.",
+      "text": "Marine Science Institute",
+      "aliases": [
+        "msi"
+      ]
+    },
+    {
+      "note": "UCSB interdisciplinary materials research center.",
+      "text": "Materials Research Laboratory",
+      "aliases": [
+        "mrl"
+      ]
+    },
+    {
+      "note": "UCSB institute supporting social science research.",
+      "text": "Institute for Social, Behavioral, and Economic Research",
+      "aliases": [
+        "isber"
+      ]
+    },
+    {
+      "note": "UCSB center for population research.",
+      "text": "Broom Center for Demography",
+      "aliases": [
+        "broom center"
+      ]
+    },
+    {
+      "note": "UCSB research center focused on Black communities and the African diaspora.",
+      "text": "Center for Black Studies Research",
+      "aliases": [
+        "cbsr",
+        "black studies research center"
+      ]
+    },
+    {
+      "note": "UCSB institute supporting Chicana and Chicano studies research.",
+      "text": "Chicano Studies Institute",
+      "aliases": [
+        "csi"
+      ]
+    },
+    {
+      "note": "UCSB center for research and programming on Taiwan.",
+      "text": "Center for Taiwan Studies",
+      "aliases": [
+        "taiwan studies center"
+      ]
+    },
+    {
+      "note": "UCSB center for Middle Eastern studies.",
+      "text": "Center for Middle East Studies",
+      "aliases": [
+        "cmes",
+        "middle east studies center"
+      ]
+    },
+    {
+      "note": "UCSB center for interdisciplinary global studies.",
+      "text": "Orfalea Center for Global and International Studies",
+      "aliases": [
+        "orfalea center"
+      ]
+    },
+    {
+      "note": "UCSB center for research on the Cold War and international history.",
+      "text": "Center for Cold War Studies and International History",
+      "aliases": [
+        "cold war studies center"
+      ]
+    },
+    {
+      "note": "UCSB center studying information technology and its social implications.",
+      "text": "Center for Information Technology and Society",
+      "aliases": [
+        "cits"
+      ]
+    },
+    {
+      "note": "UCSB center for research on control and dynamical systems.",
+      "text": "Center for Control, Dynamical Systems and Computation",
+      "aliases": [
+        "ccdc"
+      ]
+    },
+    {
+      "note": "UCSB center for interdisciplinary bioengineering research.",
+      "text": "Center for Bioengineering",
+      "aliases": []
+    },
+    {
+      "note": "UCSB center connecting research, education, and outreach.",
+      "text": "Center for Science and Engineering Partnerships",
+      "aliases": [
+        "csep"
+      ]
+    },
+    {
+      "note": "UCSB center for research on polymers and organic materials.",
+      "text": "Center for Polymers and Organic Solids",
+      "aliases": [
+        "cpos"
+      ]
+    },
+    {
+      "note": "UCSB center for spintronics and quantum research.",
+      "text": "Center for Spintronics and Quantum Computation",
+      "aliases": [
+        "csqc"
+      ]
+    },
+    {
+      "note": "UCSB center for quantum materials research.",
+      "text": "Quantum Foundry",
+      "aliases": [
+        "ucsb quantum foundry"
+      ]
+    },
+    {
+      "note": "UCSB research center focused on energy-efficient materials.",
+      "text": "Center for Energy Efficient Materials",
+      "aliases": [
+        "ceem"
+      ]
+    },
+    {
+      "note": "UCSB center for lighting and electronic materials research.",
+      "text": "Solid State Lighting and Energy Electronics Center",
+      "aliases": [
+        "ssleec"
+      ]
+    },
+    {
+      "note": "UCSB center that studied the societal implications of nanotechnology.",
+      "text": "Center for Nanotechnology in Society",
+      "aliases": [
+        "cns"
+      ]
+    },
+    {
+      "note": "UCSB-affiliated center for ecological synthesis.",
+      "text": "National Center for Ecological Analysis and Synthesis",
+      "aliases": [
+        "nceas"
+      ]
+    },
+    {
+      "note": "UCSB center for biodiversity research and ecological restoration.",
+      "text": "Cheadle Center for Biodiversity and Ecological Restoration",
+      "aliases": [
+        "cheadle center",
+        "ccber"
+      ]
+    },
+    {
+      "note": "UCSB center for interdisciplinary spatial research.",
+      "text": "Center for Spatial Studies",
+      "aliases": [
+        "spatial studies center"
+      ]
+    },
+    {
+      "note": "UCSB center for research and action on climate justice.",
+      "text": "Center for Climate Justice",
+      "aliases": [
+        "climate justice center"
+      ]
+    },
+    {
+      "note": "UCSB center supporting research on Latin America and Iberia.",
+      "text": "Center for Latin American and Iberian Research",
+      "aliases": [
+        "clair"
+      ]
+    },
+    {
+      "note": "UCSB center supporting interdisciplinary humanities research.",
+      "text": "Interdisciplinary Humanities Center",
+      "aliases": [
+        "ihc"
+      ]
+    },
+    {
+      "note": "UCSB center for media research, education, and public programming.",
+      "text": "Carsey-Wolf Center",
+      "aliases": [
+        "cwc"
+      ]
+    },
+    {
+      "note": "UCSB center connecting teaching and research.",
+      "text": "Center for Innovative Teaching, Research, and Learning",
+      "aliases": [
+        "citral"
+      ]
+    },
+    {
+      "note": "UCSB center for research in evolutionary psychology.",
+      "text": "Center for Evolutionary Psychology",
+      "aliases": [
+        "cep"
+      ]
+    },
+    {
+      "note": "UCSB center for autism research, training, and services.",
+      "text": "Koegel Autism Center",
+      "aliases": [
+        "koegel center"
+      ]
+    },
+    {
+      "note": "UCSB center for financial mathematics and actuarial research.",
+      "text": "Center for Financial Mathematics and Actuarial Research",
+      "aliases": [
+        "cfmar"
+      ]
+    },
+    {
+      "note": "UCSB center for research on Sikh and Punjabi traditions.",
+      "text": "Center for Sikh and Punjabi Studies",
+      "aliases": [
+        "sikh and punjabi studies center"
+      ]
+    },
+    {
+      "note": "UCSB center supporting Buddhist studies research.",
+      "text": "Center for Buddhist Studies",
+      "aliases": [
+        "buddhist studies center"
+      ]
+    },
+    {
+      "note": "UCSB center for research and programming in Jewish studies.",
+      "text": "Center for Jewish Studies",
+      "aliases": [
+        "jewish studies center"
+      ]
+    },
+    {
+      "note": "UCSB center supporting the study of South Asia.",
+      "text": "Center for South Asian Studies",
+      "aliases": [
+        "south asian studies center"
+      ]
+    },
+    {
+      "note": "UCSB center supporting research and education on East Asia.",
+      "text": "East Asia Center",
+      "aliases": [
+        "eac"
+      ]
+    },
+    {
+      "note": "UCSB center for Portuguese-language and Lusophone studies.",
+      "text": "Center for Portuguese Studies",
+      "aliases": [
+        "portuguese studies center"
+      ]
+    },
+    {
+      "note": "UCSB center for stem cell research.",
+      "text": "Center for Stem Cell Biology and Engineering",
+      "aliases": [
+        "csbe",
+        "stem cell center"
+      ]
+    },
+    {
+      "note": "UCSB center for computational analysis of biological images.",
+      "text": "Center for Bio-Image Informatics",
+      "aliases": [
+        "cbii"
+      ]
+    },
+    {
+      "note": "UCSB center for research on digital games.",
+      "text": "Center for Digital Games Research",
+      "aliases": [
+        "cdgr"
+      ]
+    }
+  ]
+}
