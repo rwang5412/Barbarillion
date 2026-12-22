@@ -7,7 +7,9 @@ import type { ContentfulStatusCode } from "hono/utils/http-status";
 import { type VerifyGoogle, getMe, setDisplayName, signIn } from "./accounts";
 import type { ApiConfig } from "./config";
 import { HttpError } from "./errors";
-import { getSummary, getToday, nextPrompt, resetRun, submitAnswer } from "./game";
+import { saveFeedback } from "./feedback";
+import { getAnswers, getSummary, getCalendar,
+  getToday, nextPrompt, resetRun, submitAnswer } from "./game";
 import { leaderboardCache } from "./leaderboard";
 import { newPlayerLimiter } from "./ratelimit";
 
@@ -30,6 +32,8 @@ export function createApp(deps: AppDeps): Hono {
   const now = deps.now ?? (() => new Date());
   const clientIp = deps.clientIp ?? (() => "unknown");
   const allowNewPlayer = newPlayerLimiter(config.newPlayersPerIpPerHour);
+  // Notes from the landing page: a handful an hour per address is plenty.
+  const allowFeedback = newPlayerLimiter(5);
   const leaderboard = leaderboardCache(pool, config.leaderboardCacheSeconds);
   const app = new Hono();
 
@@ -86,7 +90,10 @@ export function createApp(deps: AppDeps): Hono {
     }
   });
 
-  app.get("/api/today", async (c) => c.json(await getToday(pool, await readPlayer(c), now())));
+  // `?date=` asks about one day from the calendar; without it, the current run.
+  app.get("/api/today", async (c) => c.json(await getToday(pool, await readPlayer(c), now(), c.req.query("date"))));
+
+  app.get("/api/calendar", async (c) => c.json(await getCalendar(pool, await readPlayer(c), now())));
 
   app.post("/api/run/next", async (c) => {
     let playerId = await readPlayer(c);
@@ -94,13 +101,15 @@ export function createApp(deps: AppDeps): Hono {
       if (!allowNewPlayer(clientIp(c), now())) throw new HttpError(429, "rate_limited");
       playerId = randomUUID();
     }
-    const prompt = await nextPrompt(pool, playerId, now());
+    const { date } = await body(c);
+    if (date !== undefined && typeof date !== "string") throw new HttpError(400, "bad_request");
+    const prompt = await nextPrompt(pool, playerId, now(), date);
     await writePlayer(c, playerId);
     return c.json(prompt);
   });
 
   app.post("/api/run/answer", async (c) => {
-    const { promptId, text } = await body(c);
+    const { promptId, text, exact } = await body(c);
     if (typeof promptId !== "string" || !promptId) throw new HttpError(400, "bad_request");
     const result = await submitAnswer(
       pool,
@@ -108,11 +117,23 @@ export function createApp(deps: AppDeps): Hono {
       promptId,
       typeof text === "string" ? text : "",
       now(),
+      exact === true,
     );
     return c.json(result);
   });
 
-  app.get("/api/run/summary", async (c) => c.json(await getSummary(pool, await readPlayer(c), now())));
+  app.get("/api/run/summary", async (c) => c.json(await getSummary(pool, await readPlayer(c), now(), c.req.query("date"))));
+
+  app.get("/api/run/answers", async (c) =>
+    c.json(await getAnswers(pool, await readPlayer(c), now(), Number(c.req.query("position")), c.req.query("date"))),
+  );
+
+  app.post("/api/feedback", async (c) => {
+    const { kind, text } = await body(c);
+    if (!allowFeedback(clientIp(c), now())) throw new HttpError(429, "rate_limited");
+    await saveFeedback(pool, now(), kind, text);
+    return c.json({ ok: true });
+  });
 
   app.post("/api/auth/google", async (c) => {
     const { credential } = await body(c);

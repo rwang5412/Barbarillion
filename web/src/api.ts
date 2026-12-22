@@ -40,6 +40,20 @@ export interface SummaryRow extends Scored {
   prompt: string;
 }
 
+/** One accepted answer in a finished prompt's bank. */
+export interface BankAnswer {
+  canonical: string;
+  share: number;
+  tier: TierKey;
+  points: number;
+}
+
+export interface PromptAnswers {
+  position: number;
+  prompt: string;
+  answers: BankAnswer[];
+}
+
 export interface Summary {
   date: string;
   day: DayName;
@@ -53,6 +67,17 @@ export interface Leaderboard {
   top: { rank: number; displayName: string; points: number }[];
   totals: { points: number; players: number }[];
   generatedAt: number;
+}
+
+export interface CalendarDay {
+  date: string;
+  run: RunStatus;
+  points: number | null; // null until the day has been started
+}
+
+export interface Calendar {
+  today: string;
+  days: CalendarDay[]; // every playable day, oldest first; never a future day
 }
 
 export interface Me {
@@ -87,12 +112,22 @@ async function request<T>(method: "GET" | "POST" | "PUT", path: string, body?: u
   return (await res.json()) as T;
 }
 
+const when = (date?: string) => (date ? `?date=${encodeURIComponent(date)}` : "");
+
 export const api = {
-  today: () => request<Today>("GET", "/api/today"),
-  next: () => request<ServedPrompt>("POST", "/api/run/next"),
-  answer: (promptId: string, text: string) =>
-    request<AnswerResult>("POST", "/api/run/answer", { promptId, text }),
-  summary: () => request<Summary>("GET", "/api/run/summary"),
+  // A `date` asks for one earlier day from the calendar; without it, the current run.
+  today: (date?: string) => request<Today>("GET", `/api/today${when(date)}`),
+  calendar: () => request<Calendar>("GET", "/api/calendar"),
+  next: (date?: string) => request<ServedPrompt>("POST", "/api/run/next", date ? { date } : undefined),
+  /** `exact` is the player's setting: turn the typo allowance off for this answer. */
+  answer: (promptId: string, text: string, exact = false) =>
+    request<AnswerResult>("POST", "/api/run/answer", exact ? { promptId, text, exact } : { promptId, text }),
+  summary: (date?: string) => request<Summary>("GET", `/api/run/summary${when(date)}`),
+  /** A finished prompt's whole bank. The server refuses until the run is complete. */
+  answers: (position: number, date?: string) =>
+    request<PromptAnswers>("GET", `/api/run/answers?position=${position}${date ? `&date=${encodeURIComponent(date)}` : ""}`),
+  /** A note from the landing page: only the kind and the text are sent. */
+  feedback: (kind: "feedback" | "idea", text: string) => request<{ ok: true }>("POST", "/api/feedback", { kind, text }),
   leaderboard: () => request<Leaderboard>("GET", "/api/leaderboard?period=day"),
   me: () => request<Me>("GET", "/api/me"),
   setName: (displayName: string) => request<{ displayName: string }>("PUT", "/api/me/name", { displayName }),

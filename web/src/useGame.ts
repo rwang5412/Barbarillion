@@ -2,6 +2,7 @@
 // The server owns every rule. This hook only tracks which screen to show.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { settings } from "./settings";
 import { DAY_NAMES, type DayName } from "@barbarillion/rules";
 import { api, ApiError, type AnswerResult, type RunStatus, type Summary } from "./api";
 
@@ -39,8 +40,10 @@ interface State {
   rejected: number;
   /** The server is taking no more tries on the current prompt. */
   outOfTries: boolean;
-  /** Where today's run stood when the page opened. Decides the landing button's wording. */
+  /** Where the run stood when the day was opened. Decides the landing button's wording. */
   run: RunStatus;
+  /** The earlier day being played, picked from the calendar. Null means today. */
+  archive: string | null;
 }
 
 const initial: State = {
@@ -56,6 +59,7 @@ const initial: State = {
   rejected: 0,
   outOfTries: false,
   run: "not_started",
+  archive: null,
 };
 
 export interface Game extends State {
@@ -65,6 +69,9 @@ export interface Game extends State {
   next: () => void;
   retry: () => void;
   devReset: () => void;
+  /** Switches to another day from the calendar; null goes back to today. */
+  home: () => void;
+  openDay: (date: string | null) => void;
 }
 
 /** Dev builds only: `?day=friday` previews another day's design. */
@@ -79,6 +86,7 @@ export function useGame(): Game {
   const inFlight = useRef(false);
   const promptRef = useRef<ActivePrompt | null>(null);
   promptRef.current = state.prompt;
+  const archiveRef = useRef<string | null>(null);
 
   const fail = useCallback((err: unknown) => {
     const error: GameError = err instanceof ApiError && err.status > 0 ? "unavailable" : "unreachable";
@@ -104,13 +112,13 @@ export function useGame(): Game {
   );
 
   const showSummary = useCallback(async () => {
-    const summary = await api.summary();
+    const summary = await api.summary(archiveRef.current ?? undefined);
     setState((s) => ({ ...s, phase: "end", summary, prompt: null, result: null }));
   }, []);
 
   const showNext = useCallback(async () => {
     try {
-      const p = await api.next();
+      const p = await api.next(archiveRef.current ?? undefined);
       const clockOffset = p.now - Date.now();
       setState((s) => ({
         ...s,
@@ -135,7 +143,7 @@ export function useGame(): Game {
   const load = useCallback(
     () =>
       guarded(async () => {
-        const today = await api.today();
+        const today = await api.today(archiveRef.current ?? undefined);
         const day = dayOverride() ?? today.day;
         setState((s) => ({ ...s, day, date: today.date, error: null }));
         // The page always opens on the landing screen. A run in progress or a
@@ -156,7 +164,7 @@ export function useGame(): Game {
         if (!prompt) return;
         const { position, total } = prompt;
         try {
-          const r = await api.answer(prompt.promptId, text);
+          const r = await api.answer(prompt.promptId, text, !settings.get("spelling"));
           if (r.retry) {
             // Not in the bank. The prompt and its clock carry on.
             setState((s) => ({ ...s, rejected: s.rejected + 1 }));
@@ -190,6 +198,20 @@ export function useGame(): Game {
       setState((s) => ({ ...s, phase: "loading", error: null }));
       void load();
     }, [load]),
+    // Back to the landing page. The run is kept by the server and is picked
+    // up again from the landing page's button.
+    home: useCallback(() => {
+      setState((s) => ({ ...initial, day: s.day, date: s.date, archive: s.archive }));
+      void load();
+    }, [load]),
+    openDay: useCallback(
+      (date: string | null) => {
+        archiveRef.current = date;
+        setState((s) => ({ ...initial, day: s.day, archive: date }));
+        void load();
+      },
+      [load],
+    ),
     devReset: useCallback(
       () =>
         void guarded(async () => {

@@ -53,6 +53,20 @@ export interface SummaryRow extends Scored {
   status: "correct" | "wrong" | "expired";
 }
 
+/** One accepted answer in a finished prompt's bank. */
+export interface BankAnswer {
+  canonical: string;
+  share: number;
+  tier: TierKey;
+  points: number;
+}
+
+export interface PromptAnswers {
+  position: number;
+  prompt: string;
+  answers: BankAnswer[];
+}
+
 export interface Summary {
   date: string;
   day: DayName;
@@ -96,6 +110,62 @@ async function runDate(db: Db, playerId: string | null, now: Date): Promise<stri
   return !dates.includes(today) && dates.includes(yesterday) ? yesterday : today;
 }
 
+/** How far back the calendar goes. */
+export const CALENDAR_DAYS = 120;
+
+/**
+ * The date a request is about. With no date it is the player's current run
+ * (see runDate). A date from the calendar must be today or earlier: a future
+ * day's prompts are never served. An earlier day is an archive run. It is
+ * played under the same rules and stored the same way, and it never reaches
+ * a leaderboard, because the board only ever shows the current day.
+ */
+async function resolveDate(db: Db, playerId: string | null, now: Date, wanted?: string): Promise<string> {
+  if (wanted === undefined) return runDate(db, playerId, now);
+  const today = playDate(now);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(wanted) || wanted > today || wanted < addDays(today, -CALENDAR_DAYS)) {
+    throw new HttpError(404, "day_not_available");
+  }
+  return wanted === today ? runDate(db, playerId, now) : wanted;
+}
+
+export interface CalendarDay {
+  date: string;
+  run: RunStatus;
+  /** Points so far on that day; null when the day has not been started. */
+  points: number | null;
+}
+
+/** Every day up to today that has a full set of prompts, with this player's progress on each. */
+export async function getCalendar(
+  pool: Pool,
+  playerId: string | null,
+  now: Date,
+): Promise<{ today: string; days: CalendarDay[] }> {
+  const today = playDate(now);
+  const { rows } = await pool.query<{ play_date: string; served: number; scored: number; points: number }>(
+    `SELECT sc.play_date::text AS play_date,
+            count(s.sent_at)::int AS served,
+            count(s.points)::int AS scored,
+            coalesce(sum(s.points), 0)::int AS points
+     FROM schedule sc
+     LEFT JOIN submissions s ON s.schedule_id = sc.id AND s.player_id = $1
+     WHERE sc.play_date BETWEEN $2 AND $3
+     GROUP BY sc.play_date
+     HAVING count(*) = $4
+     ORDER BY sc.play_date`,
+    [playerId, addDays(today, -CALENDAR_DAYS), today, PROMPTS_PER_DAY],
+  );
+  return {
+    today,
+    days: rows.map((r) => ({
+      date: r.play_date,
+      run: r.served === 0 ? "not_started" : r.scored === PROMPTS_PER_DAY ? "complete" : "in_progress",
+      points: r.served === 0 ? null : r.points,
+    })),
+  };
+}
+
 /**
  * The day's seven prompts with this player's progress. Any prompt left open
  * past its deadline is settled here as expired with 0 points.
@@ -134,18 +204,22 @@ export async function getToday(
   pool: Pool,
   playerId: string | null,
   now: Date,
+  wanted?: string,
 ): Promise<{ date: string; day: DayName; run: RunStatus }> {
-  const date = await runDate(pool, playerId, now);
+  const date = await resolveDate(pool, playerId, now, wanted);
   const rows = await loadRun(pool, playerId, date, now);
+  if (wanted !== undefined && rows.length !== PROMPTS_PER_DAY) throw new HttpError(404, "day_not_available");
   return { date, day: dayOf(date), run: statusOf(rows) };
 }
 
 /** Serves the player's next prompt and stamps when it was shown (G4). */
-export async function nextPrompt(pool: Pool, playerId: string, now: Date): Promise<ServedPrompt> {
+export async function nextPrompt(pool: Pool, playerId: string, now: Date, wanted?: string): Promise<ServedPrompt> {
   return withTx(pool, async (db) => {
-    const date = await runDate(db, playerId, now);
+    const date = await resolveDate(db, playerId, now, wanted);
     const rows = await loadRun(db, playerId, date, now);
-    if (rows.length !== PROMPTS_PER_DAY) throw new HttpError(500, "no_prompts");
+    if (rows.length !== PROMPTS_PER_DAY) {
+      throw wanted === undefined ? new HttpError(500, "no_prompts") : new HttpError(404, "day_not_available");
+    }
 
     const serve = (row: RunRow, sentAt: Date): ServedPrompt => ({
       promptId: row.prompt_id,
@@ -200,6 +274,8 @@ export async function submitAnswer(
   promptId: string,
   rawText: string,
   now: Date,
+  /** The player's own choice: no typo allowance, the spelling must match. Never looser than G5. */
+  exactOnly = false,
 ): Promise<AnswerResult> {
   if (!playerId) throw new HttpError(404, "prompt_not_served");
   const found = await pool.query<{
@@ -212,7 +288,7 @@ export async function submitAnswer(
     `SELECT s.schedule_id, s.sent_at, s.received_at, s.points, s.attempts
      FROM submissions s JOIN schedule sc ON sc.id = s.schedule_id
      WHERE s.player_id = $1 AND sc.prompt_id = $2
-     ORDER BY sc.play_date DESC LIMIT 1`,
+     ORDER BY (s.points IS NULL) DESC, s.sent_at DESC LIMIT 1`,
     [playerId, promptId],
   );
   const row = found.rows[0];
@@ -256,7 +332,7 @@ export async function submitAnswer(
   );
   let hit = exact.rows[0];
   let corrected = false;
-  if (!hit) {
+  if (!hit && !exactOnly) {
     // No exact match: see whether it is a plain misspelling of one answer.
     const all = await pool.query<Candidate & { normalized_text: string }>(
       `SELECT al.normalized_text, ${fields} FROM aliases al JOIN answers a ON a.id = al.answer_id
@@ -302,9 +378,9 @@ export async function submitAnswer(
 }
 
 /** The finished run: per-prompt results and the total (G9). */
-export async function getSummary(pool: Pool, playerId: string | null, now: Date): Promise<Summary> {
+export async function getSummary(pool: Pool, playerId: string | null, now: Date, wanted?: string): Promise<Summary> {
   if (!playerId) throw new HttpError(409, "run_not_complete");
-  const date = await runDate(pool, playerId, now);
+  const date = await resolveDate(pool, playerId, now, wanted);
   const rows = await loadRun(pool, playerId, date, now);
   if (statusOf(rows) !== "complete") throw new HttpError(409, "run_not_complete");
 
@@ -342,6 +418,41 @@ export async function getSummary(pool: Pool, playerId: string | null, now: Date)
     day: dayOf(date),
     total: results.reduce((sum, r) => sum + r.points, 0),
     results,
+  };
+}
+
+/**
+ * Every accepted answer to one prompt of a finished run, rarest first (G9).
+ * Rule 2 holds because nothing is sent until all seven prompts are closed:
+ * the same gate as the summary.
+ */
+export async function getAnswers(
+  pool: Pool,
+  playerId: string | null,
+  now: Date,
+  position: number,
+  wanted?: string,
+): Promise<PromptAnswers> {
+  if (!playerId) throw new HttpError(409, "run_not_complete");
+  const date = await resolveDate(pool, playerId, now, wanted);
+  const rows = await loadRun(pool, playerId, date, now);
+  if (statusOf(rows) !== "complete") throw new HttpError(409, "run_not_complete");
+  const row = rows.find((r) => r.position === position);
+  if (!row) throw new HttpError(400, "bad_position");
+
+  const found = await pool.query<{ canonical_text: string; seed_count: number }>(
+    `SELECT canonical_text, seed_count FROM answers
+     WHERE prompt_id = $1 AND NOT retired ORDER BY seed_count, canonical_text`,
+    [row.prompt_id],
+  );
+  const total = found.rows.reduce((sum, a) => sum + a.seed_count, 0);
+  return {
+    position,
+    prompt: row.text,
+    answers: found.rows.map((a) => {
+      const tier = tierFor(a.seed_count, total);
+      return { canonical: a.canonical_text, share: share(a.seed_count, total), tier: tier.key, points: tier.points };
+    }),
   };
 }
 

@@ -41,7 +41,7 @@ No body. Serves the next prompt and starts its clock. A prompt already in progre
 
 ### `POST /api/run/answer`
 
-Body: `{ "promptId": "iv-streets", "text": "dp" }`. Text past 100 characters is cut. The server accepts an answer up to 2 seconds after `deadline`.
+Body: `{ "promptId": "iv-streets", "text": "dp" }`. Text past 100 characters is cut. The server accepts an answer up to 2 seconds after `deadline`. An optional `"exact": true` is the player's own setting: the server then skips the misspelling allowance for this answer, so only an exact match after normalization is accepted. It can only make matching stricter.
 
 ```json
 { "correct": true, "canonical": "Del Playa Drive", "share": 0.184, "tier": "plankton", "points": 10, "retry": false, "corrected": false }
@@ -74,11 +74,49 @@ Empty text (or only punctuation) gives the prompt up: the same body with `"retry
 }
 ```
 
-`status` is `correct`, `wrong` (at least one answer was turned away and none accepted) or `expired` (no answer was sent). For the last two, `canonical`, `share` and `tier` are null and `points` is 0. Accepted answers the player did not give are never included.
+`status` is `correct`, `wrong` (at least one answer was turned away and none accepted) or `expired` (no answer was sent). For the last two, `canonical`, `share` and `tier` are null and `points` is 0. Accepted answers the player did not give are never included here; they come from `GET /api/run/answers`.
 
 | Status | Code | Meaning |
 | --- | --- | --- |
 | 409 | `run_not_complete` | The run is not finished, or not started. |
+
+### `GET /api/run/answers?position=N`
+
+Every accepted answer to one prompt of the player's run, rarest first (ties by name), for the end screen (PRD G9). Served only when the run is complete, so no answer reaches the browser while a prompt can still be played. Takes the same optional `date` as the summary.
+
+```json
+{
+  "position": 1,
+  "prompt": "Name a street in Isla Vista",
+  "answers": [
+    { "canonical": "El Nido Lane", "share": 0.001, "tier": "barbarillion", "points": 100 },
+    { "canonical": "Del Playa Drive", "share": 0.37, "tier": "plankton", "points": 10 }
+  ]
+}
+```
+
+`share`, `tier` and `points` are the day's frozen values. Aliases are not included.
+
+| Status | Code | Meaning |
+| --- | --- | --- |
+| 400 | `bad_position` | `position` is missing or is not one of the run's prompts. |
+| 409 | `run_not_complete` | The run has prompts left, or was never started. |
+
+### `POST /api/feedback`
+
+A note from the landing page (PRD G12). No cookie is needed and none is read.
+
+```json
+{ "kind": "idea", "text": "Name a bike path on campus" }
+```
+
+`kind` is `idea` or `feedback`. `text` is trimmed and must be 3 to 1,000 characters. Returns `{ "ok": true }`.
+
+| Status | Code | Meaning |
+| --- | --- | --- |
+| 400 | `bad_kind` | `kind` is not one of the two. |
+| 400 | `too_short` / `too_long` | The text is outside 3 to 1,000 characters. |
+| 429 | `rate_limited` | More than 5 notes from this address in the last hour. |
 
 ### `POST /api/dev/reset`
 
@@ -154,3 +192,22 @@ The same response for every viewer, refreshed on the server every 10 seconds. Po
 ## Not built yet
 
 `GET /api/me/history` and `period=week` are after the MVP (L4 and L7).
+
+## Calendar and earlier days (added 2026-12-21)
+
+`GET /api/calendar` lists every day, up to today and at most 120 days back, that has a full set of seven prompts, with the caller's progress on each. Future days are never listed.
+
+```json
+{ "today": "2026-12-23", "days": [{ "date": "2026-12-21", "run": "complete", "points": 210 }, { "date": "2026-12-22", "run": "not_started", "points": null }] }
+```
+
+Three endpoints take an optional date to act on an earlier day in place of the current run:
+
+- `GET /api/today?date=YYYY-MM-DD`
+- `POST /api/run/next` with body `{ "date": "YYYY-MM-DD" }`
+- `GET /api/run/summary?date=YYYY-MM-DD`
+
+A future date, a date with no prompts, a date more than 120 days back or a malformed date returns `404 day_not_available`. `POST /api/run/answer` is unchanged: it scores the caller's open prompt.
+
+An earlier day is played under the same rules (25 seconds, one run per player per day, points written once). It never appears on a leaderboard, because the board only shows the current day.
+

@@ -70,13 +70,15 @@ The server owns every rule; the browser only displays.
 | G2 | Each prompt has many correct answers. The player types free-text answers until one is accepted: an answer that is not in the prompt's answer bank is turned away and the player may try again while the clock runs, up to 8 tries. The first accepted answer is final. |
 | G3 | Each prompt has a 25-second limit, enforced by the server with a 2-second network allowance. |
 | G4 | The next prompt is revealed only after the current one is answered or has expired. |
-| G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. Nothing looser is corrected, so a guess cannot be turned into an answer. |
+| G5 | An answer is accepted only if, after normalization, it matches an accepted answer or one of its aliases: exactly, or as a plain misspelling. A misspelling is at most one wrong, missing, extra or swapped character (two in answers of nine characters or more), in an answer of at least five characters, with the first letter and every digit right, and with only one answer that close. Nothing looser is corrected, so a guess cannot be turned into an answer. A player may turn the misspelling allowance off for themselves in settings ("Spelling fixes"); nothing makes matching looser. The game never suggests an answer ("did you mean"), because that would show an accepted answer before the player has given one. |
 | G6 | After an accepted answer the player sees the canonical answer matched, whether a misspelling was corrected, the answer's rarity share, and the points earned. After a rejected one the player sees only that it was not accepted. |
 | G7 | Points come from the rarity tiers below. A prompt that ends with no accepted answer scores 0. The maximum daily score is 700. |
 | G8 | One run per player per day. The page always opens on the landing screen; a run in progress is resumed from its button ("Resume ascent"), never automatically, and the clock has kept running. A finished run's results open from the same button. |
-| G9 | The end screen shows the total score, a per-prompt breakdown and a share button that copies a spoiler-free text summary. |
+| G9 | The end screen shows the total score, a per-prompt breakdown and a share button that copies a spoiler-free text summary. Once all seven prompts are closed, the player can open any prompt to see every accepted answer with its share, tier and points. Nothing from a bank is shown before the run is complete. |
 | G10 | Play needs no sign-up. A player is an anonymous ID stored in a cookie. Sign-in is needed only for the leaderboard. |
 | G11 | The game is designed for phone browsers first and works with keyboard and screen reader. |
+| G12 | The landing page has a feedback button. A player picks "Question idea" or "Feedback" and sends up to 1,000 characters. Only the kind, the text and the time are stored: no player ID, name or address goes with a note, and the box asks players to leave out personal details. Notes are read by the team with `pnpm feedback`, are never shown to other players, and never become content without going through the normal content review. |
+| G13 | A settings button holds three switches, kept in the browser only: sound, spelling fixes (G5) and whether the share text ends with the game's link. All three start on. |
 
 Tier names and points are fixed. The share thresholds are starting values to tune during the beta.
 
@@ -355,4 +357,11 @@ Courses and professors come from the official UCSB General Catalog (catalog.ucsb
 - Seeds for such a prompt, out of 1,000: band 2 gets 50 each, band 3 gets 20, band 4 gets 5, band 5 gets 1, and the band 1 answers split the rest. Tiers are still calculated from share.
 - Because every Deepcut answer needs at least 0.5%, a prompt holds at most 169 answers. A longer list must be narrowed (one team, one GE area) and cannot be banked whole.
 - `pnpm content:rank` asks the model for the single most obscure answer as well as the best-known ones; `pnpm content:bank` refuses a banded prompt with more than one answer in the last tier.
+
+### Calendar (added 2026-12-21)
+
+- A calendar button in the top right opens a month view. Every day that had prompts, up to today, can be opened and played; a day already played shows its score. Future days are never shown or served.
+- An earlier day is one run per player, under the same timer and scoring. It is not ranked: the leaderboard only ever shows the current day.
+- The calendar cannot be opened in the middle of a prompt.
+- Exception (owner, 2026-12-21): a prompt whose draft sets `"manyTop": true` may have many answers in the last tier. It exists for lists that must accept everyone and are too long for one top answer; the first is "Name a person in a professional fraternity" (295 names). It is granted one prompt at a time, by the owner.
 

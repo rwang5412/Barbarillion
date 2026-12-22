@@ -24,6 +24,7 @@
     "typecheck": "tsc -p tsconfig.json",
     "typecheck:web": "pnpm --filter @barbarillion/web typecheck",
     "roster": "tsx --env-file-if-exists=.env tools/src/roster.ts",
+    "feedback": "tsx --env-file-if-exists=.env tools/src/feedback.ts",
     "db:migrate:prod": "tsx --env-file=.env.production db/src/cli-migrate.ts",
     "content:load:prod": "tsx --env-file=.env.production tools/src/load-content.ts",
     "ucsb:catalog": "tsx --env-file-if-exists=.env tools/src/catalog.ts",

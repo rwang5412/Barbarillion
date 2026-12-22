@@ -242,6 +242,15 @@ describe("suggested bands", () => {
     // A rarest answer that is also a top answer is ignored: the last answer takes band 5.
     expect(bandsFromTop(20, [19, 7], 19)[18]).toBe(5);
   });
+  it("lets one prompt out of the one-top-answer rule when the draft says so", () => {
+    const answers = (n: number) => Array.from({ length: n }, (_, i) => ({ text: `answer ${i}`, aliases: [], band: i < 1 ? 1 : i < 3 ? 2 : i < 6 ? 3 : i < 60 ? 4 : 5 }));
+    const draft = { id: "long-roster", text: "Name a member", kind: "people" as const, answers: answers(295) };
+    expect(() => buildBank(draft)).toThrow(/exactly one/);
+    const built = buildBank({ ...draft, manyTop: true });
+    const total = built.answers.reduce((sum, a) => sum + a.seed, 0);
+    expect(built.answers.filter((a) => tierFor(a.seed, total).name === "One in a Barbarillion")).toHaveLength(235);
+    expect(tierFor(built.answers[0]!.seed, total).name).toBe("Plankton");
+  });
   it("flags a bank with more than one answer in the last tier", () => {
     const bands = [1, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5];
     const seeds = bankFromBands(bands);

@@ -22,6 +22,10 @@ const TO_ROPE = -30; // sideways step that puts his hand on the rope
 const zoom = () => (window.innerHeight > window.innerWidth ? 1.5 : 1.25);
 // Clouds are far away: they slide past at this fraction of the tower's speed.
 const FAR = 0.65;
+// The camera stops rising once this row of the painting reaches the bottom of
+// the screen, so the mountains and the coast stay in view for the whole climb.
+// Past that point the tower scrolls down behind him instead.
+const VIEW_FLOOR = 600;
 
 // Clouds up the height of the climb: left (% of the sky layer), top and size.
 const CLOUDS = [
@@ -76,6 +80,9 @@ export function Scene({ playing, progress, rounds, still }: Props) {
   const sky = useRef<HTMLDivElement>(null);
   const shade = useRef<HTMLDivElement>(null);
   const far = useRef<HTMLDivElement>(null);
+  const shaft = useRef<HTMLImageElement>(null);
+  // How far up he is (h) and how far up the camera is (c), each 0 to 1.
+  const at = useRef({ h: 0, c: 0 });
   const seen = useRef({ playing, progress, rounds, mounted: false });
 
   useLayoutEffect(() => {
@@ -89,10 +96,32 @@ export function Scene({ playing, progress, rounds, still }: Props) {
       // On wide screens the ground never lifts off the bottom of the screen.
       return tall ? y : Math.max(-(zoom() - 1) * el.offsetHeight, y);
     };
+    /** The highest the camera goes: the painting's VIEW_FLOOR row sits on the bottom of the screen. */
+    const ceiling = () => window.innerHeight - el.offsetTop - VIEW_FLOOR * unit() * zoom();
+    const cameraFor = (p: number) => Math.min(camera(feet(p)), Math.max(ceiling(), camera(FEET_ROPE)));
+    /** Where his feet are on the painting when the camera is at its ceiling. */
+    const hold = () => {
+      const tall = window.innerHeight > window.innerWidth;
+      const top = Math.max(ceiling(), camera(FEET_ROPE));
+      return Math.min(FEET_ROPE, BODY / 2 + (window.innerHeight * (tall ? 0.76 : 0.6) - el.offsetTop - top) / (unit() * zoom()));
+    };
     /** Where the far layer sits for a camera position: it lags behind the tower. */
     const lag = (cameraY: number) => (-cameraY * (1 - FAR)) / zoom();
+    /** Places him, the tower, the rope, the clouds and the camera for the current heights. */
+    const render = () => {
+      const u = unit();
+      const { h, c } = at.current;
+      const held = hold();
+      const feetAt = Math.max(feet(h), held); // he stops rising on the painting...
+      const scroll = Math.max(0, held - feet(h)) * u; // ...and the tower slides down past him
+      const cam = cameraFor(c);
+      gsap.set(el, { y: cam });
+      gsap.set(hero.current, { y: (feetAt - FEET_GROUND) * u });
+      gsap.set([shaft.current, rope.current], { y: scroll });
+      gsap.set(far.current, { y: lag(cam) + scroll * FAR });
+    };
     const limbs = [arm.current, legLeft.current, legRight.current];
-    const parts = [el, hero.current, body.current, coil.current, rope.current, title.current, far.current, sky.current, shade.current, ...limbs];
+    const parts = [at.current, shaft.current, el, hero.current, body.current, coil.current, rope.current, title.current, far.current, sky.current, shade.current, ...limbs];
 
     /** Puts every layer where it belongs with no animation. */
     function settle(isPlaying: boolean, p: number) {
@@ -104,15 +133,18 @@ export function Scene({ playing, progress, rounds, still }: Props) {
       if (!isPlaying) {
         gsap.set(el, { scale: 1, y: 0 });
         gsap.set(far.current, { y: 0 });
+        gsap.set([shaft.current, rope.current], { y: 0 });
+        at.current.h = at.current.c = 0;
         gsap.set(hero.current, { x: 0, y: 0 });
         gsap.set(rope.current, { scaleY: 0 });
         gsap.set(title.current, { opacity: 1, y: 0 });
         gsap.set([sky.current, shade.current], { opacity: 0 });
         return;
       }
-      gsap.set(el, { scale: zoom(), y: camera(feet(p)) });
-      gsap.set(far.current, { y: lag(camera(feet(p))) });
-      gsap.set(hero.current, { x: TO_ROPE * u, y: (feet(p) - FEET_GROUND) * u });
+      gsap.set(el, { scale: zoom() });
+      gsap.set(hero.current, { x: TO_ROPE * u });
+      at.current.h = at.current.c = p;
+      render();
       gsap.set(rope.current, { scaleY: 1 });
       gsap.set(title.current, { opacity: 0 });
       gsap.set([sky.current, shade.current], { opacity: 1 });
@@ -159,28 +191,26 @@ export function Scene({ playing, progress, rounds, still }: Props) {
      */
     function climb(from: number, to: number) {
       const u = unit();
-      const rise = (feet(from) - feet(to)) * u;
       const pulls = Math.min(9, Math.max(2, Math.round((feet(from) - feet(to)) / 34)));
       const beat = 0.17;
-      const startY = (feet(from) - FEET_GROUND) * u;
       const tl = gsap.timeline({ delay: 0.5 });
-      gsap.killTweensOf([hero.current, body.current, ...limbs]);
-      gsap.set(hero.current, { y: startY });
+      gsap.killTweensOf([at.current, hero.current, body.current, ...limbs]);
+      at.current.h = from;
+      render();
       for (let i = 0; i < pulls; i++) {
         const t = i * beat * 2;
         const leg = i % 2 ? legLeft.current : legRight.current;
         tl.to(arm.current, { rotation: -20, duration: beat, ease: "power2.out" }, t)
           .to(leg, { yPercent: -4.6, duration: beat, ease: "power2.out" }, t)
           .to(body.current, { y: 4 * u, rotation: i % 2 ? 2.5 : -2.5, duration: beat, ease: "sine.out" }, t)
-          .to(hero.current, { y: startY - (rise * (i + 1)) / pulls, duration: beat, ease: "power2.inOut" }, t + beat)
+          .to(at.current, { h: from + ((to - from) * (i + 1)) / pulls, duration: beat, ease: "power2.inOut", onUpdate: render }, t + beat)
           .to(arm.current, { rotation: 14, duration: beat, ease: "power2.inOut" }, t + beat)
           .to(leg, { yPercent: 0, duration: beat, ease: "power2.inOut" }, t + beat)
           .to(body.current, { y: 0, rotation: 0, duration: beat, ease: "sine.inOut" }, t + beat);
       }
       const total = pulls * beat * 2;
       tl.to(arm.current, { rotation: 0, duration: 0.25, ease: "back.out(2)" }, total);
-      tl.to(el, { y: camera(feet(to)), duration: total + 0.4, ease: "power1.inOut" }, 0.1);
-      tl.to(far.current, { y: lag(camera(feet(to))), duration: total + 0.4, ease: "power1.inOut" }, 0.1);
+      tl.to(at.current, { c: to, duration: total + 0.4, ease: "power1.inOut", onUpdate: render }, 0.1);
     }
 
     /** A miss: he loses his grip, drops, kicks, and catches himself. */
@@ -208,6 +238,27 @@ export function Scene({ playing, progress, rounds, still }: Props) {
     window.addEventListener("resize", resize);
     return () => window.removeEventListener("resize", resize);
   }, [playing, progress, rounds, still]);
+
+  // The title arrives one letter at a time: each drops in from above, tilted,
+  // and bounces to rest; the tagline follows. Once per page load, and never
+  // during a run.
+  useEffect(() => {
+    const letters = title.current?.querySelectorAll(".wordmark span");
+    if (!letters?.length || still || playing) return;
+    const u = stage.current!.offsetWidth / WIDTH;
+    gsap.fromTo(
+      letters,
+      { y: -90 * u, rotation: (i) => (i % 2 ? 11 : -11), opacity: 0 },
+      { y: 0, rotation: 0, opacity: 1, duration: 0.95, ease: "elastic.out(1, 0.42)", stagger: 0.045, delay: 0.15, clearProps: "transform" },
+    );
+    // fromTo, not from: an effect that runs twice must still end fully visible.
+    gsap.fromTo(
+      title.current!.querySelector(".tagline"),
+      { opacity: 0, y: 14 * u },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power2.out", delay: 0.95, clearProps: "transform" },
+    );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => () => gsap.killTweensOf("*"), []);
 
@@ -249,9 +300,15 @@ export function Scene({ playing, progress, rounds, still }: Props) {
             </svg>
           ))}
         </div>
-        <img className="tower" src={tower} alt="" draggable={false} />
+        <div className="towerclip">
+          <img className="tower" ref={shaft} src={tower} alt="" draggable={false} />
+        </div>
         <div className="masthead" ref={title}>
-          <div className="wordmark">Barbarillion</div>
+          <div className="wordmark">
+            {[..."Barbarillion"].map((letter, i) => (
+              <span key={i}>{letter}</span>
+            ))}
+          </div>
           <p className="tagline">
             <span className="tagline__name">The Daily Climb</span>
             <span className="tagline__facts">

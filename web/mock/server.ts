@@ -26,7 +26,7 @@ import {
   type DayName,
   type TierKey,
 } from "@barbarillion/rules";
-import { MOCK_PROMPTS, type MockPrompt } from "./content";
+import { launchDate, mockPrompts, type MockPrompt } from "./content";
 
 const COOKIE = "bb_mock_player";
 
@@ -48,7 +48,7 @@ function pacificToday(now: Date): { date: string; day: DayName } {
   return { date: playDate(now), day: dayName(now) };
 }
 
-function score(prompt: MockPrompt, input: string) {
+function score(prompt: MockPrompt, input: string, exactOnly = false) {
   const wanted = normalize(input);
   const total = prompt.answers.reduce((sum, a) => sum + a.seed, 0);
   const texts = prompt.answers.flatMap((a) =>
@@ -56,7 +56,7 @@ function score(prompt: MockPrompt, input: string) {
   );
   const exact = wanted ? texts.find((t) => t.text === wanted)?.answer : undefined;
   // The same typo allowance the real API uses.
-  const hit = exact ?? (wanted ? closestAnswer(wanted, texts) ?? undefined : undefined);
+  const hit = exact ?? (wanted && !exactOnly ? closestAnswer(wanted, texts) ?? undefined : undefined);
   const corrected = Boolean(hit) && !exact;
   if (!hit) return { canonical: null, share: null, tier: null, points: 0, corrected: false };
   const tier = tierFor(hit.seed, total);
@@ -75,7 +75,7 @@ function settleIfExpired(rounds: Round[], now: number) {
 }
 
 function isComplete(rounds: Round[]) {
-  return rounds.length === MOCK_PROMPTS.length && rounds.every((r) => r.settled);
+  return rounds.length === mockPrompts().length && rounds.every((r) => r.settled);
 }
 
 function readCookie(req: IncomingMessage): string | null {
@@ -107,7 +107,7 @@ function publicPrompt(round: Round, position: number, now: number) {
   return {
     promptId: round.prompt.id,
     position,
-    total: MOCK_PROMPTS.length,
+    total: mockPrompts().length,
     text: round.prompt.text,
     deadline: round.sentAt + PROMPT_MS,
     now,
@@ -115,6 +115,14 @@ function publicPrompt(round: Round, position: number, now: number) {
 }
 
 const names = new Map<string, string>();
+
+/** How many days back the mock calendar goes. Every day has the same prompts. */
+const MOCK_DAYS = 12;
+const DAY_NAMES: DayName[] = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+
+function shiftDate(date: string, days: number): string {
+  return new Date(Date.parse(`${date}T12:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+}
 
 /** Answers `/api/*`. Resolves false for any other path. */
 export async function handle(req: IncomingMessage, res: ServerResponse): Promise<boolean> {
@@ -125,7 +133,23 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
   const now = Date.now();
   const today = pacificToday(new Date(now));
   let playerId = readCookie(req);
-  const runKey = () => `${playerId}:${today.date}`;
+  // An earlier day from the calendar: `?date=` on reads, `date` in the body of next.
+  const body = req.method === "POST" || req.method === "PUT" ? await readJson(req) : {};
+  const wanted = url.searchParams.get("date") ?? (typeof body.date === "string" ? body.date : null);
+  // Like the real API, which lists only days that have a schedule: nothing
+  // before the launch day can be opened. Today always can, so there is
+  // something to play before launch.
+  const launch = launchDate();
+  const days = Array.from({ length: MOCK_DAYS }, (_, i) => shiftDate(today.date, i - MOCK_DAYS + 1)).filter(
+    (d) => d === today.date || launch === null || d >= launch,
+  );
+  if (wanted !== null && !days.includes(wanted)) {
+    send(res, 404, { error: "day_not_available" });
+    return true;
+  }
+  const date = wanted ?? today.date;
+  const dayInfo = { date, day: DAY_NAMES[new Date(`${date}T12:00:00Z`).getUTCDay()]! };
+  const runKey = () => `${playerId}:${date}`;
   const rounds = () => runs.get(runKey()) ?? [];
 
   switch (route) {
@@ -133,7 +157,23 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
       const r = rounds();
       settleIfExpired(r, now);
       const run = r.length === 0 ? "not_started" : isComplete(r) ? "complete" : "in_progress";
-      send(res, 200, { ...today, run });
+      send(res, 200, { ...dayInfo, run });
+      return true;
+    }
+
+    case "GET /api/calendar": {
+      send(res, 200, {
+        today: today.date,
+        days: days.map((d) => {
+          const r = runs.get(`${playerId}:${d}`) ?? [];
+          settleIfExpired(r, now);
+          return {
+            date: d,
+            run: r.length === 0 ? "not_started" : isComplete(r) ? "complete" : "in_progress",
+            points: r.length === 0 ? null : r.reduce((sum, x) => sum + x.points, 0),
+          };
+        }),
+      });
       return true;
     }
 
@@ -150,7 +190,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         send(res, 200, publicPrompt(current, r.length, now));
         return true;
       }
-      const prompt = MOCK_PROMPTS[r.length];
+      const prompt = mockPrompts()[r.length];
       if (!prompt) {
         send(res, 409, { error: "run_complete" });
         return true;
@@ -172,9 +212,9 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
     }
 
     case "POST /api/run/answer": {
-      const body = await readJson(req);
-      const r = rounds();
-      const round = r.find((x) => x.prompt.id === body.promptId);
+      // The same prompts run every day here, so look for the open one on any day.
+      const mine = [...runs.entries()].filter(([key]) => key.startsWith(`${playerId}:`)).flatMap(([, r]) => r);
+      const round = mine.find((x) => x.prompt.id === body.promptId && !x.settled) ?? mine.find((x) => x.prompt.id === body.promptId);
       if (!round) {
         send(res, 404, { error: "prompt_not_served" });
         return true;
@@ -189,7 +229,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         return true;
       }
       const text = String(body.text ?? "").slice(0, MAX_INPUT_LENGTH);
-      const { corrected, ...result } = score(round.prompt, text);
+      const { corrected, ...result } = score(round.prompt, text, body.exact === true);
       const gaveUp = normalize(text) === "";
       if (result.canonical === null && !gaveUp) {
         // Not in the bank: the prompt stays open for another try.
@@ -216,7 +256,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
         return true;
       }
       send(res, 200, {
-        ...today,
+        ...dayInfo,
         total: r.reduce((sum, x) => sum + x.points, 0),
         results: r.map((x, i) => ({
           position: i + 1,
@@ -231,25 +271,46 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
       return true;
     }
 
-    // DEV FIXTURE: invented names so the landing card has rows to lay out.
-    // The real board comes from the API and shows only signed-in players.
-    case "GET /api/leaderboard": {
-      const top = [
-        ["storke_at_noon", 585],
-        ["dp_sunset", 540],
-        ["lagoon_loop", 505],
-        ["sands_local", 470],
-        ["arbor_regular", 455],
-        ["pardall_tunnel", 430],
-        ["manzi_morning", 395],
-      ].map(([displayName, points], i) => ({ rank: i + 1, displayName, points }));
+    // DEV: a note is checked like the real API and then dropped.
+    case "POST /api/feedback": {
+      const text = typeof body.text === "string" ? body.text.trim() : "";
+      if (body.kind !== "feedback" && body.kind !== "idea") send(res, 400, { error: "bad_kind" });
+      else if (text.length < 3) send(res, 400, { error: "too_short" });
+      else if (text.length > 1000) send(res, 400, { error: "too_long" });
+      else send(res, 200, { ok: true });
+      return true;
+    }
+
+    case "GET /api/run/answers": {
+      const r = rounds();
+      settleIfExpired(r, now);
+      if (!isComplete(r)) {
+        send(res, 409, { error: "run_not_complete" });
+        return true;
+      }
+      const round = r[Number(url.searchParams.get("position")) - 1];
+      if (!round) {
+        send(res, 400, { error: "bad_position" });
+        return true;
+      }
+      const total = round.prompt.answers.reduce((sum, a) => sum + a.seed, 0);
       send(res, 200, {
-        period: "day",
-        date: today.date,
-        top,
-        totals: top.map((row) => ({ points: row.points, players: 1 })),
-        generatedAt: now,
+        position: r.indexOf(round) + 1,
+        prompt: round.prompt.text,
+        answers: [...round.prompt.answers]
+          .sort((a, b) => a.seed - b.seed || a.canonical.localeCompare(b.canonical))
+          .map((a) => {
+            const tier = tierFor(a.seed, total);
+            return { canonical: a.canonical, share: a.seed / total, tier: tier.key, points: tier.points };
+          }),
       });
+      return true;
+    }
+
+    // No invented players: the board is empty until sign-in exists and real
+    // ranked runs come from the API.
+    case "GET /api/leaderboard": {
+      send(res, 200, { period: "day", date: today.date, top: [], totals: [], generatedAt: now });
       return true;
     }
 
@@ -260,7 +321,6 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
       return true;
 
     case "PUT /api/me/name": {
-      const body = await readJson(req);
       const displayName = String(body.displayName ?? "").trim().replace(/\s+/g, " ");
       if (!/^[A-Za-z0-9 _.-]{3,20}$/.test(displayName)) {
         send(res, 422, { error: "invalid_name" });

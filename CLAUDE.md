@@ -58,6 +58,7 @@ pnpm content:export    # write the worker's drafts into content/
 pnpm content:rank      # propose a band for every answer in a draft
 pnpm content:bank      # build a rarity bank from a reviewed draft
 pnpm roster <orgs|import|add|status|drafts|autoband|remove>   # rosters for people prompts
+pnpm feedback [--kind feedback|idea] [--limit 50]   # read notes players sent from the landing page
 pnpm ucsb:catalog <import|status>   # courses and faculty from the official General Catalog
 ```
 
@@ -77,7 +78,7 @@ These are the invariants the design depends on. A change that breaks one is wron
 8. **The worker is off the play path.** The API never calls OpenAI and never waits on a job. The worker writes drafts and never writes to the game tables.
 9. **AI output is a draft.** Nothing from OpenAI reaches players without editor review. The model may propose bands by ranking which answers players would give most often (`pnpm content:rank`, decided 2026-12-21); the number of answers per band is fixed by rule, the bank builder checks the result, and the editor reviews bands 1 to 3. The model never supplies a person's name from memory; it may only copy names from a fetched official page, and each name must appear on that page.
 10. **The API keeps no game state in memory.** Only the 10-second leaderboard copy and rate-limit counters.
-11. **Days are Pacific time.** A run belongs to the date it started.
+11. **Days are Pacific time.** A run belongs to the date it started. A player may also play an earlier day from the calendar; that run belongs to the day picked, is never ranked, and a future day is never served.
 12. **No personal data beyond what the PRD lists.** No email addresses or real names are stored. People prompts store a name and a role only.
 
 ## Conventions

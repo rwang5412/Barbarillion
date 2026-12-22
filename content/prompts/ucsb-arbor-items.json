@@ -1,0 +1,1369 @@
+{
+  "id": "ucsb-arbor-items",
+  "text": "Name a snack or item from the Arbor",
+  "kind": "other",
+  "notes": "Built on 2026-12-21 from pages that name what the Arbor sells: the Campus Dining Arbor menu and store description, a Her Campus student article and a public review. Only items those pages name are answers; brand names beyond them need an editor who knows the shelves. On 2026-12-21 the owner asked for brand-level snacks to review by hand: every answer whose note starts UNVERIFIED is such a guess.",
+  "minAnswers": 15,
+  "answers": [
+    {
+      "text": "Coffee",
+      "aliases": [
+        "drip coffee",
+        "hot coffee",
+        "brewed coffee",
+        "organic coffee",
+        "cup of coffee"
+      ],
+      "band": 1,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 102
+    },
+    {
+      "text": "Yerba Mate",
+      "aliases": [
+        "yerba",
+        "mate",
+        "guayaki",
+        "guayaki yerba mate",
+        "yerb"
+      ],
+      "band": 1,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Named in a student article as a main Arbor caffeine pick",
+      "seed": 102
+    },
+    {
+      "text": "Subway sandwich",
+      "aliases": [
+        "subway",
+        "subway sub",
+        "sub",
+        "footlong",
+        "subway footlong"
+      ],
+      "band": 2,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Subway is inside the Arbor (Campus Dining partners list)",
+      "seed": 50
+    },
+    {
+      "text": "Woodstock's pizza",
+      "aliases": [
+        "woodstocks",
+        "woodstocks pizza",
+        "pizza",
+        "slice of pizza",
+        "pizza slice",
+        "woodstock s"
+      ],
+      "band": 2,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Woodstock's Pizza is at the side of the Arbor (Campus Dining partners list)",
+      "seed": 50
+    },
+    {
+      "text": "Chips",
+      "aliases": [
+        "spicy chips",
+        "bag of chips",
+        "hot chips",
+        "potato chips"
+      ],
+      "band": 3,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Student article: spicy chips are sold at the Arbor",
+      "seed": 20
+    },
+    {
+      "text": "Latte",
+      "aliases": [
+        "iced latte",
+        "hot latte",
+        "cafe latte",
+        "caffe latte"
+      ],
+      "band": 3,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 20
+    },
+    {
+      "text": "Red Bull",
+      "aliases": [
+        "redbull"
+      ],
+      "band": 3,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Named in a student article as a main Arbor caffeine pick",
+      "seed": 20
+    },
+    {
+      "text": "Celsius",
+      "aliases": [
+        "celsius energy drink"
+      ],
+      "band": 3,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Named in a student article as a main Arbor caffeine pick",
+      "seed": 20
+    },
+    {
+      "text": "Iced Coffee",
+      "aliases": [
+        "cold coffee"
+      ],
+      "band": 3,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 20
+    },
+    {
+      "text": "Sandwich",
+      "aliases": [
+        "grab and go sandwich",
+        "deli sandwich",
+        "premade sandwich"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: fresh grab & go sandwiches",
+      "seed": 5
+    },
+    {
+      "text": "Salad",
+      "aliases": [
+        "caesar salad",
+        "chicken caesar salad",
+        "cobb salad",
+        "grab and go salad",
+        "green salad"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: fresh grab & go salads",
+      "seed": 5
+    },
+    {
+      "text": "Instant noodles",
+      "aliases": [
+        "instant ramen",
+        "ramen",
+        "cup noodles",
+        "cup of noodles",
+        "cup noodle",
+        "noodles"
+      ],
+      "band": 4,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Student article: instant noodles from the Arbor",
+      "seed": 5
+    },
+    {
+      "text": "Mocha",
+      "aliases": [
+        "iced mocha",
+        "cafe mocha",
+        "caffe mocha"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "White Mocha",
+      "aliases": [
+        "white chocolate mocha",
+        "iced white mocha"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu; a reviewer recommends it",
+      "seed": 5
+    },
+    {
+      "text": "Espresso",
+      "aliases": [
+        "espresso shot",
+        "shot of espresso"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Americano",
+      "aliases": [
+        "iced americano"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Cappuccino",
+      "aliases": [
+        "cappucino",
+        "capuccino"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Macchiato",
+      "aliases": [
+        "machiato",
+        "caramel macchiato"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Chai Latte",
+      "aliases": [
+        "chai",
+        "iced chai",
+        "chai tea latte",
+        "chai tea"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Matcha Latte",
+      "aliases": [
+        "matcha",
+        "iced matcha",
+        "matcha tea latte"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Hot Chocolate",
+      "aliases": [
+        "hot cocoa",
+        "cocoa"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Hot Tea",
+      "aliases": [
+        "tea"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 5
+    },
+    {
+      "text": "Croissant",
+      "aliases": [
+        "croissants"
+      ],
+      "band": 4,
+      "source": "https://www.mapquest.com/us/california/the-arbor-425227775",
+      "note": "Named by a reviewer as an Arbor pastry",
+      "seed": 5
+    },
+    {
+      "text": "Coffee cake",
+      "aliases": [
+        "coffeecake"
+      ],
+      "band": 4,
+      "source": "https://www.mapquest.com/us/california/the-arbor-425227775",
+      "note": "Named by a reviewer as an Arbor pastry",
+      "seed": 5
+    },
+    {
+      "text": "Baked goods",
+      "aliases": [
+        "pastry",
+        "pastries",
+        "baked good"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: baked goods",
+      "seed": 5
+    },
+    {
+      "text": "Bottled drinks",
+      "aliases": [
+        "water",
+        "bottled water",
+        "water bottle",
+        "soda",
+        "juice",
+        "drink",
+        "drinks"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: an extensive selection of bottled drinks",
+      "seed": 5
+    },
+    {
+      "text": "Snacks",
+      "aliases": [
+        "snack",
+        "candy",
+        "gummies",
+        "granola bar"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: an extensive selection of snacks",
+      "seed": 5
+    },
+    {
+      "text": "Energy drink",
+      "aliases": [
+        "energy drinks",
+        "caffeine"
+      ],
+      "band": 4,
+      "source": "https://www.hercampus.com/school/ucsb/finals-week-what-your-food-drink-choice-from-the-arbor-reveals-about-your-study-habits/",
+      "note": "Student article: a wide variety of caffeine",
+      "seed": 5
+    },
+    {
+      "text": "School supplies",
+      "aliases": [
+        "pens",
+        "pen",
+        "pencil",
+        "pencils",
+        "notebook",
+        "scantron",
+        "blue book",
+        "bluebook"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: school supplies",
+      "seed": 5
+    },
+    {
+      "text": "Personal care items",
+      "aliases": [
+        "toiletries",
+        "personal care",
+        "advil",
+        "medicine",
+        "deodorant",
+        "toothpaste"
+      ],
+      "band": 4,
+      "source": "https://dining.ucsb.edu/markets-eateries",
+      "note": "Campus Dining: personal care items",
+      "seed": 5
+    },
+    {
+      "text": "Red Eye",
+      "aliases": [
+        "redeye",
+        "red eye coffee"
+      ],
+      "band": 5,
+      "source": "https://dining.ucsb.edu/markets-eateries/arbor-menu",
+      "note": "Arbor coffee window menu",
+      "seed": 1
+    },
+    {
+      "text": "Hot Cheetos",
+      "aliases": [
+        "flamin hot cheetos",
+        "flaming hot cheetos",
+        "hot cheetos puffs",
+        "flamin hot cheetos puffs"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Cheetos",
+      "aliases": [
+        "cheetos puffs",
+        "crunchy cheetos"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Takis",
+      "aliases": [
+        "takis fuego",
+        "taki"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Doritos",
+      "aliases": [
+        "nacho cheese doritos",
+        "cool ranch doritos"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Lay's",
+      "aliases": [
+        "lays",
+        "lays chips",
+        "lays potato chips"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Ruffles",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pringles",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Fritos",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Funyuns",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "SunChips",
+      "aliases": [
+        "sun chips"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Kettle Chips",
+      "aliases": [
+        "kettle brand chips"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Popcorn",
+      "aliases": [
+        "smartfood",
+        "skinny pop",
+        "skinnypop"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pretzels",
+      "aliases": [
+        "pretzel"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Goldfish",
+      "aliases": [
+        "goldfish crackers"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Cheez-It",
+      "aliases": [
+        "cheez its",
+        "cheezits",
+        "cheez it"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Trail mix",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Beef jerky",
+      "aliases": [
+        "jerky",
+        "jack links"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Nuts",
+      "aliases": [
+        "almonds",
+        "peanuts",
+        "cashews"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Oreos",
+      "aliases": [
+        "oreo"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Rice Krispies Treat",
+      "aliases": [
+        "rice krispie treat",
+        "rice krispies treats",
+        "rice crispy treat"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pop-Tarts",
+      "aliases": [
+        "pop tarts",
+        "poptarts",
+        "pop tart"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Clif Bar",
+      "aliases": [
+        "cliff bar",
+        "clif"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "KIND Bar",
+      "aliases": [
+        "kind bars",
+        "kind"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Nature Valley bar",
+      "aliases": [
+        "nature valley",
+        "nature valley granola bar"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Protein bar",
+      "aliases": [
+        "quest bar",
+        "built bar",
+        "barebells",
+        "rxbar",
+        "rx bar"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "M&M's",
+      "aliases": [
+        "m and ms",
+        "mms",
+        "m m s",
+        "peanut m and ms"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Snickers",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Reese's",
+      "aliases": [
+        "reeses",
+        "reeses peanut butter cups",
+        "reese s"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Kit Kat",
+      "aliases": [
+        "kitkat"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Twix",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Hershey's",
+      "aliases": [
+        "hersheys",
+        "hershey bar",
+        "hersheys bar"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Skittles",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Starburst",
+      "aliases": [
+        "starbursts"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Sour Patch Kids",
+      "aliases": [
+        "sour patch"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Haribo gummy bears",
+      "aliases": [
+        "haribo",
+        "gummy bears",
+        "gummy bear",
+        "haribo goldbears"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Trolli gummy worms",
+      "aliases": [
+        "trolli",
+        "gummy worms",
+        "sour gummy worms"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Hi-Chew",
+      "aliases": [
+        "hi chew",
+        "hichew"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Gum",
+      "aliases": [
+        "chewing gum",
+        "extra gum",
+        "trident",
+        "orbit"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Mints",
+      "aliases": [
+        "altoids",
+        "tic tacs",
+        "tic tac"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Monster",
+      "aliases": [
+        "monster energy"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Alani Nu",
+      "aliases": [
+        "alani"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Bang",
+      "aliases": [
+        "bang energy"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Coca-Cola",
+      "aliases": [
+        "coke",
+        "coca cola",
+        "diet coke",
+        "coke zero"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pepsi",
+      "aliases": [
+        "diet pepsi"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Sprite",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Dr Pepper",
+      "aliases": [
+        "dr. pepper",
+        "doctor pepper"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Mountain Dew",
+      "aliases": [
+        "mtn dew"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Gatorade",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Powerade",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "BodyArmor",
+      "aliases": [
+        "body armor"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Vitaminwater",
+      "aliases": [
+        "vitamin water"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Smartwater",
+      "aliases": [
+        "smart water"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Arizona Iced Tea",
+      "aliases": [
+        "arizona",
+        "arizona tea",
+        "arizona green tea"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Kombucha",
+      "aliases": [
+        "gts kombucha",
+        "gt s kombucha",
+        "synergy kombucha"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Starbucks Frappuccino",
+      "aliases": [
+        "frappuccino",
+        "bottled frappuccino",
+        "starbucks frap"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Cold brew",
+      "aliases": [
+        "stok",
+        "stok cold brew",
+        "bottled cold brew"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Naked Juice",
+      "aliases": [
+        "naked",
+        "naked smoothie"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Orange juice",
+      "aliases": [
+        "oj",
+        "tropicana"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Lemonade",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Sparkling water",
+      "aliases": [
+        "la croix",
+        "lacroix",
+        "topo chico",
+        "bubly",
+        "perrier"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Coconut water",
+      "aliases": [
+        "vita coco"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Chocolate milk",
+      "aliases": [],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Yogurt",
+      "aliases": [
+        "chobani",
+        "greek yogurt",
+        "noosa",
+        "yogurts",
+        "yoplait"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Fruit cup",
+      "aliases": [
+        "fruit",
+        "banana",
+        "apple",
+        "fresh fruit"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Hummus",
+      "aliases": [
+        "sabra",
+        "hummus and pretzels"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "String cheese",
+      "aliases": [
+        "cheese stick",
+        "cheese"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Hard-boiled eggs",
+      "aliases": [
+        "hard boiled eggs",
+        "eggs",
+        "hard boiled egg"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Uncrustables",
+      "aliases": [
+        "uncrustable",
+        "pb and j",
+        "pbj"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Bagel",
+      "aliases": [
+        "bagels",
+        "bagel and cream cheese"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Muffin",
+      "aliases": [
+        "muffins",
+        "blueberry muffin"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Cookie",
+      "aliases": [
+        "cookies",
+        "chocolate chip cookie"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Donut",
+      "aliases": [
+        "donuts",
+        "doughnut"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Burrito",
+      "aliases": [
+        "frozen burrito"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Sushi",
+      "aliases": [
+        "california roll",
+        "sushi roll"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Ice cream",
+      "aliases": [
+        "ben and jerrys",
+        "ben jerrys",
+        "drumstick",
+        "ice cream bar",
+        "ice cream pint",
+        "ice cream sandwich",
+        "pint of ice cream"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Mac and cheese",
+      "aliases": [
+        "easy mac",
+        "kraft mac and cheese",
+        "mac n cheese"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Phone charger",
+      "aliases": [
+        "charger",
+        "charging cable",
+        "headphones",
+        "earbuds"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Gaucho gear",
+      "aliases": [
+        "ucsb merch",
+        "sweatshirt"
+      ],
+      "band": 4,
+      "note": "Confirmed by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Frozen ravioli",
+      "aliases": [
+        "ravioli",
+        "raviolis",
+        "frozen raviolis",
+        "cheese ravioli"
+      ],
+      "band": 4,
+      "note": "Named by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Teriyaki bowl",
+      "aliases": [
+        "chicken bowl",
+        "teriyaki chicken bowl",
+        "chicken teriyaki bowl",
+        "teriyaki chicken",
+        "chicken teriyaki",
+        "rice bowl",
+        "teriyaki"
+      ],
+      "band": 4,
+      "note": "Named by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "McConnell's ice cream",
+      "aliases": [
+        "mcconnells",
+        "mcconnell s",
+        "mcconnells ice cream",
+        "mcconnels",
+        "mcconnels ice cream",
+        "mcconnell's"
+      ],
+      "band": 4,
+      "note": "Named by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Breakfast burrito",
+      "aliases": [
+        "breakfast burritos"
+      ],
+      "band": 4,
+      "note": "Named by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pasta",
+      "aliases": [
+        "refrigerated pasta",
+        "pasta bowl",
+        "spaghetti",
+        "fresh pasta"
+      ],
+      "band": 4,
+      "note": "Named by the owner on 2026-12-21.",
+      "seed": 5
+    },
+    {
+      "text": "Pasta salad",
+      "aliases": [],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Parfait",
+      "aliases": [
+        "yogurt parfait",
+        "fruit parfait"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Wrap",
+      "aliases": [
+        "chicken wrap",
+        "veggie wrap",
+        "caesar wrap"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Frozen meal",
+      "aliases": [
+        "frozen dinner",
+        "frozen food",
+        "frozen meals",
+        "microwave meal",
+        "amys",
+        "amy s"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Frozen pizza",
+      "aliases": [],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Hot Pocket",
+      "aliases": [
+        "hot pockets"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Milk",
+      "aliases": [
+        "almond milk",
+        "oat milk"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Protein shake",
+      "aliases": [
+        "fairlife",
+        "core power",
+        "muscle milk",
+        "premier protein",
+        "protein drink"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Overnight oats",
+      "aliases": [
+        "oatmeal",
+        "oats"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Lunchables",
+      "aliases": [
+        "lunchable"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Cheese and crackers",
+      "aliases": [
+        "crackers",
+        "cheese crackers"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Cream cheese",
+      "aliases": [],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Cottage cheese",
+      "aliases": [],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Veggies and dip",
+      "aliases": [
+        "veggie cup",
+        "carrots",
+        "carrots and hummus",
+        "veggies"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    },
+    {
+      "text": "Pudding",
+      "aliases": [
+        "jello",
+        "jell o"
+      ],
+      "band": 4,
+      "note": "UNVERIFIED: refrigerated or frozen item added from general knowledge when the owner asked for 'all the refrigerated stuff'. Editor to confirm or delete.",
+      "seed": 5
+    }
+  ],
+  "bank": {
+    "method": "bands"
+  }
+}

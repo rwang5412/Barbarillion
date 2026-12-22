@@ -210,6 +210,16 @@ describe("POST /api/run/answer", () => {
     expect(rows[0]).toEqual({ raw_input: "p1 anwser 31", points: 100 });
   });
 
+  it("holds a player to the exact spelling when they ask for it", async () => {
+    const c = h.client();
+    await c.post("/api/run/next");
+    const strict = await c.post("/api/run/answer", { promptId: "p1", text: "p1 anwser 31", exact: true });
+    expect(strict.body).toMatchObject({ correct: false, retry: true, corrected: false });
+    // Only `true` turns the allowance off, and the exact spelling still scores.
+    const right = await c.post("/api/run/answer", { promptId: "p1", text: "P1 Answer 31", exact: true });
+    expect(right.body).toMatchObject({ correct: true, points: 100, corrected: false });
+  });
+
   it("never corrects a number into another answer", async () => {
     const c = h.client();
     await c.post("/api/run/next");
@@ -328,6 +338,28 @@ describe("a full run", () => {
     expect(summary.results[5].canonical).toBeNull();
   });
 
+  it("shows a prompt's whole bank only once the run is complete", async () => {
+    const c = h.client();
+    expect((await c.get("/api/run/answers?position=1")).status).toBe(409);
+    await playRun(h, c, [1, 2, 5]);
+    // Prompt 1 is answered, but the run is not over: nothing is revealed yet.
+    expect((await c.get("/api/run/answers?position=1")).body).toEqual({ error: "run_not_complete" });
+    await playRun(h, c, [11, 31, 0, 0]);
+
+    const { status, body } = await c.get("/api/run/answers?position=1");
+    expect(status).toBe(200);
+    expect(body.prompt).toBe("Name a thing from p1");
+    expect(body.answers).toHaveLength(60);
+    // Rarest first, and the shares are the whole day's distribution.
+    expect(body.answers[0]).toMatchObject({ tier: "barbarillion", points: 100 });
+    expect(body.answers.at(-1)).toEqual({ canonical: "p1 answer 1", share: 60 / 326, tier: "plankton", points: 10 });
+    expect(body.answers.reduce((sum: number, a: any) => sum + a.share, 0)).toBeCloseTo(1);
+    expect((await c.get("/api/run/answers?position=8")).status).toBe(400);
+    expect((await c.get("/api/run/answers")).status).toBe(400);
+    // Another player who has not played gets nothing.
+    expect((await h.client().get("/api/run/answers?position=1")).status).toBe(409);
+  });
+
   it("scores a perfect run 700", async () => {
     const c = h.client();
     await playRun(h, c, [31, 31, 31, 31, 31, 31, 31]);
@@ -381,6 +413,80 @@ describe("midnight Pacific", () => {
     await playRun(h, c, [1, 1]);
     h.clock.set("2026-12-22T20:00:00Z");
     expect((await c.get("/api/today")).body).toMatchObject({ date: "2026-12-22", run: "not_started" });
+  });
+});
+
+describe("calendar and earlier days", () => {
+  const WED = "2026-12-23T20:00:00.000Z"; // noon Pacific, two days after the first seeded day
+  const playDay = async (c: ReturnType<Harness["client"]>, date: string, numbers: number[]) => {
+    for (const n of numbers) {
+      const prompt = await c.post("/api/run/next", { date });
+      expect(prompt.status).toBe(200);
+      h.clock.advance(1000);
+      const res = await c.post("/api/run/answer", { promptId: prompt.body.promptId, text: `${prompt.body.promptId} answer ${n}` });
+      expect(res.status).toBe(200);
+    }
+  };
+
+  it("lists every day up to today with the player's progress, and never a future day", async () => {
+    h.clock.set("2026-12-22T20:00:00.000Z");
+    const c = h.client();
+    expect((await c.get("/api/calendar")).body).toEqual({
+      today: "2026-12-22",
+      days: [
+        { date: "2026-12-21", run: "not_started", points: null },
+        { date: "2026-12-22", run: "not_started", points: null },
+      ],
+    });
+    await playRun(h, c, [1, 1, 1]);
+    await playDay(c, "2026-12-21", [2, 2, 2, 2, 2, 2, 2]);
+    expect((await c.get("/api/calendar")).body.days).toEqual([
+      { date: "2026-12-21", run: "complete", points: 210 },
+      { date: "2026-12-22", run: "in_progress", points: 30 },
+    ]);
+  });
+
+  it("plays an earlier day as its own run, apart from today's, even when both days share a prompt", async () => {
+    h.clock.set(WED);
+    const c = h.client();
+    await playRun(h, c, [1, 1, 1, 1, 1, 1, 1]); // today, 70 points
+    expect((await c.get("/api/today?date=2026-12-21")).body).toEqual({ date: "2026-12-21", day: "monday", run: "not_started" });
+    await playDay(c, "2026-12-21", [31, 31, 31]);
+    expect((await c.get("/api/today?date=2026-12-21")).body.run).toBe("in_progress");
+    expect((await c.get("/api/run/summary?date=2026-12-21")).status).toBe(409);
+    await playDay(c, "2026-12-21", [31, 31, 31, 31]);
+    const past = await c.get("/api/run/summary?date=2026-12-21");
+    expect(past.body).toMatchObject({ date: "2026-12-21", day: "monday", total: 700 });
+    expect((await c.post("/api/run/next", { date: "2026-12-21" })).status).toBe(409);
+    // Today's run is untouched.
+    expect((await c.get("/api/run/summary")).body).toMatchObject({ date: "2026-12-23", total: 70 });
+  });
+
+  it("keeps the 25-second limit on an earlier day", async () => {
+    h.clock.set(WED);
+    const c = h.client();
+    const prompt = await c.post("/api/run/next", { date: "2026-12-22" });
+    expect(prompt.body.deadline).toBe(h.clock.now.getTime() + 25_000);
+    h.clock.advance(60_000);
+    expect((await c.post("/api/run/answer", { promptId: prompt.body.promptId, text: "p1 answer 1" })).status).toBe(410);
+  });
+
+  it("refuses a future day, a day with no prompts and a malformed date", async () => {
+    const c = h.client(); // Monday 2026-12-21
+    for (const date of ["2026-12-22", "2026-12-20", "2025-01-01", "yesterday", "2026-13-40"]) {
+      expect((await c.get(`/api/today?date=${date}`)).status, date).toBe(404);
+      expect((await c.post("/api/run/next", { date })).status, date).toBe(404);
+    }
+    expect((await c.post("/api/run/next", { date: 5 })).status).toBe(400);
+  });
+
+  it("keeps an earlier day's run off today's leaderboard", async () => {
+    h.clock.set(WED);
+    const c = h.client();
+    await c.post("/api/auth/google", { credential: "g-1|ucsb.edu" });
+    await c.put("/api/me/name", { displayName: "archivist" });
+    await playDay(c, "2026-12-21", [31, 31, 31, 31, 31, 31, 31]);
+    expect((await c.get("/api/leaderboard?period=day")).body.top).toEqual([]);
   });
 });
 

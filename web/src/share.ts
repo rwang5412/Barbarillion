@@ -11,7 +11,7 @@ const SQUARE: Record<TierKey, string> = {
 const MISS = "⬛";
 
 /** G9: the score and each prompt's tier. No prompt text and no answer text. */
-export function shareText(summary: Summary): string {
+export function shareText(summary: Summary, link?: string): string {
   const [y, m, d] = summary.date.split("-").map(Number);
   const date = new Date(Date.UTC(y ?? 1970, (m ?? 1) - 1, d ?? 1)).toLocaleDateString("en-US", {
     timeZone: "UTC",
@@ -19,5 +19,5 @@ export function shareText(summary: Summary): string {
     day: "numeric",
   });
   const squares = summary.results.map((r) => (r.tier ? SQUARE[r.tier] : MISS)).join("");
-  return `Barbarillion · ${date}\n${summary.total}/${MAX_DAILY_SCORE}\n${squares}`;
+  return `Barbarillion · ${date}\n${summary.total}/${MAX_DAILY_SCORE}\n${squares}${link ? `\n${link}` : ""}`;
 }

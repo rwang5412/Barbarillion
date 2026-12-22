@@ -50,7 +50,7 @@
     {
       "text": "Broida Hall",
       "aliases": [],
-      "band": 3,
+      "band": 4,
       "note": "Physics building."
     },
     {
@@ -115,7 +115,7 @@
     {
       "text": "Bren Hall",
       "aliases": [],
-      "band": 3,
+      "band": 4,
       "note": "Home to the Bren School of Environmental Science & Management."
     },
     {
@@ -123,7 +123,7 @@
       "aliases": [
         "hssb"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Academic building on the eastern side of campus."
     },
     {
@@ -143,25 +143,25 @@
     {
       "text": "Buchanan Hall",
       "aliases": [],
-      "band": 2,
+      "band": 3,
       "note": "Classroom and lecture-hall building."
     },
     {
       "text": "Campbell Hall",
       "aliases": [],
-      "band": 2,
+      "band": 3,
       "note": "Large lecture and performance hall."
     },
     {
       "text": "Girvetz Hall",
       "aliases": [],
-      "band": 2,
+      "band": 3,
       "note": "Classroom and academic office building."
     },
     {
       "text": "Phelps Hall",
       "aliases": [],
-      "band": 2,
+      "band": 3,
       "note": "Classroom and academic office building."
     },
     {
@@ -173,7 +173,7 @@
     {
       "text": "South Hall",
       "aliases": [],
-      "band": 3,
+      "band": 4,
       "note": "Academic office and classroom building."
     },
     {
@@ -207,7 +207,7 @@
       "aliases": [
         "srb"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Building housing student support programs and services."
     },
     {
@@ -215,7 +215,9 @@
       "aliases": [
         "davidson library",
         "davidson",
-        "ucsb main library"
+        "ucsb main library",
+        "library",
+        "the library"
       ],
       "band": 1,
       "note": "Main campus library, formerly known as the Donald C. Davidson Library."
@@ -226,7 +228,7 @@
         "ucen",
         "ucen building"
       ],
-      "band": 1,
+      "band": 2,
       "note": "Campus student union building."
     },
     {
@@ -259,7 +261,7 @@
         "rec center",
         "recreation center"
       ],
-      "band": 3,
+      "band": 4,
       "note": "Campus recreation facility."
     },
     {
@@ -316,9 +318,10 @@
       "text": "San Miguel Residence Hall",
       "aliases": [
         "san miguel hall",
-        "san miguel"
+        "san miguel",
+        "san mig"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
@@ -327,23 +330,25 @@
         "san nicolas hall",
         "san nic"
       ],
-      "band": 3,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
       "text": "Santa Cruz Residence Hall",
       "aliases": [
-        "santa cruz hall"
+        "santa cruz hall",
+        "santa cruz"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
       "text": "Santa Rosa Residence Hall",
       "aliases": [
-        "santa rosa hall"
+        "santa rosa hall",
+        "santa rosa"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
@@ -352,7 +357,7 @@
         "anacapa hall",
         "anacapa"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
@@ -361,34 +366,38 @@
         "san rafael hall",
         "san raf"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Residence hall on the main campus."
     },
     {
       "text": "Carrillo Dining Commons",
       "aliases": [
         "carrillo commons",
-        "carrillo dining hall"
+        "carrillo dining hall",
+        "carrillo"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Dining commons serving campus residents."
     },
     {
       "text": "De La Guerra Dining Commons",
       "aliases": [
         "dlg",
-        "de la guerra commons"
+        "de la guerra commons",
+        "de la guerra",
+        "de la guerra dining hall"
       ],
-      "band": 4,
+      "band": 1,
       "note": "Dining commons near the Channel Islands residence halls."
     },
     {
       "text": "Ortega Dining Commons",
       "aliases": [
         "ortega commons",
-        "ortega dining hall"
+        "ortega dining hall",
+        "ortega"
       ],
-      "band": 4,
+      "band": 2,
       "note": "Dining commons on the main campus."
     },
     {
@@ -406,6 +415,15 @@
       ],
       "band": 4,
       "note": "Campus dining and event venue."
+    },
+    {
+      "text": "Manzanita Village",
+      "aliases": [
+        "manzanita",
+        "manzi",
+        "manzanita village residence hall"
+      ],
+      "band": 2
     }
   ]
 }

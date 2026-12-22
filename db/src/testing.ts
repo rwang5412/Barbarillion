@@ -34,7 +34,7 @@ export async function setupTestDb(): Promise<Pool> {
 export async function resetDb(pool: Pool): Promise<void> {
   await pool.query(
     `TRUNCATE submissions, aliases, answers, schedule, prompts, players, content_drafts, ai_usage,
-       courses, org_members, roster_removals, organizations
+       courses, org_members, roster_removals, organizations, feedback
      RESTART IDENTITY CASCADE`,
   );
 }

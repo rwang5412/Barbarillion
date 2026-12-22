@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
+import { AnswerBank } from "./AnswerBank";
 import { ResetCountdown } from "./ResetCountdown";
 import {
   MAX_DAILY_SCORE,
@@ -8,6 +9,7 @@ import {
   type TierKey,
 } from "@barbarillion/rules";
 import type { Summary } from "../api";
+import { settings } from "../settings";
 import { shareText } from "../share";
 import { sound, tickSound } from "../sound";
 import { useCountUp } from "../useCountUp";
@@ -134,6 +136,11 @@ export function PromptScreen({ game, prompt }: { game: Game; prompt: ActivePromp
   );
 }
 
+// Wind streaks for a rare find: height on screen (%), delay and length.
+const STREAKS = [
+  [14, 0, 26], [27, 140, 18], [41, 60, 32], [58, 220, 22], [69, 30, 28], [83, 180, 16],
+] as const;
+
 export function ResultScreen({ game, result }: { game: Game; result: RoundResult }) {
   const last = result.position >= result.total;
   const headline = result.missed ? "Out of time" : result.correct ? tierName(result.tier) : "Not on the list";
@@ -171,6 +178,13 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
         <span aria-hidden="true">+{points}</span>
       </p>
     </section>
+    {(result.tier === "deepcut" || result.tier === "barbarillion") && (
+      <div className={`flash flash--${result.tier}`} style={{ "--reveal": `${reveal}ms` } as CSSProperties} aria-hidden="true">
+        {STREAKS.map(([top, delay, length]) => (
+          <i key={top} style={{ top: `${top}%`, "--delay": `${delay}ms`, "--length": `${length}vw` } as CSSProperties} />
+        ))}
+      </div>
+    )}
     <div className="dock dock--next" style={{ "--reveal": `${reveal}ms` } as CSSProperties}>
       <button type="button" className="btn btn--go" onClick={game.next} disabled={game.busy} autoFocus>
         {last ? "See results" : "Keep climbing"}
@@ -184,10 +198,11 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
 export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
   const [copied, setCopied] = useState<"idle" | "done" | "failed">("idle");
   const total = useCountUp(summary.total, 900, 250);
+  const [open, setOpen] = useState<number | null>(null);
 
   async function share() {
     try {
-      await navigator.clipboard.writeText(shareText(summary));
+      await navigator.clipboard.writeText(shareText(summary, settings.get("shareLink") ? window.location.origin : undefined));
       setCopied("done");
       sound.play("copy");
     } catch {
@@ -206,24 +221,44 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
         </span>
         <span aria-hidden="true"> / {MAX_DAILY_SCORE}</span>
       </p>
+      <p className="rows__hint">Open a prompt to see every answer.</p>
       <ol className="rows">
         {summary.results.map((row) => (
-          <li key={row.position} className="row" style={{ "--i": row.position - 1 } as CSSProperties}>
-            <span className="row__n">{row.position}</span>
-            <span className="row__body">
-              <span className="row__prompt">{row.prompt}</span>
-              <span className="row__answer">
-                {row.correct && row.share !== null ? `${row.canonical} · ${percent(row.share)}` : "No points"}
+          <li key={row.position} className="rows__item" style={{ "--i": row.position - 1 } as CSSProperties}>
+            <button
+              type="button"
+              className="row"
+              aria-expanded={open === row.position}
+              aria-controls={`bank-${row.position}`}
+              onClick={() => setOpen(open === row.position ? null : row.position)}
+            >
+              <span className="row__n">{row.position}</span>
+              <span className="row__body">
+                <span className="row__prompt">{row.prompt}</span>
+                <span className="row__answer">
+                  {row.correct ? row.canonical : "No points"}
+                </span>
               </span>
-            </span>
-            <span className={`row__tier tier tier--${row.tier ?? "miss"}`}>{row.correct ? tierName(row.tier) : "Miss"}</span>
-            <span className="row__pts">{row.points}</span>
+              <span className={`row__tier tier tier--${row.tier ?? "miss"}`}>{row.correct ? tierName(row.tier) : "Miss"}</span>
+              <span className="row__pts">{row.points}</span>
+              <svg className="row__turn" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
+              </svg>
+            </button>
+            <div id={`bank-${row.position}`} hidden={open !== row.position}>
+              {open === row.position && <AnswerBank position={row.position} date={game.archive ?? undefined} mine={row.canonical} />}
+            </div>
           </li>
         ))}
       </ol>
-      <button type="button" className="btn" onClick={share} autoFocus>
-        Share result
-      </button>
+      <div className="end__actions">
+        <button type="button" className="btn" onClick={share} autoFocus>
+          Share result
+        </button>
+        <button type="button" className="btn btn--quiet" onClick={game.home}>
+          Home
+        </button>
+      </div>
       <p className="note" role="status">
         {copied === "done" && "Copied. No spoilers in it."}
         {copied === "failed" && "Couldn't copy. Your browser blocked the clipboard."}

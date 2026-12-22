@@ -2,7 +2,7 @@
   "id": "iv-restaurants",
   "text": "Name a restaurant in Isla Vista",
   "kind": "place",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Bands for this prompt were set by the owner by hand on 2026-12-21; do not re-rank automatically.",
   "minAnswers": 15,
   "answers": [
     {
@@ -13,7 +13,7 @@
       ],
       "band": 1,
       "note": "Burrito restaurant on Pardall Road.",
-      "seed": 372
+      "seed": 163
     },
     {
       "text": "Woodstock's Pizza Isla Vista",
@@ -23,7 +23,7 @@
       ],
       "band": 1,
       "note": "Pizza restaurant on Embarcadero del Norte.",
-      "seed": 372
+      "seed": 163
     },
     {
       "text": "The Bagel Cafe",
@@ -158,9 +158,9 @@
       "aliases": [
         "deja vu"
       ],
-      "band": 5,
+      "band": 1,
       "note": "Restaurant on Embarcadero del Mar.",
-      "seed": 1
+      "seed": 163
     },
     {
       "text": "The Study Hall",
@@ -185,9 +185,9 @@
       "aliases": [
         "acapulco tacos"
       ],
-      "band": 4,
+      "band": 5,
       "note": "Taco restaurant on Pardall Road.",
-      "seed": 5
+      "seed": 1
     },
     {
       "text": "Sushiya",
@@ -208,17 +208,41 @@
       "seed": 5
     },
     {
-      "text": "Subway",
-      "aliases": [],
-      "band": 4,
-      "note": "Sandwich chain with an Isla Vista location.",
-      "seed": 5
-    },
-    {
       "text": "Starbucks",
       "aliases": [],
-      "band": 4,
+      "band": 1,
       "note": "Coffee chain with an Isla Vista location.",
+      "seed": 163
+    },
+    {
+      "text": "Kaiju",
+      "aliases": [
+        "kaiju ramen",
+        "kaiju isla vista"
+      ],
+      "band": 2,
+      "note": "Added by the owner on 2026-12-21.",
+      "seed": 50
+    },
+    {
+      "text": "Pokewaves",
+      "aliases": [
+        "poke waves",
+        "pokewaves iv"
+      ],
+      "band": 2,
+      "note": "Added by the owner on 2026-12-21.",
+      "seed": 50
+    },
+    {
+      "text": "Su's Bowl",
+      "aliases": [
+        "sus bowl",
+        "su s bowl",
+        "su bowl"
+      ],
+      "band": 4,
+      "note": "Added by the owner on 2026-12-21.",
       "seed": 5
     }
   ],

@@ -47,7 +47,7 @@ export function Leaderboard() {
   return (
     <aside className="board" aria-labelledby="board-title">
       <h2 id="board-title" className="board__title">
-        Leaderboard <span aria-hidden="true">·</span> <em>Today</em>
+        Ranked <span aria-hidden="true">·</span> <em>Today</em>
       </h2>
       <div className="board__body">
         {board === "loading" ? (

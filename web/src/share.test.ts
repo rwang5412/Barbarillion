@@ -19,6 +19,11 @@ describe("shareText", () => {
     expect(shareText(summary)).toBe("Barbarillion · Dec 21\n185/700\n🟩🟧⬛🟨");
   });
 
+  it("adds the game link on its own last line when asked", () => {
+    expect(shareText(summary, "https://example.test").split("\n").at(-1)).toBe("https://example.test");
+    expect(shareText(summary)).not.toContain("http");
+  });
+
   it("contains no prompt text and no answer text", () => {
     const text = shareText(summary);
     for (const row of summary.results) {

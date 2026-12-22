@@ -2,7 +2,7 @@
   "id": "ucsb-majors",
   "text": "Name an undergraduate major offered at UCSB",
   "kind": "other",
-  "notes": "From the 2026-2027 General Catalog's bachelor's degree programs.",
+  "notes": "From the 2026-2027 General Catalog's bachelor's degree programs. Bands 1 and 2 were adjusted by the owner by hand on 2026-12-21; do not re-rank automatically.",
   "minAnswers": 15,
   "answers": [
     {
@@ -176,15 +176,20 @@
       "aliases": [
         "econ"
       ],
-      "band": 1,
+      "band": 2,
       "source": "https://catalog.ucsb.edu/programs"
     },
     {
       "text": "Economics and Accounting",
       "aliases": [
-        "econ and accounting"
+        "accounting",
+        "econ & accounting",
+        "econ accounting",
+        "econ and acc",
+        "econ and accounting",
+        "economics & accounting"
       ],
-      "band": 4,
+      "band": 1,
       "source": "https://catalog.ucsb.edu/programs"
     },
     {

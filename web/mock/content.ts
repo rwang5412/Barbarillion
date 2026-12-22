@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -180,4 +180,44 @@ function dayOne(): MockPrompt[] | null {
   }
 }
 
-export const MOCK_PROMPTS: MockPrompt[] = dayOne() ?? FIXTURE_PROMPTS;
+/** When the content folder last changed: the newest of the schedule and the prompt files. */
+function contentStamp(): number {
+  try {
+    const dir = contentDir();
+    if (!dir) return 0;
+    return Math.max(statSync(resolve(dir, "schedule.json")).mtimeMs, ...promptStamps(dir));
+  } catch {
+    return 0;
+  }
+}
+
+function promptStamps(dir: string): number[] {
+  const schedule = JSON.parse(readFileSync(resolve(dir, "schedule.json"), "utf8")) as Record<string, string[]>;
+  const first = Object.keys(schedule).sort()[0];
+  return (first ? schedule[first]! : []).map((id) => statSync(resolve(dir, "prompts", `${id}.json`)).mtimeMs);
+}
+
+/** The first day in the real schedule: the game's launch day. Null if it cannot be read. */
+export function launchDate(): string | null {
+  try {
+    const dir = contentDir();
+    if (!dir) return null;
+    const schedule = JSON.parse(readFileSync(resolve(dir, "schedule.json"), "utf8")) as Record<string, string[]>;
+    return Object.keys(schedule).sort()[0] ?? null;
+  } catch {
+    return null;
+  }
+}
+
+let loaded: { stamp: number; prompts: MockPrompt[] } | null = null;
+
+/**
+ * Day 1's prompts, read again whenever a content file changes. A dev server
+ * left running would otherwise keep serving the answer banks it read when it
+ * started, long after they were rebuilt.
+ */
+export function mockPrompts(): MockPrompt[] {
+  const stamp = contentStamp();
+  if (!loaded || loaded.stamp !== stamp) loaded = { stamp, prompts: dayOne() ?? FIXTURE_PROMPTS };
+  return loaded.prompts;
+}

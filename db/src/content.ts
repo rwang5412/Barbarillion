@@ -37,6 +37,10 @@ const promptFields = {
   // The smallest answer list this prompt may have. Leave it out for the
   // default; set it lower for a naturally short list, such as one club's roster.
   minAnswers: z.number().int().min(MIN_ANSWERS_FLOOR).optional(),
+  // An exception the owner grants one prompt at a time: the list is too long
+  // to have a single One in a Barbarillion answer, so many answers share
+  // the last tier. Leave it out everywhere else.
+  manyTop: z.boolean().optional(),
 };
 
 /** A loadable prompt file in content/prompts/: every answer has a seed. */

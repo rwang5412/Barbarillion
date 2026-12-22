@@ -146,6 +146,35 @@ describe("PUT /api/me/name", () => {
   });
 });
 
+describe("POST /api/feedback", () => {
+  it("stores the kind and the text and nothing about the sender", async () => {
+    const c = await signedIn("sub-fb", "feedback_fan");
+    expect((await c.post("/api/feedback", { kind: "idea", text: "  Name a bike path on campus  " })).body).toEqual({ ok: true });
+    const { rows } = await pool.query("SELECT * FROM feedback");
+    expect(rows).toHaveLength(1);
+    expect(Object.keys(rows[0]).sort()).toEqual(["body", "created_at", "id", "kind"]);
+    expect(rows[0]).toMatchObject({ kind: "idea", body: "Name a bike path on campus" });
+  });
+
+  it("turns away an unknown kind, an empty note and an overlong one", async () => {
+    const c = h.client();
+    expect((await c.post("/api/feedback", { kind: "spam", text: "hello there" })).body).toEqual({ error: "bad_kind" });
+    expect((await c.post("/api/feedback", { kind: "feedback", text: "  a " })).body).toEqual({ error: "too_short" });
+    expect((await c.post("/api/feedback", { kind: "feedback", text: "x".repeat(1001) })).body).toEqual({ error: "too_long" });
+    expect((await pool.query("SELECT 1 FROM feedback")).rowCount).toBe(0);
+  });
+
+  it("allows five notes an hour from one address", async () => {
+    const c = h.client();
+    const ip = { "x-test-ip": "203.0.113.20" };
+    for (let i = 0; i < 5; i++) expect((await c.post("/api/feedback", { kind: "feedback", text: `note ${i}` }, ip)).status).toBe(200);
+    expect((await c.post("/api/feedback", { kind: "feedback", text: "one more" }, ip)).status).toBe(429);
+    expect((await c.post("/api/feedback", { kind: "feedback", text: "someone else" }, { "x-test-ip": "203.0.113.21" })).status).toBe(200);
+    h.clock.advance(61 * 60 * 1000);
+    expect((await c.post("/api/feedback", { kind: "feedback", text: "an hour later" }, ip)).status).toBe(200);
+  });
+});
+
 describe("GET /api/leaderboard", () => {
   it("orders by points, then by who finished first", async () => {
     const slow = await signedIn("g-20", "Slow");
