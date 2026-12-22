@@ -1,6 +1,7 @@
 import { type Db, type Pool, withTx } from "@barbarillion/db";
 import {
   ACCEPT_MS,
+  MAX_ATTEMPTS,
   MAX_INPUT_LENGTH,
   PROMPTS_PER_DAY,
   type DayName,
@@ -8,6 +9,7 @@ import {
   TIERS,
   addDays,
   checkTimer,
+  closestAnswer,
   dayName,
   displayDeadline,
   inRolloverGrace,
@@ -30,7 +32,7 @@ export interface ServedPrompt {
   now: number; // server clock when the response was written
 }
 
-export interface AnswerResult {
+export interface Scored {
   correct: boolean;
   canonical: string | null;
   share: number | null;
@@ -38,7 +40,14 @@ export interface AnswerResult {
   points: number;
 }
 
-export interface SummaryRow extends AnswerResult {
+export interface AnswerResult extends Scored {
+  /** The answer was not accepted and the prompt is still open: try again. */
+  retry: boolean;
+  /** The answer was accepted as a misspelling of `canonical`. */
+  corrected: boolean;
+}
+
+export interface SummaryRow extends Scored {
   position: number;
   prompt: string;
   status: "correct" | "wrong" | "expired";
@@ -60,6 +69,7 @@ interface RunRow {
   received_at: Date | null;
   answer_id: number | null;
   points: number | null;
+  attempts: number | null;
 }
 
 function dayOf(date: string): DayName {
@@ -102,7 +112,7 @@ async function loadRun(db: Db, playerId: string | null, date: string, now: Date)
   }
   const { rows } = await db.query<RunRow>(
     `SELECT sc.id AS schedule_id, sc.position, p.id AS prompt_id, p.text,
-            s.sent_at, s.received_at, s.answer_id, s.points
+            s.sent_at, s.received_at, s.answer_id, s.points, s.attempts
      FROM schedule sc
      JOIN prompts p ON p.id = sc.prompt_id
      LEFT JOIN submissions s ON s.schedule_id = sc.id AND s.player_id = $1
@@ -168,7 +178,22 @@ export async function nextPrompt(pool: Pool, playerId: string, now: Date): Promi
   });
 }
 
-/** Checks the timer, matches the answer, stores it once with its points (G3, G5, G6, G7). */
+interface Candidate {
+  id: number;
+  canonical_text: string;
+  seed_count: number;
+  seed_total: number;
+}
+
+/**
+ * Checks the timer and matches the answer (G2, G3, G5, G6, G7).
+ *
+ * An answer in the bank, exactly or as a plain misspelling, is stored once
+ * with its points and ends the prompt. Anything else is turned away and the
+ * prompt stays open, so the player can try again until the deadline or until
+ * the tries run out. Empty text is the player giving up: it ends the prompt
+ * with 0.
+ */
 export async function submitAnswer(
   pool: Pool,
   playerId: string | null,
@@ -182,8 +207,9 @@ export async function submitAnswer(
     sent_at: Date;
     received_at: Date | null;
     points: number | null;
+    attempts: number;
   }>(
-    `SELECT s.schedule_id, s.sent_at, s.received_at, s.points
+    `SELECT s.schedule_id, s.sent_at, s.received_at, s.points, s.attempts
      FROM submissions s JOIN schedule sc ON sc.id = s.schedule_id
      WHERE s.player_id = $1 AND sc.prompt_id = $2
      ORDER BY sc.play_date DESC LIMIT 1`,
@@ -205,36 +231,73 @@ export async function submitAnswer(
     throw new HttpError(410, "deadline_passed");
   }
 
+  const none = { correct: false, canonical: null, share: null, tier: null, points: 0, corrected: false };
   const text = rawText.slice(0, MAX_INPUT_LENGTH);
   const normalized = normalize(text);
-  const match = normalized
-    ? await pool.query<{ id: number; canonical_text: string; seed_count: number; seed_total: number }>(
-        `SELECT a.id, a.canonical_text, a.seed_count,
-                (SELECT sum(seed_count) FROM answers WHERE prompt_id = $1 AND NOT retired) AS seed_total
-         FROM aliases al JOIN answers a ON a.id = al.answer_id
-         WHERE al.prompt_id = $1 AND al.normalized_text = $2`,
-        [promptId, normalized],
-      )
-    : null;
-  const hit = match?.rows[0];
-  const tier = hit ? tierFor(hit.seed_count, hit.seed_total) : null;
-  const points = tier?.points ?? 0;
 
+  if (!normalized) {
+    // Giving up. A rejected try already on the row stays there for review.
+    const closed = await pool.query(
+      `UPDATE submissions SET received_at = $3, raw_input = coalesce(raw_input, $4), points = 0
+       WHERE player_id = $1 AND schedule_id = $2 AND points IS NULL`,
+      [...key, now, text],
+    );
+    if (!closed.rowCount) throw new HttpError(409, "already_answered");
+    return { ...none, retry: false };
+  }
+  if (row.attempts >= MAX_ATTEMPTS) throw new HttpError(429, "too_many_attempts");
+
+  const fields = `a.id, a.canonical_text, a.seed_count,
+                  (SELECT sum(seed_count) FROM answers WHERE prompt_id = $1 AND NOT retired) AS seed_total`;
+  const exact = await pool.query<Candidate>(
+    `SELECT ${fields} FROM aliases al JOIN answers a ON a.id = al.answer_id
+     WHERE al.prompt_id = $1 AND al.normalized_text = $2`,
+    [promptId, normalized],
+  );
+  let hit = exact.rows[0];
+  let corrected = false;
+  if (!hit) {
+    // No exact match: see whether it is a plain misspelling of one answer.
+    const all = await pool.query<Candidate & { normalized_text: string }>(
+      `SELECT al.normalized_text, ${fields} FROM aliases al JOIN answers a ON a.id = al.answer_id
+       WHERE al.prompt_id = $1`,
+      [promptId],
+    );
+    const byId = new Map(all.rows.map((r) => [r.id, r]));
+    const id = closestAnswer(normalized, all.rows.map((r) => ({ text: r.normalized_text, answer: r.id })));
+    hit = id === null ? undefined : byId.get(id);
+    corrected = Boolean(hit);
+  }
+
+  if (!hit) {
+    // Not in the bank. Count the try and keep it for review; the prompt stays open.
+    const counted = await pool.query(
+      `UPDATE submissions SET attempts = attempts + 1, raw_input = $3
+       WHERE player_id = $1 AND schedule_id = $2 AND points IS NULL AND attempts < $4`,
+      [...key, text, MAX_ATTEMPTS],
+    );
+    if (!counted.rowCount) throw new HttpError(429, "too_many_attempts");
+    return { ...none, retry: true };
+  }
+
+  const tier = tierFor(hit.seed_count, hit.seed_total);
   // `points IS NULL` makes this the only write that can score the prompt:
   // a retry or double-click updates no row (rule 6).
   const stored = await pool.query(
     `UPDATE submissions SET received_at = $3, raw_input = $4, answer_id = $5, points = $6
      WHERE player_id = $1 AND schedule_id = $2 AND points IS NULL`,
-    [...key, now, text, hit?.id ?? null, points],
+    [...key, now, text, hit.id, tier.points],
   );
   if (!stored.rowCount) throw new HttpError(409, "already_answered");
 
   return {
-    correct: Boolean(hit),
-    canonical: hit?.canonical_text ?? null,
-    share: hit ? share(hit.seed_count, hit.seed_total) : null,
-    tier: tier?.key ?? null,
-    points,
+    correct: true,
+    canonical: hit.canonical_text,
+    share: share(hit.seed_count, hit.seed_total),
+    tier: tier.key,
+    points: tier.points,
+    retry: false,
+    corrected,
   };
 }
 
@@ -265,7 +328,7 @@ export async function getSummary(pool: Pool, playerId: string | null, now: Date)
     return {
       position: r.position,
       prompt: r.text,
-      status: answer ? "correct" : r.received_at ? "wrong" : "expired",
+      status: answer ? "correct" : r.attempts ? "wrong" : "expired",
       correct: Boolean(answer),
       canonical: answer?.canonical_text ?? null,
       share: answer ? share(answer.seed_count, answer.seed_total) : null,

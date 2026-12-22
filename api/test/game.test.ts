@@ -1,7 +1,7 @@
 import { clientIpFrom } from "../src/ratelimit";
 import type { Pool } from "@barbarillion/db";
 import { resetDb, setupTestDb } from "@barbarillion/db/testing";
-import { normalize, tierFor } from "@barbarillion/rules";
+import { MAX_ATTEMPTS, normalize, tierFor } from "@barbarillion/rules";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { loadConfig } from "../src/config";
 import { type Harness, TEST_ENV, harness, playRun, seed } from "./helpers";
@@ -127,6 +127,8 @@ describe("POST /api/run/answer", () => {
       share: 60 / 326,
       tier: "plankton",
       points: 10,
+      retry: false,
+      corrected: false,
     });
     const { rows } = await pool.query("SELECT raw_input, points, answer_id, received_at FROM submissions");
     expect(rows[0]).toMatchObject({ raw_input: "  The P1 TOP! ", points: 10 });
@@ -151,13 +153,69 @@ describe("POST /api/run/answer", () => {
     }
   });
 
-  it("scores a wrong answer 0 and keeps the raw input for review", async () => {
+  const wrong = { correct: false, canonical: null, share: null, tier: null, points: 0, corrected: false };
+
+  it("turns away an answer that is not in the bank and leaves the prompt open", async () => {
+    const c = h.client();
+    const served = await c.post("/api/run/next");
+    const res = await c.post("/api/run/answer", { promptId: "p1", text: "Storke Tower" });
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ ...wrong, retry: true });
+    const { rows } = await pool.query("SELECT raw_input, answer_id, points, attempts, received_at FROM submissions");
+    expect(rows[0]).toEqual({ raw_input: "Storke Tower", answer_id: null, points: null, attempts: 1, received_at: null });
+
+    // Still the same prompt, on its original deadline.
+    h.clock.advance(5_000);
+    const again = await c.post("/api/run/next");
+    expect(again.body.promptId).toBe("p1");
+    expect(again.body.deadline).toBe(served.body.deadline);
+
+    const ok = await c.post("/api/run/answer", { promptId: "p1", text: "p1 answer 31" });
+    expect(ok.body).toMatchObject({ correct: true, points: 100, retry: false });
+    expect((await pool.query("SELECT points, attempts FROM submissions")).rows).toEqual([{ points: 100, attempts: 1 }]);
+  });
+
+  it("scores 0 when the clock runs out after wrong answers", async () => {
     const c = h.client();
     await c.post("/api/run/next");
-    const res = await c.post("/api/run/answer", { promptId: "p1", text: "Storke Tower" });
-    expect(res.body).toEqual({ correct: false, canonical: null, share: null, tier: null, points: 0 });
-    const { rows } = await pool.query("SELECT raw_input, answer_id, points FROM submissions");
-    expect(rows[0]).toEqual({ raw_input: "Storke Tower", answer_id: null, points: 0 });
+    await c.post("/api/run/answer", { promptId: "p1", text: "Storke Tower" });
+    h.clock.advance(27_001);
+    expect((await c.post("/api/run/answer", { promptId: "p1", text: "p1 answer 1" })).status).toBe(410);
+    expect((await c.post("/api/run/next")).body.promptId).toBe("p2");
+    const { rows } = await pool.query("SELECT raw_input, points FROM submissions WHERE points IS NOT NULL");
+    expect(rows).toEqual([{ raw_input: "Storke Tower", points: 0 }]);
+  });
+
+  it("stops taking answers after MAX_ATTEMPTS wrong ones", async () => {
+    const c = h.client();
+    await c.post("/api/run/next");
+    for (let i = 0; i < MAX_ATTEMPTS; i++) {
+      expect((await c.post("/api/run/answer", { promptId: "p1", text: `nope ${i}` })).body.retry).toBe(true);
+    }
+    const res = await c.post("/api/run/answer", { promptId: "p1", text: "p1 answer 1" });
+    expect(res.status).toBe(429);
+    expect(res.body).toEqual({ error: "too_many_attempts" });
+    expect((await pool.query("SELECT points, attempts FROM submissions")).rows).toEqual([{ points: null, attempts: MAX_ATTEMPTS }]);
+    // Giving up still closes the prompt.
+    expect((await c.post("/api/run/answer", { promptId: "p1", text: "" })).body).toEqual({ ...wrong, retry: false });
+    expect((await c.post("/api/run/next")).body.promptId).toBe("p2");
+  });
+
+  it("accepts a plain misspelling and says it was corrected", async () => {
+    const c = h.client();
+    await c.post("/api/run/next");
+    const res = await c.post("/api/run/answer", { promptId: "p1", text: "p1 anwser 31" });
+    expect(res.body).toMatchObject({ correct: true, canonical: "p1 answer 31", points: 100, retry: false, corrected: true });
+    const { rows } = await pool.query("SELECT raw_input, points FROM submissions");
+    expect(rows[0]).toEqual({ raw_input: "p1 anwser 31", points: 100 });
+  });
+
+  it("never corrects a number into another answer", async () => {
+    const c = h.client();
+    await c.post("/api/run/next");
+    // One character from "p1 answer 9" (the fixture stops at 60), but the number is not its.
+    expect((await c.post("/api/run/answer", { promptId: "p1", text: "p1 answer 99" })).body.retry).toBe(true);
+    expect((await c.post("/api/run/answer", { promptId: "p1", text: "p1 answer" })).body.retry).toBe(true);
   });
 
   it("accepts at 27 seconds and returns 410 after, then moves on to prompt 2", async () => {
@@ -224,7 +282,9 @@ describe("POST /api/run/answer", () => {
   it("treats an empty or punctuation-only answer as wrong", async () => {
     const c = h.client();
     await c.post("/api/run/next");
-    expect((await c.post("/api/run/answer", { promptId: "p1", text: " ?! " })).body.correct).toBe(false);
+    const res = await c.post("/api/run/answer", { promptId: "p1", text: " ?! " });
+    expect(res.body).toMatchObject({ correct: false, retry: false, points: 0 });
+    expect((await c.post("/api/run/next")).body.promptId).toBe("p2");
     expect(normalize(" ?! ")).toBe("");
   });
 });

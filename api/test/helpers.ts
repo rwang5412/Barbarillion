@@ -96,5 +96,7 @@ export async function playRun(h: Harness, c: Client, answerNumbers: number[], ga
     const text = n === 0 ? "definitely wrong" : `${prompt.body.promptId} answer ${n}`;
     const res = await c.post("/api/run/answer", { promptId: prompt.body.promptId, text });
     if (res.status !== 200) throw new Error(`answer failed: ${res.status}`);
+    // A wrong answer leaves the prompt open; an empty one gives it up.
+    if (n === 0) await c.post("/api/run/answer", { promptId: prompt.body.promptId, text: "" });
   }
 }
