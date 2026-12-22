@@ -44,7 +44,7 @@ export function Leaderboard() {
   if (board === "unavailable") return null;
 
   const rows = board === "loading" ? [] : board.top;
-  const climbers = board === "loading" ? 0 : board.totals.reduce((sum, t) => sum + t.players, 0);
+  const players = board === "loading" ? 0 : board.totals.reduce((sum, t) => sum + t.players, 0);
   return (
     <aside className="board" aria-labelledby="board-title" data-empty={board !== "loading" && rows.length === 0 ? "" : undefined}>
       <h2 id="board-title" className="board__title">
@@ -62,7 +62,7 @@ export function Leaderboard() {
       <button type="button" className="board__foot" disabled={rows.length === 0} onClick={() => dialog.current?.showModal()}>
         <PixelIcon name="players" />
         <span>
-          {climbers} {climbers === 1 ? "player" : "players"} today
+          {players} {players === 1 ? "player" : "players"} today
         </span>
       </button>
 

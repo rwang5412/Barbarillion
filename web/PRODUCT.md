@@ -22,8 +22,8 @@ The prompts are hyperlocal: residence halls, Isla Vista streets, campus building
 
 - One run per player per day. Reloading resumes the run and the clock keeps running.
 - The server owns every rule. The browser's countdown is display only.
-- The player chooses between two versions of the game's look, Beach and Campus, and can switch between them. Confirmed by the owner on 2026-12-21. The choice changes the scene and the character only: the prompts, the score and the leaderboard are the same in both. (The owner did not pick the "different prompts" option; treated as look only, in line with G1.)
-- Signed-in UCSB students appear on a daily leaderboard. Anonymous play is not ranked.
+- The game has one scene: a dive off the Isla Vista bluffs, where each point takes the diver ten feet deeper, to 7,000 ft for a perfect day. It has two looks, a sunset and a moonlit "Night dive" the player switches on in Settings. The look changes the picture only: the prompts, the score and the leaderboard are the same in both. Confirmed by the owner on 2026-12-22; the earlier Campus look with the Storke Tower climb was removed that day.
+- A player who types a display name appears on the daily leaderboard. Anonymous play is not ranked. Confirmed by the owner on 2026-12-22.
 
 ## Capabilities and Constraints
 
@@ -31,9 +31,11 @@ The prompts are hyperlocal: residence halls, Isla Vista streets, campus building
 - API contract: `docs/API.md`. Prompts arrive one at a time; accepted answers never reach the browser before the player answers.
 - The clock starts when the server serves a prompt. Nothing in the browser can pause it or delay it.
 - Tier names and points are fixed: Plankton 10, Schooler 30, Rare 60, Deepcut 85, One in a Barbarillion 100.
-- No ads, no payments, no sign-in other than UCSB Google.
+- No ads, no payments and no sign-in of any kind. A player is a cookie and, if they choose one, a display name. Confirmed by the owner on 2026-12-22.
 - The seven day-of-week designs built first (Monday to Sunday pixel scenes) are stashed in `web/src/stash/days/`, not deleted, and are not shown. The owner may bring them back.
-- Open: the owner's reference image shows a streak counter, a pause button and a "feet climbed" meter. None is in the PRD. A pause cannot exist under the timer rule. Streak and history are after the MVP (L7).
+- A player may also play an earlier day from the calendar. That run belongs to the day picked and is never ranked.
+- Not built: a pause button (it cannot exist under the timer rule) and a streak counter (streak and history are after the MVP, L7).
+- Open: the title line "The Daily Dive" and the button "Begin descent" match wording Krillion uses. They stay on the page for now and are to be renamed; the owner has not chosen replacements (2026-12-22).
 
 ## Brand Commitments
 
@@ -45,8 +47,8 @@ The prompts are hyperlocal: residence halls, Isla Vista streets, campus building
 ## Evidence on Hand
 
 - `docs/PRD.md`, `docs/ARCHITECTURE.md`, `docs/API.md`, `docs/MVP_PLAN.md`.
-- The owner's reference image of 2026-12-21: four painted frames (beach landing, underwater play with a scuba diver, campus landing with Storke Tower, play with a climber on the tower).
-- Artwork: the owner will provide the painted scenes and the two characters as files. Until they arrive the app uses stand-in vector art. Do not present stand-in art as final.
+- The owner's painted scenes, as files in `web/src/assets/`: the sunset coast, the night coast, six underwater landmarks down to 7,000 ft, and the pixel diver.
+- All scene art in the app is the owner's. No stand-in art remains.
 - No real leaderboard names, scores or player counts exist yet. Do not invent any; the leaderboard shows what `GET /api/leaderboard` returns.
 
 ## Product Principles

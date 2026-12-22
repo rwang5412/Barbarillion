@@ -38,8 +38,8 @@
   bottom: calc(100% - 1px);
   left: 0;
   height: calc(700 * var(--d));
-  /* The painting's own sky carries on for 225 rows, then its top colour. */
-  background: url("./assets/dive-sky.webp") bottom / 100% auto no-repeat #a07edd;
+  /* The top colour of the sunset sky, carried on up. */
+  background: #a380dc;
 }
 
 .dive__art {
@@ -429,31 +429,30 @@
 }
 
 .divetitle__over {
-  top: calc(34 * var(--d));
-  padding-left: 0.22em;
-  font-family: "Pixelify Sans Variable", var(--mono);
-  font-size: calc(40 * var(--d));
-  font-weight: 700;
-  letter-spacing: 0.22em;
+  top: calc(46 * var(--d));
+  font-family: "Hanken Grotesk Variable", system-ui, sans-serif;
+  font-size: calc(29 * var(--d));
+  font-weight: 800;
+  letter-spacing: 0.03em;
 }
 
 /* Cream slab letters with a coral edge, standing on a wine-red block that
    steps down and to the left. */
 .divemark {
-  --s: calc(2.4 * var(--d));
+  --s: calc(1.7 * var(--d));
   position: absolute;
-  top: calc(80 * var(--d));
+  top: calc(84 * var(--d));
   left: 0;
   width: 100%;
   padding-left: 0.04em;
   color: #fff1c4;
   font-family: "Jersey 25", "Pixelify Sans Variable", var(--mono);
-  font-size: calc(184 * var(--d));
+  font-size: calc(128 * var(--d));
   font-weight: 400;
   font-synthesis: none;
   letter-spacing: 0.04em;
   white-space: nowrap;
-  -webkit-text-stroke: calc(9 * var(--d)) #ee5a45;
+  -webkit-text-stroke: calc(6.5 * var(--d)) #ee5a45;
   paint-order: stroke fill;
   text-shadow:
     calc(-1 * var(--s)) calc(1 * var(--s)) 0 #ee5a45,
@@ -467,20 +466,38 @@
 }
 
 .divemark span {
+  position: relative;
   display: inline-block;
-  /* Wider than the font draws them, so the name stands as a slab. */
-  scale: 1.08 1;
+  /* A little wider and taller than the font draws them, so the name stands as a slab. */
+  scale: 1.08 1.12;
   transform-origin: 50% 0;
+}
+
+/* The face of each letter runs from cream down to gold, over its own edge and block. */
+.divemark span::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(#fff6cf 28%, #ffd35a 68%, #f9a63c 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  content: attr(data-letter);
+}
+
+.shell[data-night] .divemark span::after {
+  background-image: linear-gradient(#fffdf2 28%, #dbe6ff 68%, #a9c4ff 92%);
 }
 
 .divetitle__name {
   /* Tight enough to stand clear of the tower to its left. */
-  top: calc(284 * var(--d));
-  padding-left: 0.16em;
-  font-family: "Pixelify Sans Variable", var(--mono);
-  font-size: calc(46 * var(--d));
-  font-weight: 700;
-  letter-spacing: 0.16em;
+  top: calc(228 * var(--d));
+  font-family: "Hanken Grotesk Variable", system-ui, sans-serif;
+  font-size: calc(33 * var(--d));
+  font-weight: 800;
+  letter-spacing: 0.03em;
 }
 
 /* ---------- The depth ruler ---------- */
@@ -558,9 +575,9 @@
   left: calc(var(--x) * var(--d));
   translate: -50% -50%;
   margin: 0;
-  padding: calc(4 * var(--d)) calc(10 * var(--d)) calc(5 * var(--d));
-  border-left: calc(3 * var(--d)) solid #5ee6f5;
-  background: rgb(10 6 32 / 0.72);
+  padding: calc(7 * var(--d)) calc(12 * var(--d));
+  border: calc(1.5 * var(--d)) solid rgb(94 230 245 / 0.55);
+  background: rgb(10 6 32 / 0.8);
   color: #c9f8ff;
   font-family: var(--mono);
   font-size: calc(21 * var(--d));
@@ -858,9 +875,14 @@
   background: #1c1352;
 }
 
+/* Solid while it waits, so it reads over any painting behind it. */
 .shell[data-world="dive"] .dock .btn--go:disabled {
+  border-color: #4a3f8f;
+  background: #1c1352;
+  box-shadow: 0 4px 0 #0b0628;
+  color: #a79bd6;
   filter: none;
-  opacity: 0.55;
+  opacity: 1;
 }
 
 /* ---------- The verdict: no card, just the find glowing in the water ---------- */
@@ -896,7 +918,7 @@
   position: absolute;
   inset: -12% -18%;
   z-index: -1;
-  background: radial-gradient(closest-side, rgb(8 4 32 / 0.9), rgb(8 4 32 / 0.66) 55%, transparent);
+  background: radial-gradient(closest-side, rgb(8 4 32 / 0.94), rgb(8 4 32 / 0.84) 62%, transparent);
   content: "";
 }
 
@@ -1525,7 +1547,7 @@
   background: none;
   box-shadow: none;
   color: var(--p-dim);
-  font-size: max(calc(21 * var(--u)), 14px);
+  font-size: max(calc(21 * var(--u)), 16px);
   letter-spacing: 0.14em;
   text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
 }
@@ -1550,7 +1572,7 @@
   background: none;
   box-shadow: none;
   color: var(--p-dim);
-  font-size: max(calc(21 * var(--u)), 14px);
+  font-size: max(calc(21 * var(--u)), 16px);
   text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
 }
 
@@ -1566,7 +1588,7 @@
 
 .shell[data-world="dive"] .board__empty,
 .shell[data-world="dive"] .board__foot span {
-  font-size: max(calc(20 * var(--u)), 14px);
+  font-size: max(calc(20 * var(--u)), 16px);
 }
 
 /* Before anyone has a ranked run the board is its title and one line. */
@@ -1590,7 +1612,7 @@
   box-shadow: none;
   transform: none;
   color: var(--p-dim);
-  font-size: max(calc(20 * var(--u)), 14px);
+  font-size: max(calc(20 * var(--u)), 16px);
   letter-spacing: 0.06em;
   text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
 }
@@ -1638,7 +1660,7 @@
   }
 
   .shell[data-world="dive"] .namebox label {
-    font-size: max(calc(22 * var(--u)), 15px);
+    font-size: max(calc(22 * var(--u)), 16px);
   }
 
   /* The hint is a caption under its box. */
@@ -1649,7 +1671,7 @@
     max-width: none;
     overflow: visible;
     color: var(--p-dim);
-    font-size: max(calc(19 * var(--u)), 14px);
+    font-size: max(calc(19 * var(--u)), 16px);
     letter-spacing: 0.04em;
     text-align: center;
   }
@@ -1696,7 +1718,7 @@
 @media (max-aspect-ratio: 1/1) {
   /* The title sits under the header chips, not behind them. */
   .divetitle {
-    margin-top: 62px;
+    margin-top: calc(62px - var(--scrolled, 0px));
   }
 
   /* The controls stand on the water's own colour. */
@@ -1713,9 +1735,14 @@
     border-radius: 0;
   }
 
+  /* The label sits on its field: no touch-target height, no indent. */
   .shell[data-world="dive"] .namebox label {
-    margin-bottom: 8px;
-    font-size: 15px;
+    height: auto;
+    min-height: 0;
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.2;
     letter-spacing: 0.1em;
   }
 
@@ -1724,7 +1751,7 @@
   }
 
   .shell[data-world="dive"] .namebox__note {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .shell[data-world="dive"] .cta {
@@ -1736,4 +1763,717 @@
   .shell[data-world="dive"] .board__foot {
     border-radius: 0;
   }
+}
+
+/* =====================================================================
+   His torch, by day and by night: a soft beam ahead of the mask whose
+   strength rises and falls like a sine.
+   ===================================================================== */
+
+@keyframes lamp-breathe {
+  from {
+    opacity: var(--lamp-low, 0.28);
+  }
+  to {
+    opacity: var(--lamp-high, 0.5);
+  }
+}
+
+.diver__rig {
+  position: relative;
+}
+
+.diver__lamp {
+  position: absolute;
+  top: 46%;
+  left: 88%;
+  width: calc(190 * var(--d));
+  height: calc(104 * var(--d));
+  background:
+    radial-gradient(ellipse at 0 50%, rgb(255 246 200 / 0.95) 0, rgb(255 236 170 / 0.45) 10%, transparent 30%),
+    linear-gradient(90deg, rgb(255 240 190 / 0.6), rgb(190 225 255 / 0.18) 55%, transparent 92%);
+  /* A cone with soft sides: it widens away from the mask and fades out. */
+  clip-path: polygon(0 44%, 100% 4%, 100% 96%, 0 56%);
+  filter: blur(calc(3 * var(--d)));
+  mix-blend-mode: screen;
+  pointer-events: none;
+  translate: 0 -50%;
+  animation: lamp-breathe 1.9s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .diver__lamp {
+    opacity: var(--lamp-high, 0.5);
+    animation: none;
+  }
+}
+
+/* =====================================================================
+   Night dive. The same scene by moonlight: the night painting on top, navy
+   water under it, cooler rims on the panels, and a stronger torch. Turned
+   on under Settings; everything else about the game is the same.
+   ===================================================================== */
+
+.shell[data-night] {
+  --p-panel: #07122e;
+  --p-deep: #030916;
+  --p-rim: #6f8fd8;
+  --p-rim-hi: #a9c4ff;
+  --p-line: rgb(169 196 255 / 0.2);
+  --p-text: #eef3ff;
+  --p-cream: #f4efd6;
+  --p-dim: #a9b9e6;
+  --p-navy: #0b1638;
+  --lamp-low: 0.5;
+  --lamp-high: 0.9;
+}
+
+.shell[data-night] .dive {
+  background: #010409;
+}
+
+.shell[data-night] .dive__sky {
+  background: url("./assets/night-sky.webp") bottom / 100% auto no-repeat #07173a;
+}
+
+/* The landmarks were graded for violet water: cool them to the night's navy. */
+.shell[data-night] .dive__art--site {
+  filter: hue-rotate(-28deg) saturate(0.8) brightness(0.82);
+}
+
+/* The day's foreground kelp would stand on the painted jellyfish. */
+.shell[data-night] .kelp--right {
+  display: none;
+}
+
+.shell[data-night] .kelp--left {
+  filter: hue-rotate(40deg) saturate(0.55) brightness(0.6);
+}
+
+@keyframes twinkle {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+.star {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+  width: calc(4 * var(--d));
+  height: calc(4 * var(--d));
+  background: #dfe9ff;
+  box-shadow: 0 0 calc(6 * var(--d)) rgb(190 215 255 / 0.9);
+  animation: twinkle var(--seconds) ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star {
+    animation: none;
+  }
+}
+
+/* The title, in moonlight colours. */
+.shell[data-night] .divetitle {
+  color: #9fd0ff;
+}
+
+.shell[data-night] .divetitle__over {
+  color: #f6c544;
+}
+
+.shell[data-night] .divemark {
+  color: #f4efd6;
+  -webkit-text-stroke-color: #3f6fd8;
+  text-shadow:
+    calc(-1 * var(--s)) calc(1 * var(--s)) 0 #3f6fd8,
+    calc(-2 * var(--s)) calc(2 * var(--s)) 0 #2c4fae,
+    calc(-3 * var(--s)) calc(3 * var(--s)) 0 #1f3a88,
+    calc(-4 * var(--s)) calc(4 * var(--s)) 0 #15296a,
+    calc(-5 * var(--s)) calc(5 * var(--s)) 0 #15296a,
+    calc(-6 * var(--s)) calc(6 * var(--s)) 0 #15296a,
+    calc(-7 * var(--s)) calc(7 * var(--s)) 0 #15296a,
+    calc(-8 * var(--s)) calc(8 * var(--s)) 0 #15296a;
+}
+
+.shell[data-night] .board__title {
+  background: #10214f;
+}
+
+.shell[data-night] .namebox input {
+  border-color: rgb(111 143 216 / 0.5);
+}
+
+/* On a wide screen the moon and the campus have the right of the picture,
+   so the title and the controls stand in one column on the left. */
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-night] .divetitle {
+    left: calc(var(--title-left, 115) * var(--d));
+    width: calc(1300 * var(--d));
+    margin-top: calc(96 * var(--d));
+    margin-left: 0;
+    text-align: left;
+    scale: calc(var(--title-scale, 1) * 0.78);
+    transform-origin: 0 0;
+  }
+
+  .shell[data-night] .divetitle__over,
+  .shell[data-night] .divetitle__name {
+    padding-left: 0.1em;
+  }
+
+  .shell[data-night] .landing__facts {
+    left: calc(115 * var(--u));
+    width: calc(760 * var(--u));
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .shell[data-night] :is(.namebox, .cta, .party) {
+    left: calc(115 * var(--u));
+  }
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .shell[data-night] .frame {
+    background: linear-gradient(transparent calc(720 * var(--u) + 58px), #041230 calc(830 * var(--u) + 58px));
+  }
+}
+
+/* The play screens by night: the same panels on navy. */
+.shell[data-night] .panel {
+  border-color: #24407f;
+  background: rgb(6 14 40 / 0.94);
+  box-shadow:
+    0 0 0 3px #030916,
+    0 18px 40px rgb(1 4 12 / 0.6);
+}
+
+.shell[data-night] .stat {
+  border-color: #24407f;
+  background: #07122e;
+  box-shadow: 0 3px 0 #030916;
+}
+
+.shell[data-night] .dock .field {
+  background: #050d24;
+  box-shadow: 0 3px 0 #030916;
+}
+
+.shell[data-night] .playfield {
+  --paper: #07122e;
+  --paper-deep: #0d1c47;
+}
+
+/* =====================================================================
+   A quieter landing page. The painting and the wordmark are the loud
+   things here; the controls step back so they do not compete. One accent
+   (gold) on one button, frames in the water's own violet, no pink.
+   ===================================================================== */
+
+/* The frames take the water's colour; they turn gold only when in use. */
+.shell[data-world="dive"]:not([data-night]) .landing :is(.namebox, .board) {
+  --p-rim: #6f5cc0;
+}
+
+.shell[data-world="dive"]:not([data-night]) .landing .namebox:focus-within {
+  --p-rim: var(--p-gold);
+}
+
+.shell[data-world="dive"]:not([data-night]) .namebox input {
+  border-color: rgb(140 120 215 / 0.45);
+}
+
+.shell[data-world="dive"] .landing__facts {
+  color: #e2d8fb;
+  letter-spacing: 0.03em;
+  text-wrap: balance;
+}
+
+.shell[data-world="dive"] .landing__facts i,
+.shell[data-world="dive"] .party em {
+  color: var(--p-dim);
+}
+
+.shell[data-world="dive"] .party {
+  letter-spacing: 0.08em;
+}
+
+/* The start button keeps its gold and its press, and loses its arrows,
+   a third of its size and most of its tracking. */
+.shell[data-world="dive"] .cta {
+  background: #f7cb45;
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 calc(2 * var(--ring)) 0 var(--ring) var(--p-gold-deep);
+}
+
+.shell[data-world="dive"] .cta::before,
+.shell[data-world="dive"] .cta::after {
+  content: none;
+}
+
+.shell[data-world="dive"] .cta:hover:not(:disabled) {
+  background: #ffd95e;
+  transform: translateY(calc(-1 * var(--u)));
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 calc(2 * var(--ring)) 0 var(--ring) var(--p-gold-deep);
+}
+
+.shell[data-world="dive"] .cta:active:not(:disabled) {
+  transform: translateY(calc(1.5 * var(--ring)));
+  box-shadow:
+    0 0 0 var(--ring) var(--p-navy),
+    0 calc(0.5 * var(--ring)) 0 var(--ring) var(--p-gold-deep);
+}
+
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-world="dive"] .namebox {
+    left: calc(571.5 * var(--u));
+    width: calc(540 * var(--u));
+  }
+
+  .shell[data-world="dive"] .cta {
+    top: calc(752 * var(--u));
+    left: calc(571.5 * var(--u));
+    width: calc(540 * var(--u));
+    height: calc(68 * var(--u));
+    font-size: calc(36 * var(--u));
+    letter-spacing: 0.1em;
+  }
+
+  .shell[data-world="dive"] .party {
+    top: calc(846 * var(--u));
+    left: calc(571.5 * var(--u));
+    width: calc(540 * var(--u));
+  }
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .shell[data-world="dive"] .cta {
+    letter-spacing: 0.1em;
+  }
+}
+
+/* By night the column still stands on the left, under the title. */
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-world="dive"][data-night] :is(.namebox, .cta, .party) {
+    left: calc(115 * var(--u));
+  }
+}
+
+/* The header chips match: violet frames on the landing page, not pink. */
+.shell[data-world="dive"][data-view="landing"]:not([data-night]) .chip:not([data-archive]) {
+  --p-rim: #6f5cc0;
+}
+
+/* By night the controls stand on the left, where the fish swims by day:
+   it keeps to the kelp under them, clear of the words. */
+@media (min-aspect-ratio: 1/1) {
+  .shell[data-night] .reeffish--a {
+    bottom: calc(18 * var(--d));
+    left: calc(60 * var(--d));
+  }
+}
+
+/* On a phone the moon is behind the title: the over-line gets a dark edge
+   so it reads on the bright disc. */
+@media (max-aspect-ratio: 1/1) {
+  .shell[data-night] .divetitle__over {
+    -webkit-text-stroke: calc(7 * var(--d)) #07122e;
+    paint-order: stroke fill;
+  }
+}
+
+/* On a phone the rules line breaks before its last part, with no stray dot. */
+@media (max-aspect-ratio: 1/1) {
+  .shell[data-world="dive"] .landing__facts i:last-of-type {
+    display: block;
+    height: 0;
+    overflow: hidden;
+  }
+}
+
+/* =====================================================================
+   The sunset in layers, far to near: sky, glow, haze, coast, sea. The
+   numbers are painting rows and columns; the sky layer starts 225 rows
+   above the painting's own top. The layers hold still; the haze between
+   them is what reads as distance.
+   ===================================================================== */
+
+.depth {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+}
+
+.depth--sky {
+  top: calc(-225 * var(--d));
+  left: 0;
+  width: 100%;
+  height: calc(467.3 * var(--d));
+}
+
+/* The sun spills warm light over the water and the haze around it. */
+.depth--glow {
+  top: calc(-10 * var(--d));
+  left: calc(1008 * var(--d));
+  width: calc(600 * var(--d));
+  height: calc(430 * var(--d));
+  background: radial-gradient(closest-side, rgb(255 226 140 / 0.42), rgb(255 170 110 / 0.16) 55%, transparent);
+  mix-blend-mode: screen;
+}
+
+/* Haze where the far mountains meet the sea: it sits behind the bluffs, so
+   they stand forward of everything it covers. */
+.depth--haze {
+  top: calc(120 * var(--d));
+  left: calc(-40 * var(--d));
+  width: calc(1752 * var(--d));
+  height: calc(96 * var(--d));
+  background: linear-gradient(transparent, rgb(255 196 160 / 0.34) 78%, rgb(255 206 170 / 0.42));
+}
+
+.depth--coast {
+  top: calc(-4.3 * var(--d));
+  left: 0;
+  width: calc(804.8 * var(--d));
+  height: calc(244 * var(--d));
+}
+
+@keyframes depth-swell {
+  from {
+    transform: translate(calc(-5 * var(--d)), calc(-1.5 * var(--d)));
+  }
+  to {
+    transform: translate(calc(5 * var(--d)), calc(2 * var(--d)));
+  }
+}
+
+.depth--sea {
+  top: calc(200.1 * var(--d));
+  left: 0;
+  width: 100%;
+  height: calc(134.4 * var(--d));
+  scale: 1.04;
+  transform-origin: 50% 0;
+  animation: depth-swell 5.5s ease-in-out infinite alternate;
+}
+
+/* The nearest thing in the picture: dark kelp and rock in both corners,
+   which frame the view. */
+/* Never taller than the water it grows in, whatever the window's shape. */
+.kelp--day {
+  height: min(calc(440 * var(--d)), 41dvh);
+  animation-name: none;
+}
+
+.kelp--day.kelp--left {
+  left: calc(-24 * var(--d));
+  width: auto;
+}
+
+.kelp--day.kelp--right {
+  right: calc(-24 * var(--d));
+  width: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .depth--sea {
+    animation: none;
+  }
+}
+
+/* By day the second fish keeps under the leaderboard, clear of its frame. */
+.shell:not([data-night]) .reeffish--b {
+  bottom: calc(96 * var(--d));
+}
+
+/* Shafts of light from the surface, hard-edged like the rest of the art.
+   They thin out with depth and are gone by the first landmark. */
+@keyframes rays-breathe {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dive__rays {
+  position: absolute;
+  top: calc(300 * var(--d));
+  left: 0;
+  width: 100%;
+  height: calc(1500 * var(--d));
+  background: linear-gradient(
+    102deg,
+    transparent 8%,
+    rgb(196 170 255 / 0.07) 8% 12%,
+    transparent 12% 23%,
+    rgb(196 170 255 / 0.05) 23% 25%,
+    transparent 25% 38%,
+    rgb(255 205 170 / 0.07) 38% 45%,
+    transparent 45% 57%,
+    rgb(255 205 170 / 0.05) 57% 60%,
+    transparent 60% 71%,
+    rgb(255 205 170 / 0.06) 71% 76%,
+    transparent 76%
+  );
+  mask-image: linear-gradient(#000, transparent);
+  animation: rays-breathe 7s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.shell[data-night] .dive__rays {
+  filter: hue-rotate(-40deg) saturate(0.5);
+  opacity: 0.6;
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dive__rays {
+    animation: none;
+  }
+}
+
+/* =====================================================================
+   Sea life. Each animal keeps to its own depth: most cross the screen,
+   bobbing as they go, and a few drift where they are. They pass behind
+   the landmarks and the diver.
+   ===================================================================== */
+
+@keyframes swimmer-cross {
+  from {
+    transform: translateX(calc(var(--from) * var(--d)));
+  }
+  to {
+    transform: translateX(calc(var(--to) * var(--d)));
+  }
+}
+
+@keyframes swimmer-bob {
+  from {
+    transform: translateY(calc(-5 * var(--d))) scaleX(var(--flip)) rotate(-1.5deg);
+  }
+  to {
+    transform: translateY(calc(5 * var(--d))) scaleX(var(--flip)) rotate(1.5deg);
+  }
+}
+
+@keyframes swimmer-drift {
+  from {
+    transform: translate(calc(-14 * var(--d)), calc(16 * var(--d)));
+  }
+  to {
+    transform: translate(calc(18 * var(--d)), calc(-22 * var(--d)));
+  }
+}
+
+.swimmer {
+  position: absolute;
+  top: calc(var(--y) * var(--d));
+  left: calc(var(--x) * var(--d));
+  width: calc(var(--w) * var(--d));
+  pointer-events: none;
+  animation: swimmer-cross var(--seconds) linear var(--delay) infinite;
+}
+
+.swimmer--drift {
+  animation: swimmer-drift var(--seconds) ease-in-out infinite alternate;
+}
+
+.swimmer img {
+  display: block;
+  width: 100%;
+  transform: scaleX(var(--flip));
+  animation: swimmer-bob 3.4s ease-in-out infinite alternate;
+  user-select: none;
+}
+
+.swimmer--drift img {
+  animation-duration: 5.5s;
+}
+
+.shell[data-night] .swimmer {
+  filter: hue-rotate(-28deg) saturate(0.8) brightness(0.82);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swimmer,
+  .swimmer img {
+    animation: none;
+  }
+}
+
+/* =====================================================================
+   Polish, 2026-12-22: the scene stays out of the way of the words
+   ===================================================================== */
+
+/* A caption stays inside what the screen is looking at, and steps back
+   while a prompt is up, where it would sit behind the card. */
+.site {
+  left: calc(clamp(var(--view-left, 0) + 180, var(--x), var(--view-left, 0) + var(--view-wide, 1672) - 180) * var(--d));
+}
+
+.shell[data-view="play"][data-phase="prompt"] .site {
+  opacity: 0;
+  transition: opacity 200ms;
+}
+
+/* An animal that stays put stays where a narrow screen can see it. */
+.swimmer--drift {
+  left: calc(clamp(var(--view-left, 0) + 16, var(--x), var(--view-left, 0) + var(--view-wide, 1672) - var(--w) - 16) * var(--d));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swimmer {
+    left: calc(clamp(var(--view-left, 0) + 16, var(--x), var(--view-left, 0) + var(--view-wide, 1672) - var(--w) - 16) * var(--d));
+  }
+}
+
+/* On a narrow screen the header takes two rows: the chips, then depth, pips
+   and score across the full width. The card already says which prompt it is. */
+@media (max-width: 560px) {
+  .shell[data-view="play"] .topbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 8px;
+  }
+
+  .shell[data-view="play"] .hud {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .shell[data-view="play"] .hud .stat {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+    padding: 5px 10px;
+    white-space: nowrap;
+  }
+
+  .shell[data-view="play"] .hud .stat strong {
+    font-size: 1.3rem;
+  }
+
+  .shell[data-view="play"] .hud__label {
+    display: none;
+  }
+
+  .shell[data-view="play"] .hud {
+    justify-self: stretch;
+  }
+
+  /* Room for the whole hint in the answer field. */
+  .dock {
+    gap: 8px;
+  }
+
+  .dock .field {
+    padding: 0 12px;
+    font-size: 1.3rem;
+  }
+
+  .dock .btn--go {
+    padding: 0 16px;
+    font-size: 1.3rem;
+  }
+}
+
+/* On a narrow screen the card is shorter and starts lower, leaving a lane
+   under the header where he can be seen while a prompt is up. */
+@media (max-width: 560px) {
+  .shell[data-view="play"] .panel--prompt {
+    margin-top: 52px;
+    padding: 12px 16px 12px;
+  }
+}
+
+/* ---------- The end: how deep, where that is, and how others did ---------- */
+
+.total span:last-child {
+  margin-left: 0.15em;
+}
+
+.end__where {
+  margin: -6px 0 6px;
+  font-size: 1.2rem;
+  text-wrap: balance;
+}
+
+.end__points {
+  margin-bottom: 16px;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.standing {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.standing__title {
+  margin-bottom: 8px;
+  font-size: 1.02rem;
+  font-weight: 400;
+}
+
+.standing__bands {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+  gap: 4px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.standing__band {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+  align-items: center;
+  color: var(--ink-soft);
+}
+
+.standing__depth {
+  text-align: right;
+}
+
+.standing__bar {
+  height: 12px;
+  background: rgb(201 168 255 / 0.14);
+}
+
+.standing__bar::before {
+  display: block;
+  width: calc(var(--share) * 100%);
+  min-width: calc(min(var(--share) * 1000, 1) * 3px);
+  height: 100%;
+  background: rgb(201 168 255 / 0.7);
+  content: "";
+}
+
+.standing__band[data-mine] {
+  color: var(--gold);
+}
+
+.standing__band[data-mine] .standing__bar::before {
+  background: var(--gold);
+}
+
+.standing__n em {
+  font-style: normal;
 }

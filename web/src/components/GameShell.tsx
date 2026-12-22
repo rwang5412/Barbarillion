@@ -6,10 +6,9 @@ import { DiveScene } from "./DiveScene";
 import { prefersReducedMotion } from "../useCountUp";
 import type { Game } from "../useGame";
 import { useGameSounds } from "../useSound";
-import { Gauge } from "./Gauge";
 import { Header } from "./Header";
 import { Landing } from "./Landing";
-import { Scene } from "./Scene";
+import { useSetting } from "./Settings";
 import { EndScreen, ErrorScreen, PromptScreen, ResultScreen } from "./screens";
 
 /**
@@ -42,6 +41,7 @@ export function GameShell({ game }: { game: Game }) {
   const timer = useRef(0);
   const still = prefersReducedMotion();
   const w = useWorld();
+  const [night] = useSetting("night");
   const { phase, start } = game;
 
   useEffect(() => {
@@ -67,12 +67,8 @@ export function GameShell({ game }: { game: Game }) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase} data-world={w.key}>
-        {w.key === "dive" ? (
-          <DiveScene playing={playing} progress={progress} asking={phase === "prompt" || launching} rounds={Object.keys(game.history).length + game.rejected} still={still} />
-        ) : (
-          <Scene playing={playing} progress={progress} rounds={Object.keys(game.history).length + game.rejected} still={still} />
-        )}
+      <div className="shell" data-view={playing ? "play" : "landing"} data-phase={phase} data-world={w.key} data-night={night ? "" : undefined}>
+        <DiveScene playing={playing} progress={progress} asking={phase === "prompt" || launching} rounds={Object.keys(game.history).length + game.rejected} still={still} night={night} />
         <Header game={game} />
         <AnimatePresence initial={false}>
           {phase === "start" && !launching && (
@@ -95,7 +91,6 @@ export function GameShell({ game }: { game: Game }) {
             )}
           </AnimatePresence>
         </main>
-        {w.key === "tower" && (phase === "prompt" || phase === "result" || phase === "end") && <Gauge progress={progress} />}
         <p className="sr-only" aria-live="assertive">
           {announcement(game)}
         </p>

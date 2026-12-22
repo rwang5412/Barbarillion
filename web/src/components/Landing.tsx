@@ -50,18 +50,6 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
     };
   }, []);
 
-  // Enter starts the game from anywhere on the page, so nothing has to be
-  // focused for it and Tab still reaches the name field first.
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key !== "Enter" || event.defaultPrevented || document.activeElement !== document.body) return;
-      if (document.querySelector("dialog[open]")) return;
-      document.querySelector<HTMLFormElement>("form.landing")?.requestSubmit();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
-
   async function submit(event: FormEvent) {
     event.preventDefault();
     const wanted = name.trim();
@@ -92,7 +80,7 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
 
       <Leaderboard />
 
-      {/* How it works, read at the moment of deciding. The dive shows it here; the tower has its own. */}
+      {/* How it works, read at the moment of deciding. */}
       <p className="landing__facts">
         {PROMPTS_PER_DAY} prompts <i>·</i> {PROMPT_SECONDS} seconds each <i>·</i> {words.rarer}
       </p>

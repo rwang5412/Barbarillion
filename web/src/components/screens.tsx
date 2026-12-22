@@ -14,9 +14,9 @@ import { shareText } from "../share";
 import { sound, tickSound } from "../sound";
 import { useCountUp } from "../useCountUp";
 import type { ActivePrompt, Game, RoundResult } from "../useGame";
-import { Burst, climbMs, Ladder } from "./Ladder";
 import { Creature } from "./Creature";
-import { useWorld } from "../world";
+import { totalFeet, useWorld, whereHeStopped } from "../world";
+import { Standing } from "./Standing";
 
 function tierName(key: TierKey | null): string {
   return TIERS.find((t) => t.key === key)?.name ?? "";
@@ -156,16 +156,13 @@ const STREAKS = [
 export function ResultScreen({ game, result }: { game: Game; result: RoundResult }) {
   const last = result.position >= result.total;
   const headline = result.missed ? "Out of time" : result.correct ? tierName(result.tier) : "Not on the list";
-  // The verdict waits for the ladder to finish lighting.
   const w = useWorld();
   const { words } = w;
-  const dive = w.key === "dive";
-  const reveal = dive ? 120 : climbMs(result.tier);
+  const reveal = 120;
   const points = useCountUp(result.points, 500, reveal + 240);
   const kind = result.missed ? "missed" : result.correct ? "correct" : "wrong";
   return (
     <>
-    {dive ? (
       <section className={`verdictcard verdictcard--${kind} tier tier--${result.tier ?? "miss"}`} aria-labelledby="result-title">
         {result.tier && <Creature tier={result.tier} />}
         <h2 id="result-title" className="verdictcard__tier">
@@ -197,36 +194,6 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
           </>
         )}
       </section>
-    ) : (
-    <section
-      className={`panel panel--result panel--${kind}`}
-      style={{ "--reveal": `${reveal}ms` } as CSSProperties}
-      aria-labelledby="result-title"
-    >
-      <div className="result">
-        <Ladder tier={result.tier} />
-        <div className="result__text">
-          <h2 id="result-title" className={`verdict tier tier--${result.tier ?? "miss"}`}>
-            {headline}
-            {result.tier === "barbarillion" && <Burst />}
-          </h2>
-          {result.correct && result.share !== null ? (
-            <p className="detail">
-              <strong>{result.canonical}</strong>
-              {result.corrected && <span className="detail__fixed"> · spelling fixed</span>}
-              <br />
-              {percent(result.share)} of answers
-            </p>
-          ) : (
-            <p className="detail">{result.missed ? "The clock ran out on this one." : "No accepted answer this time."}</p>
-          )}
-        </div>
-      </div>
-      <p className="points" aria-label={`${result.points} points`}>
-        <span aria-hidden="true">+{points}</span>
-      </p>
-    </section>
-    )}
     {(result.tier === "deepcut" || result.tier === "barbarillion") && (
       <div className={`flash flash--${result.tier}`} style={{ "--reveal": `${reveal}ms` } as CSSProperties} aria-hidden="true">
         {STREAKS.map(([top, delay, length]) => (
@@ -246,9 +213,14 @@ export function ResultScreen({ game, result }: { game: Game; result: RoundResult
 
 export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
   const [copied, setCopied] = useState<"idle" | "done" | "failed">("idle");
-  const total = useCountUp(summary.total, 900, 250);
   const [open, setOpen] = useState<number | null>(null);
-  const { words } = useWorld();
+  // Focus goes to Share without scrolling, so the depth at the top is what is seen first.
+  const shareButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => shareButton.current?.focus({ preventScroll: true }), []);
+  const world = useWorld();
+  const { words } = world;
+  const feet = totalFeet([{ points: summary.total }], world);
+  const depth = useCountUp(feet, 900, 250);
 
   async function share() {
     try {
@@ -265,12 +237,18 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
       <h2 id="end-title" className="panel__title">
         {words.endTitle}
       </h2>
-      <p className="total" aria-label={`${summary.total} out of ${MAX_DAILY_SCORE}`}>
+      <p className="total" aria-label={`${feet.toLocaleString("en-US")} feet deep`}>
         <span className="total__n" aria-hidden="true">
-          {total}
+          {depth.toLocaleString("en-US")}
         </span>
-        <span aria-hidden="true"> / {MAX_DAILY_SCORE}</span>
+        <span aria-hidden="true"> ft</span>
       </p>
+      <p className="end__where">{whereHeStopped(feet)}</p>
+      <p className="end__points">
+        {summary.total} of {MAX_DAILY_SCORE} points
+      </p>
+      {/* The board is today's, so an earlier day's run is not set against it. */}
+      {!game.archive && <Standing points={summary.total} world={world} />}
       <p className="rows__hint">Open a prompt to see every answer.</p>
       <ol className="rows">
         {summary.results.map((row) => (
@@ -302,7 +280,7 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
         ))}
       </ol>
       <div className="end__actions">
-        <button type="button" className="btn" onClick={share} autoFocus>
+        <button type="button" className="btn" onClick={share} ref={shareButton}>
           Share result
         </button>
         <button type="button" className="btn btn--quiet" onClick={game.home}>

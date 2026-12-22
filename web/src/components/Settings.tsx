@@ -3,10 +3,10 @@ import { PixelIcon } from "./PixelIcon";
 import { type SettingKey, settings } from "../settings";
 import { sound } from "../sound";
 import { useMuted } from "../useSound";
-import { useWorld, world, WORLDS, type WorldKey } from "../world";
+import { useWorld } from "../world";
 
-function useSetting(name: SettingKey): [boolean, (next: boolean) => void] {
-  const value = useSyncExternalStore(settings.subscribe, () => settings.get(name), () => true);
+export function useSetting(name: SettingKey): [boolean, (next: boolean) => void] {
+  const value = useSyncExternalStore(settings.subscribe, () => settings.get(name), () => settings.get(name));
   return [value, (next) => settings.set(name, next)];
 }
 
@@ -34,6 +34,7 @@ export function Settings() {
   const [muted, setMuted] = useMuted();
   const [spelling, setSpelling] = useSetting("spelling");
   const [shareLink, setShareLink] = useSetting("shareLink");
+  const [night, setNight] = useSetting("night");
   const w = useWorld();
 
   return (
@@ -60,20 +61,9 @@ export function Settings() {
         <Switch id="set-link" title="Share link" on={shareLink} onChange={setShareLink}>
           Put the game&rsquo;s link under your result when you share it.
         </Switch>
-        <div className="setting" role="radiogroup" aria-labelledby="set-scene-name">
-          <div>
-            <p id="set-scene-name" className="setting__name">Scene</p>
-            <p className="setting__note">Same game, same score. Only the journey changes.</p>
-          </div>
-          <div className="pick">
-            {(Object.keys(WORLDS) as WorldKey[]).map((key) => (
-              <label key={key} className="pick__item">
-                <input type="radio" name="world" checked={w.key === key} onChange={() => world.set(key)} />
-                <span>{WORLDS[key].label}</span>
-              </label>
-            ))}
-          </div>
-        </div>
+        <Switch id="set-night" title="Night dive" on={night} onChange={setNight}>
+          The same dive by moonlight. Same game, same score.
+        </Switch>
         <form method="dialog" className="sheet__actions">
           <button className="btn" autoFocus>
             Done

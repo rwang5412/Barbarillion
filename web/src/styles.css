@@ -103,16 +103,8 @@ input {
   height: 100dvh;
 }
 
-.backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  background: #628dee;
-}
-
 /* The mockup, sitting on the bottom edge of the screen at its own shape. */
-.stage,
+
 .frame {
   position: absolute;
   bottom: 0;
@@ -120,17 +112,6 @@ input {
   width: calc(1683 * var(--u));
   aspect-ratio: 1683 / 935;
   translate: -50% 0;
-}
-
-.stage {
-  transform-origin: 49.9% 0;
-}
-
-.stage__scene {
-  display: block;
-  width: 100%;
-  height: 100%;
-  user-select: none;
 }
 
 /* The sky above the painting, for the climb: the painted blue carries on up
@@ -212,12 +193,6 @@ input {
   }
 }
 
-.birds {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
 .bird {
   position: absolute;
   left: 0;
@@ -248,27 +223,6 @@ input {
   --dip: 24deg;
 }
 
-/* The tower over the painting. At rest its lowest stretch lies exactly on
-   the painted shaft; during a long climb it slides down inside this window,
-   which ends above the door so nothing spills onto the steps. */
-.towerclip {
-  position: absolute;
-  left: calc(752.3 * var(--u));
-  top: calc(-2600 * var(--u));
-  width: calc(174.3 * var(--u));
-  height: calc(3220 * var(--u));
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.tower {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  user-select: none;
-}
-
 /* The wordmark: flat navy letters with a hard outline and a solid gold
    shadow stepped down and to the right. */
 .wordmark {
@@ -297,67 +251,6 @@ input {
     calc(5 * var(--step)) calc(5 * var(--step)) 0 #f6b21a,
     calc(6 * var(--step)) calc(6 * var(--step)) 0 #f6b21a;
   user-select: none;
-}
-
-/* The masthead holds the wordmark and the line under it, so the two leave
-   together when a run starts. It has no height: both are placed in it. */
-.masthead {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 0;
-  pointer-events: none;
-}
-
-/* Under the wordmark: what the game is called day to day, and its three facts. */
-.tagline {
-  position: absolute;
-  top: calc(160 * var(--u));
-  left: 0;
-  display: grid;
-  gap: calc(10 * var(--u));
-  width: 100%;
-  margin: 0;
-  color: #fff6dc;
-  font-family: var(--mono);
-  font-weight: 400;
-  line-height: 1;
-  text-align: center;
-  /* Cream letters with a hard navy edge, like the panels below: readable on
-     the sky and where the line crosses the tower. */
-  --o: calc(2 * var(--u));
-  text-shadow:
-    var(--o) 0 0 #0a1230,
-    calc(-1 * var(--o)) 0 0 #0a1230,
-    0 var(--o) 0 #0a1230,
-    0 calc(-1 * var(--o)) 0 #0a1230,
-    var(--o) var(--o) 0 #0a1230,
-    calc(-1 * var(--o)) var(--o) 0 #0a1230,
-    var(--o) calc(-1 * var(--o)) 0 #0a1230,
-    calc(-1 * var(--o)) calc(-1 * var(--o)) 0 #0a1230,
-    0 calc(5 * var(--u)) 0 rgb(10 18 48 / 0.55);
-  user-select: none;
-}
-
-.tagline__name {
-  color: #f6c544;
-  padding-left: 0.42em; /* balances the spacing after the last letter */
-  font-size: calc(44 * var(--u));
-  letter-spacing: 0.42em;
-  text-transform: uppercase;
-}
-
-.tagline__facts {
-  color: #e9efff;
-  font-size: calc(34 * var(--u));
-  letter-spacing: 0.06em;
-}
-
-.tagline__facts i {
-  margin: 0 0.35em;
-  color: #f6c544;
-  font-style: normal;
 }
 
 /* The plaza turtles amble out, stop, turn round and amble back. */
@@ -398,77 +291,6 @@ input {
   }
 }
 
-.turtle {
-  position: absolute;
-  left: calc(var(--x) * var(--u));
-  top: calc((var(--y) - 31) * var(--u));
-  width: calc(58 * var(--u));
-  animation: crawl var(--t) var(--wait) linear infinite;
-}
-
-.turtle img {
-  display: block;
-  width: 100%;
-  user-select: none;
-  animation: waddle 0.46s steps(2, jump-none) infinite;
-}
-
-.rope {
-  position: absolute;
-  left: calc(853 * var(--u));
-  top: calc(-1215 * var(--u));
-  width: calc(6 * var(--u));
-  height: calc(1947 * var(--u));
-  border-radius: calc(3 * var(--u));
-  background: repeating-linear-gradient(
-    -35deg,
-    #f3bd3a 0 calc(5 * var(--u)),
-    #c98a17 calc(5 * var(--u)) calc(8 * var(--u))
-  );
-  box-shadow: 0 0 0 calc(1.2 * var(--u)) #6b4208;
-  transform-origin: 50% 100%;
-}
-
-/* The hook that bites into the crown. */
-.rope::before {
-  position: absolute;
-  top: calc(-14 * var(--u));
-  left: calc(-9 * var(--u));
-  width: calc(24 * var(--u));
-  height: calc(18 * var(--u));
-  border: calc(5 * var(--u)) solid #8a8fa8;
-  border-bottom: 0;
-  border-radius: calc(12 * var(--u)) calc(12 * var(--u)) 0 0;
-  content: "";
-}
-
-.gaucho {
-  position: absolute;
-  left: calc(769.5 * var(--u));
-  top: calc(584 * var(--u));
-  width: calc(143 * var(--u));
-}
-
-/* He is a paper puppet: legs behind, body, then the arm and the coil it holds. */
-.gaucho__rig {
-  position: relative;
-  aspect-ratio: 855 / 978;
-  transform-origin: 60% 85%;
-}
-
-.gaucho__rig img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  user-select: none;
-}
-
-.gaucho__arm,
-.gaucho__coil {
-  transform-origin: 73% 44%; /* the shoulder */
-}
-
 @keyframes sway {
   from {
     transform: rotate(-1.6deg);
@@ -476,29 +298,6 @@ input {
   to {
     transform: rotate(1.6deg);
   }
-}
-
-.shell[data-view="play"] .gaucho__sway {
-  transform-origin: 82% 20%;
-  animation: sway 2.4s 1.6s ease-in-out infinite alternate;
-}
-
-/* On screens taller than the painting, its top edge melts into the sky. */
-@media (max-aspect-ratio: 9/5) and (min-aspect-ratio: 1/1) {
-  .stage__scene {
-    mask-image: linear-gradient(transparent, #000 3.5%);
-  }
-
-  .backdrop {
-    background: #628dee;
-  }
-}
-
-.scrim {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(rgb(12 18 52 / 0.16), transparent 30%, transparent 78%, rgb(12 18 52 / 0.35));
-  opacity: 0;
 }
 
 .frame {
@@ -701,15 +500,12 @@ button.cal__day:hover {
   position: absolute;
 }
 
-
 .namebox,
 .board {
   border: max(calc(2.5 * var(--u)), 2px) solid var(--ink);
   background: var(--paper);
   box-shadow: var(--edge);
 }
-
-
 
 .board {
   top: calc(258 * var(--u));
@@ -910,8 +706,6 @@ button.cal__day:hover {
   filter: saturate(0.6);
 }
 
-
-
 /* ---------- Landing boxes: dark pixel panels with a ringed edge ---------- */
 
 .landing {
@@ -953,9 +747,6 @@ button.cal__day:hover {
     0 calc(2 * var(--ring)) 0 calc(2 * var(--ring)) #0a1230,
     0 0 calc(26 * var(--u)) calc(4 * var(--u)) rgb(246 197 68 / 0.45);
 }
-
-
-
 
 .board__title {
   padding: calc(6 * var(--u)) calc(18 * var(--u)) calc(4 * var(--u));
@@ -1025,7 +816,6 @@ button.cal__day:hover {
 .namebox__note[role="alert"] {
   color: #ff8d8d;
 }
-
 
 /* The way in. It glows blue at rest and turns red under the pointer. */
 @keyframes cta-breathe {
@@ -1585,7 +1375,7 @@ button.cal__day:hover {
 .panel__hint {
   color: var(--ink-soft);
   font-size: 0.99rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.02em;
 }
 
 /* ---------- The dock: controls along the bottom of the screen ---------- */
@@ -1741,73 +1531,6 @@ button.cal__day:hover {
 
 .dock--locking .field {
   animation: locking 520ms ease-in-out infinite;
-}
-
-/* ---------- The height ruler down the right edge ---------- */
-
-.gauge {
-  position: fixed;
-  top: 24vh;
-  right: max(22px, 3.5vw);
-  bottom: 20vh;
-  width: 3px;
-  border-radius: 2px;
-  background: rgb(248 238 216 / 0.7);
-  color: var(--paper);
-  font-size: 0.9rem;
-  letter-spacing: 0.08em;
-  text-shadow: 0 1px 4px rgb(8 12 36 / 0.9);
-  animation: rise 500ms 700ms var(--ease-out) backwards;
-}
-
-.gauge__mark {
-  position: absolute;
-  right: 0;
-  bottom: calc(var(--ft) * 100%);
-  padding-right: 16px;
-  white-space: nowrap;
-  transform: translateY(50%);
-}
-
-.gauge__mark::after {
-  position: absolute;
-  top: 50%;
-  right: 0;
-  width: 10px;
-  height: 2px;
-  background: currentColor;
-  content: "";
-}
-
-.gauge__you {
-  position: absolute;
-  bottom: calc(var(--at) * 100%);
-  left: 9px;
-  padding: 2px 7px;
-  border-radius: 6px;
-  background: var(--gold);
-  color: var(--ink);
-  font-weight: 800;
-  text-shadow: none;
-  text-transform: uppercase;
-  transform: translateY(50%);
-  transition: bottom 1600ms cubic-bezier(0.65, 0, 0.35, 1) 500ms;
-}
-
-.gauge__you::before {
-  position: absolute;
-  top: 50%;
-  right: 100%;
-  border: 6px solid transparent;
-  border-right-color: var(--gold);
-  content: "";
-  transform: translateY(-50%);
-}
-
-@media (max-width: 900px), (max-aspect-ratio: 1/1) {
-  .gauge {
-    display: none;
-  }
 }
 
 .panel__title {
@@ -1966,35 +1689,11 @@ button.cal__day:hover {
   grid-column: 2;
 }
 
-.ladder {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.rung {
-  height: 10px;
-  border-radius: 3px;
-  background: var(--line);
-}
-
 @keyframes light {
   from {
     background: var(--line);
     transform: scaleX(0.55);
   }
-}
-
-.rung--lit {
-  background: currentColor;
-  animation: light 200ms calc(var(--i) * 75ms + 60ms) cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
-}
-
-.rung--lit.tier--barbarillion {
-  color: var(--gold);
 }
 
 .verdict {
@@ -2437,7 +2136,6 @@ button.cal__day:hover {
   margin-top: 20px;
 }
 
-
 .setting {
   display: flex;
   align-items: center;
@@ -2503,31 +2201,6 @@ button.cal__day:hover {
 
   .shell {
     overflow: visible;
-  }
-
-  /* The facts are wider than a phone: the last one drops to its own line,
-     and the dot that led into it goes. */
-  .tagline__facts {
-    line-height: 1.2;
-  }
-
-  .tagline__turn {
-    display: none;
-  }
-
-  .tagline__last {
-    display: block;
-  }
-
-  .backdrop {
-    position: absolute;
-    background: linear-gradient(#1f3e86 0 58px, #1c2148 58px);
-  }
-
-  .stage {
-    top: 58px;
-    bottom: auto;
-    translate: -50% 0;
   }
 
   .frame {
@@ -2630,11 +2303,6 @@ button.cal__day:hover {
     width: 28px;
   }
 
-
-
-
-
-
   .board {
     order: 5;
     min-height: 0;
@@ -2667,10 +2335,6 @@ button.cal__day:hover {
 
   .board__foot svg {
     width: 24px;
-  }
-
-  .shell[data-view="play"] .backdrop {
-    position: fixed;
   }
 
   .shell[data-view="play"] {

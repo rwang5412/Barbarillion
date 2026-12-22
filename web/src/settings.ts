@@ -6,6 +6,8 @@ const DEFAULTS = {
   spelling: true,
   /** Add the game's address when sharing a result. */
   shareLink: true,
+  /** The dive by moonlight: the night painting and its darker water. */
+  night: false,
 };
 export type SettingKey = keyof typeof DEFAULTS;
 
