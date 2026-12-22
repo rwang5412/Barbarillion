@@ -69,7 +69,7 @@
   }
 }
 
-.cloud {
+.dive .cloud {
   position: absolute;
   top: calc(var(--y) * var(--d));
   left: 0;
@@ -277,7 +277,7 @@
   animation: flock-cross 70s linear -14.7s infinite;
 }
 
-.bird {
+.dive .bird {
   position: absolute;
   top: calc(var(--y) * var(--d));
   left: calc(var(--x) * var(--d));
@@ -288,13 +288,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cloud,
+  .dive .cloud,
   .flock,
-  .bird {
+  .dive .bird {
     animation: none;
   }
 
-  .cloud {
+  .dive .cloud {
     transform: translateX(calc(var(--w) * 3.4 * var(--d)));
   }
 }
