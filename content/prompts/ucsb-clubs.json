@@ -1,0 +1,8000 @@
+{
+  "id": "ucsb-clubs",
+  "text": "Name a UCSB club or student organization",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "answers": [
+    {
+      "text": "Black Student Union",
+      "aliases": [],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Chess Society at UCSB",
+      "aliases": [
+        "Chess Society",
+        "Chess"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Surf Club at UCSB",
+      "aliases": [
+        "Surf Club",
+        "Surf"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "AS Program Board",
+      "aliases": [
+        "Associated Students Program Board"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Alpha Phi",
+      "aliases": [
+        "aphi"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Anime Club",
+      "aliases": [
+        "Anime"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Climbing Team",
+      "aliases": [
+        "Climbing"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Gaucho Gaming",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Photography Club at UCSB",
+      "aliases": [
+        "Photography Club",
+        "Photography"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Pi Beta Phi",
+      "aliases": [
+        "pi phi"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Running Club at UCSB",
+      "aliases": [
+        "Running Club",
+        "Running"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Skateboard Club at UCSB",
+      "aliases": [
+        "Skateboard Club",
+        "Skateboard"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Ski and Snowboarding Team at UCSB",
+      "aliases": [
+        "Ski and Snowboarding Team",
+        "Ski and Snowboarding"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "AS Food Bank",
+      "aliases": [
+        "Associated Students Food Bank"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Alpha Chi Omega",
+      "aliases": [
+        "axo",
+        "a chi o"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Alpha Kappa Psi",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Association for Computing Machinery at UCSB",
+      "aliases": [
+        "Association for Computing Machinery"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chi Omega",
+      "aliases": [
+        "chi o",
+        "chio"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chinese Student Association",
+      "aliases": [
+        "Chinese Student"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Crochet Club",
+      "aliases": [
+        "Crochet"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Dance Team",
+      "aliases": [
+        "Dance"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Data Science at UCSB",
+      "aliases": [
+        "Data Science"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Debate Team at UCSB",
+      "aliases": [
+        "Debate Team",
+        "Debate"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Delta Gamma",
+      "aliases": [
+        "dg",
+        "dee gee"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Delta Sigma Pi",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Esports at UCSB",
+      "aliases": [
+        "Esports"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Fashion Club at UCSB",
+      "aliases": [
+        "Fashion Club",
+        "Fashion"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "French Club at UCSB",
+      "aliases": [
+        "French Club",
+        "French"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Gamma Phi Beta",
+      "aliases": [
+        "gamma phi",
+        "gphi"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Interfraternity Council",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "KCSB",
+      "aliases": [
+        "kcsb fm"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Kappa Alpha Theta",
+      "aliases": [
+        "theta",
+        "kat"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Kappa Kappa Gamma",
+      "aliases": [
+        "kappa",
+        "kkg"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Knit Club",
+      "aliases": [
+        "Knit"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Korean Student Association",
+      "aliases": [
+        "Korean Student"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Mock Trial Team at UCSB",
+      "aliases": [
+        "Mock Trial Team",
+        "Mock Trial"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Model United Nations at UCSB",
+      "aliases": [
+        "Model United Nations"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Muslim Student Association",
+      "aliases": [
+        "Muslim Student"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Naked Voices A Cappella",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Pickleball Club",
+      "aliases": [
+        "Pickleball"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Poker Club at UCSB",
+      "aliases": [
+        "Poker Club",
+        "Poker"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Reel Loud Film and Arts Festival",
+      "aliases": [
+        "reel loud",
+        "reel loud film festival"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Rowing Team",
+      "aliases": [
+        "Rowing"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "SB Hacks",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sailing Team",
+      "aliases": [
+        "Sailing"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sigma Chi",
+      "aliases": [
+        "sig chi"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Society of Women Engineers",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Swifties of UCSB",
+      "aliases": [
+        "Swifties of"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Swim Team",
+      "aliases": [
+        "Swim"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Tennis Team",
+      "aliases": [
+        "Tennis"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "180 Degrees Consulting",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "4Corners International",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "70 plus",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "A Good Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AI Safety Club",
+      "aliases": [
+        "AI Safety"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AI and Entrepreneurship Society",
+      "aliases": [
+        "AI and Entrepreneurship"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AI and Machine Learning Club at UCSB",
+      "aliases": [
+        "AI and Machine Learning Club",
+        "AI and Machine Learning"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ALL ALTERNATIVE GIRLS",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS America Reads",
+      "aliases": [
+        "Associated Students America Reads"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Bike Committee",
+      "aliases": [
+        "Associated Students Bike Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Bike Shop",
+      "aliases": [
+        "Associated Students Bike Shop"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Black Women’s Health Collaborative",
+      "aliases": [
+        "Associated Students Black Women’s Health Collaborative"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Book Bank",
+      "aliases": [
+        "Associated Students Book Bank"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Coastal Fund",
+      "aliases": [
+        "Associated Students Coastal Fund"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Commission on Disability Equality",
+      "aliases": [
+        "Associated Students Commission on Disability Equality"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Commission on Student Well Being",
+      "aliases": [
+        "Associated Students Commission on Student Well Being"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Committee on Committees",
+      "aliases": [
+        "Associated Students Committee on Committees"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Community Affairs Board",
+      "aliases": [
+        "Associated Students Community Affairs Board"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Community Financial Fund",
+      "aliases": [
+        "Associated Students Community Financial Fund"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Community Volunteer Foundation",
+      "aliases": [
+        "Associated Students Community Volunteer Foundation"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Elections Board",
+      "aliases": [
+        "Associated Students Elections Board"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Environmental Affairs Board",
+      "aliases": [
+        "Associated Students Environmental Affairs Board"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS External Affairs Committee",
+      "aliases": [
+        "Associated Students External Affairs Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS External Vice President for Local Affairs",
+      "aliases": [
+        "Associated Students External Vice President for Local Affairs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS External Vice President for Statewide Affairs",
+      "aliases": [
+        "Associated Students External Vice President for Statewide Affairs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Finance Committee",
+      "aliases": [
+        "Associated Students Finance Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Global Gaucho Commission",
+      "aliases": [
+        "Associated Students Global Gaucho Commission"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Human Rights Board",
+      "aliases": [
+        "Associated Students Human Rights Board"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Internal Vice President",
+      "aliases": [
+        "Associated Students Internal Vice President"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Investments Advisory Committee",
+      "aliases": [
+        "Associated Students Investments Advisory Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Isla Vista Community Relations Committee",
+      "aliases": [
+        "Associated Students Isla Vista Community Relations Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Isla Vista Tenants Union",
+      "aliases": [
+        "Associated Students Isla Vista Tenants Union"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Judicial Council",
+      "aliases": [
+        "Associated Students Judicial Council"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Legal Resource Center",
+      "aliases": [
+        "Associated Students Legal Resource Center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Living History Project",
+      "aliases": [
+        "Associated Students Living History Project"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Lobby Corps",
+      "aliases": [
+        "Associated Students Lobby Corps"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Media Center and Creative Media Unit",
+      "aliases": [
+        "Associated Students Media Center and Creative Media Unit"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Pardall Center",
+      "aliases": [
+        "Associated Students Pardall Center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS President",
+      "aliases": [
+        "Associated Students President"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Program Board Street Team",
+      "aliases": [
+        "AS Program Board Street",
+        "Associated Students Program Board Street"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Public Safety Commission",
+      "aliases": [
+        "Associated Students Public Safety Commission"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Public and Mental Health Commission",
+      "aliases": [
+        "Associated Students Public and Mental Health Commission"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Publications",
+      "aliases": [
+        "Associated Students Publications"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Recycling",
+      "aliases": [
+        "Associated Students Recycling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Senate",
+      "aliases": [
+        "Associated Students Senate"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Student Advocate General",
+      "aliases": [
+        "Associated Students Student Advocate General"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Student Commission on Racial Equity",
+      "aliases": [
+        "Associated Students Student Commission on Racial Equity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Take Back the Night",
+      "aliases": [
+        "Associated Students Take Back the Night"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Technology and Media Services Committee",
+      "aliases": [
+        "Associated Students Technology and Media Services Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Trans and Queer Commission",
+      "aliases": [
+        "Associated Students Trans and Queer Commission"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Transfer Student Alliance",
+      "aliases": [
+        "Associated Students Transfer Student Alliance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS UCIV",
+      "aliases": [
+        "Associated Students UCIV"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AS Zero Waste Committee",
+      "aliases": [
+        "Associated Students Zero Waste Committee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AUX Club at UCSB",
+      "aliases": [
+        "AUX Club",
+        "AUX"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Achayot",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Active Minds",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Acts2fellowship Christian Fellowship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Actuarial Association at UCSB",
+      "aliases": [
+        "Actuarial Association",
+        "Actuarial"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ad-Hoc Memorial Preservation Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Adventure Programs",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Advocacy for All Animals",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Afghan Student Association",
+      "aliases": [
+        "Afghan Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "African diasporic Cultural Resource Center - EOP",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Agni at UCSB",
+      "aliases": [
+        "Agni"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Albanian Student Association",
+      "aliases": [
+        "Albanian Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alexander Hamilton Society at UCSB",
+      "aliases": [
+        "Alexander Hamilton Society",
+        "Alexander Hamilton"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alive",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Alpha Alpha (Tri-Alpha)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Delta Pi",
+      "aliases": [
+        "adpi"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Epsilon Delta",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Gamma Alpha Sorority, Inc.",
+      "aliases": [
+        "Alpha Gamma Alpha Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Kappa Alpha Sorority, Inc.",
+      "aliases": [
+        "Alpha Kappa Alpha Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Omega Campus Ministry",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Phi Alpha Fraternity Inc.",
+      "aliases": [
+        "Alpha Phi Alpha Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Phi Omega",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Sigma Kappa Sorority",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Tau Omega",
+      "aliases": [
+        "ato"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alternative Investment Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alumni Affairs at UC Santa Barbara",
+      "aliases": [
+        "Alumni Affairs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Amateur Radio Club at UCSB",
+      "aliases": [
+        "Amateur Radio Club",
+        "Amateur Radio"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Amateur Theatrical Productions and Gatherings",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Association of University Women",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian Graduate Student Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian Science and Engineering Society",
+      "aliases": [
+        "American Indian Science and Engineering"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian Student Support Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian and Indigenous Collective",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian and Indigenous Cultural Resource Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Indian and Indigenous Student Association",
+      "aliases": [
+        "American Indian and Indigenous Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Institute of Chemical Engineers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Marketing Association",
+      "aliases": [
+        "American Marketing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Red Cross Club at UCSB",
+      "aliases": [
+        "American Red Cross Club",
+        "American Red Cross"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "American Society of Mechanical Engineers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Anthropology Club at UCSB",
+      "aliases": [
+        "Anthropology Club",
+        "Anthropology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Anthropology Graduate Student Association",
+      "aliases": [
+        "Anthropology Graduate Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Applied Clinical Skills Collective at UCSB",
+      "aliases": [
+        "Applied Clinical Skills Collective"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Applied Economics Club",
+      "aliases": [
+        "Applied Economics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Aquarium Club",
+      "aliases": [
+        "Aquarium"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Architecture and Design Society",
+      "aliases": [
+        "Architecture and Design"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Armenian Pre-Health Society",
+      "aliases": [
+        "Armenian Pre-Health"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Armenian Pre-Law Society at UCSB",
+      "aliases": [
+        "Armenian Pre-Law Society",
+        "Armenian Pre-Law"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Armenian Student Association",
+      "aliases": [
+        "Armenian Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Art History Club",
+      "aliases": [
+        "Art History"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Art History Graduate Students Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Art, Design and Architecture Museum",
+      "aliases": [
+        "ucsb art museum",
+        "ucsb museum",
+        "ad and a museum"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Artmosphere at UCSB",
+      "aliases": [
+        "Artmosphere"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Arts and Crafts at UCSB",
+      "aliases": [
+        "Arts and Crafts"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Arts and Lectures",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ascend Consulting Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asian American Christian Fellowship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asian Board Games Association",
+      "aliases": [
+        "Asian Board Games"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asian Pacific Islander Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asian Pacific Islander Graduate Student Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asian Resource Center - EOP",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Aspiring Educators at UCSB",
+      "aliases": [
+        "Aspiring Educators"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Assistive Technology Club",
+      "aliases": [
+        "Assistive Technology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Associated Students",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Association for Women in Mathematics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Astronomy Society at UCSB",
+      "aliases": [
+        "Astronomy Society",
+        "Astronomy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Aurum at UCSB",
+      "aliases": [
+        "Aurum"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Autism Advocacy and Awareness",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AutoSub Robotics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Aviation Club",
+      "aliases": [
+        "Aviation"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Baba Nana Drama Club",
+      "aliases": [
+        "Baba Nana Drama"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Badminton at UCSB",
+      "aliases": [
+        "Badminton"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Balkan Gauchos Association",
+      "aliases": [
+        "Balkan Gauchos"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bangladeshi Student Association",
+      "aliases": [
+        "Bangladeshi Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Baseball Team",
+      "aliases": [
+        "Baseball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Basketball Association at UCSB",
+      "aliases": [
+        "Basketball Association",
+        "Basketball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Be The Match UCSB",
+      "aliases": [
+        "Be The Match"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Beachside Bhangra",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "BeatDrop",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bellatrix Club",
+      "aliases": [
+        "Bellatrix"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Best Bowlers Club",
+      "aliases": [
+        "Best Bowlers"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Best Buddies UCSB",
+      "aliases": [
+        "Best Buddies"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Beyond Academia at UCSB",
+      "aliases": [
+        "Beyond Academia"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Beyond the Injury",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bhagat Puran Singh Health Initiative at UCSB",
+      "aliases": [
+        "Bhagat Puran Singh Health Initiative"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "BioBiz SB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bioethics Bowl at UCSB",
+      "aliases": [
+        "Bioethics Bowl"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Biology Research Club",
+      "aliases": [
+        "Biology Research"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Birding Club at UCSB",
+      "aliases": [
+        "Birding Club",
+        "Birding"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Black Graduate Student Association",
+      "aliases": [
+        "Black Graduate Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Black Leadership Council at UCSB",
+      "aliases": [
+        "Black Leadership Council"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Black Quare",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Blockchain at UCSB",
+      "aliases": [
+        "Blockchain"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Blum Center on Poverty, Inequality, and Democracy",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Brain Exercise Initiative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Brainiacs Club at UCSB",
+      "aliases": [
+        "Brainiacs Club",
+        "Brainiacs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Brazilian Jiu Jitsu",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Brazilian Student Association",
+      "aliases": [
+        "Brazilian Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Breaching Biotech",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bren Energy Club",
+      "aliases": [
+        "Bren Energy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Brothas From Otha Mothas A Cappella",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Built4Joy UCSB",
+      "aliases": [
+        "Built4Joy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Burmese Student Association",
+      "aliases": [
+        "Burmese Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Butterfly Conservation Club",
+      "aliases": [
+        "Butterfly Conservation"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CHINESE UNION UCSB",
+      "aliases": [
+        "CHINESE UNION"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CTRL AI",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CalCPA Student Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CalTeach/UC Math and Science Initiative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CalTeachTogether",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "California Entrepreneurship Society",
+      "aliases": [
+        "California Entrepreneurship"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "California NanoSystems Institute",
+      "aliases": [
+        "cnsi"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "California Public Interest Research Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CampMed UCSB",
+      "aliases": [
+        "CampMed"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Campus Advocacy, Resources and Education",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Campus Democrats at UCSB",
+      "aliases": [
+        "Campus Democrats"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Campus Learning Assistance Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Candela Latin Dance Club at UCSB",
+      "aliases": [
+        "Candela Latin Dance Club",
+        "Candela Latin Dance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Caribbean Student Association",
+      "aliases": [
+        "Caribbean Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Carsey-Wolf Center",
+      "aliases": [
+        "cwc"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Center for Middle East Studies",
+      "aliases": [
+        "cmes",
+        "middle east studies center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Central American Student Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Central American Student Association",
+      "aliases": [
+        "Central American Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chabad UCSB",
+      "aliases": [
+        "Chabad"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Champions League Club",
+      "aliases": [
+        "Champions League"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cheer Team",
+      "aliases": [
+        "Cheer"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cheese Club",
+      "aliases": [
+        "Cheese"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chem E Car",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chemical Engineering GSA",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chemistry Club",
+      "aliases": [
+        "Chemistry"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chemistry Professional Development",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chi Alpha Christian Fellowship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chi Delta Theta Sorority, Inc.",
+      "aliases": [
+        "Chi Delta Theta Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chicanx/Latinx Cultural Resource Center - EOP",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chinese Christian Fellowship at UCSB",
+      "aliases": [
+        "Chinese Christian Fellowship"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chinese Student Union",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chinese Students and Scholars Association",
+      "aliases": [
+        "Chinese Students and Scholars"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chronic Illness Community, ADvocacy, And Support",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Circle K International",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CivicRoots at UCSB",
+      "aliases": [
+        "CivicRoots"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Club Golf Team at UCSB",
+      "aliases": [
+        "Club Golf Team",
+        "Club Golf"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Club Gymnastics Team at UCSB",
+      "aliases": [
+        "Club Gymnastics Team",
+        "Club Gymnastics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Coalition Engaged in a Smoke-Free Effort",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Coastal Conversations",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Collective of Pueblos Originarios in Diaspora",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "College Republicans at UCSB",
+      "aliases": [
+        "College Republicans"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "College of Creative Studies",
+      "aliases": [
+        "creative studies",
+        "ccs",
+        "old little theater"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "College of Creative Studies Community Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "College of Engineering - Undergraduate Studies",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Collegiate Panhellenic Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Collegiate Sales Society",
+      "aliases": [
+        "Collegiate Sales"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Communication Association",
+      "aliases": [
+        "Communication"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Community Emergency Response Team",
+      "aliases": [
+        "Community Emergency Response"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Comparative Literature",
+      "aliases": [
+        "comp lit"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Comparative Literature Club",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Competitive Pickleball Team at UCSB",
+      "aliases": [
+        "Competitive Pickleball Team",
+        "Competitive Pickleball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Comunidad Latinx Graduación (CLG)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Consult Your Community",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cookbook Club",
+      "aliases": [
+        "Cookbook"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Coptic Club at UCSB",
+      "aliases": [
+        "Coptic Club",
+        "Coptic"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Corazon de Vida UCSB club",
+      "aliases": [
+        "Corazon de Vida UCSB",
+        "Corazon de Vida"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cosplay Club at UCSB",
+      "aliases": [
+        "Cosplay Club",
+        "Cosplay"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Craft with Yarn",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CreativeXChange",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Creatives in Fashion",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Creators in Business Club at UCSB",
+      "aliases": [
+        "Creators in Business Club",
+        "Creators in Business"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Creatures of the Night Production Company",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Crescendo for a Cause",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cub Support",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cube Club at UCSB",
+      "aliases": [
+        "Cube Club",
+        "Cube"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Curiosity Club",
+      "aliases": [
+        "Curiosity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cybersecurity Club at UCSB",
+      "aliases": [
+        "Cybersecurity Club",
+        "Cybersecurity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cycling Team",
+      "aliases": [
+        "Cycling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DND Club",
+      "aliases": [
+        "DND"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dance Company 2024-25 at UCSB",
+      "aliases": [
+        "Dance Company 2024-25"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dance Company at UCSB",
+      "aliases": [
+        "Dance Company"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dance Marathon at UCSB",
+      "aliases": [
+        "Dance Marathon"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dancesport at UCSB",
+      "aliases": [
+        "Dancesport"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Data Analysis and Coding Club",
+      "aliases": [
+        "Data Analysis and Coding"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Data Intelligence Club",
+      "aliases": [
+        "Data Intelligence"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Data Science Collaborative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Delta Sigma",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Epsilon Kappa",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Epsilon Mu",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Kappa Alpha",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Sigma Theta Sorority, Inc.",
+      "aliases": [
+        "Delta Sigma Theta Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Delta Tau Delta",
+      "aliases": [
+        "delt",
+        "delts"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dementia Art Therapy Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dental Buddies at UCSB",
+      "aliases": [
+        "Dental Buddies"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Deployed",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dermatological",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Deutsch Klub at UCSB",
+      "aliases": [
+        "Deutsch Klub"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dhadkan at UCSB",
+      "aliases": [
+        "Dhadkan"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dialectical Humanists Club",
+      "aliases": [
+        "Dialectical Humanists"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Diplomacy Society",
+      "aliases": [
+        "Diplomacy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Directed Reading Program at UCSB",
+      "aliases": [
+        "Directed Reading Program"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Disabled Students Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Disc Golf Club at UCSB",
+      "aliases": [
+        "Disc Golf Club",
+        "Disc Golf"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Doctors Without Borders Chapter at UCSB",
+      "aliases": [
+        "Doctors Without Borders Chapter"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Doctors Without Borders FriendsMSF",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Doppelganger Film Festival Club",
+      "aliases": [
+        "Doppelganger Film Festival"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Drag Club at UCSB",
+      "aliases": [
+        "Drag Club",
+        "Drag"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EAOP Outreach Interns",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EEMB Graduate Student Symposium",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EEMB Undergraduate Research Symposium",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EOP Summer Transfer Transition Programs",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Early Childhood Care and Education Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Earth Online Outdoor",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Earthnova Youth Sustainability Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "East African Student Association",
+      "aliases": [
+        "East African Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "East Asia Center",
+      "aliases": [
+        "eac"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Eastern European and Eurasian Film and Culture Club",
+      "aliases": [
+        "Eastern European and Eurasian Film and Culture"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Edible Campus Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Educate and Teach",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Education Abroad Program (EAP)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EducationPlus",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Educational Opportunity Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "El Centro, Arnulfo Casillas",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "El Centro, Arnulfo Casillas - EOP",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "El Congreso de UCSB",
+      "aliases": [
+        "El Congreso de"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Electrochemical Society at UC Santa Barbara",
+      "aliases": [
+        "Electrochemical Society",
+        "Electrochemical"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "EmpowerED Connections",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "End Overdose at UCSB",
+      "aliases": [
+        "End Overdose"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Engaging Humanities",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Engineering Student Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Engineers Without Borders",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "English for Multilingual Students",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Enjoyers of Christ",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Entrepreneurship Club",
+      "aliases": [
+        "Entrepreneurship"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Environmental Justice Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Environmental Justice Club at Bren School",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Environmental Law Club at UCSB",
+      "aliases": [
+        "Environmental Law Club",
+        "Environmental Law"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Environmental Studies",
+      "aliases": [
+        "enviro studies"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Envision at UCSB",
+      "aliases": [
+        "Envision"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Epic Movement",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Eta Sigma Phi (Classics Club)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ethics Bowl at UCSB",
+      "aliases": [
+        "Ethics Bowl"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Every Black Obinrin Needs Ife",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "FROUG",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fair Trade Club",
+      "aliases": [
+        "Fair Trade"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Family Student Housing",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Family Vacation Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "FeelGoodSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fellowship of Christian Athletes",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Feminist Movie Club at UCSB",
+      "aliases": [
+        "Feminist Movie Club",
+        "Feminist Movie"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fencing Club",
+      "aliases": [
+        "Fencing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fiat Lux Campus Ministry",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Field Hockey Team",
+      "aliases": [
+        "Field Hockey"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fighting Game Community at UCSB",
+      "aliases": [
+        "Fighting Game Community"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Figure Drawing Club at UCSB",
+      "aliases": [
+        "Figure Drawing Club",
+        "Figure Drawing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Figure Skating Club at UCSB",
+      "aliases": [
+        "Figure Skating Club",
+        "Figure Skating"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Filipino American Student Transfers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Filipinx Association for Health Careers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Filipinxs In Education Reaffirming Community Empowerment",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Film Co-op",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Film Photography Club at UCSB",
+      "aliases": [
+        "Film Photography Club",
+        "Film Photography"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Film and Media Studies",
+      "aliases": [
+        "film studies",
+        "famst"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Finance Connection at UCSB",
+      "aliases": [
+        "Finance Connection"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Financial Literacy Club",
+      "aliases": [
+        "Financial Literacy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "First Generation, Low-Income Club",
+      "aliases": [
+        "First Generation, Low-Income"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Floating Doctors at UCSB",
+      "aliases": [
+        "Floating Doctors"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Focus Media Journal",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Food Forward at UCSB",
+      "aliases": [
+        "Food Forward"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Fraternity and Sorority Life",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Freedom 4 Youth Advocates",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "French and Italian",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Full Horsepower",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Furries at UCSB",
+      "aliases": [
+        "Furries"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Future Leaders in Government at UCSB",
+      "aliases": [
+        "Future Leaders in Government"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GOAT Climbing Club",
+      "aliases": [
+        "GOAT Climbing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GROOVE Dance Group @UCSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Game Development Club",
+      "aliases": [
+        "Game Development"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gamma Zeta Alpha Fraternity, Inc.",
+      "aliases": [
+        "Gamma Zeta Alpha Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Animation Club",
+      "aliases": [
+        "Gaucho Animation"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Automotive Society",
+      "aliases": [
+        "Gaucho Automotive"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Big Catch Club",
+      "aliases": [
+        "Gaucho Big Catch"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Creative Marketing Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho FYI: Mandatory Education for Incoming Students",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Game Lab",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Garage",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Gastronomy and Cooking Club",
+      "aliases": [
+        "Gaucho Gastronomy and Cooking"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Golf Club",
+      "aliases": [
+        "Gaucho Golf"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Graphics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Green Dot",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Marks",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Mentor Connection",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Pep Band",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Political Discussion Club",
+      "aliases": [
+        "Gaucho Political Discussion"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Real Estate Association",
+      "aliases": [
+        "Gaucho Real Estate"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Riders Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Rocket Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Sports Analytics Club",
+      "aliases": [
+        "Gaucho Sports Analytics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Think Tank",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gaucho Tour Association",
+      "aliases": [
+        "Gaucho Tour"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GauchoRun: Club Track and Field at UCSB",
+      "aliases": [
+        "GauchoRun: Club Track and Field"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos Get Stitchin’ UCSB Embroidery Club",
+      "aliases": [
+        "Gauchos Get Stitchin’ UCSB Embroidery"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos Go Green",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos for Election Reform",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos for Ending Overdose",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos for Life",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos for Recovery",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gauchos in Business at UCSB",
+      "aliases": [
+        "Gauchos in Business"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Generation Up UCSB Chapter",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GeoTrans",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Geography Club",
+      "aliases": [
+        "Geography"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "German Club at UCSB",
+      "aliases": [
+        "German Club",
+        "German"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Germanic and Slavic",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gevirtz Graduate School of Education",
+      "aliases": [
+        "gevirtz school",
+        "gevirtz",
+        "ggse",
+        "graduate school of education"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girl Gains",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girl Up",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girls Just Wanna Golf",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girls Run Club",
+      "aliases": [
+        "Girls Run"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girls Who Code (UCSB Girls Who Code College Loop)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Global Affairs Journal at UCSB",
+      "aliases": [
+        "Global Affairs Journal"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Global Alliance for Medical Innovation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Global Dental Brigades at UCSB",
+      "aliases": [
+        "Global Dental Brigades"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Global Engagement",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Global Medical Missions Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GoGaucho",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Goleta Coast Audubon Society Student Conservation Chapter",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Golf Club at UCSB",
+      "aliases": [
+        "Golf Club",
+        "Golf"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Good Future US",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Goods4Good Club",
+      "aliases": [
+        "Goods4Good"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Google Developers Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Grad Hiking and Movement Club",
+      "aliases": [
+        "Grad Hiking and Movement"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GradGuide",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Professional Development",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Scholars Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Student Association",
+      "aliases": [
+        "Graduate Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Student Association - Education",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Student Ministry",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Student Parents",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Graduate Union of Molecular Biology lnvestigators",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gravity Water Club",
+      "aliases": [
+        "Gravity Water"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Greek Intervarsity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Greek Life Pre-Health Network at UCSB",
+      "aliases": [
+        "Greek Life Pre-Health Network"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Greek Student Association",
+      "aliases": [
+        "Greek Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Grief Support Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Growing Hearts Foundation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hacky Sack Club",
+      "aliases": [
+        "Hacky Sack"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Harmonic Youth Orchestra",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Healing Through Hustle",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Health Profession’s Association",
+      "aliases": [
+        "Health Profession’s"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Health and Equity Alliance at UCSB",
+      "aliases": [
+        "Health and Equity Alliance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Health and Wellness",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Her Campus at UCSB",
+      "aliases": [
+        "Her Campus"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hermanas Unidas Inc.",
+      "aliases": [
+        "Hermanas Unidas"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hike n’ Hang SB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hindu YUVA UCSB",
+      "aliases": [
+        "Hindu YUVA"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "History Club @ UCSB",
+      "aliases": [
+        "History Club",
+        "History"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "History Graduate Students Association",
+      "aliases": [
+        "History Graduate Students"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "History of Art and Architecture",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hong Kong Student Association",
+      "aliases": [
+        "Hong Kong Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Horse Boarder’s Association",
+      "aliases": [
+        "Horse Boarder’s"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Horseplay Improv",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hot Girl Hustle",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Human Resource Club",
+      "aliases": [
+        "Human Resource"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Human Rights Watch Collegiate Counsel",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Human Trafficking Action Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hydrology Club at UCSB",
+      "aliases": [
+        "Hydrology Club",
+        "Hydrology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "IDEAS",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "IV Small Artists Co-op",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "IVUnderground",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Iaorana Te Otea",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ice Hockey Team",
+      "aliases": [
+        "Ice Hockey"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Immigrant Student Coalition",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Impact Mentorship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Improvability",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Impulse @ UCSB",
+      "aliases": [
+        "Impulse"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Inclusive Excellence",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Indian Association @ UCSB",
+      "aliases": [
+        "Indian Association",
+        "Indian"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Indian Classical Music",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Indivisible Isla Vista",
+      "aliases": [
+        "Indivisible"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Indus",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Information Security",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Institute for Energy Efficiency",
+      "aliases": [
+        "iee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Institute of Electrical and Electronics Engineers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Inter-Greek Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "InterVals A Cappella",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "InterVarsity Christian Fellowship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Interdisciplinary Humanities Center",
+      "aliases": [
+        "ihc"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "International Student Association",
+      "aliases": [
+        "International Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "International Student Film Association",
+      "aliases": [
+        "International Student Film"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Investment Connection at UCSB",
+      "aliases": [
+        "Investment Connection"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Iranian Graduate Student Association",
+      "aliases": [
+        "Iranian Graduate Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Iranian Jewish Student Association",
+      "aliases": [
+        "Iranian Jewish Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Irish Appreciation Club at UCSB",
+      "aliases": [
+        "Irish Appreciation Club",
+        "Irish Appreciation"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Isla Vista Compost Collective",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Isla Vista NatureTrack",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Isla Vista Surfrider",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Isla Vista Trading Post",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Italian Club",
+      "aliases": [
+        "Italian"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Japanese Language Cafe",
+      "aliases": [
+        "Japanese Language"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Japanese Student Association at UCSB",
+      "aliases": [
+        "Japanese Student Association",
+        "Japanese Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jasmine Echo -- Traditional Chinese Music Ensemble",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jesus Burgers Club",
+      "aliases": [
+        "Jesus Burgers"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jewish Voice for Peace",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jigsaw Puzzle Club",
+      "aliases": [
+        "Jigsaw Puzzle"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jort Club",
+      "aliases": [
+        "Jort"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Journal Club",
+      "aliases": [
+        "Journal"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Judo Club at UCSB",
+      "aliases": [
+        "Judo Club",
+        "Judo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Juggling Club at UCSB",
+      "aliases": [
+        "Juggling Club",
+        "Juggling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Just Dance Club at UCSB",
+      "aliases": [
+        "Just Dance Club",
+        "Just Dance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "JustServe Club at UCSB",
+      "aliases": [
+        "JustServe Club",
+        "JustServe"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kapatirang Pilipino",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kappa Alpha Pi",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kappa Alpha Psi Fraternity, Inc.",
+      "aliases": [
+        "Kappa Alpha Psi Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kappa Sigma",
+      "aliases": [
+        "k sig"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kendo Club at UCSB",
+      "aliases": [
+        "Kendo Club",
+        "Kendo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kesem at UC Santa Barbara",
+      "aliases": [
+        "Kesem"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Keshet at UCSB",
+      "aliases": [
+        "Keshet"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kids in Nutrition",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kobold’s Korner TTRPG",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Korean American Student Association",
+      "aliases": [
+        "Korean American Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Korean Language Club",
+      "aliases": [
+        "Korean Language"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kristos Campus Missions",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kung Fu and Self-Defense at UCSB",
+      "aliases": [
+        "Kung Fu and Self-Defense"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "LARP@UCSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "La Familia De Colores",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Phi Epsilon International Fraternity Inc.",
+      "aliases": [
+        "Lambda Phi Epsilon International Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Pi Eta",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Sigma Gamma Sorority, Inc.",
+      "aliases": [
+        "Lambda Sigma Gamma Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Sigma Upsilon Latino Fraternity, Inc.",
+      "aliases": [
+        "Lambda Sigma Upsilon Latino Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Theta Alpha Latin Sorority, Incorporated",
+      "aliases": [
+        "Lambda Theta Alpha Latin Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lambda Theta Nu Sorority, Inc.",
+      "aliases": [
+        "Lambda Theta Nu Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latin American and Iberian Studies Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latinas Elevating Y Enfrentando el Sistema",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latinos for Politics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latinx Business Association",
+      "aliases": [
+        "Latinx Business"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latinx Pre-Law Association",
+      "aliases": [
+        "Latinx Pre-Law"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latinx UCSB Network Association",
+      "aliases": [
+        "Latinx UCSB Network"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Latter-day Saint Student Organization at UCSB",
+      "aliases": [
+        "Latter-day Saint Student Organization"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Laughology at UCSB",
+      "aliases": [
+        "Laughology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "League of Women Voters at UCSB",
+      "aliases": [
+        "League of Women Voters"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lean On Me: UCSB",
+      "aliases": [
+        "Lean On Me:"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Learning Unity for Virtual Reality Research",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lebanese Social Club",
+      "aliases": [
+        "Lebanese Social"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Legal Education Association for Diversity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lemon Club at UCSB",
+      "aliases": [
+        "Lemon Club",
+        "Lemon"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Letters of Love at UCSB",
+      "aliases": [
+        "Letters of Love"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Lilt Chinese Dance Club",
+      "aliases": [
+        "Lilt Chinese Dance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Linguistics Undergraduate Association at UCSB",
+      "aliases": [
+        "Linguistics Undergraduate Association",
+        "Linguistics Undergraduate"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Literature Club at UCSB",
+      "aliases": [
+        "Literature Club",
+        "Literature"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Logic and Oratory Club",
+      "aliases": [
+        "Logic and Oratory"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Los Curanderos",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Los Ingenieros",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MCC Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MCDB DEI Committee",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MEDLIFE",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Magic Wave",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Magic the Gathering at UCSB",
+      "aliases": [
+        "Magic the Gathering"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mahjong Club at UCSB",
+      "aliases": [
+        "Mahjong Club",
+        "Mahjong"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MakeCare at UCSB",
+      "aliases": [
+        "MakeCare"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MakeSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Making Adventures Possible for All Students",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Marginalized Genders in Gaming at UCSB",
+      "aliases": [
+        "Marginalized Genders in Gaming"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Master of Technology Management",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Materials Research Laboratory Education Programs",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Math Club",
+      "aliases": [
+        "Math"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mauka to Makai",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "McNair Scholars Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mechanical Engineering Graduate Student Association",
+      "aliases": [
+        "Mechanical Engineering Graduate Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MedResponse Society",
+      "aliases": [
+        "MedResponse"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Media Fields",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Medical Brigades",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Medical Reallocation Initiative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Medics In Armenia",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men* Advocating for Gender Equity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mental Health Peers - CAPS",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Beach Volleyball at UCSB",
+      "aliases": [
+        "Men’s Beach Volleyball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Club Basketball at UCSB",
+      "aliases": [
+        "Men’s Club Basketball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Club Volleyball at the RecCen",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Lacrosse Team",
+      "aliases": [
+        "Men’s Lacrosse"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Rugby Team",
+      "aliases": [
+        "Men’s Rugby"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Soccer Team",
+      "aliases": [
+        "Men’s Soccer"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Ultimate Frisbee Team",
+      "aliases": [
+        "Men’s Ultimate Frisbee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Volleyball Team",
+      "aliases": [
+        "Men’s Volleyball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Men’s Water Polo Team",
+      "aliases": [
+        "Men’s Water Polo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mergers and Acquisitions Group at UCSB",
+      "aliases": [
+        "Mergers and Acquisitions Group"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Middle Eastern and North African Club",
+      "aliases": [
+        "Middle Eastern and North African"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Military Medicine Community",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mindful Mentors",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mindfulness Club",
+      "aliases": [
+        "Mindfulness"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mixed Student Union @ UCSB",
+      "aliases": [
+        "Mixed Student Union"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mood Psychology",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Moonlanders Challenge Club",
+      "aliases": [
+        "Moonlanders Challenge"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Moot Court at UCSB",
+      "aliases": [
+        "Moot Court"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mother Nature’s Closet",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Movie Madness Monday Club",
+      "aliases": [
+        "Movie Madness Monday"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mu Delta Pre-Medical Fraternity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MultiCultural Center",
+      "aliases": [
+        "mcc",
+        "ucsb multicultural center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Music Production Club at UCSB",
+      "aliases": [
+        "Music Production Club",
+        "Music Production"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "NMDP Chapter at UCSB",
+      "aliases": [
+        "NMDP Chapter"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "National Alzheimer’s Buddies",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "National Residence Hall Honorary",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "National Society of Black Engineers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "National Student Speech Language Hearing Association",
+      "aliases": [
+        "National Student Speech Language Hearing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "NeuroNotes",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "NeuroTech@UCSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Neurodivergent Student Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Neuroscience Club at UCSB",
+      "aliases": [
+        "Neuroscience Club",
+        "Neuroscience"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "NextUpHigherEducation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Nigerian Students Association",
+      "aliases": [
+        "Nigerian Students"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Nikkei Student Union",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "No Empty Seats",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Non-Traditional Student Resource Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Non-competitive Soccer",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Not Just Tourists at UCSB",
+      "aliases": [
+        "Not Just Tourists"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Nursing Club UCSB",
+      "aliases": [
+        "Nursing Club",
+        "Nursing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ONDAS Student Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Off The Grid",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Old Town Goleta Neighborhood Creek Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "One Body SB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "One Love UCSB",
+      "aliases": [
+        "One Love"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "PATH UCSB",
+      "aliases": [
+        "PATH"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "PERMIAS SB/CC",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "PUENTE",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pakistani Student Association",
+      "aliases": [
+        "Pakistani Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pan-African Student Association",
+      "aliases": [
+        "Pan-African Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Paper Airplanes",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Partners in Health UCSB",
+      "aliases": [
+        "Partners in Health"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Partners in Wellness",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Peer Education Network",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "People of the Pacific",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Period Poverty Project @ UCSB",
+      "aliases": [
+        "Period Poverty Project"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Persian Community of Hillel",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Persian Student Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Alpha Delta Fraternity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Beta Kappa",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Delta Epsilon",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Lambda Rho Sorority, Inc.",
+      "aliases": [
+        "Phi Lambda Rho Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Sigma Pi National Honor Fraternity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Phi Sigma Rho",
+      "aliases": [
+        "phi rho"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Photonics Society at UCSB",
+      "aliases": [
+        "Photonics Society",
+        "Photonics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Physical Education and Exercise Club",
+      "aliases": [
+        "Physical Education and Exercise"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Physics Discord at UCSB",
+      "aliases": [
+        "Physics Discord"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Physics Organization for Innovation and Technology",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pi Kappa Phi",
+      "aliases": [
+        "pi kap",
+        "pi kapp"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pilipino Cultural Night",
+      "aliases": [
+        "pcn",
+        "ucsb pilipino cultural night"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pilipino Graduation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Planned Parenthood Generation Action",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Plant Futures UCSB",
+      "aliases": [
+        "Plant Futures"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Plaztic Collaborative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Poets’ Club",
+      "aliases": [
+        "Poets’"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Policy Club at UCSB",
+      "aliases": [
+        "Policy Club",
+        "Policy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Polo at UCSB",
+      "aliases": [
+        "Polo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pond Project UCSB",
+      "aliases": [
+        "Pond Project"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pool/Billiards Club",
+      "aliases": [
+        "Pool/Billiards"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pops Orchestra at UCSB",
+      "aliases": [
+        "Pops Orchestra"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Powerlifting at UCSB",
+      "aliases": [
+        "Powerlifting"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre- Veterinary Medical Association",
+      "aliases": [
+        "Pre- Veterinary Medical"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Dental Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Law Society at UCSB",
+      "aliases": [
+        "Pre-Law Society",
+        "Pre-Law"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Occupational Therapy and Physical Therapy Club",
+      "aliases": [
+        "Pre-Occupational Therapy and Physical Therapy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Pharmacy Student Association",
+      "aliases": [
+        "Pre-Pharmacy Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Physician Assistant Club at UCSB",
+      "aliases": [
+        "Pre-Physician Assistant Club",
+        "Pre-Physician Assistant"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pre-Physician Associate Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Premedical Society",
+      "aliases": [
+        "Premedical"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Private Equity and Venture Capital Club",
+      "aliases": [
+        "Private Equity and Venture Capital"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Professional Development in Physics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Professional Fraternity Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Professional Women’s Association",
+      "aliases": [
+        "Professional Women’s"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project CARE",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project Moonlight UCSB",
+      "aliases": [
+        "Project Moonlight"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project Room Bloom",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project Shifa",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project Sunshine at UCSB",
+      "aliases": [
+        "Project Sunshine"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Project Vision Optometry Outreach",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Prose and Cons",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Psi Chi, The International Honor Society in Psychology",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Psych for Progress",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Psychedelic Club of UCSB",
+      "aliases": [
+        "Psychedelic Club of"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Psychic Academy",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Psychological and Brain Sciences",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Public Speaking and Leadership Alliance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Publishing Press",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Puppy Packers at UCSB",
+      "aliases": [
+        "Puppy Packers"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Quant Connection",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Quantitative Biology Club @ UCSB",
+      "aliases": [
+        "Quantitative Biology Club",
+        "Quantitative Biology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Queer Trans Community",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Queer and Trans Graduate Student Union",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Queer in Engineering",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Quizbowl at UCSB",
+      "aliases": [
+        "Quizbowl"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "RBG (Ready Beat Go!) Dance Crew",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "REACH",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "REALITY UCSB",
+      "aliases": [
+        "REALITY"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ROTC Surfrider Battalion",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rapid Rehousing",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ravaani",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Raíces de Mi Tierra",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Real Life",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rec Tennis at UCSB",
+      "aliases": [
+        "Rec Tennis"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Reformed University Fellowship",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Regents Scholars Association",
+      "aliases": [
+        "Regents Scholars"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ReproducibiliTEA at UCSB",
+      "aliases": [
+        "ReproducibiliTEA"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Research Mentorship Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Research-Prep Mentorship Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Residential Housing Association",
+      "aliases": [
+        "Residential Housing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Resource Center for Sexual and Gender Diversity",
+      "aliases": [
+        "rcsgd"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rho Psi Eta: Pre-Health Sorority",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Robotics Club",
+      "aliases": [
+        "Robotics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Robotics Master Gauchos",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rock N’ Rollers Club",
+      "aliases": [
+        "Rock N’ Rollers"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Roller Hockey Team",
+      "aliases": [
+        "Roller Hockey"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rotaract at UCSB",
+      "aliases": [
+        "Rotaract"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Russian-Speaking Student Association",
+      "aliases": [
+        "Russian-Speaking Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SAGE Center for the Study of the Mind",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SAND Club at UCSB- support, advocacy, network, diversity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SB Creative Lab",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SB Line Dancing at UCSB",
+      "aliases": [
+        "SB Line Dancing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SB Surf Club",
+      "aliases": [
+        "SB Surf"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SBVenture",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SCUBA and Freedive Club",
+      "aliases": [
+        "SCUBA and Freedive"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SEEDS",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SKY Breathwork and Meditation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SS805",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SSR Animation Comics and Game Club",
+      "aliases": [
+        "SSR Animation Comics and Game"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "STEMming Artists",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Safe Homes Movement at UCSB",
+      "aliases": [
+        "Safe Homes Movement"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Aeronautics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Belles",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Case Club",
+      "aliases": [
+        "Santa Barbara Case"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Hillel - A Jewish Community",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Sales Club",
+      "aliases": [
+        "Santa Barbara Sales"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Student Housing Co-op",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Student Life Savers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "School on Wheels at UCSB",
+      "aliases": [
+        "School on Wheels"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SciTrek",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SciTrek- How Science Works",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Science Communication Club",
+      "aliases": [
+        "Science Communication"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Science Olympiad at UCSB",
+      "aliases": [
+        "Science Olympiad"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Science of Flourishing",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Scientific Undergraduate Research Journal",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Scottish Heritage Club",
+      "aliases": [
+        "Scottish Heritage"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Self-Improvement Club",
+      "aliases": [
+        "Self-Improvement"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Semester at Sea Club at UCSB",
+      "aliases": [
+        "Semester at Sea Club",
+        "Semester at Sea"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Seoul’d Out",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sephardic American Mizrahi Initiative",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SexInfoOnCampus",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Shrunken Heads Production Company",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Alpha Zeta Sorority, Inc.",
+      "aliases": [
+        "Sigma Alpha Zeta Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Eta Pi - Entrepreneurship Fraternity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Kappa Chi",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Lambda Beta International Fraternity, Inc.",
+      "aliases": [
+        "Sigma Lambda Beta International Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Lambda Gamma National Sorority, Inc.",
+      "aliases": [
+        "Sigma Lambda Gamma National Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Omega Nu Latina Interest Sorority, Inc.",
+      "aliases": [
+        "Sigma Omega Nu Latina Interest Sorority"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Phi Epsilon",
+      "aliases": [
+        "sig ep",
+        "sigep"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sigma Pi",
+      "aliases": [
+        "sig pi"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sikh Student Association",
+      "aliases": [
+        "Sikh Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Siren’s Cove Book Society",
+      "aliases": [
+        "Siren’s Cove Book"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Slackline Club at UCSB",
+      "aliases": [
+        "Slackline Club",
+        "Slackline"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Smash Bros. Club @ UCSB",
+      "aliases": [
+        "Smash Bros. Club",
+        "Smash Bros."
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Soccer by the Sea",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sociedad Eterna",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Society for Creative Anachronism (UCSB Chapter)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Society of Asian Scientists and Engineers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Society of Cosmetic Chemist: UCSB Chapter",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Society of Physics Students at UCSB",
+      "aliases": [
+        "Society of Physics Students"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Society of Undergraduate Psychologists",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sociology Association at UCSB",
+      "aliases": [
+        "Sociology Association",
+        "Sociology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Soluna at UCSB",
+      "aliases": [
+        "Soluna"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Soul Shelter Foundation",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "South Indian Association",
+      "aliases": [
+        "South Indian"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "South Indian Student Association",
+      "aliases": [
+        "South Indian Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Southeast Asian Union",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Spanish Club at UCSB",
+      "aliases": [
+        "Spanish Club",
+        "Spanish"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Spare a Pair at UCSB",
+      "aliases": [
+        "Spare a Pair"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Speech Forensics at UCSB",
+      "aliases": [
+        "Speech Forensics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Spikeball Club",
+      "aliases": [
+        "Spikeball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sports Management Career Club",
+      "aliases": [
+        "Sports Management Career"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "SproutUp",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "StartUC",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "StartUp Link UCSB",
+      "aliases": [
+        "StartUp Link"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Stella Polaris",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Strikers Club",
+      "aliases": [
+        "Strikers"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Academic Support Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Apartment Community Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Commuters at UCSB",
+      "aliases": [
+        "Student Commuters"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Engagement and Leadership (SEAL)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Fee Advisory Committee",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Homes Coalition UCSB",
+      "aliases": [
+        "Student Homes Coalition"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Mental Health Coordination Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Parent Association",
+      "aliases": [
+        "Student Parent"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Resource Building",
+      "aliases": [
+        "srb"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student Veterans Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Student-Initiated Outreach Program (SIOP)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students Against Poverty at UCSB",
+      "aliases": [
+        "Students Against Poverty"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students Against Sexual Assault (SASA)",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students Demand Action - UCSB",
+      "aliases": [
+        "Students Demand Action -"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students Supporting Israel",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students for Justice in Palestine at UCSB",
+      "aliases": [
+        "Students for Justice in Palestine"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Students for a National Health Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Successful Student Transitions",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Summer Research Academies",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sunrise Santa Barbara",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Supporting Epilepsy Awareness",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Surfing Team",
+      "aliases": [
+        "Surfing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Swing and Ballroom Dance Club",
+      "aliases": [
+        "Swing and Ballroom Dance"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Synthesizer Club at UCSB",
+      "aliases": [
+        "Synthesizer Club",
+        "Synthesizer"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Systemic Arts",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "TA Development Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "TAMID Group at UC Santa Barbara",
+      "aliases": [
+        "TAMID Group"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "TEDxUCSB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "TRANScended",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "TRUST Chapter",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Taara",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Table Tennis Club",
+      "aliases": [
+        "Table Tennis"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tabletop Gaming Club",
+      "aliases": [
+        "Tabletop Gaming"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Taiwanese American Student Association",
+      "aliases": [
+        "Taiwanese American Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Taiwanese Student Association at UCSB",
+      "aliases": [
+        "Taiwanese Student Association",
+        "Taiwanese Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Take Back the Tap",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tang Soo Do Club",
+      "aliases": [
+        "Tang Soo Do"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tau Beta Pi",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tau Sigma National Honors Society for Transfer Students",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Taubman Symposia in Jewish Studies",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Teach 4 Speech",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Teatro Caló",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Technology Management",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Technology Network at UCSB",
+      "aliases": [
+        "Technology Network"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Terrarium and Aquarium Club at UCSB",
+      "aliases": [
+        "Terrarium and Aquarium Club",
+        "Terrarium and Aquarium"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Thai Student Association",
+      "aliases": [
+        "Thai Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Amnesty International USA Student Group at UCSB",
+      "aliases": [
+        "The Amnesty International USA Student Group"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Black Book: Community Resource Guide",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Bottom Line",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Center for Science and Engineering Partnerships",
+      "aliases": [
+        "csep"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Diabetes Link",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The EOP Summer Transitional Enrichment Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Entertainment Business club at UCSB",
+      "aliases": [
+        "The Entertainment Business club",
+        "Entertainment Business"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Excursion Club",
+      "aliases": [
+        "Excursion"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Foundry Club at UCSB",
+      "aliases": [
+        "The Foundry Club",
+        "Foundry"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Goopy Gathering",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Hamster Club",
+      "aliases": [
+        "Hamster"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Humanity Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The International Policy and Law Collective",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The John Quincy Adams Society",
+      "aliases": [
+        "John Quincy Adams"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Legacy Project at UCSB",
+      "aliases": [
+        "The Legacy Project"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Luddite Club",
+      "aliases": [
+        "Luddite"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Masculinities Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Mustard Seed Project",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Public Domain Players",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Queer Book Club",
+      "aliases": [
+        "Queer Book"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Real Food Challenge UCSB Chapter",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Story Project at UCSB",
+      "aliases": [
+        "The Story Project"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Teddy Bear Club at UCSB",
+      "aliases": [
+        "The Teddy Bear Club",
+        "Teddy Bear"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Thomistic Institute at Santa Barbara",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Undergraduate Economics Association",
+      "aliases": [
+        "Undergraduate Economics"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Wildlife Society",
+      "aliases": [
+        "Wildlife"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Women’s Network UCSB",
+      "aliases": [
+        "The Women’s Network"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Young People’s Alliance Chapter at UCSB",
+      "aliases": [
+        "The Young People’s Alliance Chapter"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The plus Wave Club",
+      "aliases": [
+        "plus Wave"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Theta Nu Kappa Fraternity, Inc.",
+      "aliases": [
+        "Theta Nu Kappa Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Theta Nu Kappa Multicultural and Academic Fraternity Inc.",
+      "aliases": [
+        "Theta Nu Kappa Multicultural and Academic Fraternity"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Theta Tau at UCSB",
+      "aliases": [
+        "Theta Tau"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Thrive, Encourage, Accomplish, and Make Friends",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Thrive: Basic Needs at UCSB",
+      "aliases": [
+        "Thrive: Basic Needs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tide Together",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tomorrow’s Trees at UCSB",
+      "aliases": [
+        "Tomorrow’s Trees"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Trafficking Action Group (TAG) at UCSB",
+      "aliases": [
+        "Trafficking Action Group (TAG)"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Transfer Student Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Transfers for Positive Change",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Trebled Waters A Cappella",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Triathlon Team",
+      "aliases": [
+        "Triathlon"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tricking, Parkour, and Tumbling Club at UCSB",
+      "aliases": [
+        "Tricking, Parkour, and Tumbling Club",
+        "Tricking, Parkour, and Tumbling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Turkish Students and Scholars Association",
+      "aliases": [
+        "Turkish Students and Scholars"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Turning Point USA",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Turtle Up at UCSB",
+      "aliases": [
+        "Turtle Up"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UC STEM Conference at UCSB",
+      "aliases": [
+        "UC STEM Conference"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UC Santa Barbara Professional and Continuing Education",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UC Santa Barbara Work-Life",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Administrative Management Professionals",
+      "aliases": [
+        "Administrative Management Professionals"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Archery",
+      "aliases": [
+        "Archery"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Capital Internship Programs",
+      "aliases": [
+        "Capital Internship Programs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Choirs",
+      "aliases": [
+        "Choirs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Climate Convos",
+      "aliases": [
+        "Climate Convos"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Community Labor Center",
+      "aliases": [
+        "Community Labor Center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Counseling and Psychological Services",
+      "aliases": [
+        "Counseling and Psychological Services"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB DECA",
+      "aliases": [
+        "DECA"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB DJ Club",
+      "aliases": [
+        "DJ Club",
+        "DJ"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Dawg Days",
+      "aliases": [
+        "Dawg Days"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB First",
+      "aliases": [
+        "First"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Gemini Campus Club",
+      "aliases": [
+        "Gemini Campus Club",
+        "Gemini Campus"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Girls Into VC",
+      "aliases": [
+        "Girls Into VC"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Graduate Center for Literary Research",
+      "aliases": [
+        "Graduate Center for Literary Research"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Grilling Club",
+      "aliases": [
+        "Grilling Club",
+        "Grilling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Human Resources",
+      "aliases": [
+        "Human Resources"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Memorials",
+      "aliases": [
+        "Memorials"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Peaks and Professors",
+      "aliases": [
+        "Peaks and Professors"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Print Club",
+      "aliases": [
+        "Print Club",
+        "Print"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Project Reboot",
+      "aliases": [
+        "Project Reboot"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Roundnet (Spikeball) Club",
+      "aliases": [
+        "Roundnet (Spikeball) Club",
+        "Roundnet (Spikeball)"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Scholars",
+      "aliases": [
+        "Scholars"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Sustainability",
+      "aliases": [
+        "Sustainability"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Teacher Education Program",
+      "aliases": [
+        "Teacher Education Program"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Undergraduate Law Journal",
+      "aliases": [
+        "Undergraduate Law Journal"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Wellbeing",
+      "aliases": [
+        "Wellbeing"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSBreakin’",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UFO Frisbee Club",
+      "aliases": [
+        "UFO Frisbee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ukrainian Club",
+      "aliases": [
+        "Ukrainian"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Um...Magazine",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Undergraduate Accounting Society",
+      "aliases": [
+        "Undergraduate Accounting"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Undergraduate Diversity and Inclusion in Physics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Undergraduate Research and Creative Activities",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Undergraduate Women in Physics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Underground Scholars Santa Barbara",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Unforged TTRPG Club",
+      "aliases": [
+        "Unforged TTRPG"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Unheard Cries- UCSB",
+      "aliases": [
+        "Unheard Cries-"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "United Nations Association at UCSB",
+      "aliases": [
+        "United Nations Association",
+        "United Nations"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "United Sorority and Fraternity Council",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "United Student Labor Action Coalition",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Unity in Diversity Graduate Network",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "University Center",
+      "aliases": [
+        "ucen",
+        "ucen building",
+        "ucsb university center",
+        "ucsb ucen"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Untitled Dance Company",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "VR/AR Club",
+      "aliases": [
+        "VR/AR"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Vantage Consulting Group",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Veterans and Military Services",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Victory Loves Books",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Vietnamese Student Association",
+      "aliases": [
+        "Vietnamese Student"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Vision Sciences at UC Santa Barbara",
+      "aliases": [
+        "Vision Sciences"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "VocalMotion",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Volunteer Income Tax Assistance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Volunteer SB",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "WEMech at UCSB",
+      "aliases": [
+        "WEMech"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "WORD Magazine",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Walter H. Capps Center",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Waterfall Club of Isla Vista",
+      "aliases": [
+        "Waterfall Club of"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Week of Welcome and Beyond",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Weightlifting Team",
+      "aliases": [
+        "Weightlifting"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Wellness Society at UCSB",
+      "aliases": [
+        "Wellness Society",
+        "Wellness"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Wing It Acting Club",
+      "aliases": [
+        "Wing It Acting"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women In Business",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Computer Science",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Electrical and Computer Engineering",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Finance",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Law",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Media",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women in Science and Engineering",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Womentum, Women in Physics",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Basketball Club at UCSB",
+      "aliases": [
+        "Women’s Basketball Club",
+        "Women’s Basketball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Beach Volleyball Club at UCSB",
+      "aliases": [
+        "Women’s Beach Volleyball Club",
+        "Women’s Beach Volleyball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Center",
+      "aliases": [
+        "ucsb womens center"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Flag Football Club at UCSB",
+      "aliases": [
+        "Women’s Flag Football Club",
+        "Women’s Flag Football"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Lacrosse Team",
+      "aliases": [
+        "Women’s Lacrosse"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Recreational Volleyball Club UCSB",
+      "aliases": [
+        "Women’s Recreational Volleyball Club",
+        "Women’s Recreational Volleyball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Rugby Team",
+      "aliases": [
+        "Women’s Rugby"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Soccer Team",
+      "aliases": [
+        "Women’s Soccer"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Ultimate Frisbee Team",
+      "aliases": [
+        "Women’s Ultimate Frisbee"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Volleyball Team",
+      "aliases": [
+        "Women’s Volleyball"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Women’s Water Polo Team",
+      "aliases": [
+        "Women’s Water Polo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Worldhealer’s Global Awareness Club at UCSB",
+      "aliases": [
+        "Worldhealer’s Global Awareness Club",
+        "Worldhealer’s Global Awareness"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Wrestling Team",
+      "aliases": [
+        "Wrestling"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Writer’s Room",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Yardi Scholars for Environmental Justice",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Yeehaw! Country Line Dancing Organization",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "You Are Loved Club",
+      "aliases": [
+        "You Are Loved"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "You Matter UCSB",
+      "aliases": [
+        "You Matter"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Young Americans for Freedom - UCSB",
+      "aliases": [
+        "Young Americans for Freedom -"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Young Entrepreneurs Program",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Young Professionals Network",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Youth Investing Network",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Youth Movement Against Alzheimer’s",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "YouthBridge Housing CA",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Zeta Beta Tau",
+      "aliases": [
+        "zbt"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Zeta Phi Rho Fraternity",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Zeta Psi",
+      "aliases": [
+        "zete"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "gauchoCatholic",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "out in Science, Technology, Engineering, and Math",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ucsbBlack!",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "“Leaning In“",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tinned Fish Society at UCSB",
+      "aliases": [
+        "Tinned Fish Society",
+        "Tinned Fish"
+      ],
+      "band": 5,
+      "seed": 10,
+      "tier": 5
+    }
+  ],
+  "bank": {
+    "method": "tiers"
+  }
+}

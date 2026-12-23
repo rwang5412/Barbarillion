@@ -482,6 +482,7 @@ describe("calendar and earlier days", () => {
     await c.put("/api/me/name", { displayName: "archivist" });
     await playDay(c, "2026-12-21", [31, 31, 31, 31, 31, 31, 31]);
     expect((await c.get("/api/leaderboard?period=day")).body.top).toEqual([]);
+    expect((await c.get("/api/leaderboard?period=all")).body.top).toEqual([]);
   });
 });
 

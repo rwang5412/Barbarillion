@@ -1,0 +1,266 @@
+{
+  "id": "campus-wildlife",
+  "text": "Name a wild animal you could spot on campus or off Campus Point",
+  "kind": "other",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 6 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "Seagull",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Squirrel",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Dolphin",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Raccoon",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Skunk",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Pelican",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Crow",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Duck",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Seal",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Whale",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Sea lion",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Snowy plover",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Egret",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Heron",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Coyote",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Fox",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Opossum",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Owl",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Hawk",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Gopher",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Pigeon",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Hummingbird",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Rabbit",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Lizard",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Leopard shark",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet"
+    },
+    {
+      "text": "Crab",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Sea star",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Bobcat",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Cormorant",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Osprey",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Kite",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Mockingbird",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Dove",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Loon",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Cedar waxwing",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Black-necked stilt",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sandpiper",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Red-winged blackbird",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sparrow",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Swallow",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Scrub jay",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Bat ray",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Lobster",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sea anemone",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sea urchin",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Mussel",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Garibaldi",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Monarch butterfly",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sea hare",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Navanax",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

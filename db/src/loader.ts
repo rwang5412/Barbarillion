@@ -126,7 +126,7 @@ async function writePrompt(db: Db, p: PreparedPrompt): Promise<void> {
 export async function loadContent(
   pool: Pool,
   content: Content,
-  options: { now?: Date; minBufferDays?: number } = {},
+  options: { now?: Date; minBufferDays?: number; allowLive?: boolean } = {},
 ): Promise<LoadResult> {
   const now = options.now ?? new Date();
   const minBufferDays = options.minBufferDays ?? 7;
@@ -148,13 +148,16 @@ export async function loadContent(
       const stored = await storedState(db, prompt.id);
       const desired = desiredState(prompt);
       if (stored && JSON.stringify(stored) === JSON.stringify(desired)) continue;
-      if (stored && lockedPrompts.has(prompt.id)) {
+      // `allowLive` is the owner's override (beta, 2026-12-22): answers, aliases
+      // and tiers of a prompt in play may change. Points already scored stay as
+      // written (rule 6).
+      if (stored && lockedPrompts.has(prompt.id) && !options.allowLive) {
         const what = (["text", "kind", "answers", "aliases"] as const)
           .filter((k) => stored[k] !== desired[k])
           .join(", ");
         throw new LockedContentError(
           `${prompt.file}: prompt "${prompt.id}" is in play today and its ${what} would change. ` +
-            "Content for the current day is locked; the fix can ship tomorrow.",
+            "Content for the current day is locked; the fix can ship tomorrow, or pass --allow-today to change it now.",
         );
       }
       await writePrompt(db, prompt);
@@ -172,9 +175,30 @@ export async function loadContent(
       ).rows.map((r) => r.prompt_id);
       if (JSON.stringify(existing) === JSON.stringify(promptIds)) continue;
       if (liveDates.includes(date) && existing.length > 0) {
-        throw new LockedContentError(
-          `schedule.json: the line-up for ${date} is in play and cannot change.`,
-        );
+        if (!options.allowLive || existing.length !== promptIds.length) {
+          throw new LockedContentError(
+            `schedule.json: the line-up for ${date} is in play and cannot change.`,
+          );
+        }
+        // Owner's override: swap prompts in place so the rows that runs in
+        // progress point at keep their ids. A run already past a position
+        // keeps its points; its results then show the new prompt's text.
+        const held = [...existing];
+        let pending = promptIds.map((_, i) => i).filter((i) => held[i] !== promptIds[i]);
+        while (pending.length > 0) {
+          // A slot can change once no other slot still holds the prompt it wants.
+          const i = pending.find((k) => !held.includes(promptIds[k]!));
+          if (i === undefined) {
+            throw new LockedContentError(
+              `schedule.json: the line-up for ${date} only reorders the same prompts; change at least one prompt to swap it while in play.`,
+            );
+          }
+          await db.query("UPDATE schedule SET prompt_id = $3 WHERE play_date = $1 AND position = $2", [date, i + 1, promptIds[i]]);
+          held[i] = promptIds[i]!;
+          pending = pending.filter((k) => k !== i);
+        }
+        daysScheduled += 1;
+        continue;
       }
       // Clear the date first so a reordered line-up cannot trip the
       // (play_date, prompt_id) uniqueness check half way through.
@@ -202,7 +226,7 @@ export async function loadContent(
 export async function loadContentDir(
   pool: Pool,
   dir: string,
-  options: { now?: Date; minBufferDays?: number } = {},
+  options: { now?: Date; minBufferDays?: number; allowLive?: boolean } = {},
 ): Promise<LoadResult> {
   return loadContent(pool, await readContentDir(dir), options);
 }

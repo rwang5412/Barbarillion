@@ -3,51 +3,73 @@
   "text": "Name an IFC social fraternity at UCSB",
   "kind": "other",
   "minAnswers": 9,
-  "notes": "From the organizations table. Add aliases and a band to every answer.",
+  "notes": "From the organizations table; matches UCSB's chapter directory as of 2026-12-22. Nicknames added as aliases from each chapter's page on ucsbifc.org. Add a band to every answer. Nine answers is under the usual minimum.",
   "answers": [
     {
       "text": "Alpha Tau Omega",
-      "aliases": [],
+      "aliases": [
+        "ato"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Delta Tau Delta",
-      "aliases": [],
+      "aliases": [
+        "delt",
+        "delts"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Kappa Sigma",
-      "aliases": [],
+      "aliases": [
+        "k sig",
+        "k-sig"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Pi Kappa Phi",
-      "aliases": [],
+      "aliases": [
+        "pi kap",
+        "pi kapp"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Sigma Chi",
-      "aliases": [],
+      "aliases": [
+        "sig chi"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Sigma Phi Epsilon",
-      "aliases": [],
+      "aliases": [
+        "sig ep",
+        "sigep"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Sigma Pi",
-      "aliases": [],
+      "aliases": [
+        "sig pi"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Zeta Beta Tau",
-      "aliases": [],
+      "aliases": [
+        "zbt"
+      ],
       "source": "UCSB chapter directory"
     },
     {
       "text": "Zeta Psi",
-      "aliases": [],
+      "aliases": [
+        "zete"
+      ],
       "source": "UCSB chapter directory"
     }
   ]

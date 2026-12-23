@@ -1,0 +1,324 @@
+{
+  "id": "iv-goleta-coffee-boba",
+  "text": "Name a coffee or boba spot on campus, in IV or in Goleta",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "answers": [
+    {
+      "text": "Starbucks",
+      "aliases": [],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Cajé Coffee Roasters",
+      "aliases": [
+        "caje",
+        "caje coffee"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "The Bagel Cafe",
+      "aliases": [
+        "iv bagel cafe",
+        "Bagel"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Kaiju",
+      "aliases": [
+        "kaiju ramen",
+        "kaiju isla vista"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Hana Kitchen",
+      "aliases": [
+        "hana"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Hochaya",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Dune Coffee Roasters",
+      "aliases": [
+        "Dune"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Courtyard Café",
+      "aliases": [
+        "Courtyard"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Coral Tree Café",
+      "aliases": [
+        "coral tree"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "The Arbor",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Phresh Teas",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "I.V. Drip",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Summit Café",
+      "aliases": [
+        "Summit"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Makenna Koffee Company",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Naan Stop",
+      "aliases": [
+        "naanstop"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Mojo Asian Fusion Café",
+      "aliases": [
+        "Mojo Asian Fusion"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Old Town Coffee",
+      "aliases": [
+        "Old Town"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Lighthouse Coffee",
+      "aliases": [
+        "Lighthouse"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Yetz's Bagels",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Outpost Coffee & Kitchen",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Zocalo",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "805 Boba",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Slodoco Donuts",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Dean: A Coffee Shop",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Green Star Coffee",
+      "aliases": [
+        "Green Star"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jeannine's",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "KOZY Coffee",
+      "aliases": [
+        "KOZY"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Espressology Café",
+      "aliases": [
+        "Espressology"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Oat Bakery",
+      "aliases": [
+        "Oat"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cristino's Bakery",
+      "aliases": [
+        "Cristino's"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cajun Kitchen",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Drover's Doughnuts",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Santa Barbara Sunshine Cafe",
+      "aliases": [
+        "Santa Barbara Sunshine"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tenaya Market",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Store at Buchanan",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rinkside Cafe",
+      "aliases": [
+        "Rinkside"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Anna's Bakery",
+      "aliases": [
+        "Anna's"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Domingo's Cafe",
+      "aliases": [
+        "Domingo's"
+      ],
+      "band": 5,
+      "seed": 10,
+      "tier": 5
+    }
+  ],
+  "bank": {
+    "method": "tiers"
+  }
+}

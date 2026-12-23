@@ -1,0 +1,504 @@
+{
+  "id": "ucsb-famous-alumni",
+  "text": "Name someone famous who went to UCSB",
+  "kind": "people",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "Jack Johnson",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Gwyneth Paltrow",
+      "aliases": [
+        "gwyneth",
+        "Paltrow"
+      ],
+      "band": 1
+    },
+    {
+      "text": "Michael Douglas",
+      "aliases": [
+        "Douglas"
+      ],
+      "band": 1
+    },
+    {
+      "text": "Steve Aoki",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Andrew Schulz",
+      "aliases": [
+        "Schulz"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Benjamin Bratt",
+      "aliases": [
+        "Bratt"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Robby Krieger",
+      "aliases": [
+        "robbie krieger",
+        "Krieger"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Harvey Levin",
+      "aliases": [
+        "Levin"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Lo Bosworth",
+      "aliases": [
+        "Bosworth"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Shane Bieber",
+      "aliases": [
+        "Bieber"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Gabe Vincent",
+      "aliases": [
+        "gabriel vincent",
+        "Vincent"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Ajay Mitchell",
+      "aliases": [
+        "Mitchell"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Chanel Miller",
+      "aliases": [
+        "Miller"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Jerry Trainor",
+      "aliases": [
+        "Trainor"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Jordan Maron",
+      "aliases": [
+        "Maron"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Saint Levant",
+      "aliases": [
+        "Levant"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Josh Elliott",
+      "aliases": [
+        "Elliott"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Jim Rome",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Katy Tur",
+      "aliases": [
+        "katherine tur"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Harris Faulkner",
+      "aliases": [
+        "Faulkner"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Charissa Thompson",
+      "aliases": [
+        "Thompson"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Brian Shaw",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Barry Zito",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Skip Schumaker",
+      "aliases": [
+        "jared schumaker",
+        "Schumaker"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Michael Young",
+      "aliases": [
+        "Young"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Logan Green",
+      "aliases": [
+        "Green"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Nick Swinmurn",
+      "aliases": [
+        "Swinmurn"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Robert Ballard",
+      "aliases": [
+        "Ballard"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Carol Greider",
+      "aliases": [
+        "carol w greider",
+        "Greider"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Angela Belcher",
+      "aliases": [
+        "Belcher"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Jos\u00e9 Hern\u00e1ndez",
+      "aliases": [
+        "Hern\u00e1ndez"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Leroy Chiao",
+      "aliases": [
+        "Chiao"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Joe Acaba",
+      "aliases": [
+        "Acaba"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Salud Carbajal",
+      "aliases": [
+        "Carbajal"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Lois Capps",
+      "aliases": [
+        "Capps"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Kevin de Le\u00f3n",
+      "aliases": [
+        "Kevin Le\u00f3n"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Aja Naomi King",
+      "aliases": [
+        "Aja King"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Edi Gathegi",
+      "aliases": [
+        "Gathegi"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Moshe Kasher",
+      "aliases": [
+        "Kasher"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Don Hertzfeldt",
+      "aliases": [
+        "Hertzfeldt"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Gregg Araki",
+      "aliases": [
+        "Araki"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Brad Silberling",
+      "aliases": [
+        "Silberling"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Eric Roth",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Scott Frank",
+      "aliases": [
+        "Frank"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Brandon Baker",
+      "aliases": [
+        "Baker"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Alie Ward",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "L. J. Smith",
+      "aliases": [
+        "L. Smith",
+        "Smith"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Kazu Kibuishi",
+      "aliases": [
+        "Kibuishi"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Reza Aslan",
+      "aliases": [
+        "Aslan"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Richard Serra",
+      "aliases": [
+        "Serra"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Mark di Suvero",
+      "aliases": [
+        "Mark Suvero",
+        "Suvero"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Barbara Rush",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Peter Horton",
+      "aliases": [
+        "Horton"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Paige Hemmis",
+      "aliases": [
+        "Hemmis"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Wayne Isham",
+      "aliases": [
+        "Isham"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Jared Huffman",
+      "aliases": [
+        "Huffman"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Yau-Man Chan",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Dave Asprey",
+      "aliases": [
+        "Asprey"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Doug Otto",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Grady Booch",
+      "aliases": [
+        "Booch"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Dasha Zhukova",
+      "aliases": [
+        "Zhukova"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Sanaz Toossi",
+      "aliases": [
+        "Toossi"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Joe Cannon",
+      "aliases": [
+        "Cannon"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Eric Fonoimoana",
+      "aliases": [
+        "Fonoimoana"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Todd Rogers",
+      "aliases": [
+        "Rogers"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Lynne Cox",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Jason Lezak",
+      "aliases": [
+        "Lezak"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Orlando Johnson",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Alan Williams",
+      "aliases": [
+        "Williams"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Chris Pontius",
+      "aliases": [
+        "Pontius"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Bobby Webster",
+      "aliases": [
+        "Webster"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Alexei Filippenko",
+      "aliases": [
+        "Filippenko"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Edith Widder",
+      "aliases": [
+        "Widder"
+      ],
+      "band": 5
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "mcconnells-flavors",
+  "text": "Name an ice cream flavor from McConnell's",
+  "kind": "other",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "Vanilla Bean",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Mint Chip",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Coffee",
+      "aliases": [
+        "drip coffee",
+        "hot coffee",
+        "brewed coffee",
+        "organic coffee",
+        "cup of coffee"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Chocolate Covered Strawberries",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Strawberries & Shortbread Cookies",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Pistachio & Almond Biscotti",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Dark Chocolate Sorbet",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Mint Cookies & Cream",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Peanut Butter Cookies & Cream",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Brownies, Cookies & Fudge",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Chocolate Peanut Butter Brownie",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Double Peanut Butter Chip",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Matcha",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Espresso Chip",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Toasted Coconut Almond Chip",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Mixed Berry Crumble",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Banana Cream with Toffee-ettes",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Coffee with Molasses Chips",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Chocolate with Polar Bear Paws",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Miso Sticky Toffee",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Pumpkin Spiced Latte",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Peppermint Mocha & Brownie Bites",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Coconut Lime Sherbet",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Orange Cream Sherbet",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Passion Fruit Sherbet",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Strawberry Lemon Sherbet",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Mango Chili Lime Sorbet",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Blackberry Lime Sorbet",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "ucsb-housing",
+  "text": "Name a UCSB dorm or student apartment, past or present",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 1 answers have no source recorded yet.",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "answers": [
+    {
+      "text": "Anacapa Hall",
+      "aliases": [
+        "Anacapa"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Santa Cruz Hall",
+      "aliases": [
+        "Santa Cruz"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Santa Catalina Hall",
+      "aliases": [
+        "ft",
+        "francisco torres",
+        "Santa Catalina"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "San Miguel Hall",
+      "aliases": [
+        "San Miguel"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "San Nicolas Hall",
+      "aliases": [
+        "san nic",
+        "San Nicolas"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "San Rafael Hall",
+      "aliases": [
+        "san raf",
+        "San Rafael"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Santa Rosa Hall",
+      "aliases": [
+        "Santa Rosa"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Manzanita Village",
+      "aliases": [
+        "manzanita",
+        "manzi",
+        "manzanita village residence hall"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "San Joaquin Villages",
+      "aliases": [
+        "san joaquin",
+        "san joaquin apartments"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Santa Ynez Apartments",
+      "aliases": [
+        "santa ynez"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sierra Madre Villages",
+      "aliases": [
+        "sierra madre",
+        "sierra madre apartments"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "San Benito Villages",
+      "aliases": [
+        "San Benito"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "San Clemente Villages",
+      "aliases": [
+        "san clemente",
+        "san clemente apartments"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Tropicana Gardens",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "El Dorado Apartments",
+      "aliases": [
+        "el dorado"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Westgate Apartments",
+      "aliases": [
+        "westgate"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Storke Family Housing",
+      "aliases": [
+        "Storke"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tropicana Villas",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "West Campus Family Housing",
+      "aliases": [
+        "West Campus"
+      ],
+      "band": 5,
+      "seed": 10,
+      "tier": 5
+    }
+  ],
+  "bank": {
+    "method": "tiers"
+  }
+}

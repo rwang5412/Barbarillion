@@ -1,0 +1,376 @@
+{
+  "id": "ucsb-abbreviations-examples",
+  "text": "Name a UCSB abbreviation, acronym or nickname, like UCSB or IV (those two don't count)",
+  "kind": "other",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "The UCen",
+      "aliases": [
+        "university center"
+      ],
+      "band": 1
+    },
+    {
+      "text": "DLG",
+      "aliases": [
+        "de la guerra dining commons",
+        "de la guerra"
+      ],
+      "band": 1
+    },
+    {
+      "text": "DP",
+      "aliases": [
+        "d p",
+        "del playa"
+      ],
+      "band": 2
+    },
+    {
+      "text": "FT",
+      "aliases": [
+        "francisco torres"
+      ],
+      "band": 2
+    },
+    {
+      "text": "San Nic",
+      "aliases": [
+        "san nicolas"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Manzi",
+      "aliases": [
+        "manzanita village"
+      ],
+      "band": 2
+    },
+    {
+      "text": "The Rec Cen",
+      "aliases": [
+        "recreation center"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Storke",
+      "aliases": [
+        "storke tower"
+      ],
+      "band": 2
+    },
+    {
+      "text": "A.S.",
+      "aliases": [
+        "as",
+        "associated students"
+      ],
+      "band": 2
+    },
+    {
+      "text": "CLAS",
+      "aliases": [
+        "campus learning assistance services"
+      ],
+      "band": 2
+    },
+    {
+      "text": "CAPS",
+      "aliases": [
+        "counseling and psychological services"
+      ],
+      "band": 2
+    },
+    {
+      "text": "GOLD",
+      "aliases": [
+        "gaucho on line data",
+        "gaucho online data"
+      ],
+      "band": 2
+    },
+    {
+      "text": "ILP",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "San Raf",
+      "aliases": [
+        "san rafael"
+      ],
+      "band": 3
+    },
+    {
+      "text": "San Mig",
+      "aliases": [
+        "san miguel"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Trop",
+      "aliases": [
+        "tropicana"
+      ],
+      "band": 3
+    },
+    {
+      "text": "The Thunderdome",
+      "aliases": [
+        "events center"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Campus Point",
+      "aliases": [
+        "campus",
+        "ucsb point",
+        "campus point beach",
+        "ucsb campus point"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Sands",
+      "aliases": [
+        "sands beach"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Devereux",
+      "aliases": [
+        "devs",
+        "devereux beach"
+      ],
+      "band": 3
+    },
+    {
+      "text": "EOP",
+      "aliases": [
+        "educational opportunity program"
+      ],
+      "band": 3
+    },
+    {
+      "text": "DSP",
+      "aliases": [
+        "disabled students program"
+      ],
+      "band": 3
+    },
+    {
+      "text": "BARC",
+      "aliases": [
+        "billing accounts receivable collections"
+      ],
+      "band": 3
+    },
+    {
+      "text": "SRB",
+      "aliases": [
+        "student resource building"
+      ],
+      "band": 3
+    },
+    {
+      "text": "MCC",
+      "aliases": [
+        "multicultural center"
+      ],
+      "band": 3
+    },
+    {
+      "text": "CSO",
+      "aliases": [
+        "community service officer"
+      ],
+      "band": 3
+    },
+    {
+      "text": "UCPD",
+      "aliases": [
+        "university of california police department"
+      ],
+      "band": 3
+    },
+    {
+      "text": "RHA",
+      "aliases": [
+        "residence halls association"
+      ],
+      "band": 3
+    },
+    {
+      "text": "SSMS",
+      "aliases": [
+        "social sciences and media studies"
+      ],
+      "band": 3
+    },
+    {
+      "text": "HSSB",
+      "aliases": [
+        "humanities and social sciences building"
+      ],
+      "band": 3
+    },
+    {
+      "text": "LSB",
+      "aliases": [
+        "life sciences building"
+      ],
+      "band": 3
+    },
+    {
+      "text": "PSB",
+      "aliases": [
+        "physical sciences building"
+      ],
+      "band": 3
+    },
+    {
+      "text": "ESB",
+      "aliases": [
+        "engineering science building"
+      ],
+      "band": 3
+    },
+    {
+      "text": "CCS",
+      "aliases": [
+        "college of creative studies"
+      ],
+      "band": 3
+    },
+    {
+      "text": "COE",
+      "aliases": [
+        "college of engineering"
+      ],
+      "band": 3
+    },
+    {
+      "text": "L&S",
+      "aliases": [
+        "letters and science",
+        "college of letters and science"
+      ],
+      "band": 3
+    },
+    {
+      "text": "PSTAT",
+      "aliases": [
+        "statistics and applied probability"
+      ],
+      "band": 3
+    },
+    {
+      "text": "ECE",
+      "aliases": [
+        "electrical and computer engineering"
+      ],
+      "band": 3
+    },
+    {
+      "text": "KCSB",
+      "aliases": [
+        "kcsb fm"
+      ],
+      "band": 3
+    },
+    {
+      "text": "The Deli",
+      "aliases": [
+        "iv deli mart",
+        "isla vista deli mart"
+      ],
+      "band": 3
+    },
+    {
+      "text": "OSL",
+      "aliases": [
+        "office of student life"
+      ],
+      "band": 4
+    },
+    {
+      "text": "IVCSD",
+      "aliases": [
+        "isla vista community services district"
+      ],
+      "band": 4
+    },
+    {
+      "text": "IVFP",
+      "aliases": [
+        "isla vista foot patrol"
+      ],
+      "band": 4
+    },
+    {
+      "text": "SST",
+      "aliases": [
+        "south hall",
+        "south hall trailer"
+      ],
+      "band": 4
+    },
+    {
+      "text": "MSI",
+      "aliases": [
+        "marine science institute"
+      ],
+      "band": 4
+    },
+    {
+      "text": "NCEAS",
+      "aliases": [
+        "national center for ecological analysis and synthesis"
+      ],
+      "band": 4
+    },
+    {
+      "text": "MCDB",
+      "aliases": [
+        "molecular cellular and developmental biology"
+      ],
+      "band": 4
+    },
+    {
+      "text": "EEMB",
+      "aliases": [
+        "ecology evolution and marine biology"
+      ],
+      "band": 4
+    },
+    {
+      "text": "TMP",
+      "aliases": [
+        "technology management program"
+      ],
+      "band": 4
+    },
+    {
+      "text": "IVTU",
+      "aliases": [
+        "isla vista tenants union"
+      ],
+      "band": 4
+    },
+    {
+      "text": "IVRPD",
+      "aliases": [
+        "isla vista recreation and park district"
+      ],
+      "band": 5
+    }
+  ]
+}

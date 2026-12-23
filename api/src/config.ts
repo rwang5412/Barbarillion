@@ -15,6 +15,7 @@ const schema = z.object({
   RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR: int(500),
   TRUSTED_PROXY_HOPS: int(1),
   LEADERBOARD_CACHE_SECONDS: int(10),
+  LEADERBOARD_MIN_PLAYERS: int(10),
 });
 
 export interface ApiConfig {
@@ -28,6 +29,8 @@ export interface ApiConfig {
   newPlayersPerIpPerHour: number;
   trustedProxyHops: number;
   leaderboardCacheSeconds: number;
+  /** Players who must finish today before the daily board is shown. */
+  leaderboardMinPlayers: number;
 }
 
 /** Reads and checks the environment. Throws one error that names every bad variable. */
@@ -51,5 +54,6 @@ export function loadConfig(env: Record<string, string | undefined>): ApiConfig {
     newPlayersPerIpPerHour: e.RATE_LIMIT_NEW_PLAYERS_PER_IP_PER_HOUR,
     trustedProxyHops: e.TRUSTED_PROXY_HOPS,
     leaderboardCacheSeconds: e.LEADERBOARD_CACHE_SECONDS,
+    leaderboardMinPlayers: e.LEADERBOARD_MIN_PLAYERS,
   };
 }

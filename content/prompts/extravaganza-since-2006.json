@@ -1,0 +1,759 @@
+{
+  "id": "extravaganza-since-2006",
+  "text": "Name an artist who has performed at Extravaganza since 2006",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "answers": [
+    {
+      "text": "Chris Lake",
+      "aliases": [],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Dominic Fike",
+      "aliases": [],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Drake",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Snoop Dogg",
+      "aliases": [
+        "snoop doggy dogg",
+        "snoop",
+        "snoop lion"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Kendrick Lamar",
+      "aliases": [
+        "kendrick",
+        "k dot"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Playboi Carti",
+      "aliases": [
+        "playboy carti",
+        "carti"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Aminé",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Steve Aoki",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Rebelution",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Nas",
+      "aliases": [
+        "nasir jones"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Ludacris",
+      "aliases": [
+        "luda"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Diplo",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chance the Rapper",
+      "aliases": [
+        "chance"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Miguel",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "ODESZA",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Charli XCX",
+      "aliases": [
+        "charli",
+        "charlie xcx"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Galantis",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Remi Wolf",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Destroy Lonely",
+      "aliases": [
+        "destroylonely"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Disco Lines",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Ravyn Lenae",
+      "aliases": [
+        "raven lenae"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Snow Strippers",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "JT",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Earl Sweatshirt",
+      "aliases": [
+        "earl"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Jane Remover",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "E-40",
+      "aliases": [
+        "e40"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pepper",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Pharcyde",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Animal Liberation Orchestra",
+      "aliases": [
+        "alo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "T.I.",
+      "aliases": [
+        "ti"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Ben Kweller",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mickey Avalon",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Suburban Legends",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Boombox Orchestra",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Saosin",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hellogoodbye",
+      "aliases": [
+        "hello goodbye"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Blue Scholars",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Girl Talk",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Cold War Kids",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Cool Kids",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asher Roth",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Chromeo",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Edward Sharpe and the Magnetic Zeros",
+      "aliases": [
+        "edward sharpe"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Super Mash Bros",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Birdman",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Soulminded",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "CeeLo Green",
+      "aliases": [
+        "cee lo green",
+        "ceelo"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rusko",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Talib Kweli",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Expendables",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Sprout",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Wolfgang Gartner",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Iration",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Surfer Blood",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Fire Department",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dada Life",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "J Boog",
+      "aliases": [
+        "jboog"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Growlers",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Alpha Phunk",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Local Natives",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Jhené Aiko",
+      "aliases": [
+        "jhene"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Yancellor Chang",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "T-Fresh",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Madeon",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "AlunaGeorge",
+      "aliases": [
+        "aluna george"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Joey Bada$$",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Bad Rabbits",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Rae Sremmurd",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Anderson .Paak",
+      "aliases": [
+        "anderson pak"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Zella Day",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Emancipator",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "ScHoolboy Q",
+      "aliases": [
+        "schoolboy"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "GRiZ",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tinashe",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Thundercat",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Twin Peaks",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJ Byron",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dillon Francis",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DRAM",
+      "aliases": [
+        "shelley fka dram"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Coast Modern",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJBJ",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Deorro",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Empress Of",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Peach Pit",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "MIIBU",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hasan Minhaj",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Niki",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "A$AP Ferg",
+      "aliases": [
+        "asap ferg",
+        "ferg"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dayglow",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Valentino Khan",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJ Sush Choi",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJ JohnnyIV",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Blxst",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Briston Maroney",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJ Willie O'Donnell",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Zacari",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Stavensuniverse",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "DJ Estrexxa",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Out of State",
+      "aliases": [],
+      "band": 5,
+      "seed": 10,
+      "tier": 5
+    }
+  ],
+  "bank": {
+    "method": "tiers"
+  }
+}

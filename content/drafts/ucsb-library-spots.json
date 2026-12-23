@@ -1,0 +1,520 @@
+{
+  "id": "ucsb-library-spots",
+  "text": "Name a specific place to study in the UCSB Library, like a floor, a named area or a study room number",
+  "kind": "other",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "Learning Commons",
+      "aliases": [
+        "ucsb library learning commons"
+      ],
+      "band": 1
+    },
+    {
+      "text": "8th Floor",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "2nd Floor",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "1st Floor",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "4th Floor",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "5th Floor",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "6th Floor",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "7th Floor",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Pacific View Room",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Ocean Side",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Mountain Side",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Summit Café",
+      "aliases": [
+        "Summit"
+      ],
+      "band": 2
+    },
+    {
+      "text": "1st Floor Mountain Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "1st Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "2nd Floor Mountain Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "2nd Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Special Research Collections",
+      "aliases": [
+        "ucsb special collections",
+        "special collections"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Paseo Bridge",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "DREAM Lab",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Makerspace",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Graduate Study Lounge",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Art & Music Collection",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Room 2308",
+      "aliases": [
+        "2308"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2310",
+      "aliases": [
+        "2310"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2312",
+      "aliases": [
+        "2312"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2314",
+      "aliases": [
+        "2314"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2316",
+      "aliases": [
+        "2316"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2318",
+      "aliases": [
+        "2318"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2320A",
+      "aliases": [
+        "2320A"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2326",
+      "aliases": [
+        "2326"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2328",
+      "aliases": [
+        "2328"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2330",
+      "aliases": [
+        "2330"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2332",
+      "aliases": [
+        "2332"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2334",
+      "aliases": [
+        "2334"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2336",
+      "aliases": [
+        "2336"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Room 2338",
+      "aliases": [
+        "2338"
+      ],
+      "band": 3
+    },
+    {
+      "text": "1st Floor Cubbies",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "1st Floor Tables",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "2nd Floor Cubbies",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "2nd Floor Tables",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "4th Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "5th Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "6th Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "7th Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "8th Floor Ocean Side",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "8th Floor Cubbies",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Sunrise Room",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Map and Imagery Laboratory",
+      "aliases": [
+        "mil",
+        "map and imagery lab",
+        "ucsb map library"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Interdisciplinary Research Collaboratory",
+      "aliases": [
+        "ucsb collaboratory",
+        "research collaboratory"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Media:Scape",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Ethnic & Gender Studies Collection",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "East Asian Collection",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Curriculum Resources",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Comics & Zines",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Sciences and Engineering Collection",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Reference Collection",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Adaptive Technology Center",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Room 2501",
+      "aliases": [
+        "2501"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2503",
+      "aliases": [
+        "2503"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2528",
+      "aliases": [
+        "2528"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2574",
+      "aliases": [
+        "2574"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2593",
+      "aliases": [
+        "2593"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2595",
+      "aliases": [
+        "2595"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4541",
+      "aliases": [
+        "4541"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4572",
+      "aliases": [
+        "4572"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4574",
+      "aliases": [
+        "4574"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4575",
+      "aliases": [
+        "4575"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4576",
+      "aliases": [
+        "4576"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 4580",
+      "aliases": [
+        "4580"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 6541",
+      "aliases": [
+        "6541"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 7541",
+      "aliases": [
+        "7541"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 1560A",
+      "aliases": [
+        "1560A"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2504",
+      "aliases": [
+        "2504"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 2582B",
+      "aliases": [
+        "2582B"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 8503",
+      "aliases": [
+        "8503"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Room 1505A",
+      "aliases": [
+        "1505A"
+      ],
+      "band": 4
+    },
+    {
+      "text": "4th Floor Cubbies",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "4th Floor Tables",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "5th Floor Cubbies",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "5th Floor Tables",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "6th Floor Cubbies",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "6th Floor Tables",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "7th Floor Cubbies",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "7th Floor Tables",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "8th Floor Tables",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Tibetan Studies Room",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

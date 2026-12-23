@@ -9,6 +9,7 @@ export const TEST_ENV = {
   WEB_ORIGIN: "http://localhost:5173",
   COOKIE_SECRET: "test-secret-test-secret-test-secret-1234",
   DATABASE_URL: "unused-in-tests",
+  LEADERBOARD_MIN_PLAYERS: "1", // most tests rank a handful of players
 };
 
 export interface Harness {

@@ -176,14 +176,23 @@ describe("GET /api/leaderboard", () => {
     ]);
   });
 
-  it("leaves out unnamed players and unfinished runs", async () => {
+  it("ranks a player without a name as Anonymous and leaves out unfinished runs", async () => {
     await playRun(h, h.client(), [31, 31, 31, 31, 31, 31, 31]); // no name
     await playRun(h, await named("Halfway"), [31, 31, 31]); // unfinished
     await playRun(h, await named("Done"), [1, 1, 1, 1, 1, 1, 1]);
     h.clock.advance(11_000);
     const board = (await h.client().get("/api/leaderboard")).body;
-    expect(board.top).toEqual([{ rank: 1, displayName: "Done", points: 70 }]);
-    expect(board.totals).toEqual([{ points: 70, players: 1 }]);
+    expect(board.top).toEqual([
+      { rank: 1, displayName: "Anonymous", points: 700 },
+      { rank: 2, displayName: "Done", points: 70 },
+    ]);
+    expect(board.totals).toEqual([
+      { points: 700, players: 1 },
+      { points: 70, players: 1 },
+    ]);
+    const all = (await h.client().get("/api/leaderboard?period=all")).body;
+    expect(all.top.map((r: any) => r.displayName)).toEqual(["Anonymous", "Done"]);
+    expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(2); // no row is made for the unnamed player
   });
 
   it("shows at most 100 and gives enough to rank a player outside them", async () => {
@@ -232,21 +241,65 @@ describe("GET /api/leaderboard", () => {
 
   it("runs the ranking queries once for requests inside the cache window", async () => {
     const spy = vi.spyOn(pool, "query");
-    const ranked = () => spy.mock.calls.filter((call) => String(call[0]).includes("WITH ranked")).length;
+    const ranked = () => spy.mock.calls.filter((call) => String(call[0]).includes("WITH runs")).length;
+    await playRun(h, await named("Gaucho"), [1, 1, 1, 1, 1, 1, 1]);
+    h.clock.advance(11_000);
     const c = h.client();
+    spy.mockClear();
     const first = (await c.get("/api/leaderboard")).body;
     h.clock.advance(9_000);
     const second = (await c.get("/api/leaderboard")).body;
     expect(second).toEqual(first);
-    expect(ranked()).toBe(2); // the top-100 query and the totals query, once each
+    expect(ranked()).toBe(3); // the player count, the top 100 and the totals, once each
     h.clock.advance(1_000);
     await c.get("/api/leaderboard");
-    expect(ranked()).toBe(4);
+    expect(ranked()).toBe(6);
     spy.mockRestore();
   });
 
-  it("returns 400 for any period other than day", async () => {
+  it("returns 400 for any period other than day and all", async () => {
     expect((await h.client().get("/api/leaderboard?period=week")).status).toBe(400);
     expect((await h.client().get("/api/leaderboard?period=year")).status).toBe(400);
+  });
+
+  it("keeps the daily board closed until enough players have finished today", async () => {
+    const strict = harness(pool, NOON, { LEADERBOARD_MIN_PLAYERS: "10" });
+    const schedule = await pool.query("SELECT id FROM schedule WHERE play_date = '2026-12-21' ORDER BY position");
+    const finish = async (name: string | null) => {
+      const id = crypto.randomUUID();
+      if (name) await pool.query("INSERT INTO players (id, display_name) VALUES ($1, $2)", [id, name]);
+      for (const s of schedule.rows) {
+        await pool.query("INSERT INTO submissions (player_id, schedule_id, sent_at, received_at, points) VALUES ($1, $2, $3, $3, 10)", [id, s.id, strict.clock.now]);
+      }
+    };
+    for (let i = 0; i < 9; i++) await finish(i < 3 ? `Early ${i}` : null);
+    const closed = (await strict.client().get("/api/leaderboard")).body;
+    expect(closed).toMatchObject({ open: false, players: 9, minPlayers: 10, top: [], totals: [] });
+
+    await finish(null); // the tenth player, unnamed: the count is of everyone who finished
+    strict.clock.advance(11_000);
+    const open = (await strict.client().get("/api/leaderboard")).body;
+    expect(open).toMatchObject({ open: true, players: 10 });
+    expect(open.top.map((r: any) => r.displayName).sort()).toEqual([...Array(7).fill("Anonymous"), "Early 0", "Early 1", "Early 2"]);
+  });
+
+  it("adds every ranked day up on the all-time board, whatever today's count", async () => {
+    const strict = harness(pool, NOON, { LEADERBOARD_MIN_PLAYERS: "10" });
+    const twice = await named("Twice");
+    const once = await named("Once");
+    await playRun(h, twice, [2, 2, 2, 2, 2, 2, 2]); // 210 on Monday
+    await playRun(h, once, [31, 31, 31, 31, 31, 31, 31]); // 700 on Monday
+    h.clock.set("2026-12-22T20:00:00.000Z");
+    await playRun(h, twice, [31, 31, 31, 31, 31, 31, 31]); // 700 on Tuesday
+    // Once goes back to Monday from the calendar on Wednesday; an earlier day is never ranked.
+    h.clock.set("2026-12-23T20:00:00.000Z");
+    strict.clock.set("2026-12-23T20:00:00.000Z");
+    const board = (await strict.client().get("/api/leaderboard?period=all")).body;
+    expect(board).toMatchObject({ period: "all", open: true, players: 2 });
+    expect(board.top).toEqual([
+      { rank: 1, displayName: "Twice", points: 910, days: 2 },
+      { rank: 2, displayName: "Once", points: 700, days: 1 },
+    ]);
+    expect((await strict.client().get("/api/leaderboard?period=day")).body).toMatchObject({ open: false, players: 0 });
   });
 });

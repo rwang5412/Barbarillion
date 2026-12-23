@@ -33,7 +33,7 @@ export function createApp(deps: AppDeps): Hono {
   const allowNewPlayer = newPlayerLimiter(config.newPlayersPerIpPerHour);
   // Notes from the landing page: a handful an hour per address is plenty.
   const allowFeedback = newPlayerLimiter(5);
-  const leaderboard = leaderboardCache(pool, config.leaderboardCacheSeconds);
+  const leaderboard = leaderboardCache(pool, config.leaderboardCacheSeconds, config.leaderboardMinPlayers);
   const app = new Hono();
 
   if (deps.log) {
@@ -152,9 +152,9 @@ export function createApp(deps: AppDeps): Hono {
   });
 
   app.get("/api/leaderboard", async (c) => {
-    // The weekly board is after the MVP; "day" is the only period for now.
-    if ((c.req.query("period") ?? "day") !== "day") throw new HttpError(400, "bad_period");
-    return c.json(await leaderboard(now()));
+    const period = c.req.query("period") ?? "day";
+    if (period !== "day" && period !== "all") throw new HttpError(400, "bad_period");
+    return c.json(await leaderboard(now(), period));
   });
 
   if (config.env !== "production") {

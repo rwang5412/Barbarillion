@@ -174,6 +174,21 @@ describe("loader", () => {
     const aliasTomorrow = change("q1", (p) => p.answers[3]!.aliases.push("new nickname"));
     const result = await loadContent(pool, aliasTomorrow, { now: NOW });
     expect(result.promptsChanged).toBe(1);
+
+    // The owner's override changes a prompt in play, but never the day's line-up.
+    const forced = await loadContent(pool, aliasToday, { now: NOW, allowLive: true });
+    expect(forced.promptsChanged).toBe(2); // p1 changes, q1 goes back
+    const swapped = { ...aliasToday, schedule: { ...aliasToday.schedule, [TODAY]: [...aliasToday.schedule[TODAY]!].reverse() } };
+    await expect(loadContent(pool, swapped, { now: NOW })).rejects.toThrow(/line-up/);
+    // With the override the line-up changes in place: the schedule rows keep their ids.
+    const idsBefore = (await pool.query("SELECT id FROM schedule WHERE play_date = $1 ORDER BY position", [TODAY])).rows.map((r) => r.id);
+    const lineup = ["q1", "p1", "q2", "q3", "q4", "q5", "q6"];
+    const moved = { ...aliasToday, schedule: { ...aliasToday.schedule, [TODAY]: lineup } };
+    await expect(loadContent(pool, moved, { now: NOW })).rejects.toThrow(/line-up/);
+    await loadContent(pool, moved, { now: NOW, allowLive: true });
+    const after = await pool.query("SELECT id, prompt_id FROM schedule WHERE play_date = $1 ORDER BY position", [TODAY]);
+    expect(after.rows.map((r) => r.prompt_id)).toEqual(lineup);
+    expect(after.rows.map((r) => r.id)).toEqual(idsBefore);
   });
 
   it("refuses to change today's line-up but allows tomorrow's", async () => {

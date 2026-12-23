@@ -310,7 +310,8 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
     // No invented players: the mock's board stays empty; real ranked runs
     // come from the API.
     case "GET /api/leaderboard": {
-      send(res, 200, { period: "day", date: today.date, top: [], totals: [], generatedAt: now });
+      const all = url.searchParams.get("period") === "all";
+      send(res, 200, { period: all ? "all" : "day", date: today.date, top: [], totals: [], players: 0, minPlayers: all ? 0 : 10, open: all, generatedAt: now });
       return true;
     }
 

@@ -1,0 +1,339 @@
+{
+  "id": "ucsb-rec-classes",
+  "text": "Name something you can take or do through UCSB Recreation (classes, trips, intramurals)",
+  "kind": "other",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "answers": [
+    {
+      "text": "Yoga",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Rock climbing",
+      "aliases": [],
+      "band": 1
+    },
+    {
+      "text": "Soccer",
+      "aliases": [
+        "football",
+        "indoor soccer"
+      ],
+      "band": 1
+    },
+    {
+      "text": "Surfing",
+      "aliases": [
+        "surf"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Swimming",
+      "aliases": [
+        "swim"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Pilates",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Zumba",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Kayaking",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Pottery",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Weightlifting",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Cycling",
+      "aliases": [
+        "biking"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Tennis",
+      "aliases": [],
+      "band": 2
+    },
+    {
+      "text": "Basketball",
+      "aliases": [
+        "hoops"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [
+        "indoor volleyball"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Dance class",
+      "aliases": [
+        "Dance"
+      ],
+      "band": 2
+    },
+    {
+      "text": "Sailing",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Scuba diving",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Salsa dancing",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Hip-hop dance",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Aerial silks",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Pickleball",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Flag football",
+      "aliases": [
+        "flag"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Softball",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Ultimate frisbee",
+      "aliases": [
+        "ultimate",
+        "ultimate disc"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Dodgeball",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Backpacking",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Camping",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Hiking",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Kickboxing",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Boxing",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Brazilian jiu-jitsu",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "K-pop dance",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Martial arts",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "CPR certification",
+      "aliases": [
+        "CPR"
+      ],
+      "band": 3
+    },
+    {
+      "text": "Stand-up paddleboarding",
+      "aliases": [],
+      "band": 3
+    },
+    {
+      "text": "Aerial hoop",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Canoeing",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Santa Cruz Island trip",
+      "aliases": [
+        "Santa Cruz Island"
+      ],
+      "band": 4
+    },
+    {
+      "text": "Birding",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Taekwondo",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Tai chi",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Ballroom dancing",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Bachata",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Belly dance",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Heels dance",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Jazz dance",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Contemporary dance",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Swing dance",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Shuffling",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Weaving",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Water fitness",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Boot camp",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Yoga sculpt",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Total body conditioning",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Wilderness first aid",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Lifeguard training",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Ropes course",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Archery tag",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Turkey Trot",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Personal training",
+      "aliases": [],
+      "band": 4
+    },
+    {
+      "text": "Hallowheels",
+      "aliases": [],
+      "band": 5
+    }
+  ]
+}

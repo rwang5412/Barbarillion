@@ -1,0 +1,912 @@
+{
+  "id": "campus-iv-food",
+  "text": "Name a restaurant or food you can get on campus or in Isla Vista",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 33 answers have no source recorded yet.",
+  "minAnswers": 15,
+  "fixedTiers": true,
+  "answers": [
+    {
+      "text": "Freebirds World Burrito",
+      "aliases": [
+        "freebirds",
+        "free birds"
+      ],
+      "band": 1,
+      "note": "No source recorded yet",
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Woodstock's Pizza Isla Vista",
+      "aliases": [
+        "woodstocks",
+        "woodstocks pizza"
+      ],
+      "band": 1,
+      "note": "No source recorded yet",
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Deja Vu Cafe",
+      "aliases": [
+        "deja vu"
+      ],
+      "band": 1,
+      "note": "No source recorded yet",
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Starbucks",
+      "aliases": [],
+      "band": 1,
+      "note": "No source recorded yet",
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "De La Guerra Dining Commons",
+      "aliases": [
+        "dlg",
+        "de la guerra commons",
+        "de la guerra",
+        "de la guerra dining hall"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "The Bagel Cafe",
+      "aliases": [
+        "iv bagel cafe"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Blenders in the Grass",
+      "aliases": [
+        "blenders"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Cajé Coffee Roasters",
+      "aliases": [
+        "caje",
+        "caje coffee"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Hana Kitchen",
+      "aliases": [
+        "hana"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Naan Stop",
+      "aliases": [
+        "naanstop"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "The Habit Burger Grill",
+      "aliases": [
+        "habit",
+        "habit burger"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Kaiju",
+      "aliases": [
+        "kaiju ramen",
+        "kaiju isla vista"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Pokewaves",
+      "aliases": [
+        "poke waves",
+        "pokewaves iv"
+      ],
+      "band": 2,
+      "note": "No source recorded yet",
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "The Arbor",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Panda Express",
+      "aliases": [
+        "panda"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Subway",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Carrillo Dining Commons",
+      "aliases": [
+        "carrillo commons",
+        "carrillo dining hall",
+        "carrillo"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Portola Dining Commons",
+      "aliases": [
+        "portola",
+        "portola dining hall"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Ortega",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Pizza",
+      "aliases": [
+        "pizzas",
+        "slice of pizza",
+        "pizza slice",
+        "Chicken Florentine Pizza with White Sauce",
+        "Tomato Basil Pizza with White Sauce",
+        "Bacon Tomato Basil Pizza with White Sauce"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Burrito",
+      "aliases": [
+        "frozen burrito",
+        "burritos"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Taco",
+      "aliases": [
+        "tacos"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Burger",
+      "aliases": [
+        "burgers",
+        "hamburgers"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Bagel",
+      "aliases": [
+        "bagels",
+        "bagel and cream cheese"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Boba",
+      "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Coffee",
+      "aliases": [
+        "drip coffee",
+        "hot coffee",
+        "brewed coffee",
+        "organic coffee",
+        "cup of coffee"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Buddha Bowls",
+      "aliases": [
+        "buddha bowl"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "IV Deli Mart",
+      "aliases": [
+        "isla vista deli mart",
+        "iv deli"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Super Cucas",
+      "aliases": [
+        "cucas"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Gio's Pizza",
+      "aliases": [
+        "giovannis pizza",
+        "giovannis"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sam's To Go",
+      "aliases": [
+        "sams"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Silvergreens",
+      "aliases": [
+        "silver greens"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Rockfire Grill",
+      "aliases": [
+        "rockfire"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Pizza My Heart",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sushiya",
+      "aliases": [
+        "sushi ya"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Domino's Pizza",
+      "aliases": [
+        "dominos"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Coral Tree Cafe",
+      "aliases": [
+        "coral tree"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Yoshinoya",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Root Burger",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Mony's Taqueria",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Hummus Republic",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Rosarito",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Wingstop",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Spudnuts",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "I.V. Drip",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "7-Eleven",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sandwich",
+      "aliases": [
+        "grab and go sandwich",
+        "deli sandwich",
+        "premade sandwich",
+        "sandwiches",
+        "sub",
+        "Fish Sandwich on Wheat Bun with Tartar Sauc"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Sushi",
+      "aliases": [
+        "california roll",
+        "sushi roll"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Salad",
+      "aliases": [
+        "caesar salad",
+        "chicken caesar salad",
+        "cobb salad",
+        "grab and go salad",
+        "green salad",
+        "salads",
+        "salad bar",
+        "Farro Salad with Roasted Mushroom and Parm",
+        "Chinese Peanut Almnd Chicken Salad",
+        "Pear and Blue Cheese Walnut Salad"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Fries",
+      "aliases": [
+        "french fries",
+        "fry"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Nachos",
+      "aliases": [
+        "nacho"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Quesadilla",
+      "aliases": [
+        "quesadillas",
+        "Quesadilla with Roasted Poblano Chiles",
+        "Shrimp with Roasted Poblano Quesadilla"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Waffle",
+      "aliases": [
+        "waffles"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Pancake",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Pasta",
+      "aliases": [
+        "refrigerated pasta",
+        "pasta bowl",
+        "spaghetti",
+        "fresh pasta",
+        "penne",
+        "noodles with marinara",
+        "Penne with Butternut Squash Sauce",
+        "Wheat Penne Chard and Sun Dried Tomatogn",
+        "Whole Grain Rotini with Tomato and Garlicgn",
+        "Turkey with Penne Pasta and Ancho Cream Sauce"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chicken",
+      "aliases": [
+        "grilled chicken",
+        "chicken breast",
+        "Chicken and Vegetables with Alfredo Sauce"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Orange chicken",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Curry",
+      "aliases": [
+        "tikka masala"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Noodles",
+      "aliases": [
+        "chow mein",
+        "noodle",
+        "Rainbow Peanut Noodles with Chicken"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Fried rice",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Cookie",
+      "aliases": [
+        "cookies",
+        "chocolate chip cookie",
+        "Brown Butter Peanut ButterCookie"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chicken wings",
+      "aliases": [
+        "wings"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Breakfast burrito",
+      "aliases": [
+        "breakfast burritos"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Mac and cheese",
+      "aliases": [
+        "easy mac",
+        "kraft mac and cheese",
+        "mac n cheese",
+        "mac",
+        "macaroni",
+        "Macaroni and Cheese with Bacon and Jalapeno"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Donut",
+      "aliases": [
+        "donuts",
+        "doughnut"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Smoothie",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Matcha",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Chicken tenders",
+      "aliases": [
+        "chicken strips",
+        "chicken fingers"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Ramen",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Poke",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Acai bowl",
+      "aliases": [],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Ice cream",
+      "aliases": [
+        "ben and jerrys",
+        "ben jerrys",
+        "drumstick",
+        "ice cream bar",
+        "ice cream pint",
+        "ice cream sandwich",
+        "pint of ice cream"
+      ],
+      "band": 3,
+      "note": "No source recorded yet",
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "The Study Hall",
+      "aliases": [
+        "Study"
+      ],
+      "band": 4,
+      "note": "No source recorded yet",
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Isla Vista Food Co-op",
+      "aliases": [
+        "iv food co op",
+        "iv food coop",
+        "isla vista food coop"
+      ],
+      "band": 4,
+      "note": "No source recorded yet",
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Su's Bowl",
+      "aliases": [
+        "su s bowl",
+        "su bowl"
+      ],
+      "band": 4,
+      "note": "No source recorded yet",
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Corner Store",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Courtyard Cafe",
+      "aliases": [
+        "Courtyard"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "The Store at Buchanan",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Summit Cafe",
+      "aliases": [
+        "Summit"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tenaya Market",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Die Bretzel",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Asia 101",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dank Bowls",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "IV Pizza Pub",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Dublin's Sports Grill",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Soup",
+      "aliases": [
+        "soups",
+        "Homestyle Pozole with Condiments"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Muffin",
+      "aliases": [
+        "muffins",
+        "blueberry muffin"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Hot dog",
+      "aliases": [
+        "hotdog",
+        "hot dogs"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Eggs",
+      "aliases": [
+        "egg",
+        "scrambled eggs",
+        "scrambled egg",
+        "Cage Free Scrambled Eggs with Vegetables",
+        "Yukon Potato Frittata with Artichoke",
+        "Cage Free Scrambled Eggs with Bacon and Cheese",
+        "Scrambled Eggs with Cheese and Mushroom"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Oatmeal",
+      "aliases": [
+        "porridge",
+        "oats"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Pho",
+      "aliases": [],
+      "band": 4,
+      "note": "No source recorded yet",
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Naan",
+      "aliases": [],
+      "band": 4,
+      "note": "No source recorded yet",
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Gyro",
+      "aliases": [
+        "gyros",
+        "Walnut Lentil Gyro with Yogurt"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Tacos de Acapulco",
+      "aliases": [
+        "acapulco tacos"
+      ],
+      "band": 5,
+      "note": "No source recorded yet",
+      "seed": 10,
+      "tier": 5
+    }
+  ],
+  "bank": {
+    "method": "tiers"
+  }
+}

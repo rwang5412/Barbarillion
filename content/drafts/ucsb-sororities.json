@@ -2,7 +2,7 @@
   "id": "ucsb-sororities",
   "kind": "other",
   "text": "Name a Panhellenic sorority at UCSB",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built.",
+  "notes": "Checked 2026-12-22 against UCSB's chapter directory (seal.sa.ucsb.edu/fraternity-sorority-life/general-info/chapter-directory): the ten Collegiate Panhellenic Council chapters. Delta Delta Delta was in the model's draft and is not on the directory, so it was removed; Chi Omega and Phi Sigma Rho (an associate member, for STEM) were missing and were added. Aliases are still the model's and need review. Ten answers is under the usual minimum.",
   "answers": [
     {
       "text": "Alpha Chi Omega",
@@ -24,11 +24,10 @@
       ]
     },
     {
-      "text": "Delta Delta Delta",
+      "text": "Chi Omega",
       "aliases": [
-        "tri delta",
-        "tri delt",
-        "ddd"
+        "chi o",
+        "chio"
       ]
     },
     {
@@ -57,6 +56,12 @@
       "aliases": [
         "kappa",
         "kkg"
+      ]
+    },
+    {
+      "text": "Phi Sigma Rho",
+      "aliases": [
+        "phi rho"
       ]
     },
     {

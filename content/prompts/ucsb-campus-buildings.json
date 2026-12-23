@@ -1,276 +1,11 @@
 {
   "id": "ucsb-campus-buildings",
   "text": "Name a building on the UCSB main campus",
-  "kind": "place",
-  "notes": "Drafted by gpt-6.1-terra. Every answer must be checked against a source before a bank is built. Tiers reset 2026-12-22 as a fixed-tier list: skewed toward Schooler and Rare, with Deepcut kept for answers most players would not think of.",
+  "kind": "other",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
   "minAnswers": 15,
   "fixedTiers": true,
   "answers": [
-    {
-      "text": "Harold Frank Hall",
-      "aliases": [
-        "engineering i"
-      ],
-      "band": 3,
-      "note": "Engineering building formerly known as Engineering I.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Engineering II",
-      "aliases": [
-        "engineering 2"
-      ],
-      "band": 3,
-      "note": "Engineering building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Engineering Science Building",
-      "aliases": [
-        "esb"
-      ],
-      "band": 3,
-      "note": "Interdisciplinary engineering research building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Henley Hall",
-      "aliases": [],
-      "band": 4,
-      "note": "Home to the Institute for Energy Efficiency.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "Elings Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Home to the California NanoSystems Institute at UCSB.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Kohn Hall",
-      "aliases": [],
-      "band": 4,
-      "note": "Home to the Kavli Institute for Theoretical Physics.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "Broida Hall",
-      "aliases": [],
-      "band": 2,
-      "note": "Physics building.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Physical Sciences North",
-      "aliases": [
-        "psn"
-      ],
-      "band": 3,
-      "note": "Physical sciences building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Physical Sciences South",
-      "aliases": [
-        "pss"
-      ],
-      "band": 5,
-      "note": "Physical sciences building.",
-      "seed": 10,
-      "tier": 5
-    },
-    {
-      "text": "Chemistry Building",
-      "aliases": [],
-      "band": 2,
-      "note": "Houses chemistry and biochemistry facilities.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Webb Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Houses Earth Science facilities.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Noble Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Science and laboratory building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Life Sciences Building",
-      "aliases": [
-        "lsb"
-      ],
-      "band": 3,
-      "note": "Biological sciences building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Biological Sciences II",
-      "aliases": [
-        "bio ii",
-        "biological sciences 2"
-      ],
-      "band": 3,
-      "note": "Biological sciences building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Marine Science Research Building",
-      "aliases": [
-        "msrb"
-      ],
-      "band": 4,
-      "note": "Marine science research facility.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "Bren Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Home to the Bren School of Environmental Science & Management.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Humanities and Social Sciences Building",
-      "aliases": [
-        "hssb"
-      ],
-      "band": 2,
-      "note": "Academic building on the eastern side of campus.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Social Sciences and Media Studies Building",
-      "aliases": [
-        "ssms"
-      ],
-      "band": 3,
-      "note": "Academic building housing social sciences and media studies.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Education Building",
-      "aliases": [],
-      "band": 3,
-      "note": "Home to the Gevirtz Graduate School of Education.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Buchanan Hall",
-      "aliases": [],
-      "band": 2,
-      "note": "Classroom and lecture-hall building.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Campbell Hall",
-      "aliases": [],
-      "band": 2,
-      "note": "Large lecture and performance hall.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Girvetz Hall",
-      "aliases": [],
-      "band": 2,
-      "note": "Classroom and academic office building.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Phelps Hall",
-      "aliases": [],
-      "band": 2,
-      "note": "Classroom and academic office building.",
-      "seed": 280,
-      "tier": 2
-    },
-    {
-      "text": "Ellison Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Academic building housing several departments.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "South Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Academic office and classroom building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "North Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Academic building and site of the 1968 Black student occupation.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Kerr Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Campus administrative building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Cheadle Hall",
-      "aliases": [],
-      "band": 3,
-      "note": "Campus administration building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Student Affairs and Administrative Services Building",
-      "aliases": [
-        "saasb"
-      ],
-      "band": 3,
-      "note": "Administrative and student services building.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Student Resource Building",
-      "aliases": [
-        "srb"
-      ],
-      "band": 2,
-      "note": "Building housing student support programs and services.",
-      "seed": 280,
-      "tier": 2
-    },
     {
       "text": "UCSB Library",
       "aliases": [
@@ -278,10 +13,10 @@
         "davidson",
         "ucsb main library",
         "library",
-        "the library"
+        "ucsb davidson library",
+        "main library"
       ],
       "band": 1,
-      "note": "Main campus library, formerly known as the Donald C. Davidson Library.",
       "seed": 600,
       "tier": 1
     },
@@ -289,51 +24,107 @@
       "text": "University Center",
       "aliases": [
         "ucen",
-        "ucen building"
+        "ucen building",
+        "ucsb university center",
+        "ucsb ucen"
       ],
       "band": 1,
-      "note": "Campus student union building.",
       "seed": 600,
       "tier": 1
     },
     {
-      "text": "Corwin Pavilion",
+      "text": "De La Guerra Dining Commons",
+      "aliases": [
+        "dlg",
+        "de la guerra commons",
+        "de la guerra",
+        "de la guerra dining hall"
+      ],
+      "band": 1,
+      "seed": 600,
+      "tier": 1
+    },
+    {
+      "text": "Broida Hall",
+      "aliases": [
+        "broida"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Chemistry Building",
       "aliases": [],
-      "band": 3,
-      "note": "Event space adjoining the University Center.",
-      "seed": 120,
-      "tier": 3
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
-      "text": "Mosher Alumni House",
+      "text": "Humanities and Social Sciences Building",
       "aliases": [
-        "alumni house"
+        "hssb"
       ],
-      "band": 4,
-      "note": "Home to UCSB Alumni.",
-      "seed": 40,
-      "tier": 4
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
-      "text": "Robertson Gymnasium",
+      "text": "Buchanan Hall",
       "aliases": [
-        "rob gym",
-        "robertson gym"
+        "buchanan"
       ],
-      "band": 3,
-      "note": "Campus gymnasium and academic building.",
-      "seed": 120,
-      "tier": 3
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Campbell Hall",
+      "aliases": [
+        "campbell hall auditorium",
+        "Campbell"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Girvetz Hall",
+      "aliases": [
+        "girvetz"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Phelps Hall",
+      "aliases": [
+        "phelps"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Student Resource Building",
+      "aliases": [
+        "srb"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
     },
     {
       "text": "UCSB Recreation Center",
       "aliases": [
         "rec cen",
         "rec center",
-        "recreation center"
+        "recreation center",
+        "ucsb rec center",
+        "ucsb gym"
       ],
       "band": 2,
-      "note": "Campus recreation facility.",
       "seed": 280,
       "tier": 2
     },
@@ -344,7 +135,6 @@
         "events center"
       ],
       "band": 2,
-      "note": "Campus arena used for athletics and events.",
       "seed": 280,
       "tier": 2
     },
@@ -355,51 +145,8 @@
         "ucsb student health"
       ],
       "band": 2,
-      "note": "Campus student health facility.",
       "seed": 280,
       "tier": 2
-    },
-    {
-      "text": "Public Safety Building",
-      "aliases": [],
-      "band": 4,
-      "note": "Campus building housing public safety services.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "Storke Communications Building",
-      "aliases": [],
-      "band": 4,
-      "note": "Campus communications and media building.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "Arts Building",
-      "aliases": [],
-      "band": 3,
-      "note": "Campus building housing arts facilities.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Music Building",
-      "aliases": [],
-      "band": 3,
-      "note": "Building housing Department of Music facilities.",
-      "seed": 120,
-      "tier": 3
-    },
-    {
-      "text": "Theater and Dance Building",
-      "aliases": [
-        "theatre and dance building"
-      ],
-      "band": 3,
-      "note": "Building housing theater and dance facilities.",
-      "seed": 120,
-      "tier": 3
     },
     {
       "text": "San Miguel Residence Hall",
@@ -409,7 +156,6 @@
         "san mig"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -417,10 +163,10 @@
       "text": "San Nicolas Residence Hall",
       "aliases": [
         "san nicolas hall",
-        "san nic"
+        "san nic",
+        "san nicolas"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -431,7 +177,6 @@
         "santa cruz"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -442,7 +187,6 @@
         "santa rosa"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -453,7 +197,6 @@
         "anacapa"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -461,10 +204,10 @@
       "text": "San Rafael Residence Hall",
       "aliases": [
         "san rafael hall",
-        "san raf"
+        "san raf",
+        "san rafael"
       ],
       "band": 2,
-      "note": "Residence hall on the main campus.",
       "seed": 280,
       "tier": 2
     },
@@ -476,22 +219,8 @@
         "carrillo"
       ],
       "band": 2,
-      "note": "Dining commons serving campus residents.",
       "seed": 280,
       "tier": 2
-    },
-    {
-      "text": "De La Guerra Dining Commons",
-      "aliases": [
-        "dlg",
-        "de la guerra commons",
-        "de la guerra",
-        "de la guerra dining hall"
-      ],
-      "band": 1,
-      "note": "Dining commons near the Channel Islands residence halls.",
-      "seed": 600,
-      "tier": 1
     },
     {
       "text": "Ortega Dining Commons",
@@ -501,29 +230,8 @@
         "ortega"
       ],
       "band": 2,
-      "note": "Dining commons on the main campus.",
       "seed": 280,
       "tier": 2
-    },
-    {
-      "text": "Loma Pelona Center",
-      "aliases": [
-        "loma pelona"
-      ],
-      "band": 4,
-      "note": "Campus meeting and event building.",
-      "seed": 40,
-      "tier": 4
-    },
-    {
-      "text": "UCSB Faculty Club",
-      "aliases": [
-        "faculty club"
-      ],
-      "band": 4,
-      "note": "Campus dining and event venue.",
-      "seed": 40,
-      "tier": 4
     },
     {
       "text": "Manzanita Village",
@@ -535,6 +243,292 @@
       "band": 2,
       "seed": 280,
       "tier": 2
+    },
+    {
+      "text": "Harold Frank Hall",
+      "aliases": [
+        "frank hall",
+        "hfh",
+        "engineering i",
+        "Harold Frank"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Engineering II",
+      "aliases": [
+        "engineering 2",
+        "engineering two",
+        "e2"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Engineering Science Building",
+      "aliases": [
+        "esb"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Elings Hall",
+      "aliases": [
+        "elings"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Physical Sciences North",
+      "aliases": [
+        "psn"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Webb Hall",
+      "aliases": [
+        "webb"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Noble Hall",
+      "aliases": [
+        "noble"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Life Sciences Building",
+      "aliases": [
+        "lsb"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Biological Sciences II",
+      "aliases": [
+        "biological sciences 2",
+        "bio ii",
+        "bio 2"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Bren Hall",
+      "aliases": [
+        "donald bren hall",
+        "Bren"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Social Sciences and Media Studies Building",
+      "aliases": [
+        "ssms"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Education Building",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Ellison Hall",
+      "aliases": [
+        "ellison"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "South Hall",
+      "aliases": [
+        "South"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "North Hall",
+      "aliases": [
+        "North"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Kerr Hall",
+      "aliases": [
+        "kerr"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Cheadle Hall",
+      "aliases": [
+        "Cheadle"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Student Affairs and Administrative Services Building",
+      "aliases": [
+        "saasb"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Corwin Pavilion",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Robertson Gymnasium",
+      "aliases": [
+        "robertson gym",
+        "rob gym"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Arts Building",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Music Building",
+      "aliases": [],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Theater and Dance Building",
+      "aliases": [
+        "theatre and dance building"
+      ],
+      "band": 3,
+      "seed": 120,
+      "tier": 3
+    },
+    {
+      "text": "Henley Hall",
+      "aliases": [
+        "henley"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Kohn Hall",
+      "aliases": [
+        "kohn"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Marine Science Research Building",
+      "aliases": [
+        "msrb"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Mosher Alumni House",
+      "aliases": [
+        "alumni house"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Public Safety Building",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Storke Communications Building",
+      "aliases": [],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Loma Pelona Center",
+      "aliases": [
+        "loma pelona"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "UCSB Faculty Club",
+      "aliases": [
+        "faculty club",
+        "Faculty"
+      ],
+      "band": 4,
+      "seed": 40,
+      "tier": 4
+    },
+    {
+      "text": "Physical Sciences South",
+      "aliases": [
+        "pss"
+      ],
+      "band": 5,
+      "seed": 10,
+      "tier": 5
     }
   ],
   "bank": {

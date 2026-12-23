@@ -61,11 +61,19 @@ export interface Summary {
   results: SummaryRow[];
 }
 
+export type BoardPeriod = "day" | "all";
+
 export interface Leaderboard {
-  period: "day";
+  period: BoardPeriod;
   date: string;
-  top: { rank: number; displayName: string; points: number }[];
+  /** `days` is set on the all-time board: how many ranked days the total covers. */
+  top: { rank: number; displayName: string; points: number; days?: number }[];
   totals: { points: number; players: number }[];
+  /** "day": players who finished today. "all": named players ever ranked. */
+  players: number;
+  /** The daily board opens once this many players have finished today. */
+  minPlayers: number;
+  open: boolean;
   generatedAt: number;
 }
 
@@ -127,7 +135,7 @@ export const api = {
     request<PromptAnswers>("GET", `/api/run/answers?position=${position}${date ? `&date=${encodeURIComponent(date)}` : ""}`),
   /** A note from the landing page: only the kind and the text are sent. */
   feedback: (kind: "feedback" | "idea", text: string) => request<{ ok: true }>("POST", "/api/feedback", { kind, text }),
-  leaderboard: () => request<Leaderboard>("GET", "/api/leaderboard?period=day"),
+  leaderboard: (period: BoardPeriod = "day") => request<Leaderboard>("GET", `/api/leaderboard?period=${period}`),
   me: () => request<Me>("GET", "/api/me"),
   setName: (displayName: string) => request<{ displayName: string }>("PUT", "/api/me/name", { displayName }),
   devReset: () => request<{ ok: true }>("POST", "/api/dev/reset"),

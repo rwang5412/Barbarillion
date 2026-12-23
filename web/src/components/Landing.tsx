@@ -102,7 +102,7 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
           }}
         />
         <p id="name-note" className="namebox__note" role={note ? "alert" : undefined}>
-          {note || "Add a name to appear on today\u2019s ranking."}
+          {note || "No name? You\u2019re ranked as Anonymous."}
         </p>
       </div>
 

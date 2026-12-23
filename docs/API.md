@@ -144,7 +144,7 @@ Body: `{ "displayName": "Storke Tower" }`. Returns the name as stored, trimmed w
 | 409 | `name_taken` | Another player has it. Letter case is ignored. |
 | 422 | `invalid_name` | Not 3 to 20 characters, has characters other than letters, digits, spaces, `_`, `.` and `-`, or is profane. |
 
-### `GET /api/leaderboard?period=day`
+### `GET /api/leaderboard?period=day|all`
 
 The same response for every viewer, refreshed on the server every 10 seconds. Poll it every 30 seconds.
 
@@ -154,18 +154,23 @@ The same response for every viewer, refreshed on the server every 10 seconds. Po
   "date": "2026-12-21",
   "top": [{ "rank": 1, "displayName": "Storke Tower", "points": 335 }],
   "totals": [{ "points": 335, "players": 1 }],
+  "players": 12,
+  "minPlayers": 10,
+  "open": true,
   "generatedAt": 1797875423905
 }
 ```
 
+- `period=day` is today's board. It stays closed until `minPlayers` players (10; `LEADERBOARD_MIN_PLAYERS`) have finished today's run, named or not: `open` is false, `top` and `totals` are empty, and `players` says how many have finished so far.
+- `period=all` is the all-time board: every ranked day a player finished, added up. Each row also has `days`, the number of days in the total. It is always open; `players` is the number of players ever ranked.
 - `top` is the first 100 players, ordered by points and then by who finished first.
 - `totals` is how many ranked players hold each total, highest first.
-- A player appears once they have a display name and have finished today's run.
-- The viewer's own rank: find `displayName` from `/api/me` in `top`. If it is not there, the rank is 1 plus the sum of `players` over every entry in `totals` with more points than the viewer's total from `/api/run/summary`.
+- A player appears once they have finished a run. One who has not chosen a name is listed as `Anonymous`; each such browser is its own row. A run of an earlier day, played from the calendar, never counts on either board.
+- The viewer's own rank: find `displayName` from `/api/me` in `top`. If it is not there, the rank is 1 plus the sum of `players` over every entry in `totals` with more points than the viewer's total.
 
 | Status | Code | Meaning |
 | --- | --- | --- |
-| 400 | `bad_period` | Anything other than `day`. The weekly board is after the MVP. |
+| 400 | `bad_period` | Anything other than `day` or `all`. |
 
 ## Health
 

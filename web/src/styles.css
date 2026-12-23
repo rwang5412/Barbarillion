@@ -2438,3 +2438,47 @@ button.cal__day:hover {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
+
+/* Ranked panel: Today and All time. */
+.board__title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: calc(8 * var(--u));
+}
+
+.board__title h2 {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.board__tabs {
+  display: flex;
+  gap: calc(10 * var(--u));
+}
+
+.board__tabs button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: max(calc(17 * var(--u)), 12px);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.board__tabs button[aria-selected="true"] {
+  color: var(--gold);
+  opacity: 1;
+}
+
+.board__tabs button:hover,
+.board__tabs button:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+

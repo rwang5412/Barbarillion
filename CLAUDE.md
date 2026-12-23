@@ -70,7 +70,7 @@ These are the invariants the design depends on. A change that breaks one is wron
 
 1. **The server owns every rule.** The browser's countdown is display only. Deadlines use the server's clock.
 2. **Accepted answers never reach the browser before the player has answered.** Not in a response, not in the bundle.
-3. **Today's content is locked.** Nothing changes the answers, aliases or seed counts of a prompt scheduled for today.
+3. **Today's content is locked.** Nothing changes the answers, aliases or seed counts of a prompt scheduled for today, except a load the owner runs with `--allow-today` (beta override, decided 2026-12-22). Stored points never change; a line-up changed this way swaps prompts in place.
 4. **Rarity is frozen for the day.** Share is seed count over seed total. No live counting on the answer path. A long list (`fixedTiers` in its draft) stores each answer's tier in `answers.tier`; every other answer's tier comes from its share.
 5. **Matching is exact after normalization, plus one narrow typo and short-form allowance.** `closestAnswer` in `rules/` is the only looser match. A misspelling: one slip (two in long answers), never in short answers, never a first letter or a digit, never when two answers are equally close. A short form: the typed words are words of one answer in order, and the words left out are on the optional-word list (not on people prompts) or sit between the answer's typed first and last words. Do not widen it without changing PRD G5. No AI judging at play time. The loader and the matcher use the same `normalize` function.
 6. **Points are written once.** Never recompute a stored submission's points.
