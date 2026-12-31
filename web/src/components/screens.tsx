@@ -16,6 +16,7 @@ import { useCountUp } from "../useCountUp";
 import type { ActivePrompt, Game, RoundResult } from "../useGame";
 import { Creature } from "./Creature";
 import { totalFeet, useWorld, whereHeStopped } from "../world";
+import { Claim } from "./Claim";
 import { Standing } from "./Standing";
 
 function tierName(key: TierKey | null): string {
@@ -248,6 +249,7 @@ export function EndScreen({ game, summary }: { game: Game; summary: Summary }) {
         {summary.total} of {MAX_DAILY_SCORE} points
       </p>
       {/* The board is today's, so an earlier day's run is not set against it. */}
+      {!game.archive && <Claim points={summary.total} />}
       {!game.archive && <Standing points={summary.total} world={world} />}
       <p className="rows__hint">Open a prompt to see every answer.</p>
       <ol className="rows">

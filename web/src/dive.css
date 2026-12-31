@@ -1616,33 +1616,43 @@
   padding-bottom: calc(12 * var(--u));
 }
 
-/* Feedback is a link under the board, with a line that draws on hover. */
-.shell[data-world="dive"] .feedback,
-.shell[data-world="dive"] .feedback:hover,
-.shell[data-world="dive"] .feedback:focus-visible {
-  background: none;
-  box-shadow: none;
-  transform: none;
-  color: var(--p-dim);
+/* Feedback is a control, so it is boxed like the board above it and reads
+   at the same strength: cream words, a gold note, and a lift under the pointer. */
+.shell[data-world="dive"] .feedback {
+  height: auto;
+  min-height: max(calc(60 * var(--u)), 48px);
+  padding: 6px calc(14 * var(--u));
+  gap: 0.6em;
+  /* On a narrow window the words take two lines inside the box. */
+  white-space: normal;
+  line-height: 1.25;
+  text-align: left;
+  background: var(--panel);
+  --r: var(--ring, 3px);
+  box-shadow:
+    0 calc(-1 * var(--r)) 0 0 var(--p-gold), 0 var(--r) 0 0 var(--p-gold),
+    calc(-1 * var(--r)) 0 0 0 var(--p-gold), var(--r) 0 0 0 var(--p-gold);
+  color: var(--p-cream);
   font-size: max(calc(20 * var(--u)), 16px);
   letter-spacing: 0.06em;
-  text-shadow: 0 calc(2 * var(--u)) 0 var(--p-deep);
+  transform: none;
+  transition:
+    transform 90ms steps(2),
+    background-color 120ms;
+}
+
+.shell[data-world="dive"] .feedback svg {
+  color: var(--p-gold);
 }
 
 .shell[data-world="dive"] .feedback:hover,
 .shell[data-world="dive"] .feedback:focus-visible {
-  color: var(--p-cream);
+  background: #2a1a5e;
+  transform: translateY(calc(-2 * var(--u)));
 }
 
-.shell[data-world="dive"] .feedback span {
-  padding-bottom: calc(4 * var(--u));
-  background: linear-gradient(currentColor, currentColor) 0 100% / 0 calc(2 * var(--u)) no-repeat;
-  transition: background-size 160ms steps(4);
-}
-
-.shell[data-world="dive"] .feedback:hover span,
-.shell[data-world="dive"] .feedback:focus-visible span {
-  background-size: 100% calc(2 * var(--u));
+.shell[data-world="dive"] .feedback:active {
+  transform: translateY(calc(1 * var(--u)));
 }
 
 .shell[data-world="dive"] :is(.chip, .feedback, .board__foot) svg {
@@ -1712,16 +1722,18 @@
     min-height: calc(240 * var(--u));
   }
 
+  /* The empty board holds room for its line to wrap, so the button under it
+     has a fixed place to stand and is never covered. */
   .shell[data-world="dive"] .board[data-empty] {
-    min-height: 0;
+    min-height: calc(176 * var(--u));
   }
 
   .shell[data-world="dive"] .feedback {
-    top: calc(872 * var(--u));
+    top: calc(876 * var(--u));
   }
 
   .shell[data-world="dive"] .board[data-empty] ~ .feedback {
-    top: calc(724 * var(--u));
+    top: calc(812 * var(--u));
   }
 }
 
@@ -2488,4 +2500,70 @@
 
 .standing__n em {
   font-style: normal;
+}
+
+/* ----- The end screen: put a name to the score just made. One line, one
+   field, one button; it leaves a single line behind once the name is saved. ----- */
+
+.claim {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 14px 16px 6px;
+  border: 2px solid #2c2380;
+  background: #0b0628;
+  text-align: left;
+}
+
+.claim__title {
+  margin-bottom: 10px;
+  color: #f4ecd6;
+  font-size: 1.02rem;
+  text-wrap: balance;
+}
+
+.claim__row {
+  display: flex;
+  gap: 10px;
+}
+
+.claim__field {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  border: 2px solid #ffd23f;
+  border-radius: 2px;
+  outline: 0;
+  background: #120a3c;
+  color: #f4ecd6;
+  caret-color: #ffd23f;
+  font: inherit;
+  font-size: max(1.06rem, 16px);
+}
+
+.claim__field::placeholder {
+  color: #8d82bd;
+}
+
+.claim__field:focus-visible {
+  outline: 3px solid #ffd23f;
+  outline-offset: 3px;
+}
+
+.claim__note {
+  min-height: 1.5em;
+  margin-top: 8px;
+  color: #ffa0a0;
+  font-size: 0.94rem;
+}
+
+.claim--done {
+  padding-bottom: 14px;
+  color: #f4ecd6;
+  font-size: 1.02rem;
+}
+
+.claim--done strong {
+  color: #ffd23f;
+  font-weight: 400;
 }

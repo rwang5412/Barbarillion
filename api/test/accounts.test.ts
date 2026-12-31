@@ -2,7 +2,9 @@ import type { Pool } from "@barbarillion/db";
 import { resetDb, setupTestDb } from "@barbarillion/db/testing";
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { isProfane } from "../src/accounts";
-import { type Client, type Harness, harness, playRun, seed } from "./helpers";
+import { loadConfig } from "../src/config";
+import { feedbackNotifier } from "../src/notify";
+import { type Client, type Harness, harness, playRun, seed, TEST_ENV } from "./helpers";
 
 const NOON = "2026-12-21T20:00:00.000Z";
 let pool: Pool;
@@ -132,6 +134,34 @@ describe("POST /api/feedback", () => {
     expect(rows).toHaveLength(1);
     expect(Object.keys(rows[0]).sort()).toEqual(["body", "created_at", "id", "kind"]);
     expect(rows[0]).toMatchObject({ kind: "idea", body: "Name a bike path on campus" });
+  });
+
+  it("tells the owner about a saved note, and a failing mail service does not fail the reply", async () => {
+    const sent: unknown[] = [];
+    const ok = harness(pool, NOON, {}, { notify: async (note) => void sent.push(note) });
+    expect((await ok.client().post("/api/feedback", { kind: "feedback", text: " Timer felt short " })).status).toBe(200);
+    expect(sent).toEqual([{ kind: "feedback", body: "Timer felt short", at: new Date(NOON) }]);
+    expect((await ok.client().post("/api/feedback", { kind: "nope", text: "not saved" })).status).toBe(400);
+    expect(sent).toHaveLength(1); // a refused note is not announced
+
+    const down = harness(pool, NOON, {}, { notify: async () => Promise.reject(new Error("mail is down")) });
+    expect((await down.client().post("/api/feedback", { kind: "idea", text: "Name a bike path" })).body).toEqual({ ok: true });
+    expect((await pool.query("SELECT 1 FROM feedback")).rowCount).toBe(2);
+  });
+
+  it("sends plain text to the mail service, and nothing when it is not set up", async () => {
+    expect(feedbackNotifier(loadConfig(TEST_ENV))).toBeNull();
+    const calls: { url: string; init: RequestInit }[] = [];
+    const fake = (async (url: string, init: RequestInit) => (calls.push({ url, init }), new Response("{}"))) as unknown as typeof fetch;
+    const config = loadConfig({ ...TEST_ENV, RESEND_API_KEY: "test-key", FEEDBACK_NOTIFY_EMAIL: "owner@example.com" });
+    await feedbackNotifier(config, fake)!({ kind: "idea", body: "Name a bike path\n<b>please</b>", at: new Date(NOON) });
+    expect(calls[0]!.url).toBe("https://api.resend.com/emails");
+    const mail = JSON.parse(String(calls[0]!.init.body));
+    expect(mail).toMatchObject({ to: ["owner@example.com"], subject: "Barbarillion question idea: Name a bike path" });
+    expect(mail.text).toContain("<b>please</b>");
+    expect(mail.html).toBeUndefined();
+    const refused = (async () => new Response("no", { status: 403 })) as unknown as typeof fetch;
+    await expect(feedbackNotifier(config, refused)!({ kind: "idea", body: "x", at: new Date(NOON) })).rejects.toThrow("403");
   });
 
   it("turns away an unknown kind, an empty note and an overlong one", async () => {

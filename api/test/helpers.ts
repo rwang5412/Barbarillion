@@ -1,7 +1,7 @@
 import { type Pool, loadContent } from "@barbarillion/db";
 import { fixtureContent } from "@barbarillion/db/testing";
 import type { Hono } from "hono";
-import { createApp } from "../src/app";
+import { createApp, type AppDeps } from "../src/app";
 import { type ApiConfig, loadConfig } from "../src/config";
 
 export const TEST_ENV = {
@@ -26,7 +26,7 @@ export interface Client {
   put(path: string, body?: unknown): Promise<{ status: number; body: any; headers: Headers }>;
 }
 
-export function harness(pool: Pool, startIso: string, env: Record<string, string> = {}): Harness {
+export function harness(pool: Pool, startIso: string, env: Record<string, string> = {}, deps: Partial<AppDeps> = {}): Harness {
   const config = loadConfig({ ...TEST_ENV, ...env });
   const clock = {
     now: new Date(startIso),
@@ -43,6 +43,7 @@ export function harness(pool: Pool, startIso: string, env: Record<string, string
     config,
     now: () => new Date(clock.now),
     clientIp: (c) => c.req.header("x-test-ip") ?? `10.0.0.${++ip}`,
+    ...deps,
   });
   const client = (): Client => {
     const self: Client = {

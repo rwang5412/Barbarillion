@@ -16,6 +16,9 @@ const schema = z.object({
   TRUSTED_PROXY_HOPS: int(1),
   LEADERBOARD_CACHE_SECONDS: int(10),
   LEADERBOARD_MIN_PLAYERS: int(10),
+  RESEND_API_KEY: req(z.string().optional()),
+  FEEDBACK_NOTIFY_EMAIL: req(z.email().optional()),
+  FEEDBACK_NOTIFY_FROM: req(z.string().default("Barbarillion <onboarding@resend.dev>")),
 });
 
 export interface ApiConfig {
@@ -31,6 +34,10 @@ export interface ApiConfig {
   leaderboardCacheSeconds: number;
   /** Players who must finish today before the daily board is shown. */
   leaderboardMinPlayers: number;
+  /** Both set: each note from players is emailed to the owner. Either missing: no mail. */
+  resendApiKey?: string;
+  feedbackNotifyEmail?: string;
+  feedbackNotifyFrom: string;
 }
 
 /** Reads and checks the environment. Throws one error that names every bad variable. */
@@ -55,5 +62,8 @@ export function loadConfig(env: Record<string, string | undefined>): ApiConfig {
     trustedProxyHops: e.TRUSTED_PROXY_HOPS,
     leaderboardCacheSeconds: e.LEADERBOARD_CACHE_SECONDS,
     leaderboardMinPlayers: e.LEADERBOARD_MIN_PLAYERS,
+    resendApiKey: e.RESEND_API_KEY,
+    feedbackNotifyEmail: e.FEEDBACK_NOTIFY_EMAIL,
+    feedbackNotifyFrom: e.FEEDBACK_NOTIFY_FROM,
   };
 }

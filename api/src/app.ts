@@ -8,6 +8,7 @@ import { cleanDisplayName, getMe, setDisplayName } from "./accounts";
 import type { ApiConfig } from "./config";
 import { HttpError } from "./errors";
 import { saveFeedback } from "./feedback";
+import { feedbackNotifier, type Notify } from "./notify";
 import { getAnswers, getSummary, getCalendar,
   getToday, nextPrompt, resetRun, submitAnswer } from "./game";
 import { leaderboardCache } from "./leaderboard";
@@ -24,6 +25,8 @@ export interface AppDeps {
   /** The caller's IP address, for rate limiting. */
   clientIp?: (c: Context) => string;
   log?: (entry: Record<string, unknown>) => void;
+  /** Tells the owner about a saved note. Defaults to email when the environment sets it up; tests replace it. */
+  notify?: Notify | null;
 }
 
 export function createApp(deps: AppDeps): Hono {
@@ -33,6 +36,7 @@ export function createApp(deps: AppDeps): Hono {
   const allowNewPlayer = newPlayerLimiter(config.newPlayersPerIpPerHour);
   // Notes from the landing page: a handful an hour per address is plenty.
   const allowFeedback = newPlayerLimiter(5);
+  const notify = deps.notify === undefined ? feedbackNotifier(config) : deps.notify;
   const leaderboard = leaderboardCache(pool, config.leaderboardCacheSeconds, config.leaderboardMinPlayers);
   const app = new Hono();
 
@@ -130,7 +134,10 @@ export function createApp(deps: AppDeps): Hono {
   app.post("/api/feedback", async (c) => {
     const { kind, text } = await body(c);
     if (!allowFeedback(clientIp(c), now())) throw new HttpError(429, "rate_limited");
-    await saveFeedback(pool, now(), kind, text);
+    const at = now();
+    const note = await saveFeedback(pool, at, kind, text);
+    // Not awaited: the note is saved, and the reply does not depend on the mail going out.
+    notify?.({ ...note, at }).catch((err: unknown) => deps.log?.({ msg: "feedback_notify_failed", error: String(err) }));
     return c.json({ ok: true });
   });
 

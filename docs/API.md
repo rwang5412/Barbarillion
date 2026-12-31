@@ -112,6 +112,8 @@ A note from the landing page (PRD G12). No cookie is needed and none is read.
 
 `kind` is `idea` or `feedback`. `text` is trimmed and must be 3 to 1,000 characters. Returns `{ "ok": true }`.
 
+When `RESEND_API_KEY` and `FEEDBACK_NOTIFY_EMAIL` are set, the saved note is also emailed to the owner as plain text. The reply does not wait for the email, and a failed email does not fail the request.
+
 | Status | Code | Meaning |
 | --- | --- | --- |
 | 400 | `bad_kind` | `kind` is not one of the two. |

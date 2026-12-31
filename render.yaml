@@ -28,6 +28,10 @@ services:
         sync: false
       - key: COOKIE_SECRET
         generateValue: true
+      - key: RESEND_API_KEY          # resend.com; with FEEDBACK_NOTIFY_EMAIL, emails the owner each player note
+        sync: false
+      - key: FEEDBACK_NOTIFY_EMAIL
+        sync: false
 
   # The worker is left off for the beta (it only drafts content, and can run on
   # a laptop with `pnpm dev:worker`). Uncomment to run it on Render.

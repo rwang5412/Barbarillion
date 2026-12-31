@@ -59,6 +59,7 @@ pnpm content:rank      # propose a band for every answer in a draft
 pnpm content:bank      # build a rarity bank from a reviewed draft
 pnpm roster <orgs|import|add|status|drafts|autoband|remove>   # rosters for people prompts
 pnpm feedback [--kind feedback|idea] [--limit 50]   # read notes players sent from the landing page
+pnpm feedback:prod     # the live site's notes, as a page (exports/feedback.html) that opens in the browser
 pnpm ucsb:catalog <import|status>   # courses and faculty from the official General Catalog
 ```
 
