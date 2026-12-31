@@ -1,10 +1,10 @@
 {
   "id": "ucsb-dining-hall-items",
-  "text": "Name a food item from any UCSB dining hall",
+  "text": "Name a food or drink from any UCSB dining hall",
   "kind": "other",
   "minAnswers": 15,
   "fixedTiers": true,
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "answers": [
     {
       "text": "Rice",
@@ -5194,7 +5194,13 @@
     },
     {
       "text": "Beef Birria",
-      "aliases": [],
+      "aliases": [
+        "birria",
+        "beef birria taco",
+        "birria taco",
+        "birria tacos",
+        "beef birria tacos"
+      ],
       "band": 4
     },
     {
@@ -8314,8 +8320,73 @@
     },
     {
       "text": "Poppyseed Cheese Onion Bread",
-      "aliases": [],
+      "aliases": [
+        "poppy seed cheese onion bread",
+        "poppyseed onion bread",
+        "poppy seed onion bread",
+        "poppyseed cheese bread",
+        "poppy seed cheese bread",
+        "cheese onion bread"
+      ],
       "band": 5
+    },
+    {
+      "text": "Ice cream",
+      "aliases": [
+        "soft serve",
+        "soft serve ice cream",
+        "ice cream cone",
+        "frozen yogurt",
+        "froyo"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2017-11-15/a-freshmans-guide-to-eating-good-well/"
+    },
+    {
+      "text": "Coffee",
+      "aliases": [
+        "iced coffee",
+        "hot coffee",
+        "drip coffee"
+      ],
+      "band": 2,
+      "note": "Added at the owner's request; not on the published menus, so no source recorded."
+    },
+    {
+      "text": "Milk",
+      "aliases": [
+        "chocolate milk",
+        "oat milk",
+        "almond milk",
+        "soy milk"
+      ],
+      "band": 2,
+      "note": "Added at the owner's request; not on the published menus, so no source recorded."
+    },
+    {
+      "text": "Soda",
+      "aliases": [
+        "soft drink",
+        "fountain drink",
+        "coke",
+        "pepsi",
+        "sprite",
+        "root beer",
+        "diet coke"
+      ],
+      "band": 2,
+      "note": "Added at the owner's request; not on the published menus, so no source recorded."
+    },
+    {
+      "text": "Chicken tenders",
+      "aliases": [
+        "chicken tender",
+        "tenders",
+        "chicken strips",
+        "chicken fingers"
+      ],
+      "band": 2,
+      "note": "Added at the owner's request; not on the published menus, so no source recorded."
     }
   ]
 }

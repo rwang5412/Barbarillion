@@ -4,91 +4,223 @@
   "kind": "other",
   "minAnswers": 15,
   "fixedTiers": true,
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "answers": [
     {
       "text": "Learning Commons",
       "aliases": [
-        "ucsb library learning commons"
+        "ucsb library learning commons",
+        "library learning commons"
       ],
-      "band": 1
+      "band": 1,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "8th Floor",
-      "aliases": [],
-      "band": 1
+      "aliases": [
+        "eighth floor",
+        "floor 8",
+        "top floor"
+      ],
+      "band": 1,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "2nd Floor",
-      "aliases": [],
-      "band": 1
+      "aliases": [
+        "second floor",
+        "floor 2"
+      ],
+      "band": 1,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "1st Floor",
-      "aliases": [],
-      "band": 1
+      "aliases": [
+        "first floor",
+        "floor 1",
+        "ground floor"
+      ],
+      "band": 1,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "4th Floor",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "fourth floor",
+        "floor 4"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "5th Floor",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "fifth floor",
+        "floor 5"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "6th Floor",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "sixth floor",
+        "floor 6"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "7th Floor",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "seventh floor",
+        "floor 7"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "Pacific View Room",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "ocean view room",
+        "pacific room"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "Ocean Side",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "oceanside"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "Mountain Side",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "mountainside"
+      ],
+      "band": 2,
+      "source": "https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/"
     },
     {
       "text": "Summit Café",
       "aliases": [
-        "Summit"
+        "Summit",
+        "library cafe"
       ],
-      "band": 2
+      "band": 2,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "1st Floor Mountain Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "first floor mountain side",
+        "1st mountain side",
+        "first mountain side",
+        "floor 1 mountain side",
+        "mountain side 1st floor",
+        "mountain side first floor",
+        "1st floor mountainside",
+        "first floor mountainside",
+        "1st mountainside",
+        "first mountainside",
+        "floor 1 mountainside",
+        "mountainside 1st floor",
+        "mountainside first floor",
+        "1st floor mountain",
+        "first floor mountain",
+        "1st mountain",
+        "first mountain",
+        "floor 1 mountain",
+        "mountain 1st floor",
+        "mountain first floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "1st Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "first floor ocean side",
+        "1st ocean side",
+        "first ocean side",
+        "floor 1 ocean side",
+        "ocean side 1st floor",
+        "ocean side first floor",
+        "1st floor oceanside",
+        "first floor oceanside",
+        "1st oceanside",
+        "first oceanside",
+        "floor 1 oceanside",
+        "oceanside 1st floor",
+        "oceanside first floor",
+        "1st floor ocean",
+        "first floor ocean",
+        "1st ocean",
+        "first ocean",
+        "floor 1 ocean",
+        "ocean 1st floor",
+        "ocean first floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "2nd Floor Mountain Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "second floor mountain side",
+        "2nd mountain side",
+        "second mountain side",
+        "floor 2 mountain side",
+        "mountain side 2nd floor",
+        "mountain side second floor",
+        "2nd floor mountainside",
+        "second floor mountainside",
+        "2nd mountainside",
+        "second mountainside",
+        "floor 2 mountainside",
+        "mountainside 2nd floor",
+        "mountainside second floor",
+        "2nd floor mountain",
+        "second floor mountain",
+        "2nd mountain",
+        "second mountain",
+        "floor 2 mountain",
+        "mountain 2nd floor",
+        "mountain second floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "2nd Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "second floor ocean side",
+        "2nd ocean side",
+        "second ocean side",
+        "floor 2 ocean side",
+        "ocean side 2nd floor",
+        "ocean side second floor",
+        "2nd floor oceanside",
+        "second floor oceanside",
+        "2nd oceanside",
+        "second oceanside",
+        "floor 2 oceanside",
+        "oceanside 2nd floor",
+        "oceanside second floor",
+        "2nd floor ocean",
+        "second floor ocean",
+        "2nd ocean",
+        "second ocean",
+        "floor 2 ocean",
+        "ocean 2nd floor",
+        "ocean second floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Special Research Collections",
@@ -96,425 +228,1093 @@
         "ucsb special collections",
         "special collections"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Paseo Bridge",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "paseo",
+        "the bridge",
+        "paseo bridge group study tables"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/tour/secondfloor"
     },
     {
       "text": "DREAM Lab",
       "aliases": [],
-      "band": 3
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Makerspace",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "library makerspace"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Graduate Study Lounge",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "grad lounge",
+        "graduate lounge",
+        "grad study lounge"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/tour/librarytower"
     },
     {
       "text": "Art & Music Collection",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "art and architecture",
+        "art and music",
+        "art library"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Room 2308",
       "aliases": [
-        "2308"
+        "2308",
+        "study room 2308",
+        "group study room 2308"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2310",
       "aliases": [
-        "2310"
+        "2310",
+        "study room 2310",
+        "group study room 2310"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2312",
       "aliases": [
-        "2312"
+        "2312",
+        "study room 2312",
+        "group study room 2312"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2314",
       "aliases": [
-        "2314"
+        "2314",
+        "study room 2314",
+        "group study room 2314"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2316",
       "aliases": [
-        "2316"
+        "2316",
+        "study room 2316",
+        "group study room 2316"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2318",
       "aliases": [
-        "2318"
+        "2318",
+        "study room 2318",
+        "group study room 2318"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2320A",
       "aliases": [
-        "2320A"
+        "2320A",
+        "study room 2320A",
+        "group study room 2320A"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2326",
       "aliases": [
-        "2326"
+        "2326",
+        "study room 2326",
+        "group study room 2326"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2328",
       "aliases": [
-        "2328"
+        "2328",
+        "study room 2328",
+        "group study room 2328"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2330",
       "aliases": [
-        "2330"
+        "2330",
+        "study room 2330",
+        "group study room 2330"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2332",
       "aliases": [
-        "2332"
+        "2332",
+        "study room 2332",
+        "group study room 2332"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2334",
       "aliases": [
-        "2334"
+        "2334",
+        "study room 2334",
+        "group study room 2334"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2336",
       "aliases": [
-        "2336"
+        "2336",
+        "study room 2336",
+        "group study room 2336"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2338",
       "aliases": [
-        "2338"
+        "2338",
+        "study room 2338",
+        "group study room 2338"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "1st Floor Cubbies",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "first floor cubbies",
+        "1st cubbies",
+        "first cubbies",
+        "floor 1 cubbies",
+        "cubbies 1st floor",
+        "cubbies first floor",
+        "1st floor cubby",
+        "first floor cubby",
+        "1st cubby",
+        "first cubby",
+        "floor 1 cubby",
+        "cubby 1st floor",
+        "cubby first floor",
+        "1st floor cubicles",
+        "first floor cubicles",
+        "1st cubicles",
+        "first cubicles",
+        "floor 1 cubicles",
+        "cubicles 1st floor",
+        "cubicles first floor",
+        "1st floor carrels",
+        "first floor carrels",
+        "1st carrels",
+        "first carrels",
+        "floor 1 carrels",
+        "carrels 1st floor",
+        "carrels first floor",
+        "1st floor study carrels",
+        "first floor study carrels",
+        "1st study carrels",
+        "first study carrels",
+        "floor 1 study carrels",
+        "study carrels 1st floor",
+        "study carrels first floor"
+      ],
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "1st Floor Tables",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "first floor tables",
+        "1st tables",
+        "first tables",
+        "floor 1 tables",
+        "tables 1st floor",
+        "tables first floor",
+        "1st floor table",
+        "first floor table",
+        "1st table",
+        "first table",
+        "floor 1 table",
+        "table 1st floor",
+        "table first floor",
+        "1st floor study tables",
+        "first floor study tables",
+        "1st study tables",
+        "first study tables",
+        "floor 1 study tables",
+        "study tables 1st floor",
+        "study tables first floor"
+      ],
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "2nd Floor Cubbies",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "second floor cubbies",
+        "2nd cubbies",
+        "second cubbies",
+        "floor 2 cubbies",
+        "cubbies 2nd floor",
+        "cubbies second floor",
+        "2nd floor cubby",
+        "second floor cubby",
+        "2nd cubby",
+        "second cubby",
+        "floor 2 cubby",
+        "cubby 2nd floor",
+        "cubby second floor",
+        "2nd floor cubicles",
+        "second floor cubicles",
+        "2nd cubicles",
+        "second cubicles",
+        "floor 2 cubicles",
+        "cubicles 2nd floor",
+        "cubicles second floor",
+        "2nd floor carrels",
+        "second floor carrels",
+        "2nd carrels",
+        "second carrels",
+        "floor 2 carrels",
+        "carrels 2nd floor",
+        "carrels second floor",
+        "2nd floor study carrels",
+        "second floor study carrels",
+        "2nd study carrels",
+        "second study carrels",
+        "floor 2 study carrels",
+        "study carrels 2nd floor",
+        "study carrels second floor"
+      ],
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "2nd Floor Tables",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "second floor tables",
+        "2nd tables",
+        "second tables",
+        "floor 2 tables",
+        "tables 2nd floor",
+        "tables second floor",
+        "2nd floor table",
+        "second floor table",
+        "2nd table",
+        "second table",
+        "floor 2 table",
+        "table 2nd floor",
+        "table second floor",
+        "2nd floor study tables",
+        "second floor study tables",
+        "2nd study tables",
+        "second study tables",
+        "floor 2 study tables",
+        "study tables 2nd floor",
+        "study tables second floor"
+      ],
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "4th Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "fourth floor ocean side",
+        "4th ocean side",
+        "fourth ocean side",
+        "floor 4 ocean side",
+        "ocean side 4th floor",
+        "ocean side fourth floor",
+        "4th floor oceanside",
+        "fourth floor oceanside",
+        "4th oceanside",
+        "fourth oceanside",
+        "floor 4 oceanside",
+        "oceanside 4th floor",
+        "oceanside fourth floor",
+        "4th floor ocean",
+        "fourth floor ocean",
+        "4th ocean",
+        "fourth ocean",
+        "floor 4 ocean",
+        "ocean 4th floor",
+        "ocean fourth floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "5th Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "fifth floor ocean side",
+        "5th ocean side",
+        "fifth ocean side",
+        "floor 5 ocean side",
+        "ocean side 5th floor",
+        "ocean side fifth floor",
+        "5th floor oceanside",
+        "fifth floor oceanside",
+        "5th oceanside",
+        "fifth oceanside",
+        "floor 5 oceanside",
+        "oceanside 5th floor",
+        "oceanside fifth floor",
+        "5th floor ocean",
+        "fifth floor ocean",
+        "5th ocean",
+        "fifth ocean",
+        "floor 5 ocean",
+        "ocean 5th floor",
+        "ocean fifth floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "6th Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "sixth floor ocean side",
+        "6th ocean side",
+        "sixth ocean side",
+        "floor 6 ocean side",
+        "ocean side 6th floor",
+        "ocean side sixth floor",
+        "6th floor oceanside",
+        "sixth floor oceanside",
+        "6th oceanside",
+        "sixth oceanside",
+        "floor 6 oceanside",
+        "oceanside 6th floor",
+        "oceanside sixth floor",
+        "6th floor ocean",
+        "sixth floor ocean",
+        "6th ocean",
+        "sixth ocean",
+        "floor 6 ocean",
+        "ocean 6th floor",
+        "ocean sixth floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "7th Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "seventh floor ocean side",
+        "7th ocean side",
+        "seventh ocean side",
+        "floor 7 ocean side",
+        "ocean side 7th floor",
+        "ocean side seventh floor",
+        "7th floor oceanside",
+        "seventh floor oceanside",
+        "7th oceanside",
+        "seventh oceanside",
+        "floor 7 oceanside",
+        "oceanside 7th floor",
+        "oceanside seventh floor",
+        "7th floor ocean",
+        "seventh floor ocean",
+        "7th ocean",
+        "seventh ocean",
+        "floor 7 ocean",
+        "ocean 7th floor",
+        "ocean seventh floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "8th Floor Ocean Side",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "eighth floor ocean side",
+        "8th ocean side",
+        "eighth ocean side",
+        "floor 8 ocean side",
+        "ocean side 8th floor",
+        "ocean side eighth floor",
+        "8th floor oceanside",
+        "eighth floor oceanside",
+        "8th oceanside",
+        "eighth oceanside",
+        "floor 8 oceanside",
+        "oceanside 8th floor",
+        "oceanside eighth floor",
+        "8th floor ocean",
+        "eighth floor ocean",
+        "8th ocean",
+        "eighth ocean",
+        "floor 8 ocean",
+        "ocean 8th floor",
+        "ocean eighth floor"
+      ],
+      "band": 3,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "8th Floor Cubbies",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "eighth floor cubbies",
+        "8th cubbies",
+        "eighth cubbies",
+        "floor 8 cubbies",
+        "cubbies 8th floor",
+        "cubbies eighth floor",
+        "8th floor cubby",
+        "eighth floor cubby",
+        "8th cubby",
+        "eighth cubby",
+        "floor 8 cubby",
+        "cubby 8th floor",
+        "cubby eighth floor",
+        "8th floor cubicles",
+        "eighth floor cubicles",
+        "8th cubicles",
+        "eighth cubicles",
+        "floor 8 cubicles",
+        "cubicles 8th floor",
+        "cubicles eighth floor",
+        "8th floor carrels",
+        "eighth floor carrels",
+        "8th carrels",
+        "eighth carrels",
+        "floor 8 carrels",
+        "carrels 8th floor",
+        "carrels eighth floor",
+        "8th floor study carrels",
+        "eighth floor study carrels",
+        "8th study carrels",
+        "eighth study carrels",
+        "floor 8 study carrels",
+        "study carrels 8th floor",
+        "study carrels eighth floor"
+      ],
+      "band": 3,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Sunrise Room",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Map and Imagery Laboratory",
       "aliases": [
         "mil",
         "map and imagery lab",
-        "ucsb map library"
+        "ucsb map library",
+        "map room"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Interdisciplinary Research Collaboratory",
       "aliases": [
         "ucsb collaboratory",
-        "research collaboratory"
+        "research collaboratory",
+        "collaboratory"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Media:Scape",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "mediascape",
+        "media scape one",
+        "media scape two"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Ethnic & Gender Studies Collection",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "egsc",
+        "ethnic and gender studies"
+      ],
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/tour/secondfloor"
     },
     {
       "text": "East Asian Collection",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "east asian library"
+      ],
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Curriculum Resources",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "curriculum lab",
+        "childrens books"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Comics & Zines",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "comics",
+        "zines"
+      ],
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Sciences and Engineering Collection",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "science and engineering library",
+        "sciences and engineering"
+      ],
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/tour/secondfloor"
     },
     {
       "text": "Reference Collection",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/tour/secondfloor"
     },
     {
       "text": "Adaptive Technology Center",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://guides.library.ucsb.edu/c.php?g=1297155&p=9528279"
     },
     {
       "text": "Room 2501",
       "aliases": [
-        "2501"
+        "2501",
+        "study room 2501",
+        "group study room 2501"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2503",
       "aliases": [
-        "2503"
+        "2503",
+        "study room 2503",
+        "group study room 2503"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2528",
       "aliases": [
-        "2528"
+        "2528",
+        "study room 2528",
+        "group study room 2528"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2574",
       "aliases": [
-        "2574"
+        "2574",
+        "study room 2574",
+        "group study room 2574"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2593",
       "aliases": [
-        "2593"
+        "2593",
+        "study room 2593",
+        "group study room 2593"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2595",
       "aliases": [
-        "2595"
+        "2595",
+        "study room 2595",
+        "group study room 2595"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4541",
       "aliases": [
-        "4541"
+        "4541",
+        "study room 4541",
+        "group study room 4541"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4572",
       "aliases": [
-        "4572"
+        "4572",
+        "study room 4572",
+        "group study room 4572"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4574",
       "aliases": [
-        "4574"
+        "4574",
+        "study room 4574",
+        "group study room 4574"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4575",
       "aliases": [
-        "4575"
+        "4575",
+        "study room 4575",
+        "group study room 4575"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4576",
       "aliases": [
-        "4576"
+        "4576",
+        "study room 4576",
+        "group study room 4576"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 4580",
       "aliases": [
-        "4580"
+        "4580",
+        "study room 4580",
+        "group study room 4580"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 6541",
       "aliases": [
-        "6541"
+        "6541",
+        "study room 6541",
+        "group study room 6541"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 7541",
       "aliases": [
-        "7541"
+        "7541",
+        "study room 7541",
+        "group study room 7541"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 1560A",
       "aliases": [
-        "1560A"
+        "1560A",
+        "study room 1560A",
+        "group study room 1560A"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2504",
       "aliases": [
-        "2504"
+        "2504",
+        "graduate study room 2504",
+        "grad study room 2504"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 2582B",
       "aliases": [
-        "2582B"
+        "2582B",
+        "graduate study room 2582B",
+        "grad study room 2582B"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 8503",
       "aliases": [
-        "8503"
+        "8503",
+        "graduate study room 8503",
+        "grad study room 8503"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "Room 1505A",
       "aliases": [
-        "1505A"
+        "1505A",
+        "faculty study"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/services/group-study"
     },
     {
       "text": "4th Floor Cubbies",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "fourth floor cubbies",
+        "4th cubbies",
+        "fourth cubbies",
+        "floor 4 cubbies",
+        "cubbies 4th floor",
+        "cubbies fourth floor",
+        "4th floor cubby",
+        "fourth floor cubby",
+        "4th cubby",
+        "fourth cubby",
+        "floor 4 cubby",
+        "cubby 4th floor",
+        "cubby fourth floor",
+        "4th floor cubicles",
+        "fourth floor cubicles",
+        "4th cubicles",
+        "fourth cubicles",
+        "floor 4 cubicles",
+        "cubicles 4th floor",
+        "cubicles fourth floor",
+        "4th floor carrels",
+        "fourth floor carrels",
+        "4th carrels",
+        "fourth carrels",
+        "floor 4 carrels",
+        "carrels 4th floor",
+        "carrels fourth floor",
+        "4th floor study carrels",
+        "fourth floor study carrels",
+        "4th study carrels",
+        "fourth study carrels",
+        "floor 4 study carrels",
+        "study carrels 4th floor",
+        "study carrels fourth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "4th Floor Tables",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "fourth floor tables",
+        "4th tables",
+        "fourth tables",
+        "floor 4 tables",
+        "tables 4th floor",
+        "tables fourth floor",
+        "4th floor table",
+        "fourth floor table",
+        "4th table",
+        "fourth table",
+        "floor 4 table",
+        "table 4th floor",
+        "table fourth floor",
+        "4th floor study tables",
+        "fourth floor study tables",
+        "4th study tables",
+        "fourth study tables",
+        "floor 4 study tables",
+        "study tables 4th floor",
+        "study tables fourth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "5th Floor Cubbies",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "fifth floor cubbies",
+        "5th cubbies",
+        "fifth cubbies",
+        "floor 5 cubbies",
+        "cubbies 5th floor",
+        "cubbies fifth floor",
+        "5th floor cubby",
+        "fifth floor cubby",
+        "5th cubby",
+        "fifth cubby",
+        "floor 5 cubby",
+        "cubby 5th floor",
+        "cubby fifth floor",
+        "5th floor cubicles",
+        "fifth floor cubicles",
+        "5th cubicles",
+        "fifth cubicles",
+        "floor 5 cubicles",
+        "cubicles 5th floor",
+        "cubicles fifth floor",
+        "5th floor carrels",
+        "fifth floor carrels",
+        "5th carrels",
+        "fifth carrels",
+        "floor 5 carrels",
+        "carrels 5th floor",
+        "carrels fifth floor",
+        "5th floor study carrels",
+        "fifth floor study carrels",
+        "5th study carrels",
+        "fifth study carrels",
+        "floor 5 study carrels",
+        "study carrels 5th floor",
+        "study carrels fifth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "5th Floor Tables",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "fifth floor tables",
+        "5th tables",
+        "fifth tables",
+        "floor 5 tables",
+        "tables 5th floor",
+        "tables fifth floor",
+        "5th floor table",
+        "fifth floor table",
+        "5th table",
+        "fifth table",
+        "floor 5 table",
+        "table 5th floor",
+        "table fifth floor",
+        "5th floor study tables",
+        "fifth floor study tables",
+        "5th study tables",
+        "fifth study tables",
+        "floor 5 study tables",
+        "study tables 5th floor",
+        "study tables fifth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "6th Floor Cubbies",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "sixth floor cubbies",
+        "6th cubbies",
+        "sixth cubbies",
+        "floor 6 cubbies",
+        "cubbies 6th floor",
+        "cubbies sixth floor",
+        "6th floor cubby",
+        "sixth floor cubby",
+        "6th cubby",
+        "sixth cubby",
+        "floor 6 cubby",
+        "cubby 6th floor",
+        "cubby sixth floor",
+        "6th floor cubicles",
+        "sixth floor cubicles",
+        "6th cubicles",
+        "sixth cubicles",
+        "floor 6 cubicles",
+        "cubicles 6th floor",
+        "cubicles sixth floor",
+        "6th floor carrels",
+        "sixth floor carrels",
+        "6th carrels",
+        "sixth carrels",
+        "floor 6 carrels",
+        "carrels 6th floor",
+        "carrels sixth floor",
+        "6th floor study carrels",
+        "sixth floor study carrels",
+        "6th study carrels",
+        "sixth study carrels",
+        "floor 6 study carrels",
+        "study carrels 6th floor",
+        "study carrels sixth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "6th Floor Tables",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "sixth floor tables",
+        "6th tables",
+        "sixth tables",
+        "floor 6 tables",
+        "tables 6th floor",
+        "tables sixth floor",
+        "6th floor table",
+        "sixth floor table",
+        "6th table",
+        "sixth table",
+        "floor 6 table",
+        "table 6th floor",
+        "table sixth floor",
+        "6th floor study tables",
+        "sixth floor study tables",
+        "6th study tables",
+        "sixth study tables",
+        "floor 6 study tables",
+        "study tables 6th floor",
+        "study tables sixth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "7th Floor Cubbies",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "seventh floor cubbies",
+        "7th cubbies",
+        "seventh cubbies",
+        "floor 7 cubbies",
+        "cubbies 7th floor",
+        "cubbies seventh floor",
+        "7th floor cubby",
+        "seventh floor cubby",
+        "7th cubby",
+        "seventh cubby",
+        "floor 7 cubby",
+        "cubby 7th floor",
+        "cubby seventh floor",
+        "7th floor cubicles",
+        "seventh floor cubicles",
+        "7th cubicles",
+        "seventh cubicles",
+        "floor 7 cubicles",
+        "cubicles 7th floor",
+        "cubicles seventh floor",
+        "7th floor carrels",
+        "seventh floor carrels",
+        "7th carrels",
+        "seventh carrels",
+        "floor 7 carrels",
+        "carrels 7th floor",
+        "carrels seventh floor",
+        "7th floor study carrels",
+        "seventh floor study carrels",
+        "7th study carrels",
+        "seventh study carrels",
+        "floor 7 study carrels",
+        "study carrels 7th floor",
+        "study carrels seventh floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "7th Floor Tables",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "seventh floor tables",
+        "7th tables",
+        "seventh tables",
+        "floor 7 tables",
+        "tables 7th floor",
+        "tables seventh floor",
+        "7th floor table",
+        "seventh floor table",
+        "7th table",
+        "seventh table",
+        "floor 7 table",
+        "table 7th floor",
+        "table seventh floor",
+        "7th floor study tables",
+        "seventh floor study tables",
+        "7th study tables",
+        "seventh study tables",
+        "floor 7 study tables",
+        "study tables 7th floor",
+        "study tables seventh floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "8th Floor Tables",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "eighth floor tables",
+        "8th tables",
+        "eighth tables",
+        "floor 8 tables",
+        "tables 8th floor",
+        "tables eighth floor",
+        "8th floor table",
+        "eighth floor table",
+        "8th table",
+        "eighth table",
+        "floor 8 table",
+        "table 8th floor",
+        "table eighth floor",
+        "8th floor study tables",
+        "eighth floor study tables",
+        "8th study tables",
+        "eighth study tables",
+        "floor 8 study tables",
+        "study tables 8th floor",
+        "study tables eighth floor"
+      ],
+      "band": 4,
+      "source": "https://www.library.ucsb.edu/visit/study-spaces"
     },
     {
       "text": "Tibetan Studies Room",
-      "aliases": [],
-      "band": 5
+      "aliases": [
+        "tibetan room"
+      ],
+      "band": 5,
+      "source": "https://guides.library.ucsb.edu/tour/secondfloor"
     }
   ]
 }

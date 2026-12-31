@@ -4,12 +4,13 @@
   "kind": "people",
   "minAnswers": 15,
   "fixedTiers": true,
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "answers": [
     {
       "text": "Jack Johnson",
       "aliases": [],
-      "band": 1
+      "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Gwyneth Paltrow",
@@ -17,33 +18,40 @@
         "gwyneth",
         "Paltrow"
       ],
-      "band": 1
+      "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Michael Douglas",
       "aliases": [
         "Douglas"
       ],
-      "band": 1
+      "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Steve Aoki",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "aoki"
+      ],
+      "band": 2,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Andrew Schulz",
       "aliases": [
         "Schulz"
       ],
-      "band": 2
+      "band": 2,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Benjamin Bratt",
       "aliases": [
         "Bratt"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Robby Krieger",
@@ -51,28 +59,33 @@
         "robbie krieger",
         "Krieger"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Harvey Levin",
       "aliases": [
         "Levin"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Lo Bosworth",
       "aliases": [
-        "Bosworth"
+        "Bosworth",
+        "lauren bosworth"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Shane Bieber",
       "aliases": [
         "Bieber"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Gabe Vincent",
@@ -80,85 +93,103 @@
         "gabriel vincent",
         "Vincent"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Ajay Mitchell",
       "aliases": [
         "Mitchell"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://ucsbgauchos.com/news/2024/6/27/mens-basketball-mitchell-becomes-14th-gaucho-selected-in-nba-draft.aspx"
     },
     {
       "text": "Chanel Miller",
       "aliases": [
         "Miller"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Jerry Trainor",
       "aliases": [
         "Trainor"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Jordan Maron",
       "aliases": [
-        "Maron"
+        "Maron",
+        "captainsparklez",
+        "captain sparklez"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Saint Levant",
       "aliases": [
-        "Levant"
+        "Levant",
+        "marwan abdelhamid"
       ],
-      "band": 3
+      "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Josh Elliott",
       "aliases": [
         "Elliott"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Jim Rome",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Katy Tur",
       "aliases": [
         "katherine tur"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Harris Faulkner",
       "aliases": [
         "Faulkner"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Charissa Thompson",
       "aliases": [
         "Thompson"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Brian Shaw",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Barry Zito",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "zito"
+      ],
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Skip Schumaker",
@@ -166,35 +197,41 @@
         "jared schumaker",
         "Schumaker"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Michael Young",
       "aliases": [
         "Young"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Logan Green",
       "aliases": [
         "Green"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Nick Swinmurn",
       "aliases": [
         "Swinmurn"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Robert Ballard",
       "aliases": [
-        "Ballard"
+        "Ballard",
+        "bob ballard"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Carol Greider",
@@ -202,151 +239,177 @@
         "carol w greider",
         "Greider"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Angela Belcher",
       "aliases": [
         "Belcher"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
-      "text": "Jos\u00e9 Hern\u00e1ndez",
+      "text": "José Hernández",
       "aliases": [
-        "Hern\u00e1ndez"
+        "Hernández",
+        "jose m hernandez"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Leroy Chiao",
       "aliases": [
         "Chiao"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Joe Acaba",
       "aliases": [
-        "Acaba"
+        "Acaba",
+        "joseph acaba",
+        "joseph m acaba"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Salud Carbajal",
       "aliases": [
         "Carbajal"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Lois Capps",
       "aliases": [
         "Capps"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
-      "text": "Kevin de Le\u00f3n",
+      "text": "Kevin de León",
       "aliases": [
-        "Kevin Le\u00f3n"
+        "Kevin León"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Aja Naomi King",
       "aliases": [
         "Aja King"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Edi Gathegi",
       "aliases": [
         "Gathegi"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Moshe Kasher",
       "aliases": [
         "Kasher"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Don Hertzfeldt",
       "aliases": [
         "Hertzfeldt"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Gregg Araki",
       "aliases": [
         "Araki"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Brad Silberling",
       "aliases": [
         "Silberling"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Eric Roth",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Scott Frank",
       "aliases": [
         "Frank"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Brandon Baker",
       "aliases": [
         "Baker"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Alie Ward",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "L. J. Smith",
       "aliases": [
         "L. Smith",
-        "Smith"
+        "Smith",
+        "lj smith"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Kazu Kibuishi",
       "aliases": [
         "Kibuishi"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Reza Aslan",
       "aliases": [
         "Aslan"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Richard Serra",
       "aliases": [
         "Serra"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Mark di Suvero",
@@ -354,151 +417,175 @@
         "Mark Suvero",
         "Suvero"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Barbara Rush",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Peter Horton",
       "aliases": [
         "Horton"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Paige Hemmis",
       "aliases": [
         "Hemmis"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Wayne Isham",
       "aliases": [
         "Isham"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Jared Huffman",
       "aliases": [
         "Huffman"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Yau-Man Chan",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Dave Asprey",
       "aliases": [
         "Asprey"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Doug Otto",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Grady Booch",
       "aliases": [
         "Booch"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Dasha Zhukova",
       "aliases": [
         "Zhukova"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Sanaz Toossi",
       "aliases": [
         "Toossi"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Joe Cannon",
       "aliases": [
         "Cannon"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Eric Fonoimoana",
       "aliases": [
         "Fonoimoana"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Todd Rogers",
       "aliases": [
         "Rogers"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Lynne Cox",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Jason Lezak",
       "aliases": [
         "Lezak"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Orlando Johnson",
       "aliases": [],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Alan Williams",
       "aliases": [
         "Williams"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Chris Pontius",
       "aliases": [
         "Pontius"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Bobby Webster",
       "aliases": [
         "Webster"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Alexei Filippenko",
       "aliases": [
-        "Filippenko"
+        "Filippenko",
+        "alex filippenko"
       ],
-      "band": 4
+      "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     },
     {
       "text": "Edith Widder",
       "aliases": [
         "Widder"
       ],
-      "band": 5
+      "band": 5,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni"
     }
   ]
 }

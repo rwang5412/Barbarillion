@@ -2,7 +2,7 @@
   "id": "ucsb-famous-alumni",
   "text": "Name someone famous who went to UCSB",
   "kind": "people",
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "minAnswers": 15,
   "fixedTiers": true,
   "answers": [
@@ -10,6 +10,7 @@
       "text": "Jack Johnson",
       "aliases": [],
       "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 600,
       "tier": 1
     },
@@ -20,6 +21,7 @@
         "Paltrow"
       ],
       "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 600,
       "tier": 1
     },
@@ -29,13 +31,17 @@
         "Douglas"
       ],
       "band": 1,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 600,
       "tier": 1
     },
     {
       "text": "Steve Aoki",
-      "aliases": [],
+      "aliases": [
+        "aoki"
+      ],
       "band": 2,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 280,
       "tier": 2
     },
@@ -45,6 +51,7 @@
         "Schulz"
       ],
       "band": 2,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 280,
       "tier": 2
     },
@@ -54,6 +61,7 @@
         "Bratt"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -64,6 +72,7 @@
         "Krieger"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -73,15 +82,18 @@
         "Levin"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Lo Bosworth",
       "aliases": [
-        "Bosworth"
+        "Bosworth",
+        "lauren bosworth"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -91,6 +103,7 @@
         "Bieber"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -101,6 +114,7 @@
         "Vincent"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -110,6 +124,7 @@
         "Mitchell"
       ],
       "band": 3,
+      "source": "https://ucsbgauchos.com/news/2024/6/27/mens-basketball-mitchell-becomes-14th-gaucho-selected-in-nba-draft.aspx",
       "seed": 120,
       "tier": 3
     },
@@ -119,6 +134,7 @@
         "Miller"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -128,24 +144,30 @@
         "Trainor"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Jordan Maron",
       "aliases": [
-        "Maron"
+        "Maron",
+        "captainsparklez",
+        "captain sparklez"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Saint Levant",
       "aliases": [
-        "Levant"
+        "Levant",
+        "marwan abdelhamid"
       ],
       "band": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 120,
       "tier": 3
     },
@@ -155,6 +177,7 @@
         "Elliott"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -162,6 +185,7 @@
       "text": "Jim Rome",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -171,6 +195,7 @@
         "katherine tur"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -180,6 +205,7 @@
         "Faulkner"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -189,6 +215,7 @@
         "Thompson"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -196,13 +223,17 @@
       "text": "Brian Shaw",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Barry Zito",
-      "aliases": [],
+      "aliases": [
+        "zito"
+      ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -213,6 +244,7 @@
         "Schumaker"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -222,6 +254,7 @@
         "Young"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -231,6 +264,7 @@
         "Green"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -240,15 +274,18 @@
         "Swinmurn"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Robert Ballard",
       "aliases": [
-        "Ballard"
+        "Ballard",
+        "bob ballard"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -259,6 +296,7 @@
         "Greider"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -268,15 +306,18 @@
         "Belcher"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "José Hernández",
       "aliases": [
-        "Hernández"
+        "Hernández",
+        "jose m hernandez"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -286,15 +327,19 @@
         "Chiao"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Joe Acaba",
       "aliases": [
-        "Acaba"
+        "Acaba",
+        "joseph acaba",
+        "joseph m acaba"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -304,6 +349,7 @@
         "Carbajal"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -313,6 +359,7 @@
         "Capps"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -322,6 +369,7 @@
         "Kevin León"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -331,6 +379,7 @@
         "Aja King"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -340,6 +389,7 @@
         "Gathegi"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -349,6 +399,7 @@
         "Kasher"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -358,6 +409,7 @@
         "Hertzfeldt"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -367,6 +419,7 @@
         "Araki"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -376,6 +429,7 @@
         "Silberling"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -383,6 +437,7 @@
       "text": "Eric Roth",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -392,6 +447,7 @@
         "Frank"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -401,6 +457,7 @@
         "Baker"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -408,6 +465,7 @@
       "text": "Alie Ward",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -415,9 +473,11 @@
       "text": "L. J. Smith",
       "aliases": [
         "L. Smith",
-        "Smith"
+        "Smith",
+        "lj smith"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -427,6 +487,7 @@
         "Kibuishi"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -436,6 +497,7 @@
         "Aslan"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -445,6 +507,7 @@
         "Serra"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -455,6 +518,7 @@
         "Suvero"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -462,6 +526,7 @@
       "text": "Barbara Rush",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -471,6 +536,7 @@
         "Horton"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -480,6 +546,7 @@
         "Hemmis"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -489,6 +556,7 @@
         "Isham"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -498,6 +566,7 @@
         "Huffman"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -505,6 +574,7 @@
       "text": "Yau-Man Chan",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -514,6 +584,7 @@
         "Asprey"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -521,6 +592,7 @@
       "text": "Doug Otto",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -530,6 +602,7 @@
         "Booch"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -539,6 +612,7 @@
         "Zhukova"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -548,6 +622,7 @@
         "Toossi"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -557,6 +632,7 @@
         "Cannon"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -566,6 +642,7 @@
         "Fonoimoana"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -575,6 +652,7 @@
         "Rogers"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -582,6 +660,7 @@
       "text": "Lynne Cox",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -591,6 +670,7 @@
         "Lezak"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -598,6 +678,7 @@
       "text": "Orlando Johnson",
       "aliases": [],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -607,6 +688,7 @@
         "Williams"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -616,6 +698,7 @@
         "Pontius"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -625,15 +708,18 @@
         "Webster"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Alexei Filippenko",
       "aliases": [
-        "Filippenko"
+        "Filippenko",
+        "alex filippenko"
       ],
       "band": 4,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 40,
       "tier": 4
     },
@@ -643,6 +729,7 @@
         "Widder"
       ],
       "band": 5,
+      "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Santa_Barbara_alumni",
       "seed": 10,
       "tier": 5
     }

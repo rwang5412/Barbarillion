@@ -2,14 +2,17 @@
   "id": "iv-goleta-coffee-boba",
   "text": "Name a coffee or boba spot on campus, in IV or in Goleta",
   "kind": "other",
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "minAnswers": 15,
   "fixedTiers": true,
   "answers": [
     {
       "text": "Starbucks",
-      "aliases": [],
+      "aliases": [
+        "sbux"
+      ],
       "band": 1,
+      "source": "https://dailynexus.com/2022-04-07/best-coffee-shops-near-ucsb/",
       "seed": 600,
       "tier": 1
     },
@@ -20,6 +23,7 @@
         "caje coffee"
       ],
       "band": 1,
+      "source": "https://santabarbaraca.com/itinerary/top-coffee-shops/",
       "seed": 600,
       "tier": 1
     },
@@ -30,6 +34,7 @@
         "Bagel"
       ],
       "band": 2,
+      "source": "https://dailynexus.com/2022-04-07/best-coffee-shops-near-ucsb/",
       "seed": 280,
       "tier": 2
     },
@@ -37,9 +42,11 @@
       "text": "Kaiju",
       "aliases": [
         "kaiju ramen",
-        "kaiju isla vista"
+        "kaiju isla vista",
+        "kaiju ramen and curry"
       ],
       "band": 2,
+      "source": "https://thebottomline.as.ucsb.edu/2023/05/the-top-boba-places-in-isla-vista-a-journey-into-wonderland",
       "seed": 280,
       "tier": 2
     },
@@ -49,6 +56,7 @@
         "hana"
       ],
       "band": 2,
+      "source": "https://thebottomline.as.ucsb.edu/2023/05/the-top-boba-places-in-isla-vista-a-journey-into-wonderland",
       "seed": 280,
       "tier": 2
     },
@@ -56,15 +64,19 @@
       "text": "Hochaya",
       "aliases": [],
       "band": 2,
+      "source": "https://thebottomline.as.ucsb.edu/2023/05/the-top-boba-places-in-isla-vista-a-journey-into-wonderland",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Dune Coffee Roasters",
       "aliases": [
-        "Dune"
+        "Dune",
+        "dune coffee",
+        "french press"
       ],
       "band": 2,
+      "source": "https://santabarbaraca.com/itinerary/top-coffee-shops/",
       "seed": 280,
       "tier": 2
     },
@@ -74,6 +86,7 @@
         "Courtyard"
       ],
       "band": 2,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 280,
       "tier": 2
     },
@@ -83,6 +96,7 @@
         "coral tree"
       ],
       "band": 2,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 280,
       "tier": 2
     },
@@ -90,36 +104,58 @@
       "text": "The Arbor",
       "aliases": [],
       "band": 2,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Phresh Teas",
-      "aliases": [],
+      "aliases": [
+        "phresh",
+        "phresh tea",
+        "uniboil"
+      ],
       "band": 2,
+      "source": "https://www.restaurantji.com/ca/goleta/bubble-tea/",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "I.V. Drip",
-      "aliases": [],
+      "aliases": [
+        "iv drip",
+        "iv drip cafe"
+      ],
       "band": 2,
+      "source": "https://www.restaurantji.com/ca/isla-vista/coffee-shops/",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Summit Café",
       "aliases": [
-        "Summit"
+        "Summit",
+        "library cafe"
       ],
       "band": 2,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Makenna Koffee Company",
-      "aliases": [],
+      "aliases": [
+        "makenna koffee",
+        "makenna",
+        "makenna coffee",
+        "makenna coffee company",
+        "mckenna coffee",
+        "mckenna koffee",
+        "makena coffee",
+        "makena koffee"
+      ],
       "band": 2,
+      "source": "https://www.newspress.com/2026/12/11/makenna-koffee-draws-crowds-during-opening-week-in-isla-vista/",
       "seed": 280,
       "tier": 2
     },
@@ -129,24 +165,30 @@
         "naanstop"
       ],
       "band": 3,
+      "source": "https://thebottomline.as.ucsb.edu/2023/05/the-top-boba-places-in-isla-vista-a-journey-into-wonderland",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Mojo Asian Fusion Café",
       "aliases": [
-        "Mojo Asian Fusion"
+        "Mojo Asian Fusion",
+        "mojo",
+        "mojo cafe"
       ],
       "band": 3,
+      "source": "https://thebottomline.as.ucsb.edu/2023/05/the-top-boba-places-in-isla-vista-a-journey-into-wonderland",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Old Town Coffee",
       "aliases": [
-        "Old Town"
+        "Old Town",
+        "old town coffee goleta"
       ],
       "band": 3,
+      "source": "https://santabarbaraca.com/itinerary/top-coffee-shops/",
       "seed": 120,
       "tier": 3
     },
@@ -156,27 +198,39 @@
         "Lighthouse"
       ],
       "band": 3,
+      "source": "https://santabarbaraca.com/itinerary/top-coffee-shops/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Yetz's Bagels",
-      "aliases": [],
+      "aliases": [
+        "yetz",
+        "yetz bagels"
+      ],
       "band": 3,
+      "source": "https://www.restaurantji.com/ca/isla-vista/coffee-shops/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Outpost Coffee & Kitchen",
-      "aliases": [],
+      "aliases": [
+        "outpost",
+        "outpost coffee"
+      ],
       "band": 3,
+      "source": "https://www.restaurantji.com/ca/isla-vista/coffee-shops/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Zocalo",
-      "aliases": [],
+      "aliases": [
+        "zocalo cafe"
+      ],
       "band": 3,
+      "source": "https://www.restaurantji.com/ca/isla-vista/coffee-shops/",
       "seed": 120,
       "tier": 3
     },
@@ -184,36 +238,51 @@
       "text": "805 Boba",
       "aliases": [],
       "band": 3,
+      "source": "https://www.mapquest.com/us/california/805-boba-680246444",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Slodoco Donuts",
-      "aliases": [],
+      "aliases": [
+        "slodoco",
+        "slo doco"
+      ],
       "band": 3,
+      "source": "https://sbsavvy.com/neighborhoods/goleta/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Dean: A Coffee Shop",
-      "aliases": [],
+      "aliases": [
+        "dean",
+        "dean coffee"
+      ],
       "band": 4,
+      "source": "https://santabarbaraca.com/itinerary/top-coffee-shops/",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Green Star Coffee",
       "aliases": [
-        "Green Star"
+        "Green Star",
+        "green star coffee roastery"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Jeannine's",
-      "aliases": [],
+      "aliases": [
+        "jeannines bakery",
+        "jeannines restaurant and bakery"
+      ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
@@ -223,6 +292,7 @@
         "KOZY"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
@@ -232,6 +302,7 @@
         "Espressology"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
@@ -241,6 +312,7 @@
         "Oat"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
@@ -250,61 +322,82 @@
         "Cristino's"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Cajun Kitchen",
-      "aliases": [],
+      "aliases": [
+        "cajun kitchen cafe"
+      ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Drover's Doughnuts",
-      "aliases": [],
+      "aliases": [
+        "drovers"
+      ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Santa Barbara Sunshine Cafe",
       "aliases": [
-        "Santa Barbara Sunshine"
+        "Santa Barbara Sunshine",
+        "sunshine cafe"
       ],
       "band": 4,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Tenaya Market",
-      "aliases": [],
+      "aliases": [
+        "tenaya",
+        "tenaya market and eatery"
+      ],
       "band": 4,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "The Store at Buchanan",
-      "aliases": [],
+      "aliases": [
+        "buchanan",
+        "buchanan store"
+      ],
       "band": 4,
+      "source": "https://www.dining.ucsb.edu/eateries-markets",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Rinkside Cafe",
       "aliases": [
-        "Rinkside"
+        "Rinkside",
+        "ice in paradise"
       ],
       "band": 4,
+      "source": "https://www.restaurantji.com/ca/isla-vista/coffee-shops/",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Anna's Bakery",
       "aliases": [
-        "Anna's"
+        "Anna's",
+        "anna's marketplace bakery"
       ],
       "band": 4,
+      "source": "https://sbsavvy.com/neighborhoods/goleta/",
       "seed": 40,
       "tier": 4
     },
@@ -314,6 +407,7 @@
         "Domingo's"
       ],
       "band": 5,
+      "source": "https://cremaapp.com/coffee/california/goleta",
       "seed": 10,
       "tier": 5
     }

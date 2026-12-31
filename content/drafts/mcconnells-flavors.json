@@ -4,17 +4,26 @@
   "kind": "other",
   "minAnswers": 15,
   "fixedTiers": true,
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "answers": [
     {
       "text": "Vanilla Bean",
-      "aliases": [],
-      "band": 1
+      "aliases": [
+        "vanilla",
+        "golden state vanilla"
+      ],
+      "band": 1,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Mint Chip",
-      "aliases": [],
-      "band": 1
+      "aliases": [
+        "mint chocolate chip",
+        "mint",
+        "chocolate mint"
+      ],
+      "band": 1,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Coffee",
@@ -25,132 +34,233 @@
         "organic coffee",
         "cup of coffee"
       ],
-      "band": 2
+      "band": 2,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Chocolate Covered Strawberries",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "chocolate covered strawberry"
+      ],
+      "band": 2,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Strawberries & Shortbread Cookies",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "strawberry",
+        "strawberry shortbread",
+        "strawberry shortcake"
+      ],
+      "band": 2,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Pistachio & Almond Biscotti",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "pistachio",
+        "pistachio almond"
+      ],
+      "band": 2,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Dark Chocolate Sorbet",
-      "aliases": [],
-      "band": 2
+      "aliases": [
+        "dark chocolate",
+        "chocolate"
+      ],
+      "band": 2,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Mint Cookies & Cream",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "mint cookies"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Peanut Butter Cookies & Cream",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "peanut butter cookies"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Brownies, Cookies & Fudge",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "brownies",
+        "brownie"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Chocolate Peanut Butter Brownie",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "chocolate peanut butter",
+        "peanut butter brownie"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Double Peanut Butter Chip",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "peanut butter",
+        "peanut butter chip"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Matcha",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "green tea",
+        "matcha green tea"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Espresso Chip",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "espresso"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Toasted Coconut Almond Chip",
-      "aliases": [],
-      "band": 3
+      "aliases": [
+        "toasted coconut",
+        "coconut",
+        "coconut almond"
+      ],
+      "band": 3,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Mixed Berry Crumble",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "mixed berry",
+        "berry crumble"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Banana Cream with Toffee-ettes",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "banana cream",
+        "banana"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Coffee with Molasses Chips",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "molasses chip"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Chocolate with Polar Bear Paws",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "polar bear paws"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Miso Sticky Toffee",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "miso",
+        "sticky toffee",
+        "miso toffee"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Pumpkin Spiced Latte",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "pumpkin spice latte",
+        "pumpkin",
+        "pumpkin spice",
+        "psl"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Peppermint Mocha & Brownie Bites",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "peppermint",
+        "peppermint mocha"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Coconut Lime Sherbet",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "coconut lime"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Orange Cream Sherbet",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "orange cream",
+        "orange sherbet",
+        "orange"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Passion Fruit Sherbet",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "passion fruit",
+        "passionfruit"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Strawberry Lemon Sherbet",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "strawberry lemon",
+        "strawberry lemonade"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Mango Chili Lime Sorbet",
-      "aliases": [],
-      "band": 4
+      "aliases": [
+        "mango",
+        "mango chili",
+        "mango chili lime"
+      ],
+      "band": 4,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     },
     {
       "text": "Blackberry Lime Sorbet",
-      "aliases": [],
-      "band": 5
+      "aliases": [
+        "blackberry lime",
+        "blackberry"
+      ],
+      "band": 5,
+      "source": "https://mcconnells.com/collections/fine-ice-creams"
     }
   ]
 }

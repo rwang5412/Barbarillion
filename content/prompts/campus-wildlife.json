@@ -2,105 +2,169 @@
   "id": "campus-wildlife",
   "text": "Name a wild animal you could spot on campus or off Campus Point",
   "kind": "other",
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 6 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 1 answer has no source recorded yet. Nicknames and short forms from the 2026-12-22 drafts restored on 2026-12-31.",
   "minAnswers": 15,
   "fixedTiers": true,
   "answers": [
     {
       "text": "Seagull",
-      "aliases": [],
+      "aliases": [
+        "gull",
+        "western gull",
+        "california gull",
+        "seagulls"
+      ],
       "band": 1,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 600,
       "tier": 1
     },
     {
       "text": "Squirrel",
-      "aliases": [],
+      "aliases": [
+        "ground squirrel",
+        "squirrels"
+      ],
       "band": 1,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 600,
       "tier": 1
     },
     {
       "text": "Dolphin",
-      "aliases": [],
+      "aliases": [
+        "bottlenose dolphin",
+        "common dolphin",
+        "dolphins"
+      ],
       "band": 1,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 600,
       "tier": 1
     },
     {
       "text": "Raccoon",
-      "aliases": [],
+      "aliases": [
+        "racoon",
+        "trash panda"
+      ],
       "band": 2,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Skunk",
-      "aliases": [],
+      "aliases": [
+        "striped skunk"
+      ],
       "band": 2,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Pelican",
-      "aliases": [],
+      "aliases": [
+        "brown pelican",
+        "white pelican",
+        "california brown pelican"
+      ],
       "band": 2,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Crow",
-      "aliases": [],
+      "aliases": [
+        "american crow"
+      ],
       "band": 2,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Duck",
-      "aliases": [],
+      "aliases": [
+        "mallard",
+        "mallard duck",
+        "ducks"
+      ],
       "band": 2,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Seal",
-      "aliases": [],
+      "aliases": [
+        "harbor seal",
+        "elephant seal",
+        "seals"
+      ],
       "band": 2,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Whale",
-      "aliases": [],
+      "aliases": [
+        "gray whale",
+        "grey whale",
+        "humpback whale",
+        "humpback",
+        "blue whale",
+        "whales"
+      ],
       "band": 2,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 280,
       "tier": 2
     },
     {
       "text": "Sea lion",
-      "aliases": [],
+      "aliases": [
+        "california sea lion"
+      ],
       "band": 3,
+      "source": "https://santabarbaraca.com/itinerary/sea-life-in-santa-barbara/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Snowy plover",
-      "aliases": [],
+      "aliases": [
+        "plover",
+        "western snowy plover"
+      ],
       "band": 3,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Egret",
-      "aliases": [],
+      "aliases": [
+        "great egret",
+        "snowy egret"
+      ],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Heron",
-      "aliases": [],
+      "aliases": [
+        "great blue heron",
+        "blue heron",
+        "night heron"
+      ],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
@@ -108,42 +172,59 @@
       "text": "Coyote",
       "aliases": [],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Fox",
-      "aliases": [],
+      "aliases": [
+        "red fox",
+        "gray fox"
+      ],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Opossum",
-      "aliases": [],
+      "aliases": [
+        "possum"
+      ],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Owl",
-      "aliases": [],
+      "aliases": [
+        "great horned owl"
+      ],
       "band": 3,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Hawk",
-      "aliases": [],
+      "aliases": [
+        "northern harrier",
+        "harrier"
+      ],
       "band": 3,
-      "note": "No source recorded yet",
+      "source": "https://copr.nrs.ucsb.edu/wp-content/uploads/2022/11/COPR-Management-Plan-Final-July-2015_reduced-pg46-100.pdf",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Gopher",
-      "aliases": [],
+      "aliases": [
+        "pocket gopher"
+      ],
       "band": 3,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 120,
       "tier": 3
     },
@@ -159,45 +240,61 @@
       "text": "Hummingbird",
       "aliases": [],
       "band": 3,
-      "note": "No source recorded yet",
+      "source": "https://escholarship.org/content/qt66b7g697/qt66b7g697.pdf",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Rabbit",
-      "aliases": [],
+      "aliases": [
+        "bunny",
+        "cottontail"
+      ],
       "band": 3,
-      "note": "No source recorded yet",
+      "source": "https://escholarship.org/content/qt66b7g697/qt66b7g697.pdf",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Lizard",
-      "aliases": [],
+      "aliases": [
+        "western fence lizard",
+        "fence lizard"
+      ],
       "band": 3,
-      "note": "No source recorded yet",
+      "source": "https://escholarship.org/content/qt869559br/qt869559br.pdf",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Leopard shark",
-      "aliases": [],
+      "aliases": [
+        "shark"
+      ],
       "band": 3,
-      "note": "No source recorded yet",
+      "source": "https://localwiki.org/islavista/Surfer_and_Shark_Interactions",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Crab",
-      "aliases": [],
+      "aliases": [
+        "rock crab",
+        "hermit crab",
+        "mud crab"
+      ],
       "band": 3,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 120,
       "tier": 3
     },
     {
       "text": "Sea star",
-      "aliases": [],
+      "aliases": [
+        "starfish"
+      ],
       "band": 3,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 120,
       "tier": 3
     },
@@ -205,13 +302,17 @@
       "text": "Bobcat",
       "aliases": [],
       "band": 4,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Cormorant",
-      "aliases": [],
+      "aliases": [
+        "double crested cormorant"
+      ],
       "band": 4,
+      "source": "https://legacy.geog.ucsb.edu/animals-on-the-ucsb-campus/",
       "seed": 40,
       "tier": 4
     },
@@ -219,13 +320,17 @@
       "text": "Osprey",
       "aliases": [],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Kite",
-      "aliases": [],
+      "aliases": [
+        "white tailed kite"
+      ],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
@@ -233,104 +338,152 @@
       "text": "Mockingbird",
       "aliases": [],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Dove",
-      "aliases": [],
+      "aliases": [
+        "mourning dove"
+      ],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Loon",
-      "aliases": [],
+      "aliases": [
+        "pacific loon"
+      ],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Cedar waxwing",
-      "aliases": [],
+      "aliases": [
+        "waxwing"
+      ],
       "band": 4,
+      "source": "https://dailynexus.com/?p=70921",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Black-necked stilt",
-      "aliases": [],
+      "aliases": [
+        "stilt"
+      ],
       "band": 4,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Sandpiper",
-      "aliases": [],
+      "aliases": [
+        "dowitcher",
+        "long billed dowitcher"
+      ],
       "band": 4,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Red-winged blackbird",
-      "aliases": [],
+      "aliases": [
+        "blackbird"
+      ],
       "band": 4,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Sparrow",
-      "aliases": [],
+      "aliases": [
+        "song sparrow",
+        "savannah sparrow"
+      ],
       "band": 4,
+      "source": "https://ccber.ucsb.edu/sites/default/files/Cheadle_docs/Lagoon_Tour_2012.pdf",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Swallow",
-      "aliases": [],
+      "aliases": [
+        "cliff swallow"
+      ],
       "band": 4,
+      "source": "https://localwiki.org/islavista/Birds_and_Human_Influence_in_Isla_Vista",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Scrub jay",
-      "aliases": [],
+      "aliases": [
+        "jay",
+        "blue jay"
+      ],
       "band": 4,
+      "source": "https://localwiki.org/islavista/Birds_and_Human_Influence_in_Isla_Vista",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Bat ray",
-      "aliases": [],
+      "aliases": [
+        "ray",
+        "stingray",
+        "sting ray"
+      ],
       "band": 4,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Lobster",
-      "aliases": [],
+      "aliases": [
+        "spiny lobster"
+      ],
       "band": 4,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Sea anemone",
-      "aliases": [],
+      "aliases": [
+        "anemone"
+      ],
       "band": 4,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Sea urchin",
-      "aliases": [],
+      "aliases": [
+        "urchin"
+      ],
       "band": 4,
+      "source": "https://santabarbaraca.com/itinerary/sea-life-in-santa-barbara/",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Mussel",
-      "aliases": [],
+      "aliases": [
+        "mussels"
+      ],
       "band": 4,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 40,
       "tier": 4
     },
@@ -338,20 +491,29 @@
       "text": "Garibaldi",
       "aliases": [],
       "band": 4,
+      "source": "https://santabarbaraca.com/itinerary/sea-life-in-santa-barbara/",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Monarch butterfly",
-      "aliases": [],
+      "aliases": [
+        "monarch",
+        "butterfly"
+      ],
       "band": 4,
+      "source": "https://courses.ece.ucsb.edu/ECE194R/UCSBLagoonProfile.asp.html",
       "seed": 40,
       "tier": 4
     },
     {
       "text": "Sea hare",
-      "aliases": [],
+      "aliases": [
+        "california sea hare",
+        "sea slug"
+      ],
       "band": 4,
+      "source": "https://sbck.org/campus-point-mpa-profile",
       "seed": 40,
       "tier": 4
     },
@@ -359,6 +521,7 @@
       "text": "Navanax",
       "aliases": [],
       "band": 5,
+      "source": "https://courses.ece.ucsb.edu/ECE194R/UCSBLagoonProfile.asp.html",
       "seed": 10,
       "tier": 5
     }
