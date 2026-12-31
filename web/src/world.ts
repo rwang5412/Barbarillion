@@ -42,6 +42,14 @@ const DIVE: World = {
 
 export const WORLDS = { dive: DIVE };
 
+/**
+ * The first day of play (owner, 2026-12-30). On a Pacific date before it, the
+ * landing page's start button announces the date and starts nothing. Dates
+ * compare as YYYY-MM-DD text; the date compared is the server's.
+ */
+export const OPENS = "2027-01-04";
+export const OPENS_LABEL = "Coming January 4th";
+
 export function useWorld(): World {
   return DIVE;
 }

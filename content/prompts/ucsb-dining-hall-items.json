@@ -1,8 +1,8 @@
 {
   "id": "ucsb-dining-hall-items",
-  "text": "Name a food item from any UCSB dining hall",
+  "text": "Name a food or drink from any UCSB dining hall",
   "kind": "other",
-  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given). Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 0 answers have no source recorded yet.",
+  "notes": "Launch list finalized by the owner on 2026-12-22 (tiers as given); question reworded to 'food or drink' and five Schooler answers added by the owner on 2026-12-30. Spellings were added mechanically: ones already in this repo for the same answer, plus short forms. 4 answers have no source recorded yet: Chicken tenders, Coffee, Milk, Soda.",
   "minAnswers": 15,
   "fixedTiers": true,
   "answers": [
@@ -740,6 +740,65 @@
     {
       "text": "Sweet Potato Fries",
       "aliases": [],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Chicken tenders",
+      "aliases": [
+        "chicken tender",
+        "chicken strips",
+        "chicken fingers",
+        "tenders"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Coffee",
+      "aliases": [
+        "drip coffee",
+        "hot coffee",
+        "brewed coffee",
+        "cup of coffee"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Ice cream",
+      "aliases": [
+        "soft serve",
+        "icecream"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Milk",
+      "aliases": [
+        "chocolate milk",
+        "soy milk",
+        "oat milk",
+        "almond milk"
+      ],
+      "band": 2,
+      "seed": 280,
+      "tier": 2
+    },
+    {
+      "text": "Soda",
+      "aliases": [
+        "fountain soda",
+        "soft drink",
+        "pop",
+        "coke",
+        "sprite"
+      ],
       "band": 2,
       "seed": 280,
       "tier": 2

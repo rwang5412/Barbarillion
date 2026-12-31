@@ -97,7 +97,7 @@ Players who choose a display name are ranked on a live leaderboard; play without
 | ID | Requirement |
 | --- | --- |
 | L1 | A player joins the leaderboard by choosing a display name. The name belongs to the browser's cookie ID, which has one run per day. Nothing checks that a player is a UCSB student, and the same person can be ranked again from another browser. |
-| L2 | Any player may pick a display name: unique, 3 to 20 characters, filtered for profanity. No real name, email address or account of any kind is collected. |
+| L2 | Any player may pick a display name: unique, 1 to 20 characters of any kind, filtered for profanity. No real name, email address or account of any kind is collected. |
 | L3 | The daily board ranks players by today's total points. Within the top 100, ties go to the player who finished first. |
 | L4 | The weekly board ranks players by total points over the last seven days. |
 | L5 | Each board shows the top 100 and always shows the viewer's own rank. Outside the top 100, players with the same total share a rank. |
@@ -367,4 +367,5 @@ Courses and professors come from the official UCSB General Catalog (catalog.ucsb
 - Long lists (owner, 2026-12-22): a prompt whose draft sets `"fixedTiers": true` stores each answer's tier outright instead of deriving it from share, so a list of any length has exactly one One in a Barbarillion answer. The best-known answers are Plankton and Schooler, the long tail is Deepcut, and the editor picks the one top answer: obscure, but one a few players will actually get. The share shown after an answer still comes from the seeds and no longer explains the tier on these prompts. First use: "Name a food from any dining hall" (1,587 answers).
 - Leaderboards (owner, 2026-12-22): rankings persist. There are two boards: today's, and an all-time board that adds up every ranked day a player finished. A player who has not chosen a name is ranked as Anonymous, one row per browser. Today's board is shown only once 10 players have finished today's run; until then the panel says how many have. Runs of earlier days from the calendar count on neither.
 - Line-up changes during the beta (owner, 2026-12-22): the owner may change a prompt in play, or today's line-up, with `content:load --allow-today`. Stored points never change.
+- Leaderboards, revised (owner, 2026-12-30): there is one board, today's. Each day is ranked on its own and scores are never added up across days; the all-time board added on 2026-12-22 is removed. The 10-player minimum and Anonymous ranking stay.
 

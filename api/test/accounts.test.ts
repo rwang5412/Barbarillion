@@ -77,7 +77,7 @@ describe("PUT /api/me/name", () => {
 
   it("does not hand out a cookie or a row for a refused name", async () => {
     const c = h.client();
-    expect((await c.put("/api/me/name", { displayName: "ab" })).status).toBe(422);
+    expect((await c.put("/api/me/name", { displayName: "a".repeat(21) })).status).toBe(422);
     expect(c.cookie).toBe("");
     expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(0);
   });
@@ -96,14 +96,14 @@ describe("PUT /api/me/name", () => {
     expect((await put("Name Three")).status).toBe(429);
   });
 
-  it("enforces 3 to 20 characters", async () => {
+  it("takes any characters, 1 to 20 of them", async () => {
     const c = await named("starter");
-    expect((await c.put("/api/me/name", { displayName: "ab" })).status).toBe(422);
-    expect((await c.put("/api/me/name", { displayName: "abc" })).status).toBe(200);
-    expect((await c.put("/api/me/name", { displayName: "a".repeat(20) })).status).toBe(200);
-    expect((await c.put("/api/me/name", { displayName: "a".repeat(21) })).status).toBe(422);
-    expect((await c.put("/api/me/name", { displayName: "  ab  " })).status).toBe(422);
-    expect((await c.put("/api/me/name", { displayName: "<script>" })).status).toBe(422);
+    for (const ok of ["a", "ab", "a".repeat(20), "<script>", "Zoë & Co!", "山田", "🌊 dp 🌊", "#1 @ the UCen"]) {
+      expect((await c.put("/api/me/name", { displayName: ok })).status, ok).toBe(200);
+    }
+    for (const bad of ["", "   ", "a".repeat(21), "bell\u0007", "zero\u200bwidth", "Anonymous", "ANONYMOUS"]) {
+      expect((await c.put("/api/me/name", { displayName: bad })).status, JSON.stringify(bad)).toBe(422);
+    }
     expect((await c.put("/api/me/name", {})).status).toBe(422);
     expect((await c.put("/api/me/name", { displayName: "  Sandy   Shores " })).body).toEqual({
       displayName: "Sandy Shores",
@@ -190,8 +190,6 @@ describe("GET /api/leaderboard", () => {
       { points: 700, players: 1 },
       { points: 70, players: 1 },
     ]);
-    const all = (await h.client().get("/api/leaderboard?period=all")).body;
-    expect(all.top.map((r: any) => r.displayName)).toEqual(["Anonymous", "Done"]);
     expect((await pool.query("SELECT 1 FROM players")).rowCount).toBe(2); // no row is made for the unnamed player
   });
 
@@ -257,7 +255,7 @@ describe("GET /api/leaderboard", () => {
     spy.mockRestore();
   });
 
-  it("returns 400 for any period other than day and all", async () => {
+  it("returns 400 for any period other than day", async () => {
     expect((await h.client().get("/api/leaderboard?period=week")).status).toBe(400);
     expect((await h.client().get("/api/leaderboard?period=year")).status).toBe(400);
   });
@@ -283,23 +281,17 @@ describe("GET /api/leaderboard", () => {
     expect(open.top.map((r: any) => r.displayName).sort()).toEqual([...Array(7).fill("Anonymous"), "Early 0", "Early 1", "Early 2"]);
   });
 
-  it("adds every ranked day up on the all-time board, whatever today's count", async () => {
-    const strict = harness(pool, NOON, { LEADERBOARD_MIN_PLAYERS: "10" });
+  it("ranks each day on its own and never adds days together", async () => {
     const twice = await named("Twice");
     const once = await named("Once");
     await playRun(h, twice, [2, 2, 2, 2, 2, 2, 2]); // 210 on Monday
     await playRun(h, once, [31, 31, 31, 31, 31, 31, 31]); // 700 on Monday
     h.clock.set("2026-12-22T20:00:00.000Z");
-    await playRun(h, twice, [31, 31, 31, 31, 31, 31, 31]); // 700 on Tuesday
-    // Once goes back to Monday from the calendar on Wednesday; an earlier day is never ranked.
-    h.clock.set("2026-12-23T20:00:00.000Z");
-    strict.clock.set("2026-12-23T20:00:00.000Z");
-    const board = (await strict.client().get("/api/leaderboard?period=all")).body;
-    expect(board).toMatchObject({ period: "all", open: true, players: 2 });
-    expect(board.top).toEqual([
-      { rank: 1, displayName: "Twice", points: 910, days: 2 },
-      { rank: 2, displayName: "Once", points: 700, days: 1 },
-    ]);
-    expect((await strict.client().get("/api/leaderboard?period=day")).body).toMatchObject({ open: false, players: 0 });
+    await playRun(h, twice, [1, 1, 1, 1, 1, 1, 1]); // 70 on Tuesday
+    h.clock.advance(11_000);
+    const board = (await h.client().get("/api/leaderboard")).body;
+    expect(board.date).toBe("2026-12-22");
+    expect(board.top).toEqual([{ rank: 1, displayName: "Twice", points: 70 }]); // Monday's 210 is not carried over
+    expect((await h.client().get("/api/leaderboard?period=all")).status).toBe(400);
   });
 });

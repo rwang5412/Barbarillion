@@ -310,8 +310,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
     // No invented players: the mock's board stays empty; real ranked runs
     // come from the API.
     case "GET /api/leaderboard": {
-      const all = url.searchParams.get("period") === "all";
-      send(res, 200, { period: all ? "all" : "day", date: today.date, top: [], totals: [], players: 0, minPlayers: all ? 0 : 10, open: all, generatedAt: now });
+      send(res, 200, { period: "day", date: today.date, top: [], totals: [], players: 0, minPlayers: 10, open: false, generatedAt: now });
       return true;
     }
 
@@ -322,7 +321,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse): Promise
 
     case "PUT /api/me/name": {
       const displayName = String(body.displayName ?? "").trim().replace(/\s+/g, " ");
-      if (!/^[A-Za-z0-9 _.-]{3,20}$/.test(displayName)) {
+      if ([...displayName].length < 1 || [...displayName].length > 20 || displayName.toLowerCase() === "anonymous") {
         send(res, 422, { error: "invalid_name" });
         return true;
       }

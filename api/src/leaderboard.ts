@@ -1,7 +1,7 @@
 import type { Pool } from "@barbarillion/db";
 import { ACCEPT_MS, PROMPTS_PER_DAY, playDate } from "@barbarillion/rules";
 
-export type Period = "day" | "all";
+export type Period = "day";
 
 /** Shown for a player who has not chosen a name. Each such browser is still its own row. */
 export const ANONYMOUS = "Anonymous";
@@ -10,17 +10,17 @@ export interface Leaderboard {
   period: Period;
   date: string;
   /**
-   * The first 100 players; one without a name shows as Anonymous. "day": today's finished runs, ties to
-   * whoever finished first (L3). "all": every ranked day added up, with the
-   * number of days played.
+   * The first 100 players who finished today; one without a name shows as
+   * Anonymous. Ties go to whoever finished first (L3). Scores are never added
+   * up across days: each day has its own board (owner, 2026-12-30).
    */
-  top: { rank: number; displayName: string; points: number; days?: number }[];
+  top: { rank: number; displayName: string; points: number }[];
   /**
    * How many ranked players hold each total, highest first. A player outside
    * the top 100 ranks 1 + the number of players with a higher total (L5).
    */
   totals: { points: number; players: number }[];
-  /** "day": players who finished today. "all": players ever ranked. */
+  /** Players who finished today. */
   players: number;
   /** The daily board stays closed until this many players have finished today. */
   minPlayers: number;
@@ -77,37 +77,8 @@ async function buildDay(pool: Pool, date: string, now: Date, minPlayers: number)
   };
 }
 
-async function buildAll(pool: Pool, date: string, now: Date): Promise<Leaderboard> {
-  const params = [ACCEPT_MS, PROMPTS_PER_DAY];
-  const ranked = `${RUNS}, ranked AS (
-    SELECT coalesce(max(pl.display_name), '${ANONYMOUS}') AS display_name,
-           sum(r.points)::int AS points, count(*)::int AS days, max(r.finished_at) AS finished_at
-    FROM runs r LEFT JOIN players pl ON pl.id = r.player_id
-    GROUP BY r.player_id
-  )`;
-  const top = await pool.query<{ display_name: string; points: number; days: number }>(
-    `${ranked} SELECT display_name, points, days FROM ranked
-     ORDER BY points DESC, finished_at ASC, display_name ASC LIMIT 100`,
-    params,
-  );
-  const totals = await pool.query<{ points: number; players: number }>(
-    `${ranked} SELECT points, count(*)::int AS players FROM ranked GROUP BY points ORDER BY points DESC`,
-    params,
-  );
-  return {
-    period: "all",
-    date,
-    players: totals.rows.reduce((sum, t) => sum + t.players, 0),
-    minPlayers: 0,
-    open: true,
-    top: top.rows.map((r, i) => ({ rank: i + 1, displayName: r.display_name, points: r.points, days: r.days })),
-    totals: totals.rows,
-    generatedAt: now.getTime(),
-  };
-}
-
 /**
- * The boards, the same for every viewer. Each instance keeps one copy of each
+ * The daily board, the same for every viewer. Each instance keeps one copy
  * in memory for a few seconds, so the ranking queries run at most once per
  * window however many people are watching (L6).
  */
@@ -118,7 +89,7 @@ export function leaderboardCache(pool: Pool, cacheSeconds: number, minPlayers: n
     const at = now.getTime();
     const hit = cached.get(period);
     if (hit && hit.date === date && at - hit.at < cacheSeconds * 1000 && at >= hit.at) return hit.value;
-    const value = period === "all" ? buildAll(pool, date, now) : buildDay(pool, date, now, minPlayers);
+    const value = buildDay(pool, date, now, minPlayers);
     cached.set(period, { date, at, value });
     value.catch(() => {
       if (cached.get(period)?.value === value) cached.delete(period);

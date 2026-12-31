@@ -5,11 +5,11 @@ import { dayLabel } from "./Calendar";
 import { Feedback } from "./Feedback";
 import { Leaderboard } from "./Leaderboard";
 import { ResetCountdown } from "./ResetCountdown";
-import type { World } from "../world";
+import { OPENS, OPENS_LABEL, type World } from "../world";
 
 const NAME_ERRORS: Record<number, string> = {
   409: "Someone already has that name.",
-  422: "Names are 3 to 20 letters, digits, spaces, _ . or -",
+  422: "That name can\u2019t be used. Try another, up to 20 characters.",
 };
 
 interface Props {
@@ -17,6 +17,8 @@ interface Props {
   run: RunStatus;
   /** The earlier day being played, or null for today. */
   archive: string | null;
+  /** Today's Pacific date from the server, or null until it has answered. */
+  today: string | null;
   onLaunch: () => void;
   words: World["words"];
 }
@@ -28,7 +30,9 @@ const ARCHIVE_CTA: Record<RunStatus, string> = {
   complete: "See",
 };
 
-export function Landing({ busy, run, archive, onLaunch, words }: Props) {
+export function Landing({ busy, run, archive, today, onLaunch, words }: Props) {
+  // Before opening day the button is an announcement, for today and for earlier days alike.
+  const waiting = today !== null && today < OPENS;
   const cta: Record<RunStatus, string> = { not_started: words.begin, in_progress: words.resume, complete: words.see };
   const [me, setMe] = useState<Me | null>(null);
   const [name, setName] = useState("");
@@ -52,6 +56,7 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
 
   async function submit(event: FormEvent) {
     event.preventDefault();
+    if (waiting) return;
     const wanted = name.trim();
     if (wanted && wanted !== (me?.displayName ?? "")) {
       setSaving(true);
@@ -106,8 +111,8 @@ export function Landing({ busy, run, archive, onLaunch, words }: Props) {
         </p>
       </div>
 
-      <button className="cta" disabled={busy || saving}>
-        <span>{archive ? `${ARCHIVE_CTA[run]} ${dayLabel(archive)}` : cta[run]}</span>
+      <button className="cta" disabled={waiting || busy || saving} data-waiting={waiting ? "" : undefined}>
+        <span>{waiting ? OPENS_LABEL : archive ? `${ARCHIVE_CTA[run]} ${dayLabel(archive)}` : cta[run]}</span>
         <svg viewBox="0 0 34 24" width="34" height="24" aria-hidden="true">
           <path d="M2 12h28M21 3l9 9-9 9" fill="none" stroke="currentColor" strokeWidth="3.600" strokeLinecap="round" strokeLinejoin="round" />
         </svg>

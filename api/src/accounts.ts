@@ -35,7 +35,11 @@ export function isProfane(name: string): boolean {
 export function cleanDisplayName(rawName: unknown): string {
   const name = typeof rawName === "string" ? rawName.trim().replace(/\s+/g, " ") : "";
   const length = [...name].length;
-  if (length < 3 || length > 20 || !/^[\p{L}\p{N} _.-]+$/u.test(name) || isProfane(name)) {
+  // Any characters are allowed (owner, 2026-12-22): 1 to 20 of them, with no
+  // control or invisible characters. "Anonymous" is what the board calls a
+  // player without a name, so nobody may take it.
+  const hidden = /[\p{Cc}\p{Cf}\p{Co}\p{Cn}\p{Zl}\p{Zp}]/u.test(name.replace(/\u200d|\ufe0f/g, ""));
+  if (length < 1 || length > 20 || hidden || name.toLowerCase() === "anonymous" || isProfane(name)) {
     throw new HttpError(422, "invalid_name");
   }
   return name;

@@ -38,6 +38,11 @@ function announcement(game: Game): string {
 export function GameShell({ game }: { game: Game }) {
   useGameSounds(game);
   const [launching, setLaunching] = useState(false);
+  // The real Pacific date. While an earlier day is open, game.date is that day's, so keep the last one seen for today.
+  const [today, setToday] = useState<string | null>(null);
+  useEffect(() => {
+    if (game.archive === null && game.date) setToday(game.date);
+  }, [game.archive, game.date]);
   const timer = useRef(0);
   const still = prefersReducedMotion();
   const w = useWorld();
@@ -78,7 +83,7 @@ export function GameShell({ game }: { game: Game }) {
               exit={{ opacity: 0, scale: 1.06 }}
               transition={{ duration: 0.4, ease: "easeIn" }}
             >
-              <Landing busy={game.busy} run={game.run} archive={game.archive} onLaunch={launch} words={w.words} />
+              <Landing busy={game.busy} run={game.run} archive={game.archive} today={today} onLaunch={launch} words={w.words} />
             </motion.div>
           )}
         </AnimatePresence>

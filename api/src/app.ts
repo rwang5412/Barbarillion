@@ -153,7 +153,8 @@ export function createApp(deps: AppDeps): Hono {
 
   app.get("/api/leaderboard", async (c) => {
     const period = c.req.query("period") ?? "day";
-    if (period !== "day" && period !== "all") throw new HttpError(400, "bad_period");
+    // One board per day; totals are never added up across days.
+    if (period !== "day") throw new HttpError(400, "bad_period");
     return c.json(await leaderboard(now(), period));
   });
 

@@ -1533,6 +1533,18 @@
     0 var(--ring) 0 calc(2 * var(--ring)) var(--p-deep);
 }
 
+/* Before opening day the slab is a sign, not a control: full colour so the
+   date reads, no arrows, and nothing moves under the pointer. */
+.shell[data-world="dive"] .cta[data-waiting] {
+  filter: none;
+  letter-spacing: 0.04em;
+}
+
+.shell[data-world="dive"] .cta[data-waiting]::before,
+.shell[data-world="dive"] .cta[data-waiting]::after {
+  content: none;
+}
+
 /* Gold on gold would not show: the ring here is cream, clear of the slab. */
 .shell[data-world="dive"] .cta:focus-visible {
   outline: max(calc(3 * var(--u)), 3px) solid var(--p-cream);
